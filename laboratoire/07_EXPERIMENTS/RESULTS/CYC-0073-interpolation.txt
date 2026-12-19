@@ -1,0 +1,15 @@
+x ∨ x ∨ x
+   écarts internes s = 6, degré de la récurrence = 78, cercle de 9 à 471 positions
+   Z(1), Z(2), Z(3) = 78, 1048, 13335 ; Z(0) par la récurrence = 1 ; modèles de la formule = 1 ; accord : True
+x ∨ ¬x ∨ x
+   écarts internes s = 6, degré de la récurrence = 78, cercle de 9 à 471 positions
+   Z(1), Z(2), Z(3) = 61, 983, 15240 ; Z(0) par la récurrence = 2 ; modèles de la formule = 2 ; accord : True
+x₁ ∨ x₂ ∨ x₂
+   écarts internes s = 9, degré de la récurrence = 114, cercle de 15 à 1032 positions
+   Z(1), Z(2), Z(3) = 1282, 64806, 3033298 ; Z(0) par la récurrence = 3 ; modèles de la formule = 3 ; accord : True
+x₁ ∨ ¬x₂ ∨ ¬x₂
+   écarts internes s = 9, degré de la récurrence = 114, cercle de 15 à 1032 positions
+   Z(1), Z(2), Z(3) = 1261, 64726, 3016369 ; Z(0) par la récurrence = 3 ; modèles de la formule = 3 ; accord : True
+(x ∨ x ∨ x) ∧ (¬x ∨ ¬x ∨ ¬x), insatisfaisable
+   écarts internes s = 9, degré de la récurrence = 114, cercle de 12 à 1029 positions
+   Z(1), Z(2), Z(3) = 324, 17186, 770370 ; Z(0) par la récurrence = 0 ; modèles de la formule = 0 ; accord : True

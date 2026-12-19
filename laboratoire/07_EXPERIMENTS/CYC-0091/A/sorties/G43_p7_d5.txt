@@ -1,0 +1,9 @@
+G_{4,3} : 37 sommets ; p=7 ; |G_V|=18 |G_C|=6 |H|=108 ; mode=dual ; p ne divise pas |H| : exact
+d=1 : colonnes=6 (niveau d : 5), lignes ajoutées=37, rang=5, réfutation=non  [0.0 s]
+d=2 : colonnes=101 (niveau d : 95), lignes ajoutées=180, rang=55, réfutation=non  [0.0 s]
+d=3 : colonnes=2126 (niveau d : 2025), lignes ajoutées=3325, rang=1739, réfutation=non  [0.0 s]
+d=4 : colonnes=43395 (niveau d : 41269), lignes ajoutées=68850, rang=35938, réfutation=non  [0.2 s]
+d=5 : 1361877 équations réparties par support [0.6 s]
+   ... 20000 groupes, rang global 38928, rang local 523523 [2.8 s]
+d=5 : colonnes de niveau d=681376 (somme sur 24597 groupes), lignes=1361877, rang=675044 (global 39705 + local 635339), réfutation=non  [3.6 s]
+./ns_groupes 4 3 $p 5  2.54s user 0.03s system 70% cpu 3.633 total

@@ -1,0 +1,241 @@
+{
+ "source": "Arora 2009",
+ "fichier": "bibliotheque/01-complexite-et-barrieres/Computational Complexity A Modern Approach (S. Arora, B. Barak).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "Claim 5.14.2",
+   "Page": "113",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 113 : sous NTIME(n) ⊆ DTIME(n^1.2), Σ2TIME(n^8) ⊆ NTIME(n^9.6) ; hypothèse et conclusion fidèles."
+  },
+  {
+   "Outil": "Conjunctive Normal Form",
+   "Page": "61",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 61 : une CNF est un ET de OU de variables ou de leurs négations ; littéraux et clauses définis ainsi."
+  },
+  {
+   "Outil": "Note 7.13 (The Chernoff Bound)",
+   "Page": "139",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Encadré Note 7.13 : O(log(1/δ)/ε²) tirages, μ traité comme constante, écart de ρ√n à décroissance exponentielle en ρ."
+  },
+  {
+   "Outil": "[construction arborescente de fonctions pseudo-aléatoires]",
+   "Page": "216",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 216 : arbre binaire complet de profondeur n, racine étiquetée par K, enfants par les deux moitiés de f(y), sortie à la feuille désignée par x."
+  },
+  {
+   "Outil": "[réduction de #3SAT au permanent pondéré]",
+   "Page": "192",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": true,
+   "page_ecart": false,
+   "motif": "Pages 192 et 194 : la page 192 annonce 4^m, le calcul de la page 194 donne 4^{3m} (3m passages par les gadgets XOR) ; l'écart signalé est réel. La seconde phrase commente le texte plutôt que l'outil."
+  },
+  {
+   "Outil": "Theorem 10.16",
+   "Page": "215",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 10.16 page 215 : g_N(x,r) = (r, x⊙r, f(x)⊙r, …, f^N(x)⊙r) pseudo-aléatoire pour N = n^c, f permutation à sens unique."
+  },
+  {
+   "Outil": "Construction of B",
+   "Page": "88",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 88 : étapes, longueur nouvelle, simulation 2^n/10 pas, requêtes indéterminées déclarées hors de B, exclusion ou ajout d'un mot non interrogé ; U_B hors de DTIME^B(f) pour f = o(2^n)."
+  },
+  {
+   "Outil": "[système homogène sous-déterminé]",
+   "Page": "359",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 359, preuve du lemme 17.27 : système homogène avec plus d'inconnues que de contraintes, solution non nulle trouvée en temps polynomial."
+  },
+  {
+   "Outil": "fingerprinting with random primes",
+   "Page": "246",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 246 : premier aléatoire de O(log n) bits, échange de x mod p et y mod p pour l'égalité ; l'interprétation entière et l'aléa partagé sont implicites dans le modèle décrit."
+  },
+  {
+   "Outil": "universal basis",
+   "Page": "118",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 118 : OU, ET, NON forment une base universelle, toute fonction de {0,1}^n dans {0,1}^m se réalise par un circuit, et même par une formule."
+  },
+  {
+   "Outil": "PATH",
+   "Page": "95",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 95, équation (1) : PATH = triplets (G,s,t) avec G orienté et un chemin de s à t."
+  },
+  {
+   "Outil": "Bell’s game",
+   "Page": "419",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Pages 419-420 : bits x, y uniformes envoyés à Alice et Bob, acceptation ssi a⊕b = x∧y, répondre 0 donne 3/4."
+  },
+  {
+   "Outil": "Remark 17.23",
+   "Page": "354",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Remarque 17.23 page 354 : calcul de x⊙z pour tout z, donc de chaque bit de WH(x) non corrompu (autocorrection)."
+  },
+  {
+   "Outil": "[composantes connexes d’une projection]",
+   "Page": "278",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 278 : la projection sur les k premières coordonnées n'augmente pas le nombre de composantes connexes (figure 14.3)."
+  },
+  {
+   "Outil": "Markov’s inequality",
+   "Page": "289",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 289, équation (9) : Pr[t ≥ k|x|^c] ≤ c1/k^{1/c} par Markov sous E[t^{1/c}/|x|] = c1 ; la ligne énonce l'application plutôt que l'inégalité générale, mais fidèlement."
+  },
+  {
+   "Outil": "model",
+   "Page": "449",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 449 : une structure est un modèle d'une phrase ou d'un ensemble de phrases si elles y sont vraies."
+  },
+  {
+   "Outil": "Claim A.19 (Jensen’s inequality)",
+   "Page": "471",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Claim A.19 page 471 vaut pour toute variable aléatoire et toute f convexe de R dans R ; la restriction à un espace fini vient du début de la section A.3 (page 466), pas de l'énoncé de la page."
+  },
+  {
+   "Outil": "Lemma 20.23",
+   "Page": "444",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": true,
+   "page_ecart": false,
+   "motif": "Lemme 20.23 page 444 (avec la coquille X ≠ −1) et fin de preuve page 445 (X^{r/2} ≠ ±1) ; la ligne rétablit la bonne condition mais décrit le texte (« l'énoncé donne », « la preuve présentée traite »)."
+  },
+  {
+   "Outil": "Definition 6.25",
+   "Page": "126",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition 6.25 page 126 : dans P et toute langue de P s'y réduit en espace logarithmique."
+  },
+  {
+   "Outil": "[existence d’un corps d’ordre puissance d’un premier]",
+   "Page": "473",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 473 : pour tout premier q et tout k ≥ 1, il existe un corps à q^k éléments."
+  }
+ ],
+ "compte": {
+  "juste": 19,
+  "imprécise": 1,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 2,
+  "page_ecart": 0
+ }
+}

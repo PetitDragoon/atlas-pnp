@@ -1,0 +1,20 @@
+  dual D=8 : 1100232 contraintes, 1358505 inconnues (46.4 s)
+  témoin : support 47877 (661.3 s)
+      672.87 real       486.86 user        38.59 sys
+           924794880  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             5207276  page reclaims
+                 101  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+              327295  voluntary context switches
+             2008392  involuntary context switches
+            15048153  instructions retired
+            14888908  cycles elapsed
+             1130736  peak memory footprint

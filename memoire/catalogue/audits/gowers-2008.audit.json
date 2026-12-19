@@ -1,0 +1,241 @@
+{
+ "source": "Gowers 2008",
+ "fichier": "bibliotheque/09-ouvrages-generaux/The Princeton companion to mathematics (Princeton University.Leader etc.) .pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "[Énumération des entiers relatifs]",
+   "Page": "193",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Liste 0, 1, −1, 2, −2, … puis appariement 1↔0, 2↔1, 3↔−1 à la page 194 ; conforme."
+  },
+  {
+   "Outil": "counting argument",
+   "Page": "84",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Douze images du sommet, cinq de son voisin, 60 rotations, groupe A5 ; conforme."
+  },
+  {
+   "Outil": "homology groups",
+   "Page": "244",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Groupes H_n(X,R), R anneau commutatif comme Z ou C, invariants de X ; conforme."
+  },
+  {
+   "Outil": "Algebraization of analytic singularities",
+   "Page": "391",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Si 0 est un point singulier isolé de f = 0, f est équivalente à sa troncature f_{≤N} pour N assez grand ; conforme."
+  },
+  {
+   "Outil": "minimal polynomial",
+   "Page": "351",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Polynôme minimal : unique polynôme unitaire à coefficients rationnels de degré minimal annulant Θ ; conforme."
+  },
+  {
+   "Outil": "smooth points and singular points",
+   "Page": "391",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Point lisse si f(0)=0 et partie linéaire non nulle, sinon singulier ; extension aux variétés de dimension d par comparaison avec les sous-espaces linéaires ; conforme."
+  },
+  {
+   "Outil": "Martin–Löf thesis",
+   "Page": "139",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Thèse de Martin-Löf : suite aléatoire si elle satisfait tous les tests statistiques séquentiels effectifs, notion reposant sur les fonctions récursives ; conforme."
+  },
+  {
+   "Outil": "Löwenheim–Skolem theorem",
+   "Page": "645",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Tout modèle M de ZFC contient un modèle dénombrable N satisfaisant les mêmes phrases ; la relativité de la dénombrabilité figure déjà page 645 et la page 648 dit bien « dénombrable dans V »."
+  },
+  {
+   "Outil": "“Jordan decomposition” of representations",
+   "Page": "453",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Restitution fidèle de la « philosophie » : décomposition de Jordan des représentations, partie unipotente combinatoire, pas de représentation unipotente pour les groupes compacts ; c'est une heuristique programmatique plutôt qu'un outil."
+  },
+  {
+   "Outil": "signed definite integral",
+   "Page": "198",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page présente l'intégrale orientée de a à b (travail d'un déplacement) et sa relation avec l'intégrale non orientée (changement de signe à l'échange des bornes, égalité pour a ≤ b) ; la ligne ne donne pas cette propriété qui la définit."
+  },
+  {
+   "Outil": "derived sets",
+   "Page": "151",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Incise historique entre parenthèses : ensemble dérivé = ensemble des points limites ; conforme mais simple incise."
+  },
+  {
+   "Outil": "[équivalence entre l’hypothèse de Riemann et une borne d’erreur]",
+   "Page": "738",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "RH équivaut à |π(n) − li(n)| ≤ √n log n pour tout n ≥ 3, comme l'écrit la page."
+  },
+  {
+   "Outil": "[optimalité en un sommet]",
+   "Page": "636",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Pour un programme linéaire, région admissible polyédrale et valeur optimale atteinte en un sommet ; conforme à la page."
+  },
+  {
+   "Outil": "[critère de retour d’un angle périodique]",
+   "Page": "521",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Période k de θ seulement si (2^k − 1)θ est entier, la page posant l'équivalence avec 2^kθ ≡ θ (mod 1) ; période exacte illustrée par les fractions de période inférieure ; conforme."
+  },
+  {
+   "Outil": "positive definite",
+   "Page": "537",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Somme Σ conj(a_{g1}) a_{g2} σ(g1⁻¹g2) = ‖Σ a_g U_g v‖² ≥ 0 pour σ(g) = ⟨U_g v, v⟩, et définition de la positivité ; conforme."
+  },
+  {
+   "Outil": "[cohérence relative de la géométrie euclidienne]",
+   "Page": "812",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Modèle de Hilbert de la géométrie euclidienne dans les réels : si l'arithmétique réelle est cohérente, la géométrie d'Euclide l'est ; conforme."
+  },
+  {
+   "Outil": "digital information",
+   "Page": "901",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Messages décrits par des suites finies de lettres d'un alphabet fini, appelés information numérique ; conforme."
+  },
+  {
+   "Outil": "Riemann mapping theorem",
+   "Page": "797",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Deux ouverts simplement connexes du plan, aucun égal au plan, sont biholomorphes ; exemple de l'intérieur d'une courbe simple et du disque à la page 798 ; conforme."
+  },
+  {
+   "Outil": "test functions",
+   "Page": "218",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fonctions tests θ1, θ2, θ3 et φ lisses, nulles hors d'un compact de R³ × (0,∞) ; conforme."
+  },
+  {
+   "Outil": "one-time key",
+   "Page": "913",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "x_i = p_i + r_i mod 2, clé aléatoire partagée au moins aussi longue que le message, sûre si utilisée une seule fois ; conforme."
+  }
+ ],
+ "compte": {
+  "juste": 19,
+  "imprécise": 1,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 2,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

@@ -1,0 +1,206 @@
+{
+  "corps_des_rangs": "F2",
+  "egalites": [
+    {
+      "paires": 1,
+      "rangs_par_coupe": {
+        "blocs": [
+          1,
+          2,
+          1
+        ],
+        "entrelace": [
+          1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "paires": 2,
+      "rangs_par_coupe": {
+        "blocs": [
+          1,
+          2,
+          4,
+          2,
+          1
+        ],
+        "entrelace": [
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "paires": 3,
+      "rangs_par_coupe": {
+        "blocs": [
+          1,
+          2,
+          4,
+          8,
+          4,
+          2,
+          1
+        ],
+        "entrelace": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "paires": 4,
+      "rangs_par_coupe": {
+        "blocs": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          8,
+          4,
+          2,
+          1
+        ],
+        "entrelace": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "paires": 5,
+      "rangs_par_coupe": {
+        "blocs": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          16,
+          8,
+          4,
+          2,
+          1
+        ],
+        "entrelace": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "paires": 6,
+      "rangs_par_coupe": {
+        "blocs": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          32,
+          16,
+          8,
+          4,
+          2,
+          1
+        ],
+        "entrelace": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    }
+  ],
+  "parite": [
+    {
+      "entrees": 2,
+      "auxiliaires_chaine": 1,
+      "clauses_chaine": 5,
+      "clauses_directes": 2,
+      "solutions": 2
+    },
+    {
+      "entrees": 3,
+      "auxiliaires_chaine": 2,
+      "clauses_chaine": 9,
+      "clauses_directes": 4,
+      "solutions": 4
+    },
+    {
+      "entrees": 4,
+      "auxiliaires_chaine": 3,
+      "clauses_chaine": 13,
+      "clauses_directes": 8,
+      "solutions": 8
+    },
+    {
+      "entrees": 5,
+      "auxiliaires_chaine": 4,
+      "clauses_chaine": 17,
+      "clauses_directes": 16,
+      "solutions": 16
+    },
+    {
+      "entrees": 6,
+      "auxiliaires_chaine": 5,
+      "clauses_chaine": 21,
+      "clauses_directes": 32,
+      "solutions": 32
+    },
+    {
+      "entrees": 7,
+      "auxiliaires_chaine": 6,
+      "clauses_chaine": 25,
+      "clauses_directes": 64,
+      "solutions": 64
+    },
+    {
+      "entrees": 8,
+      "auxiliaires_chaine": 7,
+      "clauses_chaine": 29,
+      "clauses_directes": 128,
+      "solutions": 128
+    }
+  ]
+}

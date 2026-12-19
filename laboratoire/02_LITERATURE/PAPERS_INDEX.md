@@ -1,0 +1,27 @@
+# Répertoire des sources et des fiches
+
+La [revue bibliographique du 28 novembre 2026](panorama-p-np/README.md) donne accès à [3 384 notices filtrables](panorama-p-np/catalogue-openalex.csv), aux [159 dossiers de preuves annoncées](panorama-p-np/repertoire-des-annonces.md) et aux chapitres qui confrontent les méthodes aux résultats publiés.
+
+La date indiquée est celle du document cité ou de sa révision. Une prépublication accompagnée d’un dépôt Lean conserve son statut éditorial. Sa portée formelle se lit dans le théorème réellement encodé. Les deux index du carnet permettent d’élargir la recherche par auteur ou par question. [Index lexical](../../memoire/par-mots.md) · [Index sémantique](../../memoire/par-sens.md)
+
+| Question | Source primaire et statut | Entrée dans le carnet |
+|---|---|---|
+| Que décide une solution ? | [Cook, description officielle du Clay Mathematics Institute](https://www.claymath.org/library/monographs/MPPc.pdf) | [01 · Énoncé](../../fiches/01-probleme.md) |
+| Quels arguments survivent à un oracle ? | [Baker, Gill et Solovay, SIAM J. Comput., 1975](https://doi.org/10.1137/0204037) | [02 · Relativisation](../../fiches/02-relativisation.md) |
+| Quand une propriété des tables rencontre-t-elle un obstacle cryptographique ? | [Razborov et Rudich, JCSS, 1997](https://doi.org/10.1006/jcss.1997.1494) | [03 · Preuves naturelles](../../fiches/03-preuves-naturelles.md) |
+| Quels prolongements algébriques tester ? | [Aaronson et Wigderson, article publié en 2009](https://www.scottaaronson.com/papers/alg.pdf) | [04 · Algébrisation](../../fiches/04-algebrisation.md) |
+| Quelle taille pour un circuit booléen général ? | [Mishra et Santhanam, ECCC, rév. 3 nov. 2026](https://eccc.weizmann.ac.il/report/2026/260/) · [Yianni et Allahyar, prépublication, 23 nov. 2026](https://arxiv.org/abs/2611.30887v1) | [05 · Circuits](../../fiches/05-circuits.md) |
+| Comment transformer une accélération en borne ? | [Williams, JACM, 2014](https://doi.org/10.1145/2559903) | [06 · Algorithmes et bornes](../../fiches/06-williams.md) |
+| Une borne ciblée suffit-elle ? | [Oliveira, Pich et Santhanam, Theory of Computing, 2021, th. 1.4](https://theoryofcomputing.org/articles/v017a011/v017a011.pdf) | [07 · Magnification](../../fiches/07-magnification.md) |
+| Quel gain de temps utilise le transfert quantitatif ? | [OpenAI, appendice du manuscrit, oct. 2026](https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-circuits.tex) | [08 · E^NP et circuits](../../fiches/08-comptage-bornes.md) |
+| Que garantit l’existence de courtes preuves ? | [Cook et Reckhow, Journal of Symbolic Logic, 1979](https://www.cs.utoronto.ca/~sacook/homepage/cook_reckhow.pdf) | [09 · Systèmes propositionnels](../../fiches/09-complexite-preuves.md) |
+| Que change la manipulation des parités ? | [Braun, prépublication révisée le 3 nov. 2026](https://arxiv.org/abs/2609.23015v2) · [Alekseev et coll., rapport ECCC, nov. 2026](https://eccc.weizmann.ac.il/report/2026/316/) | [10 · Résolution avec parités](../../fiches/10-parites.md) |
+| Quel comptage est formalisé ? | [Manuscrit d’oct. 2026](https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex) · [Énoncé Lean figé](https://raw.githubusercontent.com/openai/math/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/ComparatorChallenges/SubexponentialSAT.lean) | [11 · Comptage sous-exponentiel](../../fiches/11-sat-sous-exponentiel.md) |
+| Quel est le modèle arithmétique ? | [Anthropic, dépôt de la prépublication, nov. 2026](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md) · [OpenAI, manuscrit du 24 nov. 2026](https://github.com/openai/math/blob/main/preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/README.md) | [12 · VP et VNP](../../fiches/12-vp-vnp.md) |
+| À quoi ressemble un témoin découvert par IA ? | [Nagda, Raghavan et Thakurta, prépublication, v5 avr. 2026](https://arxiv.org/abs/2603.09172v5) | [13 · Recherche par IA](../../fiches/13-decouverte-ia.md) |
+| Quels schémas de calcul échouent ? | [Dias et Lima, prépublication du 31 oct. 2026](https://arxiv.org/abs/2611.00517v1) · [Bova et Slivovsky, article publié en ligne en 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC6979531/) | [14 · Compression et ordre](../../fiches/14-limites-compression.md) |
+| Quel coût ont les variables auxiliaires ? | [Emdin et coll., MFCS 2022](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2022.47) | [15 · Tests de représentation](../../fiches/15-controles-representation.md) |
+| Que mesure une coupure affine ? | [Kashyap, SIAM J. Discrete Math., 2008, § 2.2](https://ece.iisc.ac.in/~nkashyap/Papers/pathwidth.pdf), pour la relation avec les matroïdes | [16 · Déduction et calculs du carnet](../../fiches/16-coupures-affines.md) |
+| Comment contrôler le comptage mixte ? | [Programme local et comparaison exhaustive, nov. 2026](../../experiences/clauses_mixtes.py) | [17 · Inclusion-exclusion](../../fiches/17-clauses-mixtes.md) |
+| Qui a contrôlé l’énoncé formel ? | [Déclaration des vérificateurs Lean et Mathlib, 21 nov. 2026](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) | [18 · Audit de Riemann](../../fiches/18-audit-formel.md) |
+| Quelle référence pour CNF-XOR ? | [De Colnet, Szeider et Zhang, IJCAI 2024, cor. 25](https://ijcai.org/proceedings/2024/367) | [19 · Comptage structuré](../../fiches/19-comptage-structure.md) |

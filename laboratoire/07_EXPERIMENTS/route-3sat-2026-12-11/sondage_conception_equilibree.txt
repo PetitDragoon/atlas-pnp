@@ -1,0 +1,17 @@
+Sondage : conception équilibrée — flottants, graine 20261211
+n, s, g, N, lambda mesuré, borne d'espérance 8(1-p), d = ceil(n^(1/3)), R minimal = lambda*N/(4d), q+1 >= 3nR/N, rho = g*d, produit s*rho*q / n^2
+n= 216 s= 36 g= 6 N=  6  lambda= 46.15  8(1-p)=6.70  d= 6  R>=   11.5  q+1>= 1246.2  rho= 36  s*rho*q/n^2=34.62
+n= 216 s= 36 g= 6 N= 36  lambda= 15.99  8(1-p)=6.70  d= 6  R>=   24.0  q+1>=  431.8  rho= 36  s*rho*q/n^2=12.00
+n= 216 s= 36 g= 6 N=144  lambda= 10.18  8(1-p)=6.70  d= 6  R>=   61.1  q+1>=  274.9  rho= 36  s*rho*q/n^2=7.63
+n= 512 s= 64 g= 8 N=  8  lambda= 59.16  8(1-p)=7.01  d= 8  R>=   14.8  q+1>= 2839.6  rho= 64  s*rho*q/n^2=44.37
+n= 512 s= 64 g= 8 N= 64  lambda= 16.90  8(1-p)=7.01  d= 8  R>=   33.8  q+1>=  811.2  rho= 64  s*rho*q/n^2=12.67
+n= 512 s= 64 g= 8 N=256  lambda= 10.31  8(1-p)=7.01  d= 8  R>=   82.5  q+1>=  494.9  rho= 64  s*rho*q/n^2=7.73
+n=1000 s=100 g=10 N= 10  lambda= 66.74  8(1-p)=7.21  d=10  R>=   16.7  q+1>= 5005.8  rho=100  s*rho*q/n^2=50.06
+n=1000 s=100 g=10 N=100  lambda= 16.91  8(1-p)=7.21  d=10  R>=   42.3  q+1>= 1268.0  rho=100  s*rho*q/n^2=12.68
+n=1000 s=100 g=10 N=200  lambda= 13.13  8(1-p)=7.21  d=10  R>=   65.6  q+1>=  984.7  rho=100  s*rho*q/n^2=9.85
+temps : 4 s
+recherche locale (n=216, s=36, N=36, d=6) : meilleur rapport somme_t ch_F(t)/|F| trouvé = 1.71 ; borne lambda*N/(4d) = 23.86
+AG(3,3) : n=27, s=9, 13 points, identité somme_t B^T B = p^2 * d^T d vérifiée (2916 cases), bornes entières sans violation sur 60 familles ; pire rapport somme_t ch/|F| trouvé 0.333 pour un seuil 3p^2/(4d) = 2.25 ; avec d=3 : R=3, q=18, rho=9, s=9, s*rho*q/n^2=2.00
+AG(3,5) : n=125, s=25, 31 points, identité somme_t B^T B = p^2 * d^T d vérifiée (20000 cases), bornes entières sans violation sur 60 familles ; pire rapport somme_t ch/|F| trouvé 0.500 pour un seuil 3p^2/(4d) = 3.75 ; avec d=5 : R=4, q=48, rho=25, s=25, s*rho*q/n^2=1.92
+AG(3,7) : n=343, s=49, 57 points, identité somme_t B^T B = p^2 * d^T d vérifiée (20000 cases), bornes entières sans violation sur 60 familles ; pire rapport somme_t ch/|F| trouvé 0.529 pour un seuil 3p^2/(4d) = 5.25 ; avec d=7 : R=6, q=108, rho=49, s=49, s*rho*q/n^2=2.20
+temps total : 4 s

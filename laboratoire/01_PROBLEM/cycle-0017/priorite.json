@@ -1,0 +1,11 @@
+{
+  "pertinence": "La marginale cubique est le second écart de C-145. Un contrôle de la collision au seuil annoncé lui alloue 1/8.",
+  "nouveaute": "Traiter le profil cubique seul sur toute la boule par les biais de parité et la loi du poids des n−2 coordonnées disponibles. Aucune priorité bibliographique revendiquée.",
+  "faisabilite": "Les collisions se recomptent exactement sur de petites boules et des lois adverses peuvent être construites au budget du calendrier.",
+  "verifiabilite": "Le critère est une inégalité entière entre effectifs de fonctions distinctes, également mesurable par les biais de tous les sous-ensembles.",
+  "progres_attendu": "Isoler une contrainte sur la loi réelle du poids cubique, vérifier les premiers niveaux de biais et déterminer la difficulté qui subsiste pour les grandes longueurs.",
+  "temoin_de_progres": "Identité exacte, nouvelle estimation sur la boule entière ou obstruction reproductible à une inférence sur ses fréquences.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations séparées à l’ouverture et cinq interventions disponibles pour rédaction, critique, réponse, formalisation et audit."
+}

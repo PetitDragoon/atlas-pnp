@@ -1,0 +1,29 @@
+{
+ "cycle": "CYC-0090",
+ "domaine": "Termes élémentaires 1_A·i^ℓ·(−1)^q sur 𝔽₂ⁿ (A sous-espace affine, ℓ forme linéaire, q de degré au plus deux), coefficients complexes ; R est le plus petit nombre de termes d'une écriture exacte, R_ℝ sa version à termes et coefficients réels ; C_k est l'indicatrice d'une clause de k littéraux. Rang exact, pas approché. Affirmation portée par la fiche de cadrage du 6 décembre 2026 comme porte à éprouver.",
+ "enonce": "Deux clauses à trois littéraux sans variable commune s'écrivent en trois termes élémentaires, comme deux clauses à deux littéraux.",
+ "qualification": {
+  "statut": "refute",
+  "auteur": "direction-cyc90",
+  "justification": "Réfutée par C-515 : R(3, 2) = 4, par deux preuves indépendantes, expérience indépendante, critique et audit.",
+  "pieces": [
+   "depot:CYC-0090/demonstration",
+   "depot:CYC-0090/experience",
+   "depot:CYC-0090/critique",
+   "depot:CYC-0090/formalisation",
+   "depot:CYC-0090/audit",
+   "laboratoire/05_PROOFS/DRAFTS/CYC-0090-v2.md",
+   "laboratoire/05_PROOFS/CRITICISM/CYC-0090-reponse.md"
+  ],
+  "echec": {
+   "temoin": "C₃ ⊗ C₃ n'a aucune écriture à trois termes. En posant x₃ = 0 et en sommant sur y₂ et y₃ on obtient C₂ ⊗ (3, 4) sur trois bits, qui n'est combinaison d'aucun ensemble de un, deux ou trois des 1 080 termes (cinq programmes écrits séparément).",
+   "motif": "En largeur trois, (−1)^{δ₀} est une phase de degré trois : le troisième terme de l'identité de paire n'est plus élémentaire. La classification montre que toute écriture à trois termes de C₂ ⊗ C₂ contient ce terme, et le recollement le force en largeur trois.",
+   "detecteur": "Explorateurs A, B et C de CYC-0090 par trois mécanismes distincts ; expérience indépendante, contradicteur et auditeur.",
+   "portee": "Paires de clauses sans variable commune dont l'une a trois littéraux ou plus, et paires ternaires qui partagent une seule variable de même signe. Ne dit rien des groupes de trois clauses ou plus, du rang approché, ni des paires qui partagent deux variables ou une variable de signes opposés, où trois termes suffisent pour une raison élémentaire.",
+   "reexamen": "Une écriture de trois clauses ternaires en sept termes ou moins ; ou une écriture de C₂ ⊗ C₂ ⊗ C₃ en cinq termes, qui réfuterait l'hypothèse de doublement (C-518) ; ou un mécanisme nommé pour des groupes de trois clauses ou plus.",
+   "cause": "contre-exemple",
+   "laisse": "Le théorème du rang quatre (C-515) ; la liste complète des deux écritures à trois termes de C₂ ⊗ C₂ ; le lemme de contraction ; cinq énumérations concordantes des termes élémentaires ; les identités à trois termes des paires de clauses qui se recouvrent."
+  },
+  "resume": "Fausse : deux clauses ternaires disjointes exigent quatre termes."
+ }
+}

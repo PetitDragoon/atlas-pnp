@@ -1,0 +1,26 @@
+G_{4,4} : 46 sommets, p=1000003, |H|=108 (sommets 18 x couleurs 6), journal=oui
+d=1 : orbites de taille 1 = 6, inconnues = 7, lignes = 46, rang = 6, arène = 6, journal = 0, réfutation = non [0.0 s]
+d=2 : orbites de taille 2 = 144, inconnues = 151, lignes = 270, rang = 81, arène = 150, journal = 0, réfutation = non [0.0 s]
+d=3 : orbites de taille 3 = 4009, inconnues = 4160, lignes = 6336, rang = 3391, arène = 7092, journal = 0, réfutation = non [0.0 s]
+d=4 : orbites de taille 4 = 106341, inconnues = 110501, lignes = 172387, rang = 90629, arène = 293543, journal = 31968, réfutation = non [0.2 s]
+d=5 : orbites de taille 5 = 2308312, inconnues = 2418813, lignes = 4466322, rang = 2229710, arène = 8779938, journal = 1582864, réfutation = non [7.8 s]
+d=6 : orbites de taille 6 = 40369760, inconnues = 42788573, lignes = 94640792, rang = 40702489, arène = 161761668, journal = 26007911, réfutation = non [627.8 s]
+PLAFOND (1800 s) au degré 7 : 94897214 orbites, 192347273 lignes, rang 87338206, arène 297098998, journal 35005571
+     1800.90 real       648.53 user       608.61 sys
+          3025780736  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+           145303642  page reclaims
+                  12  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+             1651993  voluntary context switches
+             4972404  involuntary context switches
+       6412714938174  instructions retired
+       4074860885734  cycles elapsed
+          7108254560  peak memory footprint

@@ -1,0 +1,2 @@
+206 lignes ; énoncés numérotés couverts 2/2
+ligne 162 (classical computation) : code MSC 68Q05 inexistant, remplacé par ?

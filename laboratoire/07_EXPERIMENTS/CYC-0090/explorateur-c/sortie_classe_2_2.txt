@@ -1,0 +1,12 @@
+états 36720 orbites 957 |G| 72
+paires (g1 rep, g2) avec F dans span : 0
+écritures à 3 termes trouvées (avec g1 représentant) : 2
+classes à symétrie près : 2
+--- classe (11475, 17119, 30303)
+   coef (-1+0j)  terme +... | .... | .... | ....
+   coef (0.5+0j)  terme ++++ | ++++ | ++++ | ++++
+   coef (0.5+0j)  terme +--- | -+++ | -+++ | -+++
+--- classe (11475, 17505, 30127)
+   coef (1+0j)  terme +... | .... | .... | ....
+   coef (-0.5+0j)  terme ++++ | ---- | ---- | ----
+   coef (-0.5+0j)  terme +--- | +--- | +--- | +---

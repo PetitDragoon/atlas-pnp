@@ -1,0 +1,13 @@
+92 lignes ; énoncés numérotés couverts 5/5
+ligne 3 (Example 14.1 (Pitfalls awaiting designers of such models)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 4 ([factorisation en arithmétique réelle de précision arbitraire]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 6 (algebraic circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 7 (arithmetic formula) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 21 (Definition 14.8 (Algebraic Computation Tree)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 25 (Definition 14.12) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 31 (Lemma 14.16) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 38 (The Blum-Shub-Smale Model) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 39 (Remark 14.20) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 50 ([critère d’échappement de l’orbite de zéro]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 51 (Theorem 14.25) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 52 ([décomposition des entrées acceptées selon le temps de calcul]) : code MSC 68Q05 inexistant, remplacé par ?

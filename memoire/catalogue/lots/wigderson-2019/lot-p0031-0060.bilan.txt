@@ -1,0 +1,2 @@
+82 lignes ; énoncés numérotés couverts 15/15
+ligne 32 (non-commutative Gaussian elimination) : code MSC 20B40 inexistant, remplacé par ?

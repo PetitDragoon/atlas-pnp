@@ -1,0 +1,20 @@
+{
+  "gel_paris": "2026-11-28T23:07:55.932624+01:00",
+  "questions": [
+    {
+      "fiche": "veille-barriere-localite",
+      "question": "Ma preuve compte les portes du circuit qui lit une table de vérité. Si on lui permet quelques tests arbitraires sur de petits groupes de bits, comment savoir si ma borne tient encore ?",
+      "sha256_utf8": "8b00d4967d4451479f84db343e2ed1f5be0485c5eca51ed9a834708555de91d8"
+    },
+    {
+      "fiche": "veille-hirahara-2018",
+      "question": "Je sais estimer le nombre de portes sur la plupart des tables tirées par mon générateur. À quelles conditions cela me donne-t-il une estimation pour une table choisie sans hasard ?",
+      "sha256_utf8": "6a73e2564f43f52cb589936005d1e4335f2f33e38e969a4da80758069ae56957"
+    },
+    {
+      "fiche": "veille-liu-pass-2020",
+      "question": "Sur des chaînes tirées au hasard, je n’arrive pas à trouver la longueur du plus court programme qui les imprime assez vite. Quelle fréquence d’échec faudrait-il prouver pour en déduire une fonction facile à calculer et difficile à inverser ?",
+      "sha256_utf8": "207cadcf8738d0a2ea5d44f197e5bddb8cc7386aeeef45b69f1710cb71ef8314"
+    }
+  ]
+}

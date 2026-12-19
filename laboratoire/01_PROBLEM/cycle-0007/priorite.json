@@ -1,0 +1,11 @@
+{
+  "pertinence": "Mesurer sur un même DAG les portes qui ne peuvent fixer aucun de leurs deux fils sur toutes les ancres. Cette obligation cible la difficulté laissée par CYC-0005.",
+  "nouveaute": "Le prédécesseur traite un point et la littérature fournit la profondeur d’un arbre de parités. Le cycle compare un minimum sur les partitions d’un ensemble OUI à la variation des fils du DAG donné. Aucune priorité bibliographique revendiquée.",
+  "faisabilite": "Les quantités sont finies et indépendamment calculables aux petites tailles. Le témoin à deux variables tranche un éventuel gain sur la borne ponctuelle.",
+  "verifiabilite": "Un DAG correct et un ensemble fini suffisent à réfuter une inégalité par évaluation des fils et calcul exhaustif des enveloppes. Une preuve générale doit justifier les restrictions simultanées et le décompte de volumes.",
+  "progres_attendu": "Prouver ou réfuter les deux inégalités, mesurer le gain aux petites tailles et établir leur portée pour la magnification.",
+  "temoin_de_progres": "Preuve pour les quantificateurs gelés, ou DAG, ensemble d’ancres et relevé vérifiable d’une violation.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations au jalon demandé. Pour une éventuelle suite, rédaction, critique, réponse du rédacteur, formalisation et audit disposent ensemble de cinq appels."
+}

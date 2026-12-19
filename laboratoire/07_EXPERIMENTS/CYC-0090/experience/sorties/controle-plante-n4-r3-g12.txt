@@ -1,0 +1,7 @@
+n=4, r=3, graine 12 : termes plantes (17628, 31101, 34677), coefficients [(2, -1), (-2, 0), (-3, -1)]
+  r=1 : 36720 termes testes, 0 ecriture(s) ; r=2 : 36720 images Q(g), 0 ecriture(s) ; 0.5 s
+  r=3 : 36720 termes g1, 674160840 images, 8690401 paires candidates (8690400 liees, 0 hors du span), jokers nuls 0, replis exacts 0 ; 1 ecriture(s) ; 236.3 s
+  ensemble plante retrouve au niveau r=3 : True ; ecritures a r termes trouvees : 1 ; ecritures plus courtes : 0 ; 237.0 s
+    (17628, 31101, 34677) ['(2 - 1 i)', '-2', '(-3 - 1 i)']
+VERDICT plante n=4 r=3 graine 12 : OK
+python3 -B controles.py plante $n $r $s  1441.89s user 25.78s system 618% cpu 3:57.29 total

@@ -1,0 +1,17 @@
+== Cas dégénérés et formules fixes ==
+formule vide                 r=0 sat=True portes(P,Q,H)=(0, 0, 0) tout OK dans 9/9 semi-anneaux
+clause vide seule            r=0 sat=False portes(P,Q,H)=(0, 0, 0) tout OK dans 9/9 semi-anneaux
+clause vide + autre          r=1 sat=False portes(P,Q,H)=(1, 1, 1) tout OK dans 9/9 semi-anneaux
+tautologie x v -x            r=2 sat=True portes(P,Q,H)=(3, 4, 9) tout OK dans 9/9 semi-anneaux
+x v x v x                    r=3 sat=True portes(P,Q,H)=(5, 9, 16) tout OK dans 9/9 semi-anneaux
+x, -x (insat)                r=2 sat=False portes(P,Q,H)=(3, 1, 9) tout OK dans 9/9 semi-anneaux
+clauses répétées             r=5 sat=True portes(P,Q,H)=(9, 10, 30) tout OK dans 9/9 semi-anneaux
+polarités opposées répétées  r=4 sat=True portes(P,Q,H)=(7, 10, 23) tout OK dans 9/9 semi-anneaux
+3 clauses strictes           r=9 sat=True portes(P,Q,H)=(17, 29, 58) tout OK dans 9/9 semi-anneaux
+insat 2 var                  r=8 sat=False portes(P,Q,H)=(15, 19, 51) tout OK dans 9/9 semi-anneaux
+
+== Formules aléatoires (clauses de 0 à 3 occurrences, r <= 7) ==
+couples (formule, semi-anneau) : 981 échecs : 0
+
+== Variable déclarée sans occurrence ==
+F = (x0), variables déclarées {x0, x1} : affectations satisfaisantes des 2 variables = 2, |A_F ∩ B_F| = 1

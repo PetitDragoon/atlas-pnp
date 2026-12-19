@@ -1,0 +1,111 @@
+== volet 1 : témoins
+{"cible": "I3_Q", "corps": "Q", "r": 2, "d": 2, "D": 6, "solveur_s": 0.0, "graduation_dim": 4, "cert_ok": true, "cert_degre": 6, "cert_termes": 17, "cert_denomi
+{"cible": "I3_2", "corps": "2", "r": 2, "d": 2, "D": 4, "solveur_s": 0.0, "graduation_dim": 4, "cert_ok": true, "cert_degre": 4, "cert_termes": 13, "cert_verif_
+{"cible": "I3_3", "corps": "3", "r": 2, "d": 2, "D": 6, "solveur_s": 0.0, "graduation_dim": 4, "cert_ok": true, "cert_degre": 6, "cert_termes": 17, "cert_verif_
+{"cible": "I3_5", "corps": "5", "r": 2, "d": 2, "D": 6, "solveur_s": 0.0, "graduation_dim": 4, "cert_ok": true, "cert_degre": 6, "cert_termes": 17, "cert_verif_
+{"cible": "I3_7", "corps": "7", "r": 2, "d": 2, "D": 6, "solveur_s": 0.0, "graduation_dim": 4, "cert_ok": true, "cert_degre": 6, "cert_termes": 17, "cert_verif_
+{"cible": "I3_1000003", "corps": "1000003", "r": 2, "d": 2, "D": 6, "solveur_s": 0.0, "graduation_dim": 4, "cert_ok": true, "cert_degre": 6, "cert_termes": 17, 
+{"cible": "W_Q", "corps": "Q", "r": 2, "d": 3, "D": 9, "solveur_s": 0.01, "graduation_dim": 5, "cert_ok": true, "cert_degre": 9, "cert_termes": 29, "cert_denomi
+{"cible": "W_2", "corps": "2", "r": 2, "d": 3, "D": 6, "solveur_s": 0.0, "graduation_dim": 5, "cert_ok": true, "cert_degre": 6, "cert_termes": 13, "cert_verif_s
+{"cible": "W_3", "corps": "3", "r": 2, "d": 3, "D": 9, "solveur_s": 0.0, "graduation_dim": 5, "cert_ok": true, "cert_degre": 9, "cert_termes": 28, "cert_verif_s
+{"cible": "W_5", "corps": "5", "r": 2, "d": 3, "D": 9, "solveur_s": 0.0, "graduation_dim": 5, "cert_ok": true, "cert_degre": 9, "cert_termes": 29, "cert_verif_s
+{"cible": "W_7", "corps": "7", "r": 2, "d": 3, "D": 9, "solveur_s": 0.0, "graduation_dim": 5, "cert_ok": true, "cert_degre": 9, "cert_termes": 29, "cert_verif_s
+{"cible": "W_1000003", "corps": "1000003", "r": 2, "d": 3, "D": 9, "solveur_s": 0.0, "graduation_dim": 5, "cert_ok": true, "cert_degre": 9, "cert_termes": 29, "
+{"cible": "Wc_Q", "corps": "Q", "r": 2, "d": 3, "D": 9, "solveur_s": 0.01, "graduation_dim": 6, "cert_ok": true, "cert_degre": 9, "cert_termes": 29, "cert_denom
+{"cible": "Wc_2", "corps": "2", "r": 2, "d": 3, "D": 6, "solveur_s": 0.0, "graduation_dim": 6, "cert_ok": true, "cert_degre": 6, "cert_termes": 13, "cert_verif_
+{"cible": "Wc_3", "corps": "3", "r": 2, "d": 3, "D": 9, "solveur_s": 0.0, "graduation_dim": 6, "cert_ok": true, "cert_degre": 9, "cert_termes": 28, "cert_verif_
+{"cible": "Wc_5", "corps": "5", "r": 2, "d": 3, "D": 9, "solveur_s": 0.0, "graduation_dim": 6, "cert_ok": true, "cert_degre": 9, "cert_termes": 29, "cert_verif_
+{"cible": "Wc_7", "corps": "7", "r": 2, "d": 3, "D": 9, "solveur_s": 0.0, "graduation_dim": 6, "cert_ok": true, "cert_degre": 9, "cert_termes": 29, "cert_verif_
+{"cible": "Wc_1000003", "corps": "1000003", "r": 2, "d": 3, "D": 9, "solveur_s": 0.0, "graduation_dim": 6, "cert_ok": true, "cert_degre": 9, "cert_termes": 29, 
+{"cible": "S_Q", "corps": "Q", "r": 2, "d": 3, "D": 9, "solveur_s": 0.08, "graduation_dim": 4, "cert_ok": true, "cert_degre": 9, "cert_termes": 21, "cert_denomi
+{"cible": "S_2", "corps": "2", "r": 2, "d": 3, "D": 6, "solveur_s": 0.0, "graduation_dim": 4, "cert_ok": true, "cert_degre": 6, "cert_termes": 38, "cert_verif_s
+{"cible": "S_3", "corps": "3", "r": 2, "d": 3, "D": 9, "solveur_s": 0.02, "graduation_dim": 4, "cert_ok": true, "cert_degre": 9, "cert_termes": 21, "cert_verif_
+{"cible": "S_5", "corps": "5", "r": 2, "d": 3, "D": 9, "solveur_s": 0.02, "graduation_dim": 4, "cert_ok": true, "cert_degre": 9, "cert_termes": 21, "cert_verif_
+{"cible": "S_7", "corps": "7", "r": 2, "d": 3, "D": 9, "solveur_s": 0.02, "graduation_dim": 4, "cert_ok": true, "cert_degre": 9, "cert_termes": 21, "cert_verif_
+{"cible": "S_1000003", "corps": "1000003", "r": 2, "d": 3, "D": 9, "solveur_s": 0.03, "graduation_dim": 4, "cert_ok": true, "cert_degre": 9, "cert_termes": 21, 
+{"cible": "U3_Q", "corps": "Q", "r": 2, "d": 3, "D": 9, "solveur_s": 0.02, "graduation_dim": 8, "cert_ok": true, "cert_degre": 9, "cert_termes": 17, "cert_denom
+{"cible": "U3_2", "corps": "2", "r": 2, "d": 3, "D": 6, "solveur_s": 0.0, "graduation_dim": 8, "cert_ok": true, "cert_degre": 6, "cert_termes": 13, "cert_verif_
+{"cible": "U3_3", "corps": "3", "r": 2, "d": 3, "D": 9, "solveur_s": 0.01, "graduation_dim": 8, "cert_ok": true, "cert_degre": 9, "cert_termes": 17, "cert_verif
+{"cible": "U3_5", "corps": "5", "r": 2, "d": 3, "D": 9, "solveur_s": 0.01, "graduation_dim": 8, "cert_ok": true, "cert_degre": 9, "cert_termes": 17, "cert_verif
+{"cible": "U3_7", "corps": "7", "r": 2, "d": 3, "D": 9, "solveur_s": 0.01, "graduation_dim": 8, "cert_ok": true, "cert_degre": 9, "cert_termes": 17, "cert_verif
+{"cible": "U3_1000003", "corps": "1000003", "r": 2, "d": 3, "D": 9, "solveur_s": 0.01, "graduation_dim": 8, "cert_ok": true, "cert_degre": 9, "cert_termes": 17,
+{"cible": "W4_Q", "corps": "Q", "r": 2, "d": 4, "D": 12, "solveur_s": 0.01, "graduation_dim": 7, "cert_ok": true, "cert_degre": 12, "cert_termes": 29, "cert_den
+{"cible": "W4_2", "corps": "2", "r": 2, "d": 4, "D": 8, "solveur_s": 0.0, "graduation_dim": 7, "cert_ok": true, "cert_degre": 8, "cert_termes": 13, "cert_verif_
+{"cible": "W4_3", "corps": "3", "r": 2, "d": 4, "D": 12, "solveur_s": 0.01, "graduation_dim": 7, "cert_ok": true, "cert_degre": 12, "cert_termes": 28, "cert_ver
+{"cible": "W4_5", "corps": "5", "r": 2, "d": 4, "D": 12, "solveur_s": 0.01, "graduation_dim": 7, "cert_ok": true, "cert_degre": 12, "cert_termes": 29, "cert_ver
+{"cible": "W4_7", "corps": "7", "r": 2, "d": 4, "D": 12, "solveur_s": 0.01, "graduation_dim": 7, "cert_ok": true, "cert_degre": 12, "cert_termes": 29, "cert_ver
+{"cible": "W4_1000003", "corps": "1000003", "r": 2, "d": 4, "D": 12, "solveur_s": 0.01, "graduation_dim": 7, "cert_ok": true, "cert_degre": 12, "cert_termes": 2
+{"cible": "W5_Q", "corps": "Q", "r": 2, "d": 5, "D": 15, "solveur_s": 0.03, "graduation_dim": 9, "cert_ok": true, "cert_degre": 15, "cert_termes": 29, "cert_den
+{"cible": "W5_2", "corps": "2", "r": 2, "d": 5, "D": 10, "solveur_s": 0.0, "graduation_dim": 9, "cert_ok": true, "cert_degre": 10, "cert_termes": 13, "cert_veri
+{"cible": "W5_3", "corps": "3", "r": 2, "d": 5, "D": 15, "solveur_s": 0.02, "graduation_dim": 9, "cert_ok": true, "cert_degre": 15, "cert_termes": 28, "cert_ver
+{"cible": "W5_5", "corps": "5", "r": 2, "d": 5, "D": 15, "solveur_s": 0.02, "graduation_dim": 9, "cert_ok": true, "cert_degre": 15, "cert_termes": 29, "cert_ver
+{"cible": "W5_7", "corps": "7", "r": 2, "d": 5, "D": 15, "solveur_s": 0.02, "graduation_dim": 9, "cert_ok": true, "cert_degre": 15, "cert_termes": 29, "cert_ver
+{"cible": "W5_1000003", "corps": "1000003", "r": 2, "d": 5, "D": 15, "solveur_s": 0.02, "graduation_dim": 9, "cert_ok": true, "cert_degre": 15, "cert_termes": 2
+== volet 1 bis : contrôles des vérificateurs et témoin moitié-moitié
+== contrôles négatifs des vérificateurs
+ - certificat de W sur Q, un coefficient + 1 : rejeté
+ - témoin de W sur Q, une valeur + 1 : rejeté — N=12 K=5 p=0 equations=8 support=16 L(1)=2 monomes=6188 produits=49504 touches=21 echecs=4 : TEMOIN INVALIDE
+ - témoin de W sur Q contrôlé au degré 9 (un cran trop haut) : rejeté — N=12 K=6 p=0 equations=8 support=16 L(1)=2 monomes=18564 produits=148512 touches=48 echecs=27 : TEMOIN INVALIDE
+== témoin moitié-moitié, contrôlé sur tous les monômes de degré <= 2d - 1
+ - I3 sur Q : valide (455 produits=4095 touches=21 echecs=0 )
+ - I3 sur F3 : valide (455 produits=4095 touches=21 echecs=0 )
+ - I3 sur F5 : valide (455 produits=4095 touches=21 echecs=0 )
+ - I3 sur F7 : valide (455 produits=4095 touches=21 echecs=0 )
+ - I3 sur F1000003 : valide (455 produits=4095 touches=21 echecs=0 )
+ - W sur Q : valide (6188 produits=49504 touches=21 echecs=0 )
+ - W sur F3 : valide (6188 produits=49504 touches=21 echecs=0 )
+ - W sur F5 : valide (6188 produits=49504 touches=21 echecs=0 )
+ - W sur F7 : valide (6188 produits=49504 touches=21 echecs=0 )
+ - W sur F1000003 : valide (6188 produits=49504 touches=21 echecs=0 )
+ - Wc sur Q : valide (11628 produits=139536 touches=21 echecs=0 )
+ - Wc sur F3 : valide (11628 produits=139536 touches=21 echecs=0 )
+ - Wc sur F5 : valide (11628 produits=139536 touches=21 echecs=0 )
+ - Wc sur F7 : valide (11628 produits=139536 touches=21 echecs=0 )
+ - Wc sur F1000003 : valide (11628 produits=139536 touches=21 echecs=0 )
+ - S sur Q : valide (11628 produits=139536 touches=78 echecs=0 )
+ - S sur F3 : valide (11628 produits=139536 touches=78 echecs=0 )
+ - S sur F5 : valide (11628 produits=139536 touches=78 echecs=0 )
+ - S sur F7 : valide (11628 produits=139536 touches=78 echecs=0 )
+ - S sur F1000003 : valide (11628 produits=139536 touches=78 echecs=0 )
+ - U3 sur Q : valide (33649 produits=908523 touches=21 echecs=0 )
+ - U3 sur F3 : valide (33649 produits=908523 touches=21 echecs=0 )
+ - U3 sur F5 : valide (33649 produits=908523 touches=21 echecs=0 )
+ - U3 sur F7 : valide (33649 produits=908523 touches=21 echecs=0 )
+ - U3 sur F1000003 : valide (33649 produits=908523 touches=21 echecs=0 )
+ - W4 sur Q : valide (245157 produits=3922512 touches=36 echecs=0 )
+ - W4 sur F3 : valide (245157 produits=3922512 touches=36 echecs=0 )
+ - W4 sur F5 : valide (245157 produits=3922512 touches=36 echecs=0 )
+ - W4 sur F7 : valide (245157 produits=3922512 touches=36 echecs=0 )
+ - W4 sur F1000003 : valide (245157 produits=3922512 touches=36 echecs=0 )
+ - W5 sur Q : valide (10015005 produits=320480160 touches=55 echecs=0 )
+ - W5 sur F3 : valide (10015005 produits=320480160 touches=55 echecs=0 )
+ - W5 sur F5 : valide (10015005 produits=320480160 touches=55 echecs=0 )
+ - W5 sur F7 : valide (10015005 produits=320480160 touches=55 echecs=0 )
+ - W5 sur F1000003 : valide (10015005 produits=320480160 touches=55 echecs=0 )
+== volet 2 : tenseurs aléatoires (graines 20261211 et 7)
+2x2x2 F2 : |R_q| = 202, rang > 2 sur la clôture = 54, désaccords Galois/discriminant = 0
+2x2x2 F3 : |R_q| = 5025, rang > 2 sur la clôture = 1536, désaccords Galois/discriminant = 0
+2x2x2 F5 : |R_q| = 321505, rang > 2 sur la clôture = 69120, désaccords Galois/discriminant = 0
+2^4 F2 : |R_2| = 2518 (explorateurs : 2 518)
+2^4 F3 : |R_3| = 120897 (explorateurs : 120 897)
+durée 12.0 s
+{"graine": 20261211, "tenseurs": 66, "conformes": 66, "ecarts": 0, "rejets_tirage_uniforme": {"2x2x2 F2": 14, "2x2x2 F3": 19, "2x2x2 F5": 11, "2x2x3 F2": 1, "2x2x3 F3": 3, "2x2x3 F5": 0, "3x3 F2": 13, "3x3 F3": 6, "3x3 F5": 3, "2x2x2x2 F2": 1, "2x2x2x2 F3": 0, "2x2x2x2 F5": 0}, "duree_s": 5.9}
+{"graine": 7, "tenseurs": 330, "conformes": 330, "ecarts": 0, "rejets_tirage_uniforme": {"2x2x2 F2": 66, "2x2x2 F3": 104, "2x2x2 F5": 92, "2x2x3 F2": 6, "2x2x3 F3": 4, "2x2x3 F5": 1, "3x3 F2": 44, "3x3 F3": 10, "3x3 F5": 7, "2x2x2x2 F2": 2, "2x2x2x2 F3": 0, "2x2x2x2 F5": 0}, "duree_s": 18.4}
+== volet 3 : lemme de contraction
+2x2x2 sur F2 : |R| = 202, rang 3 sur la cloture = 54, orbite de W = 54, desaccords orbite/R = 0, desaccords discriminant/R = 0
+ordre 4 sur F2 : aplatissement (01|reste) <= 2 : 7576 tenseurs ; tous aplatissements <= 2 : 3328 ; rang <= 2 sur la cloture : 2518 ; contraction vers W sur F2 : 810 ; les deux : 0 ; aucune : 0 ; |R| = 2518
+2x2x2 sur F3 : |R| = 5025, rang 3 sur la cloture = 1536, orbite de W = 1536, desaccords orbite/R = 0, desaccords discriminant/R = 0
+ordre 4 sur F3 : aplatissement (01|reste) <= 2 : 814401 tenseurs ; tous aplatissements <= 2 : 157761 ; rang <= 2 sur la cloture : 120897 ; contraction vers W sur F3 : 36864 ; les deux : 0 ; aucune : 0 ; |R| = 120897
+2x2x2 sur F2 : |R| = 202, rang 3 sur la cloture = 54, orbite de W = 54, desaccords orbite/R = 0, desaccords discriminant/R = 0
+ordre 5 sur F2 : aplatissement (01|reste) <= 2 : 2270776 tenseurs ; tous aplatissements <= 2 : 34456 ; rang <= 2 sur la cloture : 26680 ; contraction vers W sur F2 : 7776 ; les deux : 0 ; aucune : 0 ; |R| = 26680
+== volet 4 : r termes
+{"cible": "I4_Q_r3", "corps": "Q", "r": 3, "d": 2, "D": 8, "solveur_s": 1.37, "graduation_dim": 6, "cert_ok": true, "cert_degre": 8, "cert_termes": 187, "cert_d
+{"cible": "I4_2_r3", "corps": "2", "r": 3, "d": 2, "D": 6, "solveur_s": 0.02, "graduation_dim": 6, "cert_ok": true, "cert_degre": 6, "cert_termes": 115, "cert_v
+{"cible": "I4_3_r3", "corps": "3", "r": 3, "d": 2, "D": 6, "solveur_s": 0.02, "graduation_dim": 6, "cert_ok": true, "cert_degre": 6, "cert_termes": 119, "cert_v
+{"cible": "I4_5_r3", "corps": "5", "r": 3, "d": 2, "D": 8, "solveur_s": 0.35, "graduation_dim": 6, "cert_ok": true, "cert_degre": 8, "cert_termes": 187, "cert_v
+{"cible": "I4_7_r3", "corps": "7", "r": 3, "d": 2, "D": 8, "solveur_s": 0.35, "graduation_dim": 6, "cert_ok": true, "cert_degre": 8, "cert_termes": 187, "cert_v
+{"cible": "I4_1000003_r3", "corps": "1000003", "r": 3, "d": 2, "D": 8, "solveur_s": 0.38, "graduation_dim": 6, "cert_ok": true, "cert_degre": 8, "cert_termes": 
+{"cible": "I5_2_r4", "corps": "2", "r": 4, "d": 2, "D": 8, "solveur_s": 10.59, "graduation_dim": 8, "cert_ok": true, "cert_degre": 8, "cert_termes": 1809, "cert
+{"cible": "I5_3_r4", "corps": "3", "r": 4, "d": 2, "D": 6, "solveur_s": 0.13, "graduation_dim": 8, "cert_ok": true, "cert_degre": 6, "cert_termes": 521, "cert_v
+{"cible": "I5_5_r4", "K": 3, "colonnes": 68015, "inconnues": 54066, "solveur_s": 5.43, "minorant": 10, "dual_ok": true, "dual_sortie": "N=40 K=7 p=5 equations=25 support=21321 L(1)=1 monomes=62891499 
+{"cible": "I5_7_r4", "K": 3, "colonnes": 68015, "inconnues": 54066, "solveur_s": 5.46, "minorant": 10, "dual_ok": true, "dual_sortie": "N=40 K=7 p=7 equations=25 support=22591 L(1)=1 monomes=62891499 

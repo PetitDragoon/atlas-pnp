@@ -1,0 +1,241 @@
+{
+ "source": "Heath-Brown 2002",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Heath-Brown - Lectures on sieves (2002).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "lignes": [
+  {
+   "Outil": "[bornes sur les coefficients et les poids majorants]",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 12 : |λ_d| ≤ 1 par (2.3) et (2.6), nombre de couples [d1,d2] = d égal à 3^{ν(d)} pour d sans facteur carré, d'où |μ+(d)| ≤ 3^{ν(d)}."
+  },
+  {
+   "Outil": "[nombre de diviseurs du produit des premiers du crible]",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 4 (Σ|R_d| ≤ Σ 1 = 2^{π(z)} quand |R_d| ≤ 1) ; simple étape de calcul dans l'Example 1, pas un outil autonome."
+  },
+  {
+   "Outil": "[borne de Montgomery et Vaughan dans les intervalles]",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 17 : π(x+y) − π(x) ≤ 2y / log y pour x, y ≥ 2 (Montgomery et Vaughan)."
+  },
+  {
+   "Outil": "parity phenomenon",
+   "Page": "26",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 26 : A+ et A− ont même X, même ω(d), restes du même ordre, le crible ne peut les distinguer ; la page écrit ω(n) au lieu de Ω(n) dans la dernière phrase, l'énoncé corrige sans le signaler."
+  },
+  {
+   "Outil": "[programme dual et borne de dualité] (4.1)",
+   "Page": "23",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 23 : dual max y^t b sous y ≥ 0, y^t A ≤ c^t, inégalité (4.1) ; la conséquence sur l'extrémalité est à la page 24 (voisine)."
+  },
+  {
+   "Outil": "Selberg’s sieve",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 6 (μ+(d) = Σ_{[d1,d2]=d} λ_{d1}λ_{d2}, somme égale à un carré, égale à 1 si (n, Π) = 1, page 7) et au support μ+(d) = 0 pour d ≥ y si λ_d = 0 pour d ≥ ξ = √y."
+  },
+  {
+   "Outil": "[encadrement par les coefficients principaux du crible] (5.6) et (5.7)",
+   "Page": "35",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Formules (5.6)–(5.7) conformes, mais les hypothèses omettent que μ± sont les poids de Rosser–Iwaniec (majorants et minorants), seule raison pour laquelle l'encadrement vaut."
+  },
+  {
+   "Outil": "Corollary 3.1",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au Corollary 3.1 : S ≤ (k/φ(k)) X / log z + Σ_{d | Π, d < z², (d,k)=1} 3^{ν(d)} |R_d|, avec ω(p) = 0 si p | k et 1 sinon."
+  },
+  {
+   "Outil": "[fonction multiplicative auxiliaire g]",
+   "Page": "7",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page 7 définit g sur les k avec μ(k)ω(k) ≠ 0 (condition ω(k) ≠ 0 omise) ; la valeur g(p) = ω(p)/(p − ω(p)) n'y est qu'implicite et l'énoncé l'emprunte à la page 10, au-delà de la voisine."
+  },
+  {
+   "Outil": "weighted sieve",
+   "Page": "39",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme aux pages 39–40 : W = Σ (1 − Σ w_p), w_p ≥ 0 avec Σ w_p ≥ 1 si ν(n) ≥ r+1 (6.1), d'où contribution ≤ 0 de ces n ; 0 < α < β."
+  },
+  {
+   "Outil": "[contrôle des restes des sous-suites de multiples]",
+   "Page": "42",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 42 : (A_p)_d a pour reste R_{pd}, Σ w_p Σ |R_{pd}| ≪ Σ_{k < N^γ} |R_k| car k < N^γ a au plus γ/α facteurs premiers ≥ N^α."
+  },
+  {
+   "Outil": "[décomposition de la somme de normalisation par coprimalité]",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 14 : G(z,z) = Σ_{l<z,(l,k)=1} μ(l)² g(l)/φ(l) · H_{lk}(z/l), pour les poids du Corollary 3.2 et k pair."
+  },
+  {
+   "Outil": "[obstruction à une minoration par les poids de crible]",
+   "Page": "26",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 26 : S(A−, P, z) = 1 pour z > √x, μ* ≡ 0 essentiellement optimal, et aucun μ* avec |μ*(d)| ≤ 3^{ν(d)} ne donne Σ μ*(d)/d ≫ 1/log y."
+  },
+  {
+   "Outil": "[formulation du crible majorant en programme linéaire]",
+   "Page": "23",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 23 : minimiser l(μ*) sous les contraintes de majoration, puis μ* = μ*_+ − μ*_- avec μ*_± ≥ 0 pour obtenir la forme standard."
+  },
+  {
+   "Outil": "Example 2",
+   "Page": "37",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Contenu de l'Example 2 conforme à la page 37 (S ≫ x^θ / log x, facteurs ≥ x^{θ/2−δ}, P_r dès θ > 2/(r+1)) ; le seuil abaissé à 1/Λ_r est lu page 46, au-delà de la voisine, alors que la page 37 se contente d'un renvoi."
+  },
+  {
+   "Outil": "Corollary 1.1 (Sieve of Eratosthenes–Legendre)",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au Corollary 1.1 : |S(A,P;z) − X W(z;ω)| ≤ Σ_{d | Π(P,z)} |R_d| sous l'hypothèse principale (1.2)."
+  },
+  {
+   "Outil": "[critère logarithmique de positivité] (6.5)",
+   "Page": "45",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (6.5) page 45 ; la restriction γ/4 ≤ α ≤ γ/2 est posée page 44 (voisine) pour exprimer f et F de façon élémentaire."
+  },
+  {
+   "Outil": "partial summation",
+   "Page": "43",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (6.3) page 43 : sommation par parties en terme de bord moins ∫ S(t) h'(t) dt, bord nul car S(N^α) = 0 et h(N^β) = 0 (page 44, voisine)."
+  },
+  {
+   "Outil": "Goldbach’s conjecture",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page 1 pose bien la question pour tout pair n ≥ 2 (le seuil 2 est celui du texte) ; c'est une question de motivation dans la liste d'introduction, pas un outil."
+  },
+  {
+   "Outil": "[équivalent de Heath-Brown dans les intervalles courts] (3.4)",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (3.4) page 17 : π(x+y) − π(x) ∼ y / log x pour y ≥ x^{7/12} (Heath-Brown)."
+  }
+ ],
+ "compte": {
+  "juste": 17,
+  "imprécise": 3,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 2,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

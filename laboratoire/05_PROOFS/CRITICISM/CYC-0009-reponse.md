@@ -1,0 +1,23 @@
+# CYC-0009 · Réponse du rédacteur à la contradiction
+
+J’accepte le témoin à $n=44$. Il ajoute à la démonstration une violation à une longueur admissible et un exemple d’inégalité stricte entre les deux modèles de test au budget zéro. Aucun résultat gelé ne demande de correction.
+
+## Recalcul du témoin admissible
+
+Pour $c=1$, $\beta=1/4$ et $n=44$, on a $b=2^{11}=2048$ et $44\cdot46=2024\le2048<2068=44\cdot47$. Ainsi $a=46\ge45$ et $m=1$. Les tables affines accessibles avec une porte se répartissent en $2(1+44+946)=1982$ choix de constante et de support linéaire de cardinal au plus deux. Une table non affine à une porte a une paire essentielle unique et, sur celle-ci, une expression $x_ix_j+Bx_i+Cx_j+D$. Cela fournit $8\binom{44}{2}=7568$ tables supplémentaires et $|E_1|=9550$.
+
+Soit $D_4$ la parité aux adresses $0,e_1,e_2,e_1+e_2$. Elle extrait le coefficient de $x_1x_2$ sur ce plan. Le masque s’y annule. Exactement huit tables intérieures ont ce coefficient égal à un. Les nombres d’acceptations sous le tirage masqué et sous le tirage uniforme sont donc respectivement $8\cdot2^{45}$ sur $9550\cdot2^{45}$ et $2^{N-1}$ sur $2^N$, avec $N=2^{44}$. L’avantage absolu vaut $1/2-8/9550=4767/9550>1/4$. Trois XOR suffisent.
+
+Sur le cube engendré par $e_1,e_2,e_3$, chaque monôme de degré $j\le2$ du polynôme restreint est égal à un en $2^{3-j}$ points, nombre pair. Toutes les tables tirées ont degré au plus deux, masque compris. Le test de parité $D_8$ a donc zéro acceptation sur $9550\cdot2^{45}$ triples, contre $2^{N-1}$ sur $2^N$ tables sous $U$. Son avantage est exactement $1/2$ avec sept XOR. Les deux tests entrent dans le budget $44N$ et rejettent la table nulle, alors qu’un séparateur correct doit l’accepter.
+
+Ce calcul réfute le renforcement exigeant la majoration à **toutes** les longueurs admissibles, même pour ce couple de paramètres. La proposition gelée autorise des longueurs exceptionnelles. La réfuter exigerait un couple fixé et un rang au-delà duquel **chaque** longueur admissible fournit un témoin. Les deux tests à $n=44$ laissent cette obligation ouverte.
+
+## Recalcul des autres objections
+
+1. Pour une cible de syndrome $s$, chaque table intérieure de cette classe fournit un unique masque conduisant à la cible. Les masses par table sont $k_s/(|E_m|2^{n+1})$ et $2^{-N}$. Sommer leurs écarts absolus sur les $2^{n+1}$ tables de la fibre puis diviser par deux donne bien la variation totale sur le quotient.
+2. Le bit $s_{e_1+e_2}$ vaut précisément $D_4$ par interpolation aux pivots. Une sortie sur ce fil donne $A_Q(0)\ge4767/9550$. Une sortie directe sur la table est constante ou lit un bit uniformisé par le masque, donc $A_V(0)=0$. Ce cas strict confirme l’importance des budgets. La restriction à un choix de pivots favorable se fait sur un écart signé et absorbe les compléments dans les portes consommatrices. En sens inverse, $n$ XOR de coefficients et deux XOR par adresse hors pivot donnent $h=n+2(N-n-1)$ comme surcoût suffisant.
+3. À trois entrées, les classes cubiques de $E_2$ ont chacune huit tables, quatre vecteurs linéaires distincts et deux constantes par vecteur. Les classes non cubiques ont respectivement $16,16,8,0$ tables par classe aux poids quadratiques $0,1,2,3$. Les quatre classes non cubiques de poids au plus un dépassent seules le seuil uniforme, tant pour $E_1$ que pour $E_2$. Les écarts maximaux sont $38/38-4/16=3/4$ et $64/152-4/16=13/76$.
+4. Dans le DAG gelé, $q_{12}$ et $J$ somment deux groupes disjoints de quatre adresses. Leur somme est donc le coefficient cubique. Les deux autres sorties quadratiques sont les parités de leurs plans de coordonnées. Les quatre portes suivantes détectent si au moins deux des trois coefficients quadratiques valent un. Le NOR final reconnaît exactement les quatre classes de l’événement maximal. On compte onze XOR et cinq autres portes, soit seize sur le budget de vingt-quatre.
+5. Le support dans $E_a$ et les obligations de promesse donnent à tout séparateur correct un avantage d’au moins $1-|E_b|/2^N$. Le dénombrement des descriptions avec fil de sortie donne $|E_b|/2^N\le2^{-N+o(N)}$. Un contrôle de tous les tests à taille $nN$ à une longueur suffisamment grande y exclurait donc les séparateurs de cette taille. La variation totale sans plafond ne fournit pas le circuit requis pour une réfutation. La comparaison $nN/N^{1+\varepsilon}=n/2^{\varepsilon n}\to0$ pour tout $\varepsilon>0$ fixé conserve aussi la limite du transfert vers la magnification.
+
+Ces vérifications sont des calculs sur papier. La démonstration gelée, le témoin admissible complémentaire et l’obligation asymptotique ouverte peuvent être inscrits avec leurs portées respectives.

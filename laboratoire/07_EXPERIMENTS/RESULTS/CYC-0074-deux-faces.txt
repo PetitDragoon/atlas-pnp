@@ -1,0 +1,87 @@
+Compteur rapide contre énumération : 300 tirages, n de 5 à 14, 0 écart(s).
+Critère de planarité contre plongement vérifié par Euler : 300/300 accords, dont 51 instances planaires.
+Sans clause, n = 5, 6, 7, 9, 10 : [10, 20, 28, 78, 122] (attendu : [10, 20, 28, 78, 122]).
+Croisement de la démonstration (14 variables, 36 clauses) : pour chaque entrée (x, y), une seule extension, avec x' = x et y' = y : True.
+Témoin négatif, K_{2,3} avec ses six arêtes du même côté : critère False, plongement False (attendu : False, False).
+
+=== Variante : pas 6·m, sites dans l'ordre uabv ===
+une variable sans clause
+   pas 6·m, sites uabv · s = 4 écarts étirés, 9 appels, cercles de 28 à 220 positions, 2 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 527946, 56435103330 · Z(0) extrapolé = 2 · modèles de la source = 2 · accord : True · 0 s
+x∨x∨x dedans
+   pas 6·m, sites uabv · s = 6 écarts étirés, 13 appels, cercles de 40 à 472 positions, 3 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 148845901, 5186246939612745 · Z(0) extrapolé = 1 · modèles de la source = 1 · accord : True · 0 s
+x∨x∨x dedans, ¬x∨¬x∨¬x dehors (insatisfaisable)
+   pas 6·m, sites uabv · s = 8 écarts étirés, 17 appels, cercles de 52 à 820 positions, 4 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 40421889796, 462577739621078408064 · Z(0) extrapolé = 0 · modèles de la source = 0 · accord : True · 0 s
+x1∨x2∨x2 dedans, ¬x1∨¬x2∨¬x2 dehors
+   pas 6·m, sites uabv · s = 10 écarts étirés, 21 appels, cercles de 68 à 1268 positions, 6 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 67282661310016, 251234850219465240862547950 · Z(0) extrapolé = 2 · modèles de la source = 2 · accord : True · 0 s
+x1∨x2∨x3 dedans, ¬x1∨x2∨¬x3 dehors
+   pas 6·m, sites uabv · s = 12 écarts étirés, 25 appels, cercles de 84 à 1812 positions, 8 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 114276555744834438, 139091769955998556171734214173350 · Z(0) extrapolé = 6 · modèles de la source = 6 · accord : True · 0 s
+indépendants du chemin à 3 sommets, une arête de chaque côté
+   pas 6·m, sites uabv · s = 14 écarts étirés, 29 appels, cercles de 96 à 2448 positions, 8 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 35682808741380475219, 14244691920091042916387457729560497689 · Z(0) extrapolé = 5 · modèles de la source = 5 · accord : True · 0 s
+indépendants du cycle à 4 sommets, trois arêtes dedans, une dehors
+   pas 6·m, sites uabv · s = 22 écarts étirés, 45 appels, cercles de 148 à 5956 positions, 12 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 1480186080214748719267004852035, 6623150540903572270962013383610738331042193779089818946519 · Z(0) extrapolé = 7 · modèles de la source = 7 · accord : True · 0 s
+x2 ≡ y par deux clauses dedans, x1∨y∨x3 dehors (passage d'une arête à travers la courbe)
+   pas 6·m, sites uabv · s = 20 écarts étirés, 41 appels, cercles de 136 à 4936 positions, 11 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 5640997560323490455258683607, 76963031009579292885435462327319869477391240626162679 · Z(0) extrapolé = 7 · modèles de la source = 7 · accord : True · 0 s
+indépendants de K_{2,3} dans l'ordre u1 w1 u2 w2 w3, l'arête u2w3 dehors
+   pas 6·m, sites uabv · s = 31 écarts étirés, 63 appels, cercles de 206 à 11738 positions, 16 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 1105121868269661287549274656118554126735791, 993170608060271646644456744617184394596577602272710137194663093417085310300433939 · Z(0) extrapolé = 11 · modèles de la source = 11 · accord : True · 2 s
+indépendants du cube à 8 sommets dans l'ordre de Gray, deux cordes dedans, deux dehors
+   pas 6·m, sites uabv · s = 56 écarts étirés, 113 appels, cercles de 368 à 38000 positions, 28 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 1413405817986338906589894592727003454856948308716316313861738253036909482851, 32080594819879280349271493937406985317439833766656987074144967986148405308578930040911343695815101976033282813542744759009800245081936362817597123 · Z(0) extrapolé = 35 · modèles de la source = 35 · accord : True · 27 s
+(x1∨x2∨x3) ∧ (¬x1∨¬x2∨¬x3) après le passage du contour de la démonstration : six copies, égalités dedans, clauses dehors
+   pas 6·m, sites uabv · s = 36 écarts étirés, 73 appels, cercles de 240 à 15792 positions, 20 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 8892510981037221003979749479547583784857433855680, 15261837007723839236666858712952600828239904126663460854341445850142376672444739502588735010674 · Z(0) extrapolé = 6 · modèles de la source = 6 · accord : True · 6 s
+
+=== Variante : pas 2·m, sites dans l'ordre abuv ===
+une variable sans clause
+   pas 2·m, sites abuv · s = 4 écarts étirés, 27 appels, cercles de 12 à 220 positions, 2 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 272, 12336 · Z(0) extrapolé = 2 · modèles de la source = 2 · accord : True · 0 s
+x∨x∨x dedans
+   pas 2·m, sites abuv · s = 6 écarts étirés, 39 appels, cercles de 16 à 472 positions, 3 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 1691, 522123 · Z(0) extrapolé = 1 · modèles de la source = 1 · accord : True · 0 s
+x∨x∨x dedans, ¬x∨¬x∨¬x dehors (insatisfaisable)
+   pas 2·m, sites abuv · s = 8 écarts étirés, 51 appels, cercles de 20 à 820 positions, 4 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 10604, 22119138 · Z(0) extrapolé = 0 · modèles de la source = 0 · accord : True · 0 s
+x1∨x2∨x2 dedans, ¬x1∨¬x2∨¬x2 dehors
+   pas 2·m, sites abuv · s = 10 écarts étirés, 63 appels, cercles de 28 à 1268 positions, 6 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 389415, 5610552187 · Z(0) extrapolé = 2 · modèles de la source = 2 · accord : True · 0 s
+x1∨x2∨x3 dedans, ¬x1∨x2∨¬x3 dehors
+   pas 2·m, sites abuv · s = 12 écarts étirés, 75 appels, cercles de 36 à 1812 positions, 8 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 14671699, 1410492737683 · Z(0) extrapolé = 6 · modèles de la source = 6 · accord : True · 0 s
+indépendants du chemin à 3 sommets, une arête de chaque côté
+   pas 2·m, sites abuv · s = 14 écarts étirés, 87 appels, cercles de 40 à 2448 positions, 8 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 105777509, 73022934813378 · Z(0) extrapolé = 5 · modèles de la source = 5 · accord : True · 0 s
+indépendants du cycle à 4 sommets, trois arêtes dedans, une dehors
+   pas 2·m, sites abuv · s = 22 écarts étirés, 135 appels, cercles de 60 à 5956 positions, 12 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 1054954621045, 1605099663042370631956 · Z(0) extrapolé = 7 · modèles de la source = 7 · accord : True · 0 s
+x2 ≡ y par deux clauses dedans, x1∨y∨x3 dehors (passage d'une arête à travers la courbe)
+   pas 2·m, sites abuv · s = 20 écarts étirés, 123 appels, cercles de 56 à 4936 positions, 11 clauses
+   promesse (B) par le critère à tous les pas : True · par plongement au plus petit pas : True
+   Z(1), Z(2) = 168067587658, 34313692223573173468 · Z(0) extrapolé = 7 · modèles de la source = 7 · accord : True · 0 s
+
+Bilan : tous les contrôles passent

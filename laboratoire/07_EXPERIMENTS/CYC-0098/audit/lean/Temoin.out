@@ -1,0 +1,54 @@
+'Cyc98.coeff_hors' depends on axioms: [propext]
+'Cyc98.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc98.coeff_app' depends on axioms: [propext]
+'Cyc98.coeff_fusion' depends on axioms: [propext]
+'Cyc98.coeff_flat_paires' depends on axioms: [propext]
+'Cyc98.coeff_trier' depends on axioms: [propext, Quot.sound]
+'Cyc98.coeff_normal' depends on axioms: [propext, Quot.sound]
+'Cyc98.enc_mmul' depends on axioms: [propext, Quot.sound]
+'Cyc98.deg_mmul' depends on axioms: [propext, Quot.sound]
+'Cyc98.length_mmul' depends on axioms: [propext]
+'Cyc98.le_deg' depends on axioms: [propext, Quot.sound]
+'Cyc98.enc_inj' depends on axioms: [propext, Quot.sound]
+'Cyc98.enc_un' does not depend on any axioms
+'Cyc98.encP_pmul' depends on axioms: [propext, Quot.sound]
+'Cyc98.encP_somme' depends on axioms: [propext, Quot.sound]
+'Cyc98.coeff_enc' depends on axioms: [propext, Quot.sound]
+'Cyc98.mem_somme' depends on axioms: [propext]
+'Cyc98.mem_pmul' depends on axioms: [propext, Quot.sound]
+'Cyc98.certificat_de' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc98.hzI' depends on axioms: [propext]
+'Cyc98.haI' depends on axioms: [propext]
+'Cyc98.hcI' depends on axioms: [propext]
+'Cyc98.hz2' depends on axioms: [propext]
+'Cyc98.ha2' does not depend on any axioms
+'Cyc98.hc2' does not depend on any axioms
+'Cyc98.hz3' depends on axioms: [propext]
+'Cyc98.ha3' does not depend on any axioms
+'Cyc98.hc3' does not depend on any axioms
+'Cyc98.monos_complet' depends on axioms: [propext, Quot.sound]
+'Cyc98.Lext_app' depends on axioms: [propext, Quot.sound]
+'Cyc98.mem_ded' depends on axioms: [propext, Quot.sound]
+'Cyc98.sK_add' depends on axioms: [propext, Quot.sound]
+'Cyc98.sK_zero' does not depend on any axioms
+'Cyc98.sK_nul' depends on axioms: [propext]
+'Cyc98.sK_un' depends on axioms: [propext, Quot.sound]
+'Cyc98.nodup_ded' depends on axioms: [propext, Quot.sound]
+'Cyc98.Lext_coeff' depends on axioms: [propext, Quot.sound]
+'Cyc98.Lext_pmul' depends on axioms: [propext, Quot.sound]
+'Cyc98.Lext_somme' depends on axioms: [propext, Quot.sound]
+'Cyc98.eqns_length' depends on axioms: [propext, Quot.sound]
+'Cyc98.sumI_zip_nul' depends on axioms: [propext]
+'Cyc98.pas_de_combinaison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc98.temoin_n2_eq0' does not depend on any axioms
+'Cyc98.temoin_n2_eq1' does not depend on any axioms
+'Cyc98.temoin_n2_eq2' does not depend on any axioms
+'Cyc98.temoin_n2_eq3' does not depend on any axioms
+'Cyc98.temoin_n2_eq4' does not depend on any axioms
+'Cyc98.temoin_n2_eq5' does not depend on any axioms
+'Cyc98.temoin_n2_eq6' does not depend on any axioms
+'Cyc98.temoin_n2_eq7' does not depend on any axioms
+'Cyc98.temoin_n2_eq8' does not depend on any axioms
+'Cyc98.temoin_n2' depends on axioms: [propext, Quot.sound]
+'Cyc98.temoin_n2_un' does not depend on any axioms
+'Cyc98.minorant_Q_n2' depends on axioms: [propext, Classical.choice, Quot.sound]

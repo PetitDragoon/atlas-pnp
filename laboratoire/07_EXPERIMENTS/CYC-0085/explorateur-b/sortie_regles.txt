@@ -1,0 +1,36 @@
+1-2. Acceptation exacte sous l'uniforme du profil, bornes d'union de l'énoncé
+   Q, n=4 : U(Q accepte) = 1 = 1.000000 ; borne d'union 1.0000
+   Q, n=5 : U(Q accepte) = 1 = 1.000000 ; borne d'union 1.0000
+   Q, n=6 : U(Q accepte) = 8159/8192 = 0.995972 ; borne d'union 1.0000
+   Q, n=7 : U(Q accepte) = 261259/262144 = 0.996624 ; borne d'union 1.0000
+   K, n=4 : M=0 ; U(K accepte) = 1 = 1.000000 ; borne d'union 1
+   K, n=5 : M=1 ; U(K accepte) = 1 = 1.000000 ; borne d'union 1
+   K, n=6 : M=3 ; U(K accepte) = 262021/262144 = 0.999531 ; borne d'union 1
+   bornes d'union aux grandes longueurs :
+     n=10 : borne Q 1 ; borne K 0.000515
+     n=15 : borne Q 0.276 ; borne K 5.55e-17
+     n=20 : borne Q 0.0211 ; borne K 1.18e-37
+     n=25 : borne Q 0.00131 ; borne K 6e-66
+     n=30 : borne Q 7.14e-05 ; borne K 7.97e-102
+     n=40 : borne Q 1.67e-07 ; borne K 2.9e-196
+     n=49 : borne Q 6.06e-10 ; borne K 4.5e-307
+     n=60 : borne Q 5.47e-13 ; borne K 0
+     n=103 : borne Q 3.18e-25 ; borne K 0
+3. Variable inessentielle => Q et K acceptent (fonctions aléatoires, x_i forcée inessentielle)
+   n=6 : 300/300 acceptées par Q et K
+   n=7 : 300/300 acceptées par Q et K
+   témoin : fonctions aléatoires sans contrainte (taux d'acceptation)
+   n=6 : Q accepte 298/300, K accepte 299/300
+   n=7 : Q accepte 299/300, K accepte 260/300
+   n=8 : Q accepte 294/300, K accepte 68/300
+4. Tailles des DAG (construction comptée) face au budget nN
+   n=5 : |Q| <= 234, |K| <= 149, nN = 160, ok False
+   n=10 : |Q| <= 1944, |K| <= 30599, nN = 10240, ok False
+   n=15 : |Q| <= 6629, |K| <= 361724, nN = 491520, ok True
+   n=16 : |Q| <= 8055, |K| <= 525839, nN = 1048576, ok True
+   n=17 : |Q| <= 9672, |K| <= 744599, nN = 2228224, ok True
+   n=18 : |Q| <= 11492, |K| <= 1030607, nN = 4718592, ok True
+   n=20 : |Q| <= 15789, |K| <= 1863899, nN = 20971520, ok True
+   n=49 : |Q| <= 234072, |K| <= 228881351, nN = 27584547717644288, ok True
+   premier n à partir duquel les deux tailles restent <= nN (jusqu'à 79) : 15
+python3 -B regles.py  13.47s user 0.12s system 98% cpu 13.762 total

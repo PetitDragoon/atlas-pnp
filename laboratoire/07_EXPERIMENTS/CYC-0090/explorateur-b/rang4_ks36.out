@@ -1,0 +1,43 @@
+cible ks:36 : 36720 etats ; generateurs gardes 8/9 ; conjugaison non
+orbites du premier terme : 7740 (taille max 6)
+test exhaustif rang <= 2 (toutes les paires, sans symetrie) : 0 candidats mod P, 0 ecritures exactes
+  ... 200/7740 representants, 0 succes du filtre, 4 s
+  ... 400/7740 representants, 0 succes du filtre, 7 s
+  ... 600/7740 representants, 0 succes du filtre, 10 s
+  ... 800/7740 representants, 0 succes du filtre, 13 s
+  ... 1000/7740 representants, 0 succes du filtre, 16 s
+  ... 1200/7740 representants, 0 succes du filtre, 19 s
+  ... 1400/7740 representants, 0 succes du filtre, 23 s
+  ... 1600/7740 representants, 0 succes du filtre, 27 s
+  ... 1800/7740 representants, 0 succes du filtre, 31 s
+  ... 2000/7740 representants, 0 succes du filtre, 33 s
+  ... 2200/7740 representants, 0 succes du filtre, 37 s
+  ... 2400/7740 representants, 0 succes du filtre, 41 s
+  ... 2600/7740 representants, 0 succes du filtre, 44 s
+  ... 2800/7740 representants, 0 succes du filtre, 47 s
+  ... 3000/7740 representants, 0 succes du filtre, 73 s
+  ... 3200/7740 representants, 0 succes du filtre, 111 s
+  ... 3400/7740 representants, 0 succes du filtre, 125 s
+  ... 3600/7740 representants, 0 succes du filtre, 128 s
+  ... 3800/7740 representants, 0 succes du filtre, 131 s
+  ... 4000/7740 representants, 0 succes du filtre, 134 s
+  ... 4200/7740 representants, 0 succes du filtre, 137 s
+  ... 4400/7740 representants, 0 succes du filtre, 140 s
+  ... 4600/7740 representants, 0 succes du filtre, 144 s
+  ... 4800/7740 representants, 0 succes du filtre, 147 s
+  ... 5000/7740 representants, 0 succes du filtre, 150 s
+  ... 5200/7740 representants, 0 succes du filtre, 154 s
+  ... 5400/7740 representants, 0 succes du filtre, 157 s
+  ... 5600/7740 representants, 0 succes du filtre, 160 s
+  ... 5800/7740 representants, 0 succes du filtre, 163 s
+  ... 6000/7740 representants, 0 succes du filtre, 167 s
+  ... 6200/7740 representants, 0 succes du filtre, 171 s
+  ... 6400/7740 representants, 0 succes du filtre, 174 s
+  ... 6600/7740 representants, 0 succes du filtre, 178 s
+  ... 6800/7740 representants, 0 succes du filtre, 181 s
+  ... 7000/7740 representants, 0 succes du filtre, 184 s
+  ... 7200/7740 representants, 0 succes du filtre, 187 s
+  ... 7400/7740 representants, 0 succes du filtre, 190 s
+  ... 7600/7740 representants, 0 succes du filtre, 194 s
+AUCUNE ecriture a <= 3 termes : R >= 4 (certifie).
+statistiques : {'reps': 7740, 'succes_filtre': 0, 'temps': 196.0} ; temps 197.1 s

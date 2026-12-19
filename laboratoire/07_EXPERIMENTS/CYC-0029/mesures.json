@@ -1,0 +1,386 @@
+{
+  "croissance": {
+    "12": {
+      "clauses_brutes": 32,
+      "modeles_exhaustifs": 64,
+      "n": 10,
+      "stats": {
+        "etats_dp": 201,
+        "noeuds_reconnaissance": 1
+      },
+      "statut": "SAT",
+      "t": 12,
+      "valuations_essayees": 1024
+    },
+    "20": {
+      "clauses_brutes": 40,
+      "modeles_exhaustifs": 23,
+      "n": 10,
+      "stats": {
+        "etats_dp": 275,
+        "noeuds_reconnaissance": 1
+      },
+      "statut": "SAT",
+      "t": 20,
+      "valuations_essayees": 1024
+    },
+    "3": {
+      "clauses_brutes": 23,
+      "modeles_exhaustifs": 95,
+      "n": 10,
+      "stats": {
+        "etats_dp": 198,
+        "noeuds_reconnaissance": 1
+      },
+      "statut": "SAT",
+      "t": 3,
+      "valuations_essayees": 1024
+    },
+    "6": {
+      "clauses_brutes": 26,
+      "modeles_exhaustifs": 73,
+      "n": 10,
+      "stats": {
+        "etats_dp": 211,
+        "noeuds_reconnaissance": 1
+      },
+      "statut": "SAT",
+      "t": 6,
+      "valuations_essayees": 1024
+    },
+    "huit_et_trois": {
+      "clauses_brutes": 31,
+      "couches_verifiees_par_mots": 9,
+      "modeles_exhaustifs": 0,
+      "n": 10,
+      "stats": {
+        "etats_dp": 210,
+        "noeuds_reconnaissance": 5
+      },
+      "statut": "UNSAT",
+      "t": 11,
+      "valuations_essayees": 1024
+    }
+  },
+  "formule_porteuse": "CYC-0029",
+  "geometries_aleatoires": {
+    "graine": 290619,
+    "par_taille": 36,
+    "statuts": {
+      "HORS_CLASSE": 58,
+      "SAT": 50
+    },
+    "tailles": [
+      5,
+      6,
+      7
+    ],
+    "totaux": {
+      "etats_dp": 2680,
+      "noeuds_reconnaissance": 952,
+      "ordres_essayes": 12756,
+      "valuations_essayees": 8064
+    }
+  },
+  "geometries_exhaustives_cinq": {
+    "statuts": {
+      "HORS_CLASSE": 740,
+      "SAT": 217,
+      "UNSAT": 1
+    },
+    "systemes_a_variables_absentes": 66,
+    "systemes_avec_cinq_variables": 958
+  },
+  "grands_sans_oracle_global": {
+    "huit": {
+      "clauses_brutes": 136,
+      "n": 64,
+      "stats": {
+        "etats_dp": 4234,
+        "noeuds_reconnaissance": 2
+      },
+      "statut": "UNSAT",
+      "t": 8
+    },
+    "trois": {
+      "clauses_brutes": 131,
+      "n": 64,
+      "stats": {
+        "etats_dp": 2662,
+        "noeuds_reconnaissance": 2
+      },
+      "statut": "SAT",
+      "t": 3
+    }
+  },
+  "grille": {
+    "clauses_brutes": 18,
+    "modeles_exhaustifs": 42,
+    "n": 9,
+    "ordres_essayes": 20160,
+    "stats": {
+      "etats_dp": 0,
+      "noeuds_reconnaissance": 1
+    },
+    "statut": "HORS_CLASSE",
+    "valuations_essayees": 512
+  },
+  "grille_insatisfiable": {
+    "clauses_brutes": 26,
+    "modeles_exhaustifs": 0,
+    "n": 9,
+    "ordres_essayes": 20160,
+    "stats": {
+      "etats_dp": 0,
+      "noeuds_reconnaissance": 1
+    },
+    "statut": "HORS_CLASSE",
+    "valuations_essayees": 512
+  },
+  "masques_independants": [
+    {
+      "clauses_brutes": 13,
+      "masques_finaux_distincts_certifies": 2,
+      "n": 6,
+      "stats": {
+        "etats_dp": 51,
+        "noeuds_reconnaissance": 1
+      },
+      "statut": "SAT",
+      "t": 1
+    },
+    {
+      "clauses_brutes": 26,
+      "masques_finaux_distincts_certifies": 4,
+      "n": 12,
+      "stats": {
+        "etats_dp": 200,
+        "noeuds_reconnaissance": 1
+      },
+      "statut": "SAT",
+      "t": 2
+    },
+    {
+      "clauses_brutes": 39,
+      "masques_finaux_distincts_certifies": 8,
+      "n": 18,
+      "stats": {
+        "etats_dp": 495,
+        "noeuds_reconnaissance": 1
+      },
+      "statut": "SAT",
+      "t": 3
+    },
+    {
+      "clauses_brutes": 52,
+      "masques_finaux_distincts_certifies": 16,
+      "n": 24,
+      "stats": {
+        "etats_dp": 1085,
+        "noeuds_reconnaissance": 1
+      },
+      "statut": "SAT",
+      "t": 4
+    },
+    {
+      "clauses_brutes": 65,
+      "masques_finaux_distincts_certifies": 32,
+      "n": 30,
+      "stats": {
+        "etats_dp": 2265,
+        "noeuds_reconnaissance": 1
+      },
+      "statut": "SAT",
+      "t": 5
+    },
+    {
+      "clauses_brutes": 78,
+      "masques_finaux_distincts_certifies": 64,
+      "n": 36,
+      "stats": {
+        "etats_dp": 4625,
+        "noeuds_reconnaissance": 1
+      },
+      "statut": "SAT",
+      "t": 6
+    }
+  ],
+  "original": {
+    "clauses_brutes": 21,
+    "cyc0024_borne": "INCONNU",
+    "cyc0024_exact": "SAT",
+    "modeles_exhaustifs": 101,
+    "n": 10,
+    "ordres_essayes": 1,
+    "stats": {
+      "etats_dp": 138,
+      "noeuds_reconnaissance": 1
+    },
+    "statut": "SAT",
+    "t": 1,
+    "valuations_essayees": 1024
+  },
+  "original_permute": {
+    "clauses_brutes": 21,
+    "modeles_exhaustifs": 101,
+    "n": 10,
+    "stats": {
+      "etats_dp": 138,
+      "noeuds_reconnaissance": 1
+    },
+    "statut": "SAT",
+    "t": 1,
+    "valuations_essayees": 1024
+  },
+  "parasite_et_doublon": {
+    "clauses_brutes": 15,
+    "modeles_exhaustifs": 18,
+    "n": 6,
+    "ordres_essayes": 37,
+    "stats": {
+      "etats_dp": 52,
+      "noeuds_reconnaissance": 2
+    },
+    "statut": "SAT",
+    "t": 2,
+    "valuations_essayees": 64
+  },
+  "parasite_sans_base": {
+    "clauses_brutes": 13,
+    "modeles_exhaustifs": 18,
+    "n": 6,
+    "ordres_essayes": 60,
+    "stats": {
+      "etats_dp": 0,
+      "noeuds_reconnaissance": 1
+    },
+    "statut": "HORS_CLASSE",
+    "valuations_essayees": 64
+  },
+  "reduction": {
+    "affectations_source_essayees": 2048,
+    "projections_doubles_verifiees": 1024,
+    "sous_familles": 256,
+    "statuts": {
+      "SAT": 255,
+      "UNSAT": 1
+    },
+    "totaux": {
+      "etats_dp": 14120,
+      "noeuds_reconnaissance": 456,
+      "ordres_essayes": 7370,
+      "valuations_cible_essayees": 16384
+    },
+    "valuations_cible_pour_projection": 16384
+  },
+  "sha256_ancien_solveur": "58b6eb0f2019f531187172723d8a06b83e3c374b05bba08e0c833cf21ceb1a2b",
+  "sha256_solveur": "996154820f0e63dbfb10d5f15b0ad52ec1ce6d52354f037a5fe7fe93a365dbbb",
+  "voisins": {
+    "huit": {
+      "clauses_brutes": 20,
+      "couches_verifiees_par_mots": 5,
+      "modeles_exhaustifs": 0,
+      "n": 6,
+      "ordres_essayes": 20,
+      "signes_sur_support": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          -5
+        ],
+        [
+          1,
+          -3,
+          5
+        ],
+        [
+          1,
+          -3,
+          -5
+        ],
+        [
+          -1,
+          3,
+          5
+        ],
+        [
+          -1,
+          3,
+          -5
+        ],
+        [
+          -1,
+          -3,
+          5
+        ],
+        [
+          -1,
+          -3,
+          -5
+        ]
+      ],
+      "stats": {
+        "etats_dp": 56,
+        "noeuds_reconnaissance": 4
+      },
+      "statut": "UNSAT",
+      "t": 8,
+      "valuations_essayees": 64
+    },
+    "sept": {
+      "clauses_brutes": 19,
+      "modeles_exhaustifs": 3,
+      "n": 6,
+      "ordres_essayes": 20,
+      "signes_sur_support": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          -5
+        ],
+        [
+          1,
+          -3,
+          5
+        ],
+        [
+          -1,
+          3,
+          5
+        ],
+        [
+          -1,
+          3,
+          -5
+        ],
+        [
+          -1,
+          -3,
+          5
+        ],
+        [
+          -1,
+          -3,
+          -5
+        ]
+      ],
+      "stats": {
+        "etats_dp": 56,
+        "noeuds_reconnaissance": 4
+      },
+      "statut": "SAT",
+      "t": 7,
+      "valuations_essayees": 64
+    }
+  }
+}

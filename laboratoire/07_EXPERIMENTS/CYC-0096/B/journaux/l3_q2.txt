@@ -1,0 +1,5 @@
+base F_2 : 3328 tenseurs à aplatissements de rang <= 2
+  rang <= 2                                               2518
+  rang > 2, contraction vers W3 sur F_{(base)^1}          810
+  exemple k=1 : 0110100000000000 ; mode 3, phi (1, 0)
+  F_2, 2^16 tenseurs : (rang<=2, certificat de degré 8) -> effectif : {(True, False): 2518, (False, True): 63018}

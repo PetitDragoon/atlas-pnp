@@ -1,0 +1,11 @@
+points énumérés : 262144 ; histogramme de |D| : {0: 175616, 1: 76616, 2: 9576, 3: 336}
+parties d'au plus 3 indices non réalisées : 0 (sur 93) ; ensembles D distincts : 93
+A (Fano)     q=1 : kappa=3/10 ; erreur exacte (arbres adaptatifs) = 7/17 ; (1-k)/(2-k) = 7/17 ; C_q = 3
+A (Fano)     q=2 : kappa=5/9 ; erreur exacte (arbres adaptatifs) = 4/13 ; (1-k)/(2-k) = 4/13 ; C_q = 5
+A (Fano)     q=3 : kappa=7/9 ; erreur exacte (arbres adaptatifs) = 2/11 ; (1-k)/(2-k) = 2/11 ; C_q = 7
+   annoncé : kappa1=3/10 kappa2=5/9 eps1=7/17 eps2=4/13 -> conforme
+B (triples)  q=1 : kappa=3/10 ; erreur exacte (arbres adaptatifs) = 7/17 ; (1-k)/(2-k) = 7/17 ; C_q = 3
+B (triples)  q=2 : kappa=3/5 ; erreur exacte (arbres adaptatifs) = 2/7 ; (1-k)/(2-k) = 2/7 ; C_q = 6
+B (triples)  q=3 : kappa=7/8 ; erreur exacte (arbres adaptatifs) = 1/9 ; (1-k)/(2-k) = 1/9 ; C_q = 7
+   annoncé : kappa1=3/10 kappa2=3/5 eps1=7/17 eps2=2/7 -> conforme
+durée 5.1 s

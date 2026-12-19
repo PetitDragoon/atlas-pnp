@@ -1,0 +1,12 @@
+# Optimalité du réseau triangulaire pour les énergies planes
+
+Quels potentiels ou énergies renormalisées sont minimisés par le réseau triangulaire de densité un ?
+
+## Résultats annoncés dans les prépublications
+
+- Pour tout potentiel non négatif complètement monotone du carré de la distance, le premier texte minimise l’énergie inférieure par particule au réseau triangulaire parmi les configurations planes localement finies de densité un mesurée dans les disques centrés. [An atomic certificate for triangular-lattice universal optimality, théorème 1.1, p. 1 du PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-atomic-certificate-for-triangular-lattice-universal-optimality-September-26-2026/paper.pdf#page=1)
+- Le deuxième obtient cette minimalité universelle pour les moyennes dans les disques centrés et annonce aussi la minimalité des énergies renormalisées logarithmiques et de Riesz avec 0 < s < 2 dans le plan. [Universal optimality of the triangular lattice, théorème 1.1, p. 2 du PDF (voir aussi le résumé p. 1)](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Universal-optimality-of-the-triangular-lattice-September-23-2026/paper.pdf#page=2)
+- Le troisième construit un certificat de Schwartz radial par lequel la borne de Fourier à deux points atteint la densité optimale π/(2√3) des empilements de disques dans le plan. [A sharp Fourier certificate for planar circle packing, théorème 1.1, p. 3 du PDF (voir aussi le résumé p. 1)](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-sharp-Fourier-certificate-for-planar-circle-packing-September-23-2026/paper.pdf#page=3)
+- Le quatrième minimise l’énergie coulombienne renormalisée plane au réseau triangulaire de covolume un parmi les champs admissibles sans rotationnel à fond uniforme unité. Il en déduit le terme linéaire de l’énergie logarithmique optimale des paires ordonnées sur la sphère unité de dimension deux. [Triangular minimality for planar Coulomb renormalized energy, théorème 1.1, p. 3 du PDF (voir aussi le résumé p. 1)](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Triangular-minimality-for-planar-Coulomb-renormalized-energy-September-23-2026/paper.pdf#page=3)
+
+**Vérification documentaire.** Chaque résultat présenté a été rapproché du texte de la prépublication à la page indiquée.

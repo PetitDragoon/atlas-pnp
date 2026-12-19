@@ -1,0 +1,7 @@
+70 lignes ; énoncés numérotés couverts 33/33
+ligne 48 (Definition 4.26) : code MSC 94C10 inexistant, remplacé par ?
+ligne 49 (Definition 4.27) : code MSC 94C10 inexistant, remplacé par ?
+ligne 50 (unbounded fan-in AND/OR/NOT circuit) : code MSC 94C10 inexistant, remplacé par ?
+ligne 53 (compress layers) : code MSC 94C10 inexistant, remplacé par ?
+ligne 59 (AC⁰) : code MSC 94C10 inexistant, remplacé par ?
+ligne 62 (parity) : code MSC 94C10 inexistant, remplacé par ?

@@ -1,0 +1,5 @@
+# Couvrir la fibre du profil de CYC-0059 au poids huit
+
+Sur reseau(4) étiqueté, fixer la liaison 0 de A vers B. Un état réalisable possède deux entrées et deux sorties à chacun des 128 sites. En notant I_k le masque de l’interface k et J_k = I_k XOR I_(k+1 modulo 4), imposer seulement au départ le poids huit à chaque interface et J = (0000, 0401, 0000, 0401) en hexadécimal. Tout cycle simple caché dirigé dans l’état courant, d’au plus huit liaisons, peut être inversé. Aucune restriction sur les états intermédiaires.
+
+Déterminer si chaque orientation complète de cette famille rejoint la référence P. Une arrivée aux quatre masques égaux suffit par CYC-0056. Pour OUI couvrir toute orientation, en justifiant instanciation des témoins et connexité des groupes employés. Pour NON fournir un état et un séparateur résistant à tous les mouvements. Pour un résultat partiel identifier exactement les classes couvertes et l’obligation restante. Un troisième exemple individuel ne suffit pas. Pas de généralisation à d’autres profils ou périodes.

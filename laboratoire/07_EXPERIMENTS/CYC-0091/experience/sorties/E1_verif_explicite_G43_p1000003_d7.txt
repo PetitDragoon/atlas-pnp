@@ -1,0 +1,6 @@
+G_{4,3}, p=1000003, 2892 lignes x |H|=108 : 349948 monômes propres distincts, 227124 termes impropres écartés (dans l'idéal), degré max 7
+monômes propres non constants de coefficient non nul : 0 ; coefficient de 1 : 108
+VERDICT : identité vérifiée terme à terme, réfutation de degré <= 7 sur F_1000003
+real 2.73
+user 2.55
+sys 0.06

@@ -1,0 +1,30 @@
+# Travaux antérieurs employés · Percolation au seuil critique et certificat de coupure dans la glace
+
+Liste établie d’après les bibliographies des deux manuscrits et les passages qui appellent leurs références. [M1, p. 19](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Critical-bond-and-site-percolation-on-the-cubic-lattice-September-24-2026/paper.pdf#page=19) · [M2, p. 40](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/No-percolation-at-criticality-on-quasi-transitive-graphs-September-24-2026/paper.pdf#page=40).
+
+Chaque ligne correspond à un travail. Les mentions M suivies d’un numéro reprennent les désignations de la [fiche de la famille 213](../../fiches/openai-math-213/README.md). Les numéros ou clés entre crochets sont ceux de la bibliographie du manuscrit indiqué.
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| Michael Aizenman, Harry Kesten, Charles M. Newman, *Uniqueness of the infinite cluster and continuity of connectivity functions for short and long range percolation* | 1987 | M2 [2] · Guide la borne sur deux amas adjacents par le déséquilibre de leur bord. | à verser |
+| Emmanuel Breuillard, Ben Green, Terence Tao, *The structure of approximate groups* | 2012 | M2 [5] · Donne les résultats structurels sur la croissance qui sous-tendent le passage au quotient. | à verser |
+| ChatGPT 5.6 Sol, Claude Fable 5.1, *Kozma–Nitzan Connection Inequalities for Bernoulli Percolation* | 2026 | M2 [8] · Fournit le précédent de la comparaison des connexions par le premier contact. | à verser |
+| ChatGPT 5.6 Sol et Claude Fable 5.1, *Kozma–Nitzan inequalities: proofs and counterexamples* | 2026 | M1 [4] · Donne la comparaison par premier contact dont découle l’inégalité de connexion jointe. | à verser |
+| ChatGPT 5.6, *Percolation at criticality* | 2026 | M1 [3] · Donne la représentation des sites par un hypergraphe d’incidence indépendant. | à verser |
+| F. R. K. Chung, R. L. Graham, P. Frankl, J. B. Shearer, *Some intersection theorems for ordered sets and graphs* | 1986 | M2 [9] · Donne les formes entropiques du contrôle de recouvrement adaptées aux observations successives. | à verser |
+| G. R. Grimmett et J. M. Marstrand, *The supercritical phase of percolation is well behaved* | 1990 | M1 [7] · Donne la recherche de couches par des événements de fermeture disjoints. M2 [14] · Fournit la construction par germes, les réserves d’arêtes fraîches et l’exploration adaptative des blocs. | à verser |
+| Mikhael Gromov, *Groups of polynomial growth and expanding maps* | 1981 | M2 [15] · Donne les résultats structurels sur la croissance qui sous-tendent le passage au quotient. | à verser |
+| Theodore E. Harris, *A lower bound for the critical probability in a certain percolation process* | 1960 | M1 [9] · Permet de multiplier des bornes de probabilités pour des événements croissants. M2 [17] · Donne l’association positive pour les événements croissants d’états d’arêtes indépendants. | à verser |
+| Tom Hutchcroft, *Critical percolation on any quasi-transitive graph of exponential growth has no infinite clusters* | 2016 | M2 [19] · Traite tous les graphes quasi-transitifs à croissance exponentielle. | à verser |
+| Tom Hutchcroft, *Locality of the critical probability for transitive graphs of exponential growth* | 2020 | M2 [20] · Guide la borne sur deux amas adjacents par le déséquilibre de leur bord. | à verser |
+| Gady Kozma, Shahaf Nitzan, *A reduction of the θ(p\_c)=0 problem to a conjectured inequality* | 2024 | M1 [12] · Fournit le cadre de renormalisation et les estimations symétriques sur les portions de faces. M2 [22] · Fournit la construction par germes, les réserves d’arêtes fraîches et l’exploration adaptative des blocs. | à verser |
+| Justin Leder, *θ(p\_c)=0 for Bernoulli bond percolation on Z^d in all dimensions d≥2: a guide to the Lean formalization* | 2026 | M1 [13] · Donne la comparaison par premier contact dont découle l’inégalité de connexion jointe. M2 [23] · Fournit le précédent de la comparaison des connexions par le premier contact. | à verser |
+| Mokshay Madiman, Prasad Tetali, *Information inequalities for joint distributions, with interpretations and applications* | 2010 | M2 [24] · Donne les formes entropiques du contrôle de recouvrement adaptées aux observations successives. | à verser |
+| Sébastien Martineau, Vincent Tassion, *Locality of percolation for Abelian Cayley graphs* | 2017 | M2 [25] · Guide le choix de directions de sortie pour assembler les blocs. | à verser |
+| National Institute of Standards and Technology, *NIST Digital Library of Mathematical Functions* | 2026 | M2 [27] · Borne la valeur en un bord d’un polynôme par sa norme quadratique. | à verser |
+| Derek J. S. Robinson, *A Course in the Theory of Groups* · ISBN 9781461264439 | 1996 | M2 [29] · Donne les propriétés des séries de sous-groupes qui assurent la décroissance dans la récurrence. | à verser |
+| Romain Tessera, Matthew C. H. Tointon, *A finitary structure theorem for vertex-transitive graphs of polynomial growth* | 2021 | M2 [30] · Fournit le quotient à une échelle et le contrôle de ses stabilisateurs. | à verser |
+| V. I. Trofimov, *Graphs with polynomial growth* | 1985 | M2 [32] · Donne les résultats structurels sur la croissance qui sous-tendent le passage au quotient. | à verser |
+| V. I. Trofimov, *Undirected and directed graphs with near polynomial growth* | 2003 | M2 [33] · Donne les résultats structurels sur la croissance qui sous-tendent le passage au quotient. | à verser |
+| J. van den Berg, J. Kahn, *A correlation inequality for connection events in percolation* | 2001 | M2 [34] · Donne l’association conditionnelle et l’alternance des mises à jour d’amas dans la borne pivotale. | à verser |
+| J. van den Berg, O. Häggström, J. Kahn, *Some conditional correlation inequalities for percolation and related processes* | 2006 | M1 [15] · Donne le rééchantillonnage conditionnel des amas sous séparation. M2 [35] · Donne l’association conditionnelle et l’alternance des mises à jour d’amas dans la borne pivotale. | à verser |

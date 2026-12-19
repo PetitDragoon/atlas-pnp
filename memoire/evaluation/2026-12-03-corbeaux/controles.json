@@ -1,0 +1,66 @@
+{
+ "pages": [
+  {
+   "ID": "OUT-15711",
+   "verdict": "fidèle",
+   "motif": "Page 43 du PDF (imprimée 31), dans la preuve de Chow (1.8) commencée p. 42 : « add additional cn gates to test the equality x = x0 ». fb diffère de fa sur une seule entrée ; surcoût cn, circuit de fa donné. Conforme."
+  },
+  {
+   "ID": "OUT-01381",
+   "verdict": "fidèle",
+   "motif": "Page 123 (imprimée p6.7 (107)), preuve du théorème 6.15 : « There are at most s^{3s} circuits of size s », graphes orientés étiquetés de degré entrant au plus 2, borne aussi le nombre de fonctions. Conforme."
+  },
+  {
+   "ID": "OUT-19539",
+   "verdict": "fidèle",
+   "motif": "Page 115 (imprimée 98) : « s ≤ k does hold without the restriction to regular and read-once ». s et k sont définis p. 114 (théorème 5.3.1) : nœuds minimaux d'un programme résolvant Search(C), clauses minimales d'une R-réfutation ; C insatisfaisable. Conforme."
+  },
+  {
+   "ID": "OUT-19529",
+   "verdict": "fidèle",
+   "motif": "Page 112 (imprimée 95), section 5.2 : choix d'un atome p, « substitute p := b ∈ {0,1} in all clauses of C », puis nouvel atome. Arrêt p. 113 (96) quand α_v falsifie une clause de C. Cadre : C insatisfaisable (théorème 5.1.3). Conforme ; doublon OUT-03226 déjà signalé."
+  },
+  {
+   "ID": "OUT-21049",
+   "verdict": "fidèle",
+   "motif": "Page 22 : sel(f) d'au plus d coordonnées (collection non vide), chaîne de mineurs t0,…,tr, « there must exist i < j such that sel(tj) ∩ πi,j(sel(ti)) ≠ ∅ ». La ligne se lit bien comme existentielle (un terme et un terme ultérieur) ; d et r fixés. Conforme au corollaire 5.1 (p. 21)."
+  },
+  {
+   "ID": "OUT-01703",
+   "verdict": "imprécise",
+   "motif": "Page 210 (imprimée p10.8 (194)), théorème 10.12 : (ε/N, 2t)-imprévisible « where t(n) ≥ N(n)^2 » donne (ε,t)-pseudo-aléatoire ; réciproque à mêmes ε, t ; N = n^k, k > 1. Sens juste, mais l'exposant laissé « [à compléter] » se lit sur la page : il vaut 2 (t ≥ N²)."
+  }
+ ],
+ "avis": [
+  {
+   "code": "X001",
+   "correct": "oui",
+   "motif": "Définitions concordantes (fiche 36, C-129, C-133) : N = 2^n, E_j = tables distinctes à n variables calculables en au plus j portes de B₂, m = ⌊2^(βn)/(cn)⌋ − n − 1, d = 2·C(n,2) + 3·C(n,3) ≈ n³/2, θ = |E_(m−d)|/|E_m| ; D est une notation du juge (degré du cube), absente de la fiche. Lemme exact [Inférence, Harper 1964 / Bernstein 1967 / Hart 1976, non lu ; Harper 1964 au registre, « non lu »] : pour tout S non vide de {0,1}^D, le nombre d'arêtes du cube à deux extrémités dans S est au plus (|S|/2)·log₂|S|, soit un degré interne moyen ≤ log₂|S|, égalité pour les sous-cubes. Comme une modification ponctuelle coûte ≤ cn ≤ d portes (Jukna, p. 43), chaque F de E_(m−d) ⊆ E_m a ses N voisins dans E_m, d'où N·|E_(m−d)| ≤ Σ_{E_m} deg ≤ |E_m|·log₂|E_m|, donc θ ≤ log₂|E_m|/N = O(2^(βn))/2^n → 0, y compris β = 1/4. La variante par classes affines (base du quotient F₂^N/Aff faite de modifications ponctuelles, graphe de Cayley ≅ Q_(N−n−1)) est juste mais inutile, θ portant sur les tables. [Inférence] Portée : θ → 0 vide la masse garantie par C-133 et rend triviale la borne 1 − θ de C-129 ; rien sur B_n + R_n, comme le dit le « reste »."
+  },
+  {
+   "code": "X007",
+   "correct": "oui",
+   "motif": "Comptage correct : au plus (16(n+m)²)^m·(n+m) circuits de m portes de B₂, donc log₂|E_m| ≤ m(4 + 2·log₂(n+m)) + log₂(n+m) = O(m log m), plus fin que le O((n+m) log(n+m)) écrit, qui reste vrai. Le s^{3s} d'Arora (s = n + m nœuds) ne compte pas le type de porte : ajouter 4m bits pour B₂, sans effet. Avec m ≈ 2^(βn)/(cn), log₂|E_m| ≈ (2β/c)·2^(βn), et via le lemme isopérimétrique (X001), θ_n ≤ (2β/c + o(1))·2^(−(1−β)n) = O(2^(−(1−β)n)) [Inférence, calcul du relecteur]. « Sous 1/4 » vaut pour θ seul et n'est pas un progrès sur le critère B_n + R_n ≤ 1/4."
+  },
+  {
+   "code": "X030",
+   "correct": "oui",
+   "motif": "Traduction juste : NAE(x,y,z) = (x∨y∨z)∧(¬x∨¬y∨¬z) ; dans un programme qui résout Search(C), chaque affectation suit un chemin unique vers une feuille dont la clause est falsifiée, d'où une partition en paquets ; s ≤ k borne nœuds et sorties par la taille de réfutation. Hypothèse cachée : une réfutation courte doit exister pour la famille, alors que la résolution est souvent exponentielle sur les familles dures [Inférence]. Dans un DAG non read-once, le paquet d'une feuille n'est pas un sous-cube et son effectif n'est pas lisible ; le « reste » le reconnaît."
+  },
+  {
+   "code": "X031",
+   "correct": "oui",
+   "motif": "Juste d'après Krajíček p. 95-96 : l'atome substitué disparaît des clauses et n'est donc jamais retesté sur un chemin ; une feuille de profondeur r est un sous-cube de 2^(n−r) affectations, les feuilles partitionnent le cube (séparées au premier embranchement divergent), et chacune falsifie une clause initiale, ce qui certifie l'insatisfiabilité. Limite non dite : un arbre DPLL a la taille d'une R*-réfutation (lemme 5.2.1), souvent exponentielle [Inférence]. Le besoin des variables du chemin pour 2^(n−r) est bien relevé."
+  },
+  {
+   "code": "X041",
+   "correct": "en partie",
+   "motif": "La réduction est juste : un test qui sépare toute paire positive/négative coïncide avec l'indicatrice du langage {y : ∃s G(s) = y} ou son complément, donc son avantage est ≥ 1 − 2^(n−m) > 1/4 dès m ≥ n + 1. Hypothèse cachée : l'indiscernabilité ne contraint que les tests de temps ≤ t (ou d'une taille fixée), à rapprocher de la classe de tests du carnet. Le seuil omis est t ≥ N² (voir OUT-01703). [Inférence] Le « reste » demande un générateur pseudo-aléatoire inconditionnel, ce qui entraîne déjà P ≠ NP : la voie est circulaire, comme la fiche le note pour les hypothèses cryptographiques."
+  },
+  {
+   "code": "X051",
+   "correct": "en partie",
+   "motif": "Le sens des mineurs est cohérent avec f^π de Krokhin : g = f^π, π de [L] vers l'arité de g, π(S(f)) est dans les positions de g. Le « reste » est exactement la condition (d,r) de la p. 22 avec d = b et r = ℓ ; les composées π_ij suivent π_ik = π_ij ∘ π_jk. Hypothèse cachée [Inférence] : le corollaire 5.1 porte sur tout Pol(B,B'). Se limiter aux polymorphismes pliés et idempotents, stables par mineurs, exige de justifier que le gabarit étudié a exactement ce minion, par exemple après ajout des constantes et de la négation."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+Majorité de trois bits : 232/256 tables atteintes à coût ≤3 ; coût exact 4 par (a ET b) OU ((a OU b) ET c).
+K symbolique : après w=0, x=1, y=1, chaque correction dépendant de w laisse K ou son complément ; les deux mintermes valent xy(K XOR ℓ).
+Classe de xy(z0 XOR z1) : 256 corrections, 240 dépendantes de w, 128 impaires ; toutes les impaires exigent ≥4 portes par restriction.
+Mintermes x=y=1, w=0 ou 1 : deux partenaires, poids signé +1 ; minimum source 3 et minima partenaires 4 (4 et 5 entrées essentielles, circuits explicites).
+n=6, p=2 : 72 présentations, 40 sources distinctes, 80 images distinctes et inversées, dont 32 à dernier contrôle ambigu ; 800 poids vérifiés.
+  Coûts exacts des sources et images : 6 ou 7, par restriction jusqu'à la majorité et réalisation d'une porte par test.
+n=7, p=3 : 192 présentations, 96 sources distinctes, 576 images distinctes et inversées, dont 192 à dernier contrôle ambigu ; 3360 poids vérifiés.
+  Coûts exacts des sources et images : 7 ou 8, par restriction jusqu'à la majorité et réalisation d'une porte par test.
+Repères du calendrier (c=1, β=1/4) ; bornes de descriptions et de coût.
+n=49, M=49, b=20, d=9, h=20, t=10, r=29 ; N sur 438 bits, 2^t=1024, coût avant remplissage dans [20,29], ≤9 XOR neufs pour 10 entrées disponibles.
+  s(K)=47, s(F)=49, s(T_a F)=50 (restriction/réalisation) ; 1710 triples, ≥3420 incidences, q=18424, k=23, seuil conservateur p*=5.
+n=52, M=104, b=20, d=10, h=22, t=11, r=84 ; N sur 1458 bits, 2^t=2048, coût avant remplissage dans [74,84], ≤10 XOR neufs pour 11 entrées disponibles.
+  s(K)=102, s(F)=104, s(T_a F)=105 (restriction/réalisation) ; 1900 triples, ≥3800 incidences, q=22100, k=25, seuil conservateur p*=5.
+p=5 : 8/p!=1/15 ; 1/p!=1/120.
+p=6 : 8/p!=1/90 ; 1/p!=1/720.
+p=20 : 8/p!=1/304112751022080000 ; 1/p!=1/2432902008176640000.

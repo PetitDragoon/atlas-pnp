@@ -1,0 +1,20 @@
+{
+  "original": {
+    "presentations": 24,
+    "exacts": 24,
+    "blocs_annonces": 24,
+    "cles_oracle": 384,
+    "exacts_anterieurs": 24
+  },
+  "recable": {
+    "presentations": 24,
+    "exacts": 24,
+    "blocs_annonces": 24,
+    "cles_oracle": 384,
+    "exacts_anterieurs": 0
+  },
+  "decor_seul": {
+    "presentations": 24,
+    "blocs_annonces": 0
+  }
+}

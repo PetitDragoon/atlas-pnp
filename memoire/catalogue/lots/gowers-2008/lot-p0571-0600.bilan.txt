@@ -1,0 +1,5 @@
+237 lignes ; énoncés numérotés couverts 0/0
+ligne 231 (algorithm) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 233 (computation) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 234 ([encodage binaire des problèmes de calcul]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 235 (Turing machine) : code MSC 68Q05 inexistant, remplacé par ?

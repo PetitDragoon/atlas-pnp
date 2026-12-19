@@ -1,0 +1,7 @@
+témoin I3 dims [3, 3] corps F_3 ; r = 2 termes ; 12 variables ; 4 poids de graduation
+  P_2 (degré <= 4) : 33 colonnes, 34 lignes, incompatible, 0.00s
+  P_3 (degré <= 6) : 198 colonnes, 126 lignes, RÉSOLUBLE, 0.00s
+  certificat : 27 termes, degré max 6, vérifié par développement : True (0.00s)
+  témoin dual (Q_2) : support 19 monômes ; vérifié par force brute sur 4095 produits m*f, deg m <= 3 : True (0.01s)
+RESULTAT I3 F_3 D=6 (multiplicateurs 4)
+TEMPS 0.01

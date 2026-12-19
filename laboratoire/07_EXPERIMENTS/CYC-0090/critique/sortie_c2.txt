@@ -1,0 +1,19 @@
+termes : 36720 ; orbites sous G (ordre 72) : 957 ; couverture : True
+  10/60 blocs, 13 s
+  20/60 blocs, 24 s
+  30/60 blocs, 30 s
+  40/60 blocs, 40 s
+  50/60 blocs, 51 s
+  60/60 blocs, 57 s
+rang 1 : 0 ; écritures à 2 termes : 0 ; triplets trouvés (représentant en g1) : 2
+écritures distinctes trouvées : 2 ; après fermeture par G : 2
+   coeff -1  terme (0, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+   coeff 1/2  terme (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   coeff 1/2  terme (0, 2, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+   --
+   coeff 1  terme (0, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+   coeff -1/2  terme (0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)
+   coeff -1/2  terme (0, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 2)
+   --
+ensemble des écritures = {K1, K2} : True ; durée 57 s
+python3 -B c2_classification_orbites.py 6  322.15s user 2.47s system 569% cpu 56.973 total

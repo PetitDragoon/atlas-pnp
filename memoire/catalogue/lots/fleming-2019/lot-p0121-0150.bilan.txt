@@ -1,0 +1,2 @@
+81 lignes ; énoncés numérotés couverts 35/35
+ligne 53 ([changement des bits en signes]) : type « transformation » hors liste

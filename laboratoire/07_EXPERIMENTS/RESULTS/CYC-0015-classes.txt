@@ -1,0 +1,11 @@
+n=4, m=1, |E|=70, occupation=[(1, 54), (2, 8)], λ=0, TV₁=27/70, TV₂=1/2
+n=4, m=2, |E|=526, occupation=[(1, 286), (2, 88), (4, 16)], λ=32/263, TV₁=143/526, TV₂=199/526
+n=4, m=3, |E|=3000, occupation=[(1, 1396), (2, 452), (3, 92), (4, 106)], λ=53/375, TV₁=131/750, TV₂=31/150
+n=4, m=4, |E|=13624, occupation=[(1, 3448), (2, 2098), (3, 980), (4, 760)], λ=380/1703, TV₁=335/3406, TV₂=387/3406
+n=6, m=1, |E|=164, occupation=[(1, 136), (2, 8), (3, 4)], λ=0, TV₁=107/164, TV₂=3/4
+n=6, m=2, |E|=2444, occupation=[(1, 1708), (2, 232), (3, 38), (4, 16), (5, 4), (7, 6), (8, 4)], λ=0, TV₁=1425/2444, TV₂=1705/2444
+Banque d=1, M=2, applications vérifiées=4, coût du graphe=4, budget avec correction ≤8.
+Banque d=2, M=4, applications vérifiées=256, coût du graphe=14, budget avec correction ≤19.
+Banque d=4, M=16, applications vérifiées=3, coût du graphe=74, budget avec correction ≤102.
+n=52, m=104, exemple de 104 portes, borne par fibre=2664450262371316128438290266855538206271476024778285999639353943281652546816.
+Partie entière de log₂ de cette borne=250.

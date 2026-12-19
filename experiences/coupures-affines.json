@@ -1,0 +1,47 @@
+{
+  "exemple": {
+    "colonnes_en_binaire": [
+      "1000",
+      "1001",
+      "1010",
+      "1011",
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+    ],
+    "second_membre": "0000",
+    "rang_de_H_sur_F2": 4,
+    "solutions": 16,
+    "coupures_equilibrees_orientees": 70,
+    "histogramme_rang_sur_Q": {
+      "4": 14,
+      "16": 56
+    },
+    "minimum": 4,
+    "maximum": 16,
+    "colonnes_gauches_pour_un_minimum_indices_de_1_a_8": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "colonnes_gauches_pour_un_maximum_indices_de_1_a_8": [
+      1,
+      2,
+      3,
+      5
+    ]
+  },
+  "controle_exhaustif": {
+    "dimensions_des_matrices": [
+      2,
+      4
+    ],
+    "matrices": 256,
+    "systemes_affines": 1024,
+    "systemes_incompatibles": 93,
+    "coupures_orientees_par_systeme": 16,
+    "comparaisons_de_rang": 16384
+  }
+}

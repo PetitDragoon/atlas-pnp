@@ -1,0 +1,3772 @@
+[
+  {
+    "n": 3,
+    "presentation": "I",
+    "clauses": 117,
+    "methode": "degre",
+    "noeud": 195,
+    "feuilles": 39,
+    "bord": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 39,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 39,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 39,
+      "k": 3,
+      "etats": 14,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 195,
+      "pivot": 5,
+      "positive": [
+        -9,
+        3,
+        5
+      ],
+      "negative": [
+        -12,
+        -11,
+        -5
+      ],
+      "resolvante": [
+        -12,
+        -11,
+        -9,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 232,
+    "motif_racine": {
+      "clauses_mixtes": 39,
+      "resolution": {
+        "noeud": 232,
+        "pivot": 1,
+        "positive": [
+          -12,
+          -11,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          8
+        ],
+        "resolvante": [
+          -12,
+          -11,
+          -2,
+          8
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        11,
+        12
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 110,
+      "clauses_supprimees": 20,
+      "retenus_apres": 2,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              4
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 16,
+      "quatre_valeurs_paire": 4,
+      "liberte_nom_ancien": 20,
+      "racine": 1,
+      "resolvante_bloc": 1
+    },
+    "admis_oracle": 12,
+    "k_controles": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "n": 3,
+    "presentation": "R",
+    "clauses": 117,
+    "methode": "degre",
+    "noeud": 142,
+    "feuilles": 39,
+    "bord": [
+      8,
+      11,
+      16,
+      19
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 39,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 39,
+      "variables_pures": 0,
+      "paires_resolution": 135,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 39,
+      "k": 3,
+      "etats": 12,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 142,
+      "pivot": 18,
+      "positive": [
+        -19,
+        16,
+        18
+      ],
+      "negative": [
+        -18,
+        8,
+        11
+      ],
+      "resolvante": [
+        -19,
+        8,
+        11,
+        16
+      ]
+    },
+    "racine": "cnf",
+    "indice_racine": 232,
+    "motif_racine": null,
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        2,
+        13
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 110,
+      "clauses_supprimees": 20,
+      "retenus_apres": 2,
+      "branches": [
+        [
+          [
+            [
+              8
+            ],
+            1
+          ]
+        ],
+        [
+          [
+            [
+              11,
+              16,
+              19
+            ],
+            0
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 16,
+      "quatre_valeurs_paire": 4,
+      "liberte_nom_ancien": 20,
+      "racine": 1,
+      "resolvante_bloc": 1
+    },
+    "admis_oracle": 12,
+    "k_controles": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "n": 4,
+    "presentation": "I",
+    "clauses": 192,
+    "methode": "degre",
+    "noeud": 328,
+    "feuilles": 56,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 56,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 56,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 56,
+      "k": 4,
+      "etats": 41,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 328,
+      "pivot": 6,
+      "positive": [
+        -11,
+        3,
+        6
+      ],
+      "negative": [
+        -16,
+        -15,
+        -6
+      ],
+      "resolvante": [
+        -16,
+        -15,
+        -11,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 382,
+    "motif_racine": {
+      "clauses_mixtes": 59,
+      "resolution": {
+        "noeud": 382,
+        "pivot": 1,
+        "positive": [
+          -16,
+          -15,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          10
+        ],
+        "resolvante": [
+          -16,
+          -15,
+          -2,
+          10
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        15,
+        16
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 218,
+      "clauses_supprimees": 28,
+      "retenus_apres": 3,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              5
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 32,
+      "quatre_valeurs_paire": 4,
+      "liberte_nom_ancien": 28,
+      "racine": 1,
+      "resolvante_bloc": 1
+    },
+    "admis_oracle": 24,
+    "k_controles": []
+  },
+  {
+    "n": 4,
+    "presentation": "R",
+    "clauses": 192,
+    "methode": "degre",
+    "noeud": 328,
+    "feuilles": 56,
+    "bord": [
+      2,
+      5,
+      18,
+      24,
+      27
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 56,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 56,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 56,
+      "k": 4,
+      "etats": 44,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 328,
+      "pivot": 1,
+      "positive": [
+        -28,
+        1,
+        2
+      ],
+      "negative": [
+        -20,
+        -7,
+        -1
+      ],
+      "resolvante": [
+        -28,
+        -20,
+        -7,
+        2
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 382,
+    "motif_racine": {
+      "clauses_mixtes": 59,
+      "resolution": {
+        "noeud": 382,
+        "pivot": 1,
+        "positive": [
+          -28,
+          1,
+          2
+        ],
+        "negative": [
+          -20,
+          -7,
+          -1
+        ],
+        "resolvante": [
+          -28,
+          -20,
+          -7,
+          2
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        7,
+        20
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 218,
+      "clauses_supprimees": 28,
+      "retenus_apres": 3,
+      "branches": [
+        [
+          [
+            [
+              2,
+              5,
+              18,
+              24
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              27
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 32,
+      "quatre_valeurs_paire": 4,
+      "liberte_nom_ancien": 28,
+      "racine": 1,
+      "resolvante_bloc": 1
+    },
+    "admis_oracle": 24,
+    "k_controles": []
+  },
+  {
+    "n": 5,
+    "presentation": "I",
+    "clauses": 283,
+    "methode": "degre",
+    "noeud": 490,
+    "feuilles": 73,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 73,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 73,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 73,
+      "k": 4,
+      "etats": 52,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 490,
+      "pivot": 7,
+      "positive": [
+        -13,
+        3,
+        7
+      ],
+      "negative": [
+        -20,
+        -19,
+        -7
+      ],
+      "resolvante": [
+        -20,
+        -19,
+        -13,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 564,
+    "motif_racine": {
+      "clauses_mixtes": 80,
+      "resolution": {
+        "noeud": 564,
+        "pivot": 1,
+        "positive": [
+          -20,
+          -19,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          12
+        ],
+        "resolvante": [
+          -20,
+          -19,
+          -2,
+          12
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        19,
+        20
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 362,
+      "clauses_supprimees": 36,
+      "retenus_apres": 4,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              6
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 64,
+      "quatre_valeurs_paire": 4,
+      "liberte_nom_ancien": 36,
+      "racine": 1,
+      "resolvante_bloc": 1
+    },
+    "admis_oracle": 48,
+    "k_controles": []
+  },
+  {
+    "n": 5,
+    "presentation": "R",
+    "clauses": 283,
+    "methode": "degre",
+    "noeud": 264,
+    "feuilles": 73,
+    "bord": [
+      15,
+      16,
+      18,
+      29,
+      34,
+      35
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 73,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 73,
+      "variables_pures": 0,
+      "paires_resolution": 346,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 73,
+      "k": 4,
+      "etats": 47,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 264,
+      "pivot": 8,
+      "positive": [
+        -22,
+        8,
+        19
+      ],
+      "negative": [
+        -18,
+        -8,
+        33
+      ],
+      "resolvante": [
+        -22,
+        -18,
+        19,
+        33
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 564,
+    "motif_racine": {
+      "clauses_mixtes": 80,
+      "resolution": {
+        "noeud": 564,
+        "pivot": 8,
+        "positive": [
+          -22,
+          8,
+          19
+        ],
+        "negative": [
+          -18,
+          -8,
+          33
+        ],
+        "resolvante": [
+          -22,
+          -18,
+          19,
+          33
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        1,
+        6
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 362,
+      "clauses_supprimees": 36,
+      "retenus_apres": 4,
+      "branches": [
+        [
+          [
+            [
+              15,
+              16,
+              18,
+              29,
+              35
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              34
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 64,
+      "quatre_valeurs_paire": 4,
+      "liberte_nom_ancien": 36,
+      "racine": 1,
+      "resolvante_bloc": 1
+    },
+    "admis_oracle": 48,
+    "k_controles": []
+  },
+  {
+    "n": 6,
+    "presentation": "I",
+    "clauses": 390,
+    "methode": "degre",
+    "noeud": 684,
+    "feuilles": 90,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 90,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 90,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 90,
+      "k": 4,
+      "etats": 63,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 684,
+      "pivot": 8,
+      "positive": [
+        -15,
+        3,
+        8
+      ],
+      "negative": [
+        -24,
+        -23,
+        -8
+      ],
+      "resolvante": [
+        -24,
+        -23,
+        -15,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 778,
+    "motif_racine": {
+      "clauses_mixtes": 102,
+      "resolution": {
+        "noeud": 778,
+        "pivot": 1,
+        "positive": [
+          -24,
+          -23,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          14
+        ],
+        "resolvante": [
+          -24,
+          -23,
+          -2,
+          14
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        23,
+        24
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 542,
+      "clauses_supprimees": 44,
+      "retenus_apres": 5,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              7
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 128
+    },
+    "admis_oracle": 96,
+    "k_controles": []
+  },
+  {
+    "n": 6,
+    "presentation": "R",
+    "clauses": 390,
+    "methode": "degre",
+    "noeud": 684,
+    "feuilles": 90,
+    "bord": [
+      2,
+      8,
+      11,
+      14,
+      30,
+      32,
+      38
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 90,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 90,
+      "variables_pures": 0,
+      "paires_resolution": 2,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 90,
+      "k": 4,
+      "etats": 63,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 684,
+      "pivot": 1,
+      "positive": [
+        -41,
+        1,
+        40
+      ],
+      "negative": [
+        -31,
+        -26,
+        -1
+      ],
+      "resolvante": [
+        -41,
+        -31,
+        -26,
+        40
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 778,
+    "motif_racine": {
+      "clauses_mixtes": 102,
+      "resolution": {
+        "noeud": 778,
+        "pivot": 1,
+        "positive": [
+          -41,
+          1,
+          40
+        ],
+        "negative": [
+          -31,
+          -26,
+          -1
+        ],
+        "resolvante": [
+          -41,
+          -31,
+          -26,
+          40
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        26,
+        31
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 542,
+      "clauses_supprimees": 44,
+      "retenus_apres": 5,
+      "branches": [
+        [
+          [
+            [
+              2,
+              8,
+              11,
+              14,
+              30,
+              32
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              38
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 128
+    },
+    "admis_oracle": 96,
+    "k_controles": []
+  },
+  {
+    "n": 7,
+    "presentation": "I",
+    "clauses": 513,
+    "methode": "degre",
+    "noeud": 910,
+    "feuilles": 107,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 107,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 107,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 107,
+      "k": 4,
+      "etats": 74,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 910,
+      "pivot": 9,
+      "positive": [
+        -17,
+        3,
+        9
+      ],
+      "negative": [
+        -28,
+        -27,
+        -9
+      ],
+      "resolvante": [
+        -28,
+        -27,
+        -17,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 1024,
+    "motif_racine": {
+      "clauses_mixtes": 125,
+      "resolution": {
+        "noeud": 1024,
+        "pivot": 1,
+        "positive": [
+          -28,
+          -27,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          16
+        ],
+        "resolvante": [
+          -28,
+          -27,
+          -2,
+          16
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        27,
+        28
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 758,
+      "clauses_supprimees": 52,
+      "retenus_apres": 6,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              8
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 256
+    },
+    "admis_oracle": 192,
+    "k_controles": []
+  },
+  {
+    "n": 7,
+    "presentation": "R",
+    "clauses": 513,
+    "methode": "degre",
+    "noeud": 910,
+    "feuilles": 107,
+    "bord": [
+      1,
+      8,
+      9,
+      18,
+      21,
+      23,
+      25,
+      29
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 107,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 107,
+      "variables_pures": 0,
+      "paires_resolution": 669,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 107,
+      "k": 4,
+      "etats": 78,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 910,
+      "pivot": 22,
+      "positive": [
+        -24,
+        1,
+        22
+      ],
+      "negative": [
+        -22,
+        -21,
+        -9
+      ],
+      "resolvante": [
+        -24,
+        -21,
+        -9,
+        1
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 1024,
+    "motif_racine": {
+      "clauses_mixtes": 125,
+      "resolution": {
+        "noeud": 1024,
+        "pivot": 1,
+        "positive": [
+          -33,
+          -5,
+          1
+        ],
+        "negative": [
+          -22,
+          -1,
+          34
+        ],
+        "resolvante": [
+          -33,
+          -22,
+          -5,
+          34
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        5,
+        33
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 758,
+      "clauses_supprimees": 52,
+      "retenus_apres": 6,
+      "branches": [
+        [
+          [
+            [
+              1,
+              8,
+              9,
+              18,
+              21,
+              23,
+              29
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              25
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 256
+    },
+    "admis_oracle": 192,
+    "k_controles": []
+  },
+  {
+    "n": 8,
+    "presentation": "I",
+    "clauses": 652,
+    "methode": "degre",
+    "noeud": 1167,
+    "feuilles": 124,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 124,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 124,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 124,
+      "k": 5,
+      "etats": 126,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 1167,
+      "pivot": 10,
+      "positive": [
+        -19,
+        3,
+        10
+      ],
+      "negative": [
+        -32,
+        -31,
+        -10
+      ],
+      "resolvante": [
+        -32,
+        -31,
+        -19,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 1302,
+    "motif_racine": {
+      "clauses_mixtes": 149,
+      "resolution": {
+        "noeud": 1302,
+        "pivot": 1,
+        "positive": [
+          -32,
+          -31,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          18
+        ],
+        "resolvante": [
+          -32,
+          -31,
+          -2,
+          18
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        31,
+        32
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 1010,
+      "clauses_supprimees": 60,
+      "retenus_apres": 7,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              9
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 512
+    },
+    "admis_oracle": 384,
+    "k_controles": []
+  },
+  {
+    "n": 8,
+    "presentation": "R",
+    "clauses": 652,
+    "methode": "degre",
+    "noeud": 1053,
+    "feuilles": 124,
+    "bord": [
+      5,
+      10,
+      13,
+      16,
+      18,
+      35,
+      36,
+      43,
+      49
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 124,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 124,
+      "variables_pures": 0,
+      "paires_resolution": 5,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 124,
+      "k": 5,
+      "etats": 138,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 1053,
+      "pivot": 1,
+      "positive": [
+        -30,
+        -17,
+        1
+      ],
+      "negative": [
+        -1,
+        19,
+        37
+      ],
+      "resolvante": [
+        -30,
+        -17,
+        19,
+        37
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 1302,
+    "motif_racine": {
+      "clauses_mixtes": 149,
+      "resolution": {
+        "noeud": 1302,
+        "pivot": 1,
+        "positive": [
+          -30,
+          -17,
+          1
+        ],
+        "negative": [
+          -1,
+          19,
+          37
+        ],
+        "resolvante": [
+          -30,
+          -17,
+          19,
+          37
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        17,
+        30
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 1010,
+      "clauses_supprimees": 60,
+      "retenus_apres": 7,
+      "branches": [
+        [
+          [
+            [
+              5,
+              10,
+              13,
+              16,
+              18,
+              36,
+              43,
+              49
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              35
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {
+      "support_local": 512
+    },
+    "admis_oracle": 384,
+    "k_controles": []
+  },
+  {
+    "n": 9,
+    "presentation": "I",
+    "clauses": 807,
+    "methode": "degre",
+    "noeud": 1453,
+    "feuilles": 141,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 141,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 141,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 141,
+      "k": 5,
+      "etats": 143,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 1453,
+      "pivot": 11,
+      "positive": [
+        -21,
+        3,
+        11
+      ],
+      "negative": [
+        -36,
+        -35,
+        -11
+      ],
+      "resolvante": [
+        -36,
+        -35,
+        -21,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 1612,
+    "motif_racine": {
+      "clauses_mixtes": 174,
+      "resolution": {
+        "noeud": 1612,
+        "pivot": 1,
+        "positive": [
+          -36,
+          -35,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          20
+        ],
+        "resolvante": [
+          -36,
+          -35,
+          -2,
+          20
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        35,
+        36
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 1298,
+      "clauses_supprimees": 68,
+      "retenus_apres": 8,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              10
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 9,
+    "presentation": "R",
+    "clauses": 807,
+    "methode": "degre",
+    "noeud": 1324,
+    "feuilles": 141,
+    "bord": [
+      4,
+      5,
+      6,
+      13,
+      25,
+      34,
+      41,
+      42,
+      46,
+      61
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 141,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 141,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 141,
+      "k": 5,
+      "etats": 140,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 1324,
+      "pivot": 3,
+      "positive": [
+        -43,
+        3,
+        40
+      ],
+      "negative": [
+        -60,
+        -21,
+        -3
+      ],
+      "resolvante": [
+        -60,
+        -43,
+        -21,
+        40
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 1612,
+    "motif_racine": {
+      "clauses_mixtes": 174,
+      "resolution": {
+        "noeud": 1612,
+        "pivot": 3,
+        "positive": [
+          -43,
+          3,
+          40
+        ],
+        "negative": [
+          -60,
+          -21,
+          -3
+        ],
+        "resolvante": [
+          -60,
+          -43,
+          -21,
+          40
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        21,
+        60
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 1298,
+      "clauses_supprimees": 68,
+      "retenus_apres": 8,
+      "branches": [
+        [
+          [
+            [
+              4,
+              5,
+              13,
+              25,
+              34,
+              41,
+              42,
+              46,
+              61
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              6
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 10,
+    "presentation": "I",
+    "clauses": 978,
+    "methode": "hors_promesse_coeur",
+    "noeud": 1771,
+    "feuilles": 158,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 158,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 158,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 158,
+      "k": 5,
+      "etats": 160,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 1771,
+      "pivot": 12,
+      "positive": [
+        -23,
+        3,
+        12
+      ],
+      "negative": [
+        -40,
+        -39,
+        -12
+      ],
+      "resolvante": [
+        -40,
+        -39,
+        -23,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 1954,
+    "motif_racine": {
+      "clauses_mixtes": 200,
+      "resolution": {
+        "noeud": 1954,
+        "pivot": 1,
+        "positive": [
+          -40,
+          -39,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          22
+        ],
+        "resolvante": [
+          -40,
+          -39,
+          -2,
+          22
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        39,
+        40
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 1622,
+      "clauses_supprimees": 76,
+      "retenus_apres": 9,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              11
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 10,
+    "presentation": "R",
+    "clauses": 978,
+    "methode": "hors_promesse_coeur",
+    "noeud": 1698,
+    "feuilles": 158,
+    "bord": [
+      3,
+      6,
+      8,
+      9,
+      13,
+      36,
+      46,
+      57,
+      60,
+      65,
+      66
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 158,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 158,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 158,
+      "k": 5,
+      "etats": 158,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 1698,
+      "pivot": 2,
+      "positive": [
+        -55,
+        2,
+        21
+      ],
+      "negative": [
+        -58,
+        -28,
+        -2
+      ],
+      "resolvante": [
+        -58,
+        -55,
+        -28,
+        21
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 1954,
+    "motif_racine": {
+      "clauses_mixtes": 200,
+      "resolution": {
+        "noeud": 1954,
+        "pivot": 2,
+        "positive": [
+          -55,
+          2,
+          21
+        ],
+        "negative": [
+          -58,
+          -28,
+          -2
+        ],
+        "resolvante": [
+          -58,
+          -55,
+          -28,
+          21
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        28,
+        58
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 1622,
+      "clauses_supprimees": 76,
+      "retenus_apres": 9,
+      "branches": [
+        [
+          [
+            [
+              3,
+              6,
+              8,
+              13,
+              36,
+              46,
+              57,
+              60,
+              65,
+              66
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              9
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 11,
+    "presentation": "I",
+    "clauses": 1165,
+    "methode": "hors_promesse_coeur",
+    "noeud": 2121,
+    "feuilles": 175,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 175,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 175,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 175,
+      "k": 5,
+      "etats": 177,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 2121,
+      "pivot": 13,
+      "positive": [
+        -25,
+        3,
+        13
+      ],
+      "negative": [
+        -44,
+        -43,
+        -13
+      ],
+      "resolvante": [
+        -44,
+        -43,
+        -25,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 2328,
+    "motif_racine": {
+      "clauses_mixtes": 227,
+      "resolution": {
+        "noeud": 2328,
+        "pivot": 1,
+        "positive": [
+          -44,
+          -43,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          24
+        ],
+        "resolvante": [
+          -44,
+          -43,
+          -2,
+          24
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        43,
+        44
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 1982,
+      "clauses_supprimees": 84,
+      "retenus_apres": 10,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              12
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 11,
+    "presentation": "R",
+    "clauses": 1165,
+    "methode": "hors_promesse_coeur",
+    "noeud": 1806,
+    "feuilles": 175,
+    "bord": [
+      10,
+      11,
+      16,
+      19,
+      31,
+      38,
+      49,
+      54,
+      56,
+      61,
+      62,
+      77
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 175,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 175,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 175,
+      "k": 5,
+      "etats": 170,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 1806,
+      "pivot": 1,
+      "positive": [
+        -62,
+        -15,
+        1
+      ],
+      "negative": [
+        -74,
+        -42,
+        -1
+      ],
+      "resolvante": [
+        -74,
+        -62,
+        -42,
+        -15
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 2328,
+    "motif_racine": {
+      "clauses_mixtes": 227,
+      "resolution": {
+        "noeud": 2328,
+        "pivot": 1,
+        "positive": [
+          -62,
+          -15,
+          1
+        ],
+        "negative": [
+          -74,
+          -42,
+          -1
+        ],
+        "resolvante": [
+          -74,
+          -62,
+          -42,
+          -15
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        42,
+        74
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 1982,
+      "clauses_supprimees": 84,
+      "retenus_apres": 10,
+      "branches": [
+        [
+          [
+            [
+              10,
+              11,
+              16,
+              19,
+              31,
+              38,
+              49,
+              54,
+              61,
+              62,
+              77
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              56
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 12,
+    "presentation": "I",
+    "clauses": 1368,
+    "methode": "hors_promesse_coeur",
+    "noeud": 2503,
+    "feuilles": 192,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 192,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 192,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 192,
+      "k": 5,
+      "etats": 194,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 2503,
+      "pivot": 14,
+      "positive": [
+        -27,
+        3,
+        14
+      ],
+      "negative": [
+        -48,
+        -47,
+        -14
+      ],
+      "resolvante": [
+        -48,
+        -47,
+        -27,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 2734,
+    "motif_racine": {
+      "clauses_mixtes": 255,
+      "resolution": {
+        "noeud": 2734,
+        "pivot": 1,
+        "positive": [
+          -48,
+          -47,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          26
+        ],
+        "resolvante": [
+          -48,
+          -47,
+          -2,
+          26
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        47,
+        48
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 2378,
+      "clauses_supprimees": 92,
+      "retenus_apres": 11,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              13
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 12,
+    "presentation": "R",
+    "clauses": 1368,
+    "methode": "hors_promesse_coeur",
+    "noeud": 2326,
+    "feuilles": 192,
+    "bord": [
+      6,
+      15,
+      16,
+      22,
+      23,
+      30,
+      53,
+      58,
+      60,
+      63,
+      69,
+      75,
+      84
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 192,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 192,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 192,
+      "k": 5,
+      "etats": 210,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 2326,
+      "pivot": 1,
+      "positive": [
+        -81,
+        -79,
+        1
+      ],
+      "negative": [
+        -1,
+        3,
+        37
+      ],
+      "resolvante": [
+        -81,
+        -79,
+        3,
+        37
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 2734,
+    "motif_racine": {
+      "clauses_mixtes": 255,
+      "resolution": {
+        "noeud": 2734,
+        "pivot": 1,
+        "positive": [
+          -81,
+          -79,
+          1
+        ],
+        "negative": [
+          -1,
+          3,
+          37
+        ],
+        "resolvante": [
+          -81,
+          -79,
+          3,
+          37
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        79,
+        81
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 2378,
+      "clauses_supprimees": 92,
+      "retenus_apres": 11,
+      "branches": [
+        [
+          [
+            [
+              6,
+              15,
+              16,
+              23,
+              30,
+              53,
+              58,
+              60,
+              63,
+              69,
+              75,
+              84
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              22
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 13,
+    "presentation": "I",
+    "clauses": 1587,
+    "methode": "hors_promesse_coeur",
+    "noeud": 2917,
+    "feuilles": 209,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 209,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 209,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 209,
+      "k": 5,
+      "etats": 211,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 2917,
+      "pivot": 15,
+      "positive": [
+        -29,
+        3,
+        15
+      ],
+      "negative": [
+        -52,
+        -51,
+        -15
+      ],
+      "resolvante": [
+        -52,
+        -51,
+        -29,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 3172,
+    "motif_racine": {
+      "clauses_mixtes": 284,
+      "resolution": {
+        "noeud": 3172,
+        "pivot": 1,
+        "positive": [
+          -52,
+          -51,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          28
+        ],
+        "resolvante": [
+          -52,
+          -51,
+          -2,
+          28
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        51,
+        52
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 2810,
+      "clauses_supprimees": 100,
+      "retenus_apres": 12,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              14
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 13,
+    "presentation": "R",
+    "clauses": 1587,
+    "methode": "hors_promesse_coeur",
+    "noeud": 2820,
+    "feuilles": 209,
+    "bord": [
+      5,
+      9,
+      10,
+      15,
+      17,
+      50,
+      57,
+      58,
+      59,
+      60,
+      64,
+      65,
+      82,
+      88
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 209,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 209,
+      "variables_pures": 0,
+      "paires_resolution": 5,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 209,
+      "k": 5,
+      "etats": 220,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 2820,
+      "pivot": 1,
+      "positive": [
+        -63,
+        -51,
+        1
+      ],
+      "negative": [
+        -1,
+        42,
+        64
+      ],
+      "resolvante": [
+        -63,
+        -51,
+        42,
+        64
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 3172,
+    "motif_racine": {
+      "clauses_mixtes": 284,
+      "resolution": {
+        "noeud": 3172,
+        "pivot": 1,
+        "positive": [
+          -63,
+          -51,
+          1
+        ],
+        "negative": [
+          -1,
+          42,
+          64
+        ],
+        "resolvante": [
+          -63,
+          -51,
+          42,
+          64
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        51,
+        63
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 2810,
+      "clauses_supprimees": 100,
+      "retenus_apres": 12,
+      "branches": [
+        [
+          [
+            [
+              5,
+              9,
+              10,
+              15,
+              17,
+              50,
+              57,
+              59,
+              60,
+              64,
+              65,
+              82,
+              88
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              58
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 14,
+    "presentation": "I",
+    "clauses": 1822,
+    "methode": "hors_promesse_coeur",
+    "noeud": 3363,
+    "feuilles": 226,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 226,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 226,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 226,
+      "k": 5,
+      "etats": 228,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 3363,
+      "pivot": 16,
+      "positive": [
+        -31,
+        3,
+        16
+      ],
+      "negative": [
+        -56,
+        -55,
+        -16
+      ],
+      "resolvante": [
+        -56,
+        -55,
+        -31,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 3642,
+    "motif_racine": {
+      "clauses_mixtes": 314,
+      "resolution": {
+        "noeud": 3642,
+        "pivot": 1,
+        "positive": [
+          -56,
+          -55,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          30
+        ],
+        "resolvante": [
+          -56,
+          -55,
+          -2,
+          30
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        55,
+        56
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 3278,
+      "clauses_supprimees": 108,
+      "retenus_apres": 13,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              15
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 14,
+    "presentation": "R",
+    "clauses": 1822,
+    "methode": "hors_promesse_coeur",
+    "noeud": 3052,
+    "feuilles": 226,
+    "bord": [
+      7,
+      10,
+      15,
+      22,
+      41,
+      45,
+      51,
+      68,
+      71,
+      75,
+      79,
+      81,
+      85,
+      96,
+      97
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 226,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 226,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 226,
+      "k": 5,
+      "etats": 249,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 3052,
+      "pivot": 2,
+      "positive": [
+        -87,
+        -62,
+        2
+      ],
+      "negative": [
+        -2,
+        17,
+        73
+      ],
+      "resolvante": [
+        -87,
+        -62,
+        17,
+        73
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 3642,
+    "motif_racine": {
+      "clauses_mixtes": 314,
+      "resolution": {
+        "noeud": 3642,
+        "pivot": 2,
+        "positive": [
+          -87,
+          -62,
+          2
+        ],
+        "negative": [
+          -2,
+          17,
+          73
+        ],
+        "resolvante": [
+          -87,
+          -62,
+          17,
+          73
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        62,
+        87
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 3278,
+      "clauses_supprimees": 108,
+      "retenus_apres": 13,
+      "branches": [
+        [
+          [
+            [
+              7
+            ],
+            1
+          ]
+        ],
+        [
+          [
+            [
+              10,
+              15,
+              22,
+              41,
+              45,
+              51,
+              68,
+              71,
+              75,
+              79,
+              81,
+              85,
+              96,
+              97
+            ],
+            0
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 15,
+    "presentation": "I",
+    "clauses": 2073,
+    "methode": "hors_promesse_coeur",
+    "noeud": 3841,
+    "feuilles": 243,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 243,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 243,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 243,
+      "k": 5,
+      "etats": 245,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 3841,
+      "pivot": 17,
+      "positive": [
+        -33,
+        3,
+        17
+      ],
+      "negative": [
+        -60,
+        -59,
+        -17
+      ],
+      "resolvante": [
+        -60,
+        -59,
+        -33,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 4144,
+    "motif_racine": {
+      "clauses_mixtes": 345,
+      "resolution": {
+        "noeud": 4144,
+        "pivot": 1,
+        "positive": [
+          -60,
+          -59,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          32
+        ],
+        "resolvante": [
+          -60,
+          -59,
+          -2,
+          32
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        59,
+        60
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 3782,
+      "clauses_supprimees": 116,
+      "retenus_apres": 14,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              16
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 15,
+    "presentation": "R",
+    "clauses": 2073,
+    "methode": "hors_promesse_coeur",
+    "noeud": 2698,
+    "feuilles": 243,
+    "bord": [
+      21,
+      27,
+      28,
+      30,
+      31,
+      33,
+      38,
+      40,
+      44,
+      54,
+      58,
+      80,
+      84,
+      98,
+      102,
+      105
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 243,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 243,
+      "variables_pures": 0,
+      "paires_resolution": 2,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 243,
+      "k": 5,
+      "etats": 231,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 2698,
+      "pivot": 1,
+      "positive": [
+        -88,
+        -15,
+        1
+      ],
+      "negative": [
+        -58,
+        -1,
+        68
+      ],
+      "resolvante": [
+        -88,
+        -58,
+        -15,
+        68
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 4144,
+    "motif_racine": {
+      "clauses_mixtes": 345,
+      "resolution": {
+        "noeud": 4144,
+        "pivot": 1,
+        "positive": [
+          -88,
+          -15,
+          1
+        ],
+        "negative": [
+          -58,
+          -1,
+          68
+        ],
+        "resolvante": [
+          -88,
+          -58,
+          -15,
+          68
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        15,
+        88
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 3782,
+      "clauses_supprimees": 116,
+      "retenus_apres": 14,
+      "branches": [
+        [
+          [
+            [
+              21,
+              27,
+              28,
+              30,
+              31,
+              33,
+              38,
+              40,
+              44,
+              54,
+              58,
+              84,
+              98,
+              102,
+              105
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              80
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 16,
+    "presentation": "I",
+    "clauses": 2340,
+    "methode": "hors_promesse_coeur",
+    "noeud": 4350,
+    "feuilles": 260,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 260,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 260,
+      "variables_pures": 0,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 260,
+      "k": 6,
+      "etats": 276,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 4350,
+      "pivot": 18,
+      "positive": [
+        -35,
+        3,
+        18
+      ],
+      "negative": [
+        -64,
+        -63,
+        -18
+      ],
+      "resolvante": [
+        -64,
+        -63,
+        -35,
+        3
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 4678,
+    "motif_racine": {
+      "clauses_mixtes": 377,
+      "resolution": {
+        "noeud": 4678,
+        "pivot": 1,
+        "positive": [
+          -64,
+          -63,
+          1
+        ],
+        "negative": [
+          -2,
+          -1,
+          34
+        ],
+        "resolvante": [
+          -64,
+          -63,
+          -2,
+          34
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        63,
+        64
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 4322,
+      "clauses_supprimees": 124,
+      "retenus_apres": 15,
+      "branches": [
+        [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              17
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  },
+  {
+    "n": 16,
+    "presentation": "R",
+    "clauses": 2340,
+    "methode": "hors_promesse_coeur",
+    "noeud": 4229,
+    "feuilles": 260,
+    "bord": [
+      3,
+      7,
+      8,
+      19,
+      20,
+      32,
+      35,
+      40,
+      50,
+      53,
+      58,
+      66,
+      70,
+      79,
+      95,
+      101,
+      111
+    ],
+    "statut_12": "refus",
+    "statut_14": "refus",
+    "stats_bloc": {
+      "clauses_lues": 260,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 260,
+      "variables_pures": 0,
+      "paires_resolution": 5,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 260,
+      "k": 6,
+      "etats": 275,
+      "tables": 0,
+      "affectations": 0,
+      "candidats_positifs": 0,
+      "retenus": 0
+    },
+    "motif_bloc": {
+      "noeud": 4229,
+      "pivot": 1,
+      "positive": [
+        -54,
+        -41,
+        1
+      ],
+      "negative": [
+        -1,
+        27,
+        62
+      ],
+      "resolvante": [
+        -54,
+        -41,
+        27,
+        62
+      ]
+    },
+    "racine": "refus",
+    "indice_racine": 4678,
+    "motif_racine": {
+      "clauses_mixtes": 377,
+      "resolution": {
+        "noeud": 4678,
+        "pivot": 1,
+        "positive": [
+          -54,
+          -41,
+          1
+        ],
+        "negative": [
+          -1,
+          27,
+          62
+        ],
+        "resolvante": [
+          -54,
+          -41,
+          27,
+          62
+        ]
+      }
+    },
+    "modele_global_verifie": true,
+    "autarcie": {
+      "paire": [
+        41,
+        54
+      ],
+      "valeurs": [
+        false,
+        true
+      ],
+      "affectations_essayees": 4322,
+      "clauses_supprimees": 124,
+      "retenus_apres": 15,
+      "branches": [
+        [
+          [
+            [
+              3,
+              7,
+              8,
+              19,
+              20,
+              32,
+              35,
+              40,
+              50,
+              53,
+              58,
+              66,
+              70,
+              79,
+              101,
+              111
+            ],
+            0
+          ]
+        ],
+        [
+          [
+            [
+              95
+            ],
+            1
+          ]
+        ]
+      ]
+    },
+    "appels_dpll": {},
+    "admis_oracle": 0,
+    "k_controles": []
+  }
+]

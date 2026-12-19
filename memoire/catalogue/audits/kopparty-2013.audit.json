@@ -1,0 +1,180 @@
+{
+ "source": "Kopparty 2013",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Kopparty - The Weil bounds (2013).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine",
+ "lignes": [
+  {
+   "Outil": "The Weil bound for multiplicative character sums",
+   "Page": "11",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "|Σχ(g(α))| ≤ (k−1)√q, page 11 : conforme."
+  },
+  {
+   "Outil": "Hasse derivative map",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Linéarité et (X^ℓ)^(i) = C(ℓ,i) X^(ℓ−i) : conforme."
+  },
+  {
+   "Outil": "Theorem 2",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Théorème 2 : q/e + O(e³ d √q), hypothèses conformes."
+  },
+  {
+   "Outil": "Lemma 8",
+   "Page": "11",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Lemme 8 : produit sur les décalages 2πij/(n log q) : conforme."
+  },
+  {
+   "Outil": "multivariate multiplicities",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Multiplicités multivariées définies « analogously » : conforme."
+  },
+  {
+   "Outil": "Condition ℓ",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Condition ℓ : g^ℓ·R^(ℓ) de la forme à deux termes : conforme."
+  },
+  {
+   "Outil": "Condition 0",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Condition 0 : A_0(X,X)+A_1(X,X) ≡ 0 : conforme."
+  },
+  {
+   "Outil": "Lemma 7 (Proof)",
+   "Page": "11",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Étape de la preuve du lemme 7 (arguments simultanément proches de 0) : conforme."
+  },
+  {
+   "Outil": "number of zeroes of R",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Nombre de x au plus deg(R)/M : conforme."
+  },
+  {
+   "Outil": "S, Sⱼ",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "S et S_j conformes ; la ligne relève à raison un écart d'une unité avec |S_j| affiché, et déduit correctement d impair."
+  },
+  {
+   "Outil": "A basic multiplicative character sum bound (general e)",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "q + O(e² d √q) points pour e général : conforme."
+  },
+  {
+   "Outil": "Galois conjugates",
+   "Page": "11",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Conjugués de Galois, k = pgcd(n, ℓk) : conforme."
+  },
+  {
+   "Outil": "Equation (4)",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Équation (4) c_(1,n) = Σχ_n(g(α)) : conforme."
+  },
+  {
+   "Outil": "A basic additive character sum bound",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Borne additive O(p d √q) via ag(X)+α : conforme."
+  },
+  {
+   "Outil": "Lₙ(s, Δχₙ)",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "L_n(s,Δ_χn), degré au plus k−1 : conforme."
+  },
+  {
+   "Outil": "Theorem 4",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Théorème 4 : d < p^(n/2−1) = √q/p, borne q/p + O(d√q) : conforme."
+  },
+  {
+   "Outil": "Hilbert’s Theorem 90",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Hilbert 90 : Tr = 0 ssi y^p − y = valeur, p antécédents : conforme."
+  },
+  {
+   "Outil": "squarefree part",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Partie sans carré ĝ : conforme."
+  },
+  {
+   "Outil": "Leibniz product rule for Hasse derivatives",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Règle de Leibniz des dérivées de Hasse : conforme."
+  },
+  {
+   "Outil": "The associated L-function",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "L(s,Δ_χ) série sur les unitaires, |F| = q^deg F : conforme."
+  }
+ ],
+ "compte": {
+  "juste": 20,
+  "imprécise": 0,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "total": 20,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

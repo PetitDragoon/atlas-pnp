@@ -1,0 +1,2 @@
+36 lignes ; énoncés numérotés couverts 2/2
+ligne 27 (Система (19) с полиномиальными коэффициентами) : type « transformation » hors liste

@@ -1,0 +1,14 @@
+k=2 : termes constants sur F_2^2 prive de 0 : [(0, -1, -1, -1), (0, 0, 0, 0), (0, 2, 2, 2)]
+k=3 : termes constants sur F_2^3 prive de 0 : [(0, -1, -1, -1, -1, -1, -1, -1), (0, 0, 0, 0, 0, 0, 0, 0)]
+m=2 : aucune ecriture a 1 produits
+m=2 : aucune ecriture a 2 produits
+m=2 : rang restreint = 3 ; 2 ecritures, p. ex. :
+    (2)*1(x)1 + (2)*v(x)v + (-1)*d(x)d
+    (2)*1(x)v + (2)*v(x)1 + (1)*d(x)d
+m=3 : aucune ecriture a 1 produits
+m=3 : aucune ecriture a 2 produits
+m=3 : aucune ecriture a 3 produits
+m=3 : aucune ecriture a 4 produits
+m=3 : rang restreint = 5 ; 2 ecritures, p. ex. :
+    (2)*1(x)1(x)1 + (2)*1(x)v(x)v + (2)*v(x)1(x)v + (2)*v(x)v(x)1 + (-1)*d(x)d(x)d
+    (2)*1(x)1(x)v + (2)*1(x)v(x)1 + (2)*v(x)1(x)1 + (2)*v(x)v(x)v + (1)*d(x)d(x)d

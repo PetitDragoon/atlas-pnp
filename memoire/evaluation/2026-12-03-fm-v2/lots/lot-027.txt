@@ -1,0 +1,46 @@
+=== fiches/openai-math-250/README.md
+- **Fournit** — objet : produit de deux transitions binaires dans un monoïde à zéro ; propriété : le produit représente la transition entre les états extrêmes si les états intermédiaires coïncident et vaut zéro sinon ; cadre : blocs successifs dont les relations sont déjà extraites et qui partagent un bit ; MSC : 20M — ancrage : « Le produit $E_{ab}E_{cd}$ vaut donc $E_{ad}$ si $b=c$, et zéro sinon. »
+
+=== fiches/openai-math-251/README.md
+- **Fournit** — objet : graphe biparti des liaisons et des places de tête autorisées ; propriété : les 16 places d’une rive n’ont que 15 liaisons voisines, ce qui exclut un couplage parfait et certifie l’impossibilité de prolonger les huit flèches prescrites ; cadre : réseau de glace de période quatre, avec deux places de tête par site ; MSC : 05C — ancrage : « Les 16 places de la rive ont donc $9+14-8=15$ liaisons candidates. »
+- **Manque** — objet : nombre minimal de lectures d’une prescription impossible qui échappe aux contrôles locaux ; propriété : compléter le certificat à huit lectures en prouvant que toute prescription impossible d’au plus sept lectures est détectée ; cadre : réseau de glace de période quatre avec les contrôles de coupe et de propagation spécifiés ; MSC : 05C — ancrage : « La borne inférieure demande aussi une analyse géométrique des petites coupes et de la propagation. »
+
+=== fiches/openai-math-252/README.md
+- **Fournit** — objet : polynôme multilinéaire de degré au plus deux sur le cube binaire de dimension trois ; propriété : la somme de ses huit valeurs est nulle modulo deux, donc la valeur en tout sommet est la somme des sept autres ; cadre : coefficients et valeurs dans le corps à deux éléments ; MSC : 11T — ancrage : « Le recalcul exhaustif des $2^7=128$ polynômes multilinéaires de degré au plus deux sur trois bits donne **0 table impaire**. »
+
+=== fiches/openai-math-253/README.md
+- **Fournit** — objet : commutateur itéré de trois permutations conditionnelles ; propriété : l’ensemble des mots sur lesquels il déplace au moins une étiquette est exactement l’intersection des trois événements de violation ; cadre : prédicats évaluables sur chaque mot et trois permutations de cinq étiquettes choisies pour que leur commutateur itéré soit non trivial ; MSC : 20B — ancrage : « Il agit non trivialement sur les étiquettes exactement lorsque le mot appartient aux trois événements de violation. »
+- **Manque** — objet : support du commutateur itéré sur les modèles d’une formule ; propriété : décider à partir des clauses si un modèle réalise l’intersection triple, que les seuls effectifs des intersections deux à deux ne déterminent pas ; cadre : formule donnée par des clauses de trois littéraux, sans énumération préalable des modèles ; MSC : 68Q — ancrage : « Sur une formule fournie par ses clauses, détecter une action non triviale quelque part demande toujours de trouver un modèle qui réalise l’intersection. »
+
+=== fiches/openai-math-254/README.md
+- **Fournit** — objet : base de lignes de la matrice d’incidence entre clauses et variables ; propriété : les \(n-d\) lignes qui font décroître la dimension de l’espace des candidats définissent exactement le noyau de la matrice entière ; cadre : incidence non signée sur le corps à deux éléments, avec \(n\) variables et un noyau de dimension \(d\) ; MSC : 15A — ancrage : « Après lecture de toutes les lignes, celles retenues définissent exactement le même noyau. »
+
+=== fiches/openai-math-255/README.md
+- **Fournit** — objet : moyenne par translation de l’indicatrice des adresses dont le basculement augmente le coût minimal d’une porte ; propriété : pour l’ensemble \(E\) de ces adresses, la moyenne vaut exactement \(|E|/8\), ce qui donne le facteur de normalisation de la somme signée ; cadre : huit translations uniformes des trois entrées choisies, dans le modèle à portes binaires générales ; MSC : 05A — ancrage : « Chaque adresse de \(E\) est l’image de 111 par une unique translation \(b\). »
+
+=== fiches/openai-math-256/README.md
+- **Fournit** — objet : produit des signes le long d’un cycle pondéré par des bits ; propriété : le produit sur un tour décide la fermeture du cycle, les deux états initiaux convenant pour un produit égal à \(+1\) et aucun pour un produit égal à \(-1\) ; cadre : cycle de \(n\geq3\) transitions données, dont la transition de rang \(i\) multiplie l’état signé par \((-1)^{x_i}\) ; MSC : 05C — ancrage : « Comme \(s_1\) vaut \(+1\) ou \(-1\), les deux états initiaux conviennent lorsque \(C=+1\), et aucun lorsque \(C=-1\). »
+
+=== fiches/openai-math-257/README.md
+- **Fournit** — objet : plan de fusion par séparateurs de sommets du graphe des variables ; propriété : les séparateurs cumulés sur une branche contiennent \(O(\sqrt n)\) variables, ce qui borne la taille des tables par \(2^{O(\sqrt n)}\) ; cadre : formule à \(n\) variables dont le graphe reliant les variables d’une même clause est planaire, avec coupures équilibrées récursives ; MSC : 05C — ancrage : « En répétant la coupure, une branche conserve au plus $2\sqrt{2n}\sum_{j\ge0}(\sqrt{2/3})^j=O(\sqrt n)$ variables de séparateurs pour $n$ variables initiales. »
+
+=== fiches/openai-math-258/README.md
+- **Fournit** — objet : étiquetage binaire d’un cercle à différences prescrites ; propriété : chacun des deux bits initiaux détermine un étiquetage fermé si le mot public est de parité paire, et aucun étiquetage ne se ferme si sa parité est impaire ; cadre : \(r\geq2\) paires de bits publics, chacune imposant sa différence un même nombre impair de fois, avec différence nulle sur les liaisons d’égalité ; MSC : 05C — ancrage : « Les agents démontrent que le mot admet un prolongement exactement lorsque ses \(2r\) bits ont une parité paire. »
+
+=== fiches/openai-math-259/README.md
+- **Fournit** — objet : arbre couvrant du graphe des onze classes horizontales d’un tore discret ; propriété : dix liaisons verticales suffisent à réunir les onze classes et ce nombre est minimal ; cadre : tore à \(11\times11\) points dont les pas sont connus et dont chaque droite horizontale est déjà connexe ; MSC : 05C — ancrage : « Chaque liaison entre classes distinctes en réduit le nombre d’une unité, et un arbre reliant les onze classes atteint la borne. »
+
+=== fiches/openai-math-260/README.md
+- **Fournit** — objet : flux orienté à travers le bord entier d’une région d’un réseau de glace ; propriété : sa nullité dans tout prolongement certifie l’impossibilité dès que \(|s-e|>u\), où \(s\) et \(e\) comptent les sorties et les entrées imposées et \(u\) les arêtes libres de la coupe ; cadre : région donnée d’un réseau exigeant deux flèches entrantes et deux sortantes à chaque site ; MSC : 05C — ancrage : « La somme restante est le flux de bord, qui doit être nul dans toute orientation complète. »
+
+=== fiches/openai-math-261/README.md
+- **Fournit** — objet : projection existentielle d’un bloc d’égalités sur ses trois variables visibles ; propriété : elle est exactement l’ensemble des zéros de l’énergie quadratique minimisée sur le centre réel, soit les triplets \(000\) et \(111\) ; cadre : étoile à trois feuilles binaires, à poids unitaires, dont le centre privé doit être égal à chaque feuille ; MSC : 15A — ancrage : « Sur les huit triplets de bits, le minimum vaut zéro pour $000$ et $111$, et $2/3$ pour les six autres. »
+
+=== fiches/openai-math-262/README.md
+- **Fournit** — objet : déficit de trace associé aux projecteurs diagonaux des événements « première lampe allumée » et « seconde lampe éteinte » ; propriété : il vaut \(3k\) pour \(k\) modèles à double allumage et s’annule exactement lorsque les deux lampes sont opposées sur chaque modèle ; cadre : table explicite de \(2N\) modèles équipondérés où chaque lampe est allumée \(N\) fois ; MSC : 15A — ancrage : « le déficit vaut trois fois le nombre de doubles allumages et s’annule exactement quand les lampes sont opposées. »
+
+=== fiches/openai-math-263/README.md
+- **Fournit** — objet : probabilité de collision de deux profils de coefficients cubiques ; propriété : si \(q_F(y)\) est la probabilité conditionnelle du profil \(y\) après translation de la fonction \(F\), la probabilité de collision du mélange vérifie \(\sum_y(\mathbb E_F q_F(y))^2\leq\mathbb E_F\sum_y q_F(y)^2\) ; cadre : deux tirages uniformes indépendants avec remise parmi les fonctions réalisables à budget de portes fixé et translation uniforme du cube ; MSC : 60E — ancrage : « Pour chaque profil, le carré de sa probabilité moyenne est au plus la moyenne des carrés des probabilités conditionnelles. »
+
+=== fiches/openai-math-264/README.md
+- **Fournit** — objet : coefficient du monôme cubique \(x_1x_2z_i\) dans le polynôme multilinéaire d’une fonction booléenne ; propriété : il est égal à la somme modulo deux des parités des faces \(z=0\) et \(z=e_i\) ; cadre : table booléenne où les deux pivots \(x_1,x_2\) parcourent les quatre sommets de chaque face et où \(e_i\) a pour seul bit non nul le bit \(i\) ; MSC : 06E — ancrage : « Le coefficient du monôme $x_1x_2z_i$ dans la forme normale algébrique vaut $h(0)\oplus h(e_i)$, où $e_i$ allume uniquement le bit $i$. »

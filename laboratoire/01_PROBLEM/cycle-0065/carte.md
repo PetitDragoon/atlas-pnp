@@ -1,0 +1,3 @@
+# Obligations de preuve
+
+Décrire les deux fils et le rôle de l’antichaîne. Conserver les priorités et l’absence de propagation des unités. Vérifier le compte des insertions et des destructions de clauses marquées, l’encodage des chemins par positions du second fils et la borne par variable aux feuilles. Séparer les termes de coût en bits et les tailles du fichier brut et normalisé. Chercher un témoin de recouvrement non trivial et un arbre NON où chaque feuille doit être écartée par le parcours choisi. Examiner si le réglage du paramètre ou un gain particulier sur la construction existe également pour la partition. Comparer les deux références sur toute densité.

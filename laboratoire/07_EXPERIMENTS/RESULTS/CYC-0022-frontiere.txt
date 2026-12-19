@@ -1,0 +1,5 @@
+n=4, m=1, total=70, paires=0, hors_paire_0=70, hors_paire_1=0, écart_signé=70, fréquence_1=0, seuil_signé=False, critère_par_taille=False
+n=4, m=2, total=526, paires=44, hors_paire_0=418, hors_paire_1=20, écart_signé=398, fréquence_1=32/263, seuil_signé=False, critère_par_taille=False
+n=4, m=3, total=3000, paires=418, hors_paire_0=1702, hors_paire_1=462, écart_signé=1240, fréquence_1=22/75, seuil_signé=False, critère_par_taille=False
+n=4, m=4, total=13624, paires=3022, hors_paire_0=5338, hors_paire_1=2242, écart_signé=3096, fréquence_1=658/1703, seuil_signé=True, critère_par_taille=False
+n=52, m=104, minorant_paires_couplages=14844347746268451278553994641703945122625017036005941782117385622745982898476071843453518852653056000000, plancher_log2=342

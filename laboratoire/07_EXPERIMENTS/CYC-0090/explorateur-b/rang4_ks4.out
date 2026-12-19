@@ -1,0 +1,42 @@
+cible ks:4 : 36720 etats ; generateurs gardes 8/9 ; conjugaison oui
+orbites du premier terme : 4554 (taille max 12)
+test exhaustif rang <= 2 (toutes les paires, sans symetrie) : 0 candidats mod P, 0 ecritures exactes
+  ... 200/4554 representants, 2 succes du filtre, 5 s
+  ... 400/4554 representants, 2 succes du filtre, 9 s
+  ... 600/4554 representants, 4 succes du filtre, 14 s
+  ... 800/4554 representants, 4 succes du filtre, 19 s
+  ... 1000/4554 representants, 4 succes du filtre, 23 s
+  ... 1200/4554 representants, 4 succes du filtre, 26 s
+  ... 1400/4554 representants, 5 succes du filtre, 33 s
+  ... 1600/4554 representants, 6 succes du filtre, 41 s
+  ... 1800/4554 representants, 6 succes du filtre, 46 s
+  ... 2000/4554 representants, 6 succes du filtre, 51 s
+  ... 2200/4554 representants, 6 succes du filtre, 58 s
+  ... 2400/4554 representants, 6 succes du filtre, 65 s
+  ... 2600/4554 representants, 6 succes du filtre, 71 s
+  ... 2800/4554 representants, 6 succes du filtre, 76 s
+  ... 3000/4554 representants, 6 succes du filtre, 82 s
+  ... 3200/4554 representants, 6 succes du filtre, 89 s
+  ... 3400/4554 representants, 6 succes du filtre, 95 s
+  ... 3600/4554 representants, 6 succes du filtre, 101 s
+  ... 3800/4554 representants, 6 succes du filtre, 114 s
+  ... 4000/4554 representants, 6 succes du filtre, 125 s
+  ... 4200/4554 representants, 6 succes du filtre, 135 s
+  ... 4400/4554 representants, 6 succes du filtre, 142 s
+ECRITURE A <= 3 TERMES TROUVEE (6 au total, 3 affichees) :
+  coef -1 terme (-1, -1, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1)
+  coef -1 terme (-1, -1, -1, 0, -1, -1, -1, 2, -1, -1, -1, 2, -1, -1, -1, 2)
+  coef 1 terme (-1, -1, 0, 0, -1, -1, 0, 0, -1, -1, 0, 0, -1, -1, 0, 0)
+  verification exacte sur les 16 valeurs : True
+  nombre de termes de coefficient non nul : 3
+  coef 1 terme (-1, -1, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1)
+  coef 1 terme (-1, -1, -1, 0, -1, -1, -1, 0, -1, -1, -1, 0, -1, -1, -1, 0)
+  coef -1 terme (-1, -1, 0, 0, -1, -1, 2, 2, -1, -1, 2, 2, -1, -1, 2, 2)
+  verification exacte sur les 16 valeurs : True
+  nombre de termes de coefficient non nul : 3
+  coef -1 terme (-1, -1, -1, 0, -1, -1, -1, 2, -1, -1, -1, 2, -1, -1, -1, 2)
+  coef -1 terme (-1, -1, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1)
+  coef 1 terme (-1, -1, 0, 0, -1, -1, 0, 0, -1, -1, 0, 0, -1, -1, 0, 0)
+  verification exacte sur les 16 valeurs : True
+  nombre de termes de coefficient non nul : 3
+statistiques : {'reps': 4554, 'succes_filtre': 6, 'temps': 148.4} ; temps 149.4 s

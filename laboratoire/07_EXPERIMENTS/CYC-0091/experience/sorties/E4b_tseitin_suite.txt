@@ -1,0 +1,30 @@
+G*_{4,1} : 18 faces, 36 arêtes, somme des charges = 7 (impaire)
+relache : d = 10 (etats visites 3476)
+strict : d = 14 (seuil min 10, etats visites 25808)
+real 0.08
+user 0.03
+sys 0.01
+G*_{4,2} : 27 faces, 54 arêtes, somme des charges = 7 (impaire)
+relache : d = 14 (etats visites 151220)
+strict : d = 18 (seuil min 14, etats visites 1512506)
+real 2.41
+user 1.03
+sys 0.07
+G*_{4,3} : 36 faces, 72 arêtes, somme des charges = 7 (impaire)
+relache : d = 16 (etats visites 1366802)
+strict : d = 20 (seuil min 16, etats visites 18509024)
+real 24.26
+user 18.18
+sys 1.66
+G*_{2,3} : 20 faces, 40 arêtes, somme des charges = 3 (impaire)
+relache : d = 10 (etats visites 3718)
+strict : d = 14 (seuil min 10, etats visites 33028)
+real 0.09
+user 0.04
+sys 0.01
+G*_{2,4} : 25 faces, 50 arêtes, somme des charges = 3 (impaire)
+relache : d = 10 (etats visites 5340)
+strict : d = 14 (seuil min 10, etats visites 65185)
+real 0.07
+user 0.05
+sys 0.01

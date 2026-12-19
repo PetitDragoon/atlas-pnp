@@ -1,0 +1,10 @@
+r=2 Q=3 R=2 |B'|=32  MAIS=8 (exact=True)  partition en cliques : 8 (exhaustive=True)
+  rang exact de I - M : 8  admissible : True
+  CERTIFICAT : c(2,3,2) = 8
+r=2 Q=4 R=3 |B'|=80  MAIS=10 (exact=True)  partition en cliques : 10 (exhaustive=True)
+  rang exact de I - M : 10  admissible : True
+  CERTIFICAT : c(2,4,3) = 10
+r=3 Q=2 R=2 |B'|=36  MAIS=8 (exact=True)  partition en cliques : 9 (exhaustive=True)
+  rang exact de I - M : 9  admissible : True
+   partie : [('00', '11'), ('01', '10'), ('10', '01'), ('11', '00')]
+r=2 Q=4 R=2 |B'|= 176 partition en cliques trouvee : 48 exhaustive= False

@@ -1,0 +1,38 @@
+1. codage des arêtes de la cible = M_r(C_{2k+1}) pour 1 <= k, r <= 6 : True
+2. certificat exporté G_{2,1} : 575 termes, conditions de la cible True, étiquettes [0, 1], identité 2T(C0) - n True, mod 2 = 1 True, degré du total 2, degré max des termes 3
+3a. C_{2k+1} -> C_{2k'+1} et G_{k,r} -> G_{k',r} (1 <= k' <= k <= 6, 1 <= r <= 6) : True
+3b. repli G_{k,r} -> G_{k,r-2} (1 <= k <= 6, 3 <= r <= 8) : True
+3b'. certificat de G_{2,3} poussé par le repli vers G_{2,1} : 1115 termes, conditions de la cible (G_{2,1}) True, somme = 2T(C0) - n True, mod 2 = 1 True
+3b'. certificat de G_{3,4} poussé par le repli vers G_{3,2} : 1939 termes, conditions de la cible (G_{3,2}) True, somme = 2T(C0) - n True, mod 2 = 1 True
+3b'. certificat de G_{2,5} poussé par le repli vers G_{2,3} : 1655 termes, conditions de la cible (G_{2,3}) True, somme = 2T(C0) - n True, mod 2 = 1 True
+3b'. certificat de G_{4,4} poussé par le repli vers G_{4,2} : 2493 termes, conditions de la cible (G_{4,2}) True, somme = 2T(C0) - n True, mod 2 = 1 True
+3b'. certificat de G_{1,3} poussé par le repli vers G_{1,1} : 669 termes, conditions de la cible (G_{1,1}) True, somme = 2T(C0) - n True, mod 2 = 1 True
+3c. recherche exhaustive d'un homomorphisme G_{k,r} -> G_{k,r-1} :
+    G_{1,2} -> G_{1,1} : existe (témoin vérifié) (21 noeuds, 0.0 s)
+    G_{2,2} -> G_{2,1} : existe (témoin vérifié) ; témoin : (0,0)->(4,0), (1,0)->(3,0), (2,0)->(4,1), (3,0)->z, (4,0)->(3,1), (0,1)->(2,0), (1,1)->(0,0), (2,1)->(2,1), (3,1)->z, (4,1)->(0,1), (0,2)->(1,0), (1,2)->(1,0), (2,2)->(1,1), (3,2)->(1,0), (4,2)->(1,1), z->(0,0) (38172 noeuds, 0.0 s)
+    G_{1,3} -> G_{1,2} : existe (témoin vérifié) (79 noeuds, 0.0 s)
+    G_{2,3} -> G_{2,2} : indécidé (plafond de 3 000 000 noeuds atteint) (3000001 noeuds, 1.8 s)
+    G_{3,3} -> G_{3,2} : indécidé (plafond de 3 000 000 noeuds atteint) (3000001 noeuds, 1.7 s)
+    G_{3,4} -> G_{3,3} : indécidé (plafond de 3 000 000 noeuds atteint) (3000001 noeuds, 1.7 s)
+4. degré NS exact, solveur de l'auditeur :
+    G_{1,1} sur F_2, degré 1 : réfutation False (colonnes 22, rang 7, 0.0 s)
+    G_{1,1} sur F_2, degré 2 : réfutation False (colonnes 175, rang 112, 0.0 s)
+    G_{1,1} sur F_2, degré 3 : réfutation True (colonnes 658, rang 591, 0.0 s)
+    G_{1,1} sur F_3, degré 1 : réfutation False (colonnes 22, rang 7, 0.0 s)
+    G_{1,1} sur F_3, degré 2 : réfutation False (colonnes 175, rang 112, 0.0 s)
+    G_{1,1} sur F_3, degré 3 : réfutation False (colonnes 658, rang 591, 0.0 s)
+    G_{1,1} sur F_3, degré 4 : réfutation True (colonnes 1348, rang 1345, 0.2 s)
+    G_{1,1} sur Q, degré 1 : réfutation False (colonnes 22, rang 7, 0.0 s)
+    G_{1,1} sur Q, degré 2 : réfutation False (colonnes 175, rang 112, 0.0 s)
+    G_{1,1} sur Q, degré 3 : réfutation False (colonnes 658, rang 591, 0.3 s)
+    G_{1,1} sur Q, degré 4 : réfutation True (colonnes 1348, rang 1345, 1.6 s)
+    G_{2,1} sur F_2, degré 1 : réfutation False (colonnes 34, rang 11, 0.0 s)
+    G_{2,1} sur F_2, degré 2 : réfutation False (colonnes 469, rang 286, 0.0 s)
+    G_{2,1} sur F_2, degré 3 : réfutation True (colonnes 3469, rang 2871, 0.6 s)
+    G_{3,2} sur F_2, degré 1 : réfutation False (colonnes 67, rang 22, 0.0 s)
+    G_{3,2} sur F_2, degré 2 : réfutation False (colonnes 2020, rang 1177, 0.1 s)
+    G_{3,2} sur F_2, degré 3 : réfutation True (colonnes 36418, rang 27896, 71.6 s)
+TOUT VRAI (79.7 s)
+real 79.80
+user 47.57
+sys 2.45

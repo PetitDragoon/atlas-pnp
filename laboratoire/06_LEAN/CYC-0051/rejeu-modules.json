@@ -1,0 +1,159 @@
+{
+  "cycle": "CYC-0051",
+  "version": "Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "sha256_binaire": "9544be237d91099efe1db8cb97d0c359fa13aa94f565e9972bfb8b63abbcb437",
+  "sha256_cible": "f638626960d4688b14d071ac4bcbe8a7d35ffb3fa1053526242738d6333cce08",
+  "declaration": "Circle51.deuxMinima",
+  "modules": [
+    {
+      "module": "Base51",
+      "sha256": "7bcab02111b20342f4bbc9386ec85d2823be542d928862c73bc386ffde5ae9cf",
+      "secondes": 0.845
+    },
+    {
+      "module": "Built51",
+      "sha256": "3592522ed8ea0d55abf804b7dcb12019cfdfdf13af4c7ccb7eca7eca3cec20c5",
+      "secondes": 0.523
+    },
+    {
+      "module": "Calcul51",
+      "sha256": "c565f859ad0b59160345e3b3208f0e9570fcfceddb480210aa7308583d2c6bd8",
+      "secondes": 0.72
+    },
+    {
+      "module": "Canon51",
+      "sha256": "3686cd33e3d2fc4238583777bc561e8576f36bc178b319ff66604ac6bcd101d6",
+      "secondes": 0.683
+    },
+    {
+      "module": "Selectors51",
+      "sha256": "a952e41dd2e5ec2f94c29fe42a6186ea0abe036d74dcf5204b7c339d75178a7f",
+      "secondes": 2.247
+    },
+    {
+      "module": "Names51",
+      "sha256": "87d577ed38e9cf03d235b3394b9a39528a9b08d0a8ca8fa3ca3b1d3d486690c3",
+      "secondes": 2.526
+    },
+    {
+      "module": "Obstruction",
+      "sha256": "c16fa2e73bec8e71ce168fe033e7d209f56b2e51b717f1d3b3dd593d34689c59",
+      "secondes": 40.206
+    },
+    {
+      "module": "Rename51",
+      "sha256": "7d547b76c3280db0098623f823c1f2bdd6109895b798be38924c3ef757a1c926",
+      "secondes": 0.589
+    },
+    {
+      "module": "Restriction",
+      "sha256": "47a7f9d0f735e48bd88dbff36dc851e54f92b300b62e5b3c96822391c02b1dcd",
+      "secondes": 1.166
+    },
+    {
+      "module": "Cells51",
+      "sha256": "a66a08aa9720e2350b9ca7610a4ea0fec8e4ee8cf099597839565ce25065433d",
+      "secondes": 0.636
+    },
+    {
+      "module": "Compile51",
+      "sha256": "7b7518da3e5078d1f67d8591a4736341dbcdfcc08c7ebe72f3bd76ef1fd9bb65",
+      "secondes": 0.709
+    },
+    {
+      "module": "Isolation51",
+      "sha256": "4bb9bbb673bd590f95b65f96f50e680f4d7f7bddffb9377d8db3f2e3276944ec",
+      "secondes": 0.573
+    },
+    {
+      "module": "Separate51",
+      "sha256": "6c4e122cd476fd3450bb8b7f1254a669a7fb3fb2234154b6edb2b0ff20c5a267",
+      "secondes": 1.221
+    },
+    {
+      "module": "Construction",
+      "sha256": "f046eea92e81e44b287d47e49fc2c54a738df2e0f3ab0a87a13d11a1c3e47820",
+      "secondes": 7.311
+    },
+    {
+      "module": "Lower51",
+      "sha256": "641ca423758a27552749adbe89b8c9a09a7bfde86c8ee405f9bd4337bef5585b",
+      "secondes": 2.023
+    },
+    {
+      "module": "Minima51",
+      "sha256": "8cc110d8fe7c3017366dbba2503cbf7ed04949a1f1f32508156eb26ad21cf465",
+      "secondes": 0.506
+    }
+  ],
+  "axiomes": {
+    "Circle51.deuxMinima": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.coeurs_partages": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.pivot_neutre": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.shared_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.neutral_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.Construction.shared_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.Construction.neutral_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.LocalG.axiom_mem": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.LocalG.closed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.LocalG.empty_not_mem": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.LocalG.needs_four": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.free_quaternary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Circle51.guard_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PnpCorrespondance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "secondes": 76.597
+}

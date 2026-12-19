@@ -1,0 +1,21 @@
+100 lignes ; énoncés numérotés couverts 8/8
+ligne 3 (Remark 4.2) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 4 ([réutilisation de l’espace de travail]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 6 (configuration) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 7 (configuration graph) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 8 ([acceptation par accessibilité]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 12 ([machine universelle pour le calcul borné en espace]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 24 (prenex normal form) : type « transformation » hors liste
+ligne 39 (virtual input tape) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 83 (oracle machines) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 88 (nonuniform computation) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 89 (Definition 6.1 (Boolean circuits)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 90 (topological sorting) : code MSC 2010 94C10 remplacé par 94C11
+ligne 91 (universal basis) : code MSC 2010 94C10 remplacé par 94C11
+ligne 92 ([simulation d’une puce par un circuit acyclique]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 92 ([simulation d’une puce par un circuit acyclique]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 93 (Definition 6.2 (Circuit families and language recognition)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 94 ([circuit à table d’appartenance câblée]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 97 (Definition 6.5 (logspace-uniform circuit families)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 99 (Theorem 6.7) : code MSC 2010 94C10 remplacé par 94C11
+ligne 101 (oblivious TM) : code MSC 68Q05 inexistant, remplacé par ?

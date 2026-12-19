@@ -1,0 +1,2234 @@
+{
+  "cycle": "CYC-0016",
+  "controle_symbolique": {
+    "sites": 16,
+    "liaisons": 32,
+    "clauses": 128,
+    "bord": [
+      2,
+      3,
+      6,
+      7,
+      10,
+      14,
+      19,
+      23
+    ],
+    "configurations_visibles": 256,
+    "acceptees_robdd": 66,
+    "acceptees_flot": 66,
+    "ecarts": 0,
+    "temoins_invalides": 0,
+    "robdd": {
+      "prives": 24,
+      "alloues": 2343,
+      "accessibles": 31,
+      "appels_mk": 3086,
+      "AND": {
+        "appels": 3166,
+        "paires_distinctes": 1983
+      },
+      "OR": {
+        "appels": 2414,
+        "paires_distinctes": 1462
+      }
+    },
+    "controles_directs": [
+      {
+        "liaison_zero_inversee": false,
+        "liaisons_cachees": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          11
+        ],
+        "orientations_enumerees": 64,
+        "completions": 1,
+        "ecarts_cnf": 0,
+        "flot_accepte": true,
+        "ecart_flot": false,
+        "ecart_attendu": false,
+        "temoin_invalide": false
+      },
+      {
+        "liaison_zero_inversee": true,
+        "liaisons_cachees": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          11
+        ],
+        "orientations_enumerees": 64,
+        "completions": 0,
+        "ecarts_cnf": 0,
+        "flot_accepte": false,
+        "ecart_flot": false,
+        "ecart_attendu": false,
+        "temoin_invalide": false
+      }
+    ]
+  },
+  "tailles": [
+    {
+      "periode": 2,
+      "sites": 16,
+      "liaisons": 32,
+      "clauses_ternaires": 128,
+      "paires": {
+        "couche": {
+          "lues_avant": 7,
+          "derniere_liaison": 31,
+          "sens_lu": 1,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": true,
+          "composante_en_defaut": [
+            8,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 8,
+            "entrees_visibles": 3,
+            "sorties_visibles": 5,
+            "bord_libre": 0,
+            "indices_sites": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "flot_refus_ms": 0.019,
+          "sites_region": 8,
+          "bord": 8,
+          "flux_entrant_net": 2
+        },
+        "anneau": {
+          "lues_avant": 7,
+          "derniere_liaison": 23,
+          "sens_lu": 1,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": false,
+          "composante_en_defaut": [
+            4,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 12,
+            "entrees_visibles": 3,
+            "sorties_visibles": 5,
+            "bord_libre": 0
+          },
+          "flot_refus_ms": 0.013,
+          "sites_region": 4,
+          "bord": 8,
+          "flux_entrant_net": 2
+        },
+        "arbre": {
+          "lues_avant": 17,
+          "derniere_liaison": 0,
+          "sens_lu": 0,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": false,
+          "composante_en_defaut": [
+            8,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 5,
+            "entrees_visibles": 3,
+            "sorties_visibles": 7,
+            "bord_libre": 2,
+            "indices_sites": [
+              1,
+              2,
+              7,
+              8,
+              14
+            ]
+          },
+          "flot_refus_ms": 0.016,
+          "prolongements_avant": 1
+        }
+      },
+      "aleatoires": [
+        {
+          "graine": 20261328,
+          "premiere_lecture_exacte": 15,
+          "liaison_et_sens": [
+            19,
+            0
+          ],
+          "premier_refus_sites": 15,
+          "premier_refus_sites_et_tranches": 15,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              1
+            ]
+          },
+          "controle_milieu": {
+            "observations": 7,
+            "liaison": 4,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261329,
+          "premiere_lecture_exacte": 11,
+          "liaison_et_sens": [
+            12,
+            0
+          ],
+          "premier_refus_sites": 11,
+          "premier_refus_sites_et_tranches": 11,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              7
+            ]
+          },
+          "controle_milieu": {
+            "observations": 5,
+            "liaison": 30,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261330,
+          "premiere_lecture_exacte": 11,
+          "liaison_et_sens": [
+            25,
+            0
+          ],
+          "premier_refus_sites": 13,
+          "premier_refus_sites_et_tranches": 11,
+          "composante_a_extinction": [
+            4,
+            -2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 3,
+            "entrees_visibles": 2,
+            "sorties_visibles": 5,
+            "bord_libre": 1,
+            "indices_sites": [
+              3,
+              10,
+              15
+            ]
+          },
+          "controle_milieu": {
+            "observations": 5,
+            "liaison": 4,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261331,
+          "premiere_lecture_exacte": 11,
+          "liaison_et_sens": [
+            30,
+            1
+          ],
+          "premier_refus_sites": 25,
+          "premier_refus_sites_et_tranches": 14,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 6,
+            "entrees_visibles": 1,
+            "sorties_visibles": 6,
+            "bord_libre": 3,
+            "indices_sites": [
+              4,
+              5,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "controle_milieu": {
+            "observations": 5,
+            "liaison": 18,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261332,
+          "premiere_lecture_exacte": 9,
+          "liaison_et_sens": [
+            1,
+            0
+          ],
+          "premier_refus_sites": 9,
+          "premier_refus_sites_et_tranches": 9,
+          "composante_a_extinction": [
+            1,
+            -2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 1,
+            "sorties_visibles": 3,
+            "bord_libre": 0,
+            "indices_sites": [
+              3
+            ]
+          },
+          "controle_milieu": {
+            "observations": 4,
+            "liaison": 5,
+            "sens_admis": [
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261333,
+          "premiere_lecture_exacte": 12,
+          "liaison_et_sens": [
+            11,
+            1
+          ],
+          "premier_refus_sites": 20,
+          "premier_refus_sites_et_tranches": 20,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 2,
+            "entrees_visibles": 1,
+            "sorties_visibles": 4,
+            "bord_libre": 1,
+            "indices_sites": [
+              4,
+              7
+            ]
+          },
+          "controle_milieu": {
+            "observations": 5,
+            "liaison": 2,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261334,
+          "premiere_lecture_exacte": 24,
+          "liaison_et_sens": [
+            10,
+            0
+          ],
+          "premier_refus_sites": 25,
+          "premier_refus_sites_et_tranches": 24,
+          "composante_a_extinction": [
+            2,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 4,
+            "entrees_visibles": 3,
+            "sorties_visibles": 6,
+            "bord_libre": 1,
+            "indices_sites": [
+              0,
+              1,
+              9,
+              10
+            ]
+          },
+          "controle_milieu": {
+            "observations": 11,
+            "liaison": 11,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261335,
+          "premiere_lecture_exacte": 6,
+          "liaison_et_sens": [
+            14,
+            1
+          ],
+          "premier_refus_sites": 6,
+          "premier_refus_sites_et_tranches": 6,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              6
+            ]
+          },
+          "controle_milieu": {
+            "observations": 2,
+            "liaison": 12,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261336,
+          "premiere_lecture_exacte": 13,
+          "liaison_et_sens": [
+            5,
+            1
+          ],
+          "premier_refus_sites": 13,
+          "premier_refus_sites_et_tranches": 13,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 11,
+            "entrees_visibles": 1,
+            "sorties_visibles": 6,
+            "bord_libre": 3
+          },
+          "controle_milieu": {
+            "observations": 6,
+            "liaison": 14,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261337,
+          "premiere_lecture_exacte": 10,
+          "liaison_et_sens": [
+            9,
+            0
+          ],
+          "premier_refus_sites": 10,
+          "premier_refus_sites_et_tranches": 10,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              7
+            ]
+          },
+          "controle_milieu": {
+            "observations": 4,
+            "liaison": 19,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261338,
+          "premiere_lecture_exacte": 7,
+          "liaison_et_sens": [
+            21,
+            0
+          ],
+          "premier_refus_sites": 7,
+          "premier_refus_sites_et_tranches": 7,
+          "composante_a_extinction": [
+            1,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 15,
+            "entrees_visibles": 1,
+            "sorties_visibles": 3,
+            "bord_libre": 0
+          },
+          "controle_milieu": {
+            "observations": 3,
+            "liaison": 20,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261339,
+          "premiere_lecture_exacte": 7,
+          "liaison_et_sens": [
+            7,
+            1
+          ],
+          "premier_refus_sites": 17,
+          "premier_refus_sites_et_tranches": 17,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 2,
+            "entrees_visibles": 0,
+            "sorties_visibles": 4,
+            "bord_libre": 2,
+            "indices_sites": [
+              1,
+              2
+            ]
+          },
+          "controle_milieu": {
+            "observations": 3,
+            "liaison": 18,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        }
+      ],
+      "duree_s": 0.005
+    },
+    {
+      "periode": 4,
+      "sites": 128,
+      "liaisons": 256,
+      "clauses_ternaires": 1024,
+      "paires": {
+        "couche": {
+          "lues_avant": 31,
+          "derniere_liaison": 127,
+          "sens_lu": 1,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": true,
+          "composante_en_defaut": [
+            32,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 96,
+            "entrees_visibles": 15,
+            "sorties_visibles": 17,
+            "bord_libre": 0
+          },
+          "flot_refus_ms": 0.224,
+          "sites_region": 32,
+          "bord": 32,
+          "flux_entrant_net": 2
+        },
+        "anneau": {
+          "lues_avant": 15,
+          "derniere_liaison": 79,
+          "sens_lu": 1,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": false,
+          "composante_en_defaut": [
+            8,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 120,
+            "entrees_visibles": 7,
+            "sorties_visibles": 9,
+            "bord_libre": 0
+          },
+          "flot_refus_ms": 0.164,
+          "sites_region": 8,
+          "bord": 16,
+          "flux_entrant_net": 2
+        },
+        "arbre": {
+          "lues_avant": 129,
+          "derniere_liaison": 0,
+          "sens_lu": 0,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": false,
+          "composante_en_defaut": [
+            64,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 19,
+            "entrees_visibles": 10,
+            "sorties_visibles": 20,
+            "bord_libre": 8
+          },
+          "flot_refus_ms": 0.178,
+          "prolongements_avant": 1
+        }
+      },
+      "aleatoires": [
+        {
+          "graine": 20261528,
+          "premiere_lecture_exacte": 9,
+          "liaison_et_sens": [
+            198,
+            1
+          ],
+          "premier_refus_sites": 9,
+          "premier_refus_sites_et_tranches": 9,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 127,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1
+          },
+          "controle_milieu": {
+            "observations": 4,
+            "liaison": 158,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261529,
+          "premiere_lecture_exacte": 44,
+          "liaison_et_sens": [
+            160,
+            1
+          ],
+          "premier_refus_sites": 44,
+          "premier_refus_sites_et_tranches": 44,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              80
+            ]
+          },
+          "controle_milieu": {
+            "observations": 21,
+            "liaison": 200,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261530,
+          "premiere_lecture_exacte": 64,
+          "liaison_et_sens": [
+            193,
+            1
+          ],
+          "premier_refus_sites": 88,
+          "premier_refus_sites_et_tranches": 88,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 88,
+            "entrees_visibles": 5,
+            "sorties_visibles": 38,
+            "bord_libre": 31
+          },
+          "controle_milieu": {
+            "observations": 31,
+            "liaison": 90,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261531,
+          "premiere_lecture_exacte": 35,
+          "liaison_et_sens": [
+            201,
+            1
+          ],
+          "premier_refus_sites": 35,
+          "premier_refus_sites_et_tranches": 35,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              100
+            ]
+          },
+          "controle_milieu": {
+            "observations": 17,
+            "liaison": 136,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261532,
+          "premiere_lecture_exacte": 31,
+          "liaison_et_sens": [
+            58,
+            1
+          ],
+          "premier_refus_sites": 31,
+          "premier_refus_sites_et_tranches": 31,
+          "composante_a_extinction": [
+            1,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 124,
+            "entrees_visibles": 2,
+            "sorties_visibles": 8,
+            "bord_libre": 4
+          },
+          "controle_milieu": {
+            "observations": 15,
+            "liaison": 209,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261533,
+          "premiere_lecture_exacte": 30,
+          "liaison_et_sens": [
+            10,
+            1
+          ],
+          "premier_refus_sites": 30,
+          "premier_refus_sites_et_tranches": 30,
+          "composante_a_extinction": [
+            1,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 126,
+            "entrees_visibles": 1,
+            "sorties_visibles": 5,
+            "bord_libre": 2
+          },
+          "controle_milieu": {
+            "observations": 14,
+            "liaison": 61,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261534,
+          "premiere_lecture_exacte": 19,
+          "liaison_et_sens": [
+            55,
+            0
+          ],
+          "premier_refus_sites": 54,
+          "premier_refus_sites_et_tranches": 54,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 125,
+            "entrees_visibles": 0,
+            "sorties_visibles": 6,
+            "bord_libre": 4
+          },
+          "controle_milieu": {
+            "observations": 9,
+            "liaison": 160,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261535,
+          "premiere_lecture_exacte": 70,
+          "liaison_et_sens": [
+            111,
+            1
+          ],
+          "premier_refus_sites": 72,
+          "premier_refus_sites_et_tranches": 72,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 5,
+            "entrees_visibles": 1,
+            "sorties_visibles": 7,
+            "bord_libre": 4,
+            "indices_sites": [
+              36,
+              39,
+              54,
+              62,
+              63
+            ]
+          },
+          "controle_milieu": {
+            "observations": 34,
+            "liaison": 125,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261536,
+          "premiere_lecture_exacte": 22,
+          "liaison_et_sens": [
+            210,
+            0
+          ],
+          "premier_refus_sites": 22,
+          "premier_refus_sites_et_tranches": 22,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              113
+            ]
+          },
+          "controle_milieu": {
+            "observations": 10,
+            "liaison": 237,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261537,
+          "premiere_lecture_exacte": 54,
+          "liaison_et_sens": [
+            240,
+            0
+          ],
+          "premier_refus_sites": 58,
+          "premier_refus_sites_et_tranches": 58,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 110,
+            "entrees_visibles": 1,
+            "sorties_visibles": 19,
+            "bord_libre": 16
+          },
+          "controle_milieu": {
+            "observations": 26,
+            "liaison": 40,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261538,
+          "premiere_lecture_exacte": 46,
+          "liaison_et_sens": [
+            140,
+            0
+          ],
+          "premier_refus_sites": 46,
+          "premier_refus_sites_et_tranches": 46,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 117,
+            "entrees_visibles": 1,
+            "sorties_visibles": 17,
+            "bord_libre": 14
+          },
+          "controle_milieu": {
+            "observations": 22,
+            "liaison": 12,
+            "sens_admis": [
+              0
+            ]
+          }
+        },
+        {
+          "graine": 20261539,
+          "premiere_lecture_exacte": 50,
+          "liaison_et_sens": [
+            92,
+            1
+          ],
+          "premier_refus_sites": 59,
+          "premier_refus_sites_et_tranches": 59,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 112,
+            "entrees_visibles": 2,
+            "sorties_visibles": 20,
+            "bord_libre": 16
+          },
+          "controle_milieu": {
+            "observations": 24,
+            "liaison": 79,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        }
+      ],
+      "duree_s": 0.064
+    },
+    {
+      "periode": 6,
+      "sites": 432,
+      "liaisons": 864,
+      "clauses_ternaires": 3456,
+      "paires": {
+        "couche": {
+          "lues_avant": 71,
+          "derniere_liaison": 287,
+          "sens_lu": 1,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": true,
+          "composante_en_defaut": [
+            72,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 360,
+            "entrees_visibles": 35,
+            "sorties_visibles": 37,
+            "bord_libre": 0
+          },
+          "flot_refus_ms": 1.021,
+          "sites_region": 72,
+          "bord": 72,
+          "flux_entrant_net": 2
+        },
+        "anneau": {
+          "lues_avant": 23,
+          "derniere_liaison": 167,
+          "sens_lu": 1,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": false,
+          "composante_en_defaut": [
+            12,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 420,
+            "entrees_visibles": 11,
+            "sorties_visibles": 13,
+            "bord_libre": 0
+          },
+          "flot_refus_ms": 0.812,
+          "sites_region": 12,
+          "bord": 24,
+          "flux_entrant_net": 2
+        },
+        "arbre": {
+          "lues_avant": 433,
+          "derniere_liaison": 0,
+          "sens_lu": 0,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": false,
+          "composante_en_defaut": [
+            216,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 43,
+            "entrees_visibles": 18,
+            "sorties_visibles": 39,
+            "bord_libre": 19
+          },
+          "flot_refus_ms": 0.595,
+          "prolongements_avant": 1
+        }
+      },
+      "aleatoires": [
+        {
+          "graine": 20261728,
+          "premiere_lecture_exacte": 109,
+          "liaison_et_sens": [
+            155,
+            1
+          ],
+          "premier_refus_sites": 109,
+          "premier_refus_sites_et_tranches": 109,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              76
+            ]
+          },
+          "controle_milieu": {
+            "observations": 54,
+            "liaison": 735,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261729,
+          "premiere_lecture_exacte": 95,
+          "liaison_et_sens": [
+            283,
+            0
+          ],
+          "premier_refus_sites": 95,
+          "premier_refus_sites_et_tranches": 95,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 426,
+            "entrees_visibles": 0,
+            "sorties_visibles": 12,
+            "bord_libre": 10
+          },
+          "controle_milieu": {
+            "observations": 47,
+            "liaison": 729,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261730,
+          "premiere_lecture_exacte": 119,
+          "liaison_et_sens": [
+            588,
+            0
+          ],
+          "premier_refus_sites": 147,
+          "premier_refus_sites_et_tranches": 147,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 411,
+            "entrees_visibles": 3,
+            "sorties_visibles": 31,
+            "bord_libre": 26
+          },
+          "controle_milieu": {
+            "observations": 59,
+            "liaison": 835,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261731,
+          "premiere_lecture_exacte": 139,
+          "liaison_et_sens": [
+            378,
+            0
+          ],
+          "premier_refus_sites": 173,
+          "premier_refus_sites_et_tranches": 173,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 8,
+            "entrees_visibles": 0,
+            "sorties_visibles": 10,
+            "bord_libre": 8,
+            "indices_sites": [
+              102,
+              104,
+              105,
+              176,
+              177,
+              248,
+              261,
+              332
+            ]
+          },
+          "controle_milieu": {
+            "observations": 69,
+            "liaison": 335,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261732,
+          "premiere_lecture_exacte": 101,
+          "liaison_et_sens": [
+            798,
+            0
+          ],
+          "premier_refus_sites": 114,
+          "premier_refus_sites_et_tranches": 114,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 3,
+            "entrees_visibles": 0,
+            "sorties_visibles": 5,
+            "bord_libre": 3,
+            "indices_sites": [
+              49,
+              50,
+              411
+            ]
+          },
+          "controle_milieu": {
+            "observations": 50,
+            "liaison": 665,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261733,
+          "premiere_lecture_exacte": 27,
+          "liaison_et_sens": [
+            366,
+            0
+          ],
+          "premier_refus_sites": 27,
+          "premier_refus_sites_et_tranches": 27,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              171
+            ]
+          },
+          "controle_milieu": {
+            "observations": 13,
+            "liaison": 688,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261734,
+          "premiere_lecture_exacte": 111,
+          "liaison_et_sens": [
+            315,
+            0
+          ],
+          "premier_refus_sites": 142,
+          "premier_refus_sites_et_tranches": 142,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 422,
+            "entrees_visibles": 1,
+            "sorties_visibles": 18,
+            "bord_libre": 15
+          },
+          "controle_milieu": {
+            "observations": 55,
+            "liaison": 293,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261735,
+          "premiere_lecture_exacte": 79,
+          "liaison_et_sens": [
+            685,
+            0
+          ],
+          "premier_refus_sites": 79,
+          "premier_refus_sites_et_tranches": 79,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              341
+            ]
+          },
+          "controle_milieu": {
+            "observations": 39,
+            "liaison": 533,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261736,
+          "premiere_lecture_exacte": 111,
+          "liaison_et_sens": [
+            764,
+            1
+          ],
+          "premier_refus_sites": 111,
+          "premier_refus_sites_et_tranches": 111,
+          "composante_a_extinction": [
+            1,
+            -2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 1,
+            "sorties_visibles": 3,
+            "bord_libre": 0,
+            "indices_sites": [
+              382
+            ]
+          },
+          "controle_milieu": {
+            "observations": 55,
+            "liaison": 352,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261737,
+          "premiere_lecture_exacte": 165,
+          "liaison_et_sens": [
+            295,
+            1
+          ],
+          "premier_refus_sites": 170,
+          "premier_refus_sites_et_tranches": 170,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 391,
+            "entrees_visibles": 5,
+            "sorties_visibles": 61,
+            "bord_libre": 54
+          },
+          "controle_milieu": {
+            "observations": 82,
+            "liaison": 226,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261738,
+          "premiere_lecture_exacte": 64,
+          "liaison_et_sens": [
+            757,
+            0
+          ],
+          "premier_refus_sites": 64,
+          "premier_refus_sites_et_tranches": 64,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              381
+            ]
+          },
+          "controle_milieu": {
+            "observations": 31,
+            "liaison": 771,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261739,
+          "premiere_lecture_exacte": 149,
+          "liaison_et_sens": [
+            16,
+            1
+          ],
+          "premier_refus_sites": 181,
+          "premier_refus_sites_et_tranches": 181,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 3,
+            "entrees_visibles": 0,
+            "sorties_visibles": 5,
+            "bord_libre": 3,
+            "indices_sites": [
+              8,
+              369,
+              428
+            ]
+          },
+          "controle_milieu": {
+            "observations": 74,
+            "liaison": 677,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        }
+      ],
+      "duree_s": 0.325
+    },
+    {
+      "periode": 8,
+      "sites": 1024,
+      "liaisons": 2048,
+      "clauses_ternaires": 8192,
+      "paires": {
+        "couche": {
+          "lues_avant": 127,
+          "derniere_liaison": 511,
+          "sens_lu": 1,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": true,
+          "composante_en_defaut": [
+            128,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 896,
+            "entrees_visibles": 63,
+            "sorties_visibles": 65,
+            "bord_libre": 0
+          },
+          "flot_refus_ms": 2.803,
+          "sites_region": 128,
+          "bord": 128,
+          "flux_entrant_net": 2
+        },
+        "anneau": {
+          "lues_avant": 31,
+          "derniere_liaison": 287,
+          "sens_lu": 1,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": false,
+          "composante_en_defaut": [
+            16,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1008,
+            "entrees_visibles": 15,
+            "sorties_visibles": 17,
+            "bord_libre": 0
+          },
+          "flot_refus_ms": 1.699,
+          "sites_region": 16,
+          "bord": 32,
+          "flux_entrant_net": 2
+        },
+        "arbre": {
+          "lues_avant": 1025,
+          "derniere_liaison": 0,
+          "sens_lu": 0,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": false,
+          "composante_en_defaut": [
+            512,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 78,
+            "entrees_visibles": 33,
+            "sorties_visibles": 67,
+            "bord_libre": 32
+          },
+          "flot_refus_ms": 1.549,
+          "prolongements_avant": 1
+        }
+      },
+      "aleatoires": [
+        {
+          "graine": 20261928,
+          "premiere_lecture_exacte": 139,
+          "liaison_et_sens": [
+            98,
+            0
+          ],
+          "premier_refus_sites": 139,
+          "premier_refus_sites_et_tranches": 139,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              33
+            ]
+          },
+          "controle_milieu": {
+            "observations": 69,
+            "liaison": 1387,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261929,
+          "premiere_lecture_exacte": 262,
+          "liaison_et_sens": [
+            914,
+            0
+          ],
+          "premier_refus_sites": 262,
+          "premier_refus_sites_et_tranches": 262,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 992,
+            "entrees_visibles": 3,
+            "sorties_visibles": 47,
+            "bord_libre": 42
+          },
+          "controle_milieu": {
+            "observations": 130,
+            "liaison": 656,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261930,
+          "premiere_lecture_exacte": 212,
+          "liaison_et_sens": [
+            557,
+            0
+          ],
+          "premier_refus_sites": 212,
+          "premier_refus_sites_et_tranches": 212,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 992,
+            "entrees_visibles": 3,
+            "sorties_visibles": 47,
+            "bord_libre": 42
+          },
+          "controle_milieu": {
+            "observations": 105,
+            "liaison": 1044,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261931,
+          "premiere_lecture_exacte": 221,
+          "liaison_et_sens": [
+            1766,
+            0
+          ],
+          "premier_refus_sites": 221,
+          "premier_refus_sites_et_tranches": 221,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1005,
+            "entrees_visibles": 0,
+            "sorties_visibles": 34,
+            "bord_libre": 32
+          },
+          "controle_milieu": {
+            "observations": 110,
+            "liaison": 226,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261932,
+          "premiere_lecture_exacte": 221,
+          "liaison_et_sens": [
+            59,
+            0
+          ],
+          "premier_refus_sites": 221,
+          "premier_refus_sites_et_tranches": 221,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              925
+            ]
+          },
+          "controle_milieu": {
+            "observations": 110,
+            "liaison": 1314,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261933,
+          "premiere_lecture_exacte": 102,
+          "liaison_et_sens": [
+            1544,
+            1
+          ],
+          "premier_refus_sites": 226,
+          "premier_refus_sites_et_tranches": 226,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 4,
+            "entrees_visibles": 0,
+            "sorties_visibles": 6,
+            "bord_libre": 4,
+            "indices_sites": [
+              759,
+              772,
+              885,
+              886
+            ]
+          },
+          "controle_milieu": {
+            "observations": 50,
+            "liaison": 833,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261934,
+          "premiere_lecture_exacte": 116,
+          "liaison_et_sens": [
+            789,
+            0
+          ],
+          "premier_refus_sites": 116,
+          "premier_refus_sites_et_tranches": 116,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1014,
+            "entrees_visibles": 1,
+            "sorties_visibles": 19,
+            "bord_libre": 16
+          },
+          "controle_milieu": {
+            "observations": 57,
+            "liaison": 420,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261935,
+          "premiere_lecture_exacte": 203,
+          "liaison_et_sens": [
+            476,
+            1
+          ],
+          "premier_refus_sites": 203,
+          "premier_refus_sites_et_tranches": 203,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              238
+            ]
+          },
+          "controle_milieu": {
+            "observations": 101,
+            "liaison": 362,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261936,
+          "premiere_lecture_exacte": 207,
+          "liaison_et_sens": [
+            1592,
+            1
+          ],
+          "premier_refus_sites": 290,
+          "premier_refus_sites_et_tranches": 290,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 2,
+            "entrees_visibles": 1,
+            "sorties_visibles": 4,
+            "bord_libre": 1,
+            "indices_sites": [
+              669,
+              796
+            ]
+          },
+          "controle_milieu": {
+            "observations": 103,
+            "liaison": 1220,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261937,
+          "premiere_lecture_exacte": 195,
+          "liaison_et_sens": [
+            926,
+            0
+          ],
+          "premier_refus_sites": 195,
+          "premier_refus_sites_et_tranches": 195,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              479
+            ]
+          },
+          "controle_milieu": {
+            "observations": 97,
+            "liaison": 2045,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261938,
+          "premiere_lecture_exacte": 207,
+          "liaison_et_sens": [
+            103,
+            1
+          ],
+          "premier_refus_sites": 207,
+          "premier_refus_sites_et_tranches": 207,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1002,
+            "entrees_visibles": 3,
+            "sorties_visibles": 40,
+            "bord_libre": 35
+          },
+          "controle_milieu": {
+            "observations": 103,
+            "liaison": 1686,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20261939,
+          "premiere_lecture_exacte": 200,
+          "liaison_et_sens": [
+            1346,
+            1
+          ],
+          "premier_refus_sites": 200,
+          "premier_refus_sites_et_tranches": 200,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1001,
+            "entrees_visibles": 2,
+            "sorties_visibles": 39,
+            "bord_libre": 35
+          },
+          "controle_milieu": {
+            "observations": 99,
+            "liaison": 320,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        }
+      ],
+      "duree_s": 1.003
+    },
+    {
+      "periode": 12,
+      "sites": 3456,
+      "liaisons": 6912,
+      "clauses_ternaires": 27648,
+      "paires": {
+        "couche": {
+          "lues_avant": 287,
+          "derniere_liaison": 1151,
+          "sens_lu": 1,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": true,
+          "composante_en_defaut": [
+            288,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 3168,
+            "entrees_visibles": 143,
+            "sorties_visibles": 145,
+            "bord_libre": 0
+          },
+          "flot_refus_ms": 13.323,
+          "sites_region": 288,
+          "bord": 288,
+          "flux_entrant_net": 2
+        },
+        "anneau": {
+          "lues_avant": 47,
+          "derniere_liaison": 623,
+          "sens_lu": 1,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": false,
+          "composante_en_defaut": [
+            24,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 3432,
+            "entrees_visibles": 23,
+            "sorties_visibles": 25,
+            "bord_libre": 0
+          },
+          "flot_refus_ms": 5.433,
+          "sites_region": 24,
+          "bord": 48,
+          "flux_entrant_net": 2
+        },
+        "arbre": {
+          "lues_avant": 3457,
+          "derniere_liaison": 0,
+          "sens_lu": 0,
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "apres_possible": false,
+          "refus_sites": false,
+          "refus_sites_et_tranches": false,
+          "composante_en_defaut": [
+            1728,
+            2
+          ],
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 172,
+            "entrees_visibles": 66,
+            "sorties_visibles": 136,
+            "bord_libre": 68
+          },
+          "flot_refus_ms": 7.058,
+          "prolongements_avant": 1
+        }
+      },
+      "aleatoires": [
+        {
+          "graine": 20262328,
+          "premiere_lecture_exacte": 439,
+          "liaison_et_sens": [
+            2300,
+            0
+          ],
+          "premier_refus_sites": 439,
+          "premier_refus_sites_et_tranches": 439,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 3432,
+            "entrees_visibles": 0,
+            "sorties_visibles": 45,
+            "bord_libre": 43
+          },
+          "controle_milieu": {
+            "observations": 219,
+            "liaison": 2661,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20262329,
+          "premiere_lecture_exacte": 409,
+          "liaison_et_sens": [
+            6892,
+            1
+          ],
+          "premier_refus_sites": 409,
+          "premier_refus_sites_et_tranches": 409,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              3446
+            ]
+          },
+          "controle_milieu": {
+            "observations": 204,
+            "liaison": 1644,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20262330,
+          "premiere_lecture_exacte": 480,
+          "liaison_et_sens": [
+            1780,
+            1
+          ],
+          "premier_refus_sites": 480,
+          "premier_refus_sites_et_tranches": 480,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              890
+            ]
+          },
+          "controle_milieu": {
+            "observations": 239,
+            "liaison": 88,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20262331,
+          "premiere_lecture_exacte": 426,
+          "liaison_et_sens": [
+            1152,
+            1
+          ],
+          "premier_refus_sites": 426,
+          "premier_refus_sites_et_tranches": 426,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              576
+            ]
+          },
+          "controle_milieu": {
+            "observations": 212,
+            "liaison": 611,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20262332,
+          "premiere_lecture_exacte": 354,
+          "liaison_et_sens": [
+            5632,
+            1
+          ],
+          "premier_refus_sites": 354,
+          "premier_refus_sites_et_tranches": 354,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              2816
+            ]
+          },
+          "controle_milieu": {
+            "observations": 176,
+            "liaison": 5747,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20262333,
+          "premiere_lecture_exacte": 390,
+          "liaison_et_sens": [
+            913,
+            1
+          ],
+          "premier_refus_sites": 390,
+          "premier_refus_sites_et_tranches": 390,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              456
+            ]
+          },
+          "controle_milieu": {
+            "observations": 194,
+            "liaison": 945,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20262334,
+          "premiere_lecture_exacte": 474,
+          "liaison_et_sens": [
+            6543,
+            1
+          ],
+          "premier_refus_sites": 474,
+          "premier_refus_sites_et_tranches": 474,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              3270
+            ]
+          },
+          "controle_milieu": {
+            "observations": 236,
+            "liaison": 6201,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20262335,
+          "premiere_lecture_exacte": 247,
+          "liaison_et_sens": [
+            3430,
+            1
+          ],
+          "premier_refus_sites": 247,
+          "premier_refus_sites_et_tranches": 247,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 3449,
+            "entrees_visibles": 0,
+            "sorties_visibles": 13,
+            "bord_libre": 11
+          },
+          "controle_milieu": {
+            "observations": 123,
+            "liaison": 791,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20262336,
+          "premiere_lecture_exacte": 440,
+          "liaison_et_sens": [
+            1694,
+            0
+          ],
+          "premier_refus_sites": 440,
+          "premier_refus_sites_et_tranches": 440,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 1,
+            "entrees_visibles": 0,
+            "sorties_visibles": 3,
+            "bord_libre": 1,
+            "indices_sites": [
+              823
+            ]
+          },
+          "controle_milieu": {
+            "observations": 219,
+            "liaison": 860,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20262337,
+          "premiere_lecture_exacte": 263,
+          "liaison_et_sens": [
+            6429,
+            1
+          ],
+          "premier_refus_sites": 398,
+          "premier_refus_sites_et_tranches": 398,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 3,
+            "entrees_visibles": 0,
+            "sorties_visibles": 5,
+            "bord_libre": 3,
+            "indices_sites": [
+              2927,
+              3214,
+              3215
+            ]
+          },
+          "controle_milieu": {
+            "observations": 131,
+            "liaison": 818,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20262338,
+          "premiere_lecture_exacte": 209,
+          "liaison_et_sens": [
+            6257,
+            0
+          ],
+          "premier_refus_sites": 209,
+          "premier_refus_sites_et_tranches": 209,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 1,
+            "sites_coupure": 3450,
+            "entrees_visibles": 0,
+            "sorties_visibles": 12,
+            "bord_libre": 10
+          },
+          "controle_milieu": {
+            "observations": 104,
+            "liaison": 2737,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "graine": 20262339,
+          "premiere_lecture_exacte": 391,
+          "liaison_et_sens": [
+            2459,
+            1
+          ],
+          "premier_refus_sites": 391,
+          "premier_refus_sites_et_tranches": 391,
+          "composante_a_extinction": null,
+          "prediction_avant_lecture": {
+            "sens_force": 0,
+            "sites_coupure": 3442,
+            "entrees_visibles": 1,
+            "sorties_visibles": 25,
+            "bord_libre": 22
+          },
+          "controle_milieu": {
+            "observations": 195,
+            "liaison": 6725,
+            "sens_admis": [
+              0,
+              1
+            ]
+          }
+        }
+      ],
+      "duree_s": 4.593
+    }
+  ]
+}

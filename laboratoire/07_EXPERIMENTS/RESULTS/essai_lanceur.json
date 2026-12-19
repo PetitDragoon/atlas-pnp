@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-27",
+  "mode": "Essai de raccordement sur un cycle temporaire indépendant de CYC-0001 du labo.",
+  "question_synthetique": "Donner un exemple en deux phrases où une position commune est comptée deux fois.",
+  "client": "codex-cli 0.167.0",
+  "limite_appels": 1,
+  "limite_minutes": 2,
+  "retour": 0,
+  "depot": {
+    "sha256": "278130860dd41bc4a2d16692d27d4afcdbd9936f4567d2fbefc4287434d2d3e6",
+    "type": "exploration-a"
+  },
+  "phase_a_la_sortie": 4,
+  "manquants": [
+    "exploration-b",
+    "exploration-c"
+  ],
+  "mesures": {
+    "duree_s": 29.62,
+    "jetons_fournisseur": {
+      "input_tokens": 15308,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1065,
+      "reasoning_output_tokens": 936
+    }
+  }
+}

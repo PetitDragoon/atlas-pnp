@@ -1,0 +1,10 @@
+{
+  "pertinence": "Tester une règle de progression sur le reliquat de CYC-0056.",
+  "nouveaute": "Mesurer la baisse effective du désaccord cyclique sur des orientations complètes, détours compris.",
+  "faisabilite": "Construire des témoins de poids huit et vérifier leurs chemins avec le catalogue étiqueté.",
+  "verifiabilite": "Donner une preuve de portée et des vérifications rejouables de la borne ou de l’obstacle.",
+  "progres_attendu": "Une descente générale, une séparation ou une obstruction exacte à la règle essayée.",
+  "temoin_de_progres": "Preuve universelle ou état réalisable assorti d’un contrôle couvrant tous les mouvements pertinents.",
+  "plafond_appels": 8,
+  "niveau_vise": 3
+}

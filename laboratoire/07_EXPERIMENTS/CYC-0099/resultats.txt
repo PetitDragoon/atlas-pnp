@@ -1,0 +1,7 @@
+n k affine entrées OUI faux_pivot faux_OU
+4 2 False 16777216 3049713 6550044 176658
+4 3 True 256 81 74 8
+5 3 True 1048576 23137 507642 768
+Projections, minimaux élargis 256 16
+Triplets ordonnés, systèmes fusionnés, SAT 64 65536 3073
+Tables à une valeur, minimaux 1024 32

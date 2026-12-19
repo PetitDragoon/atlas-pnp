@@ -1,0 +1,91 @@
+== L1 : points cohérents, n = 0..3 ==
+B        [0, 0, 0, 0] (nombre d'écarts par n)
+C3       [0, 0, 0, 0] (nombre d'écarts par n)
+B2       [0, 0, 0, 0] (nombre d'écarts par n)
+Lambda   [0, 0, 0, 0] (nombre d'écarts par n)
+Pi3      [0, 0, 0, 0] (nombre d'écarts par n)
+P(Z3)    [0, 0, 0, 0] (nombre d'écarts par n)
+Zmax     [0, 0, 0, 0] (nombre d'écarts par n)
+Mat2(B)  [0, 0, 0, 0] (nombre d'écarts par n)
+
+== β, βc, max|D| ; contrôles L2 L5 L6 L7 L10 (exhaustifs) ==
+
+B  |S|=2  β=1  βc=1
+  n=1 points=4 max|D|=1 atteint en z=('0', '1')
+     familles D distinctes : 3 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 0
+  n=2 points=16 max|D|=1 atteint en z=('0', '1', '0', '1')
+     familles D distinctes : 5 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 0
+  n=3 points=64 max|D|=1 (seul le maximum est calculé)
+
+C3  |S|=3  β=1  βc=1
+  n=1 points=9 max|D|=1 atteint en z=('0', '1')
+     familles D distinctes : 3 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 0
+  n=2 points=81 max|D|=1 atteint en z=('0', '1', '0', '1')
+     familles D distinctes : 5 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 0
+  n=3 points=729 max|D|=1 (seul le maximum est calculé)
+
+B2  |S|=4  β=2  βc=2
+  n=1 points=16 max|D|=2 atteint en z=('(0, 1)', '(1, 0)')
+     familles D distinctes : 4 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 0
+  n=2 points=256 max|D|=2 atteint en z=('(0, 0)', '(1, 1)', '(0, 1)', '(1, 0)')
+     familles D distinctes : 11 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 0
+  n=3 points=4096 max|D|=2 (seul le maximum est calculé)
+
+Lambda  |S|=4  β=2  βc=1
+  n=1 points=16 max|D|=1 atteint en z=('(0, 0)', '(1, 0)')
+     familles D distinctes : 3 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 0
+  n=2 points=256 max|D|=1 atteint en z=('(0, 0)', '(1, 0)', '(0, 0)', '(1, 0)')
+     familles D distinctes : 5 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 0
+  n=3 points=4096 max|D|=1 (seul le maximum est calculé)
+
+Pi3  |S|=5  β=2  βc=2
+  n=1 points=25 max|D|=2 atteint en z=('{0}', '{1}')
+     familles D distinctes : 4 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 12
+     exemple : z=('{0}', '{1}') T=((0,),) T'=((1,),) valeur={0,1,2}
+  n=2 points=625 max|D|=2 atteint en z=('{}', '{0}', '{0}', '{1}')
+     familles D distinctes : 9 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 144
+     exemple : z=('{}', '{0}', '{0}', '{1}') T=((1, 0),) T'=((1, 1),) valeur={0,1,2}
+  n=3 points=15625 max|D|=2 (seul le maximum est calculé)
+
+P(Z3)  |S|=8  β=3  βc=2
+  n=1 points=64 max|D|=2 atteint en z=('{0}', '{1}')
+     familles D distinctes : 4 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 12
+     exemple : z=('{0}', '{1,2}') T=((0,),) T'=((1,),) valeur={0,1,2}
+  n=2 points=4096 max|D|=2 atteint en z=('{}', '{0}', '{0}', '{1}')
+     familles D distinctes : 9 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 144
+     exemple : z=('{}', '{0}', '{0}', '{1,2}') T=((1, 0),) T'=((1, 1),) valeur={0,1,2}
+  n=3 points=262144 max|D|=2 (seul le maximum est calculé)
+
+C3xC3  |S|=9  β=2  βc=2
+  n=1 points=81 max|D|=2 atteint en z=('(0, 1)', '(1, 0)')
+     familles D distinctes : 4 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 0
+  n=2 points=6561 max|D|=2 atteint en z=('(0, 0)', '(1, 1)', '(0, 1)', '(1, 0)')
+     familles D distinctes : 11 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 0
+
+Mat2(B)  |S|=16  β=4  βc=3
+  n=1 points=256 max|D|=2 atteint en z=('(0, 0, 0, 1)', '(0, 1, 1, 0)')
+     familles D distinctes : 4 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 20
+     exemple : z=('(0, 0, 0, 1)', '(0, 1, 1, 0)') T=((1,),) T'=((0,), (1,)) valeur=(1, 1, 1, 1)
+  n=2 points=65536 max|D|=2 atteint en z=('(0, 0, 0, 0)', '(0, 1, 1, 0)', '(0, 0, 1, 0)', '(0, 1, 0, 0)')
+     familles D distinctes : 11 ; écarts {'L2': 0, 'L2fort': 0, 'L5': 0, 'L6': 0, 'L10': 0, 'L6tests': 0}
+     L7 collisions (T≠T' ⊆ D, même valeur) : 160
+     exemple : z=('(0, 0, 0, 0)', '(0, 1, 1, 0)', '(0, 0, 1, 0)', '(1, 0, 0, 1)') T=((1, 1),) T'=((1, 0), (1, 1)) valeur=(1, 1, 1, 1)
+
+== ℤ_max sur la fenêtre {-∞,-3..3} : D(z) non vide ssi Z_{i,0} ≠ Z_{i,1} pour tout i ==
+  n=1 points=64 écarts à la description=0
+  n=2 points=4096 écarts à la description=0

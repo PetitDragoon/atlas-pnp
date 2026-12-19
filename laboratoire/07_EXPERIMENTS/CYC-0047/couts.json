@@ -1,0 +1,783 @@
+{
+  "famille": "T(r,h)",
+  "principal": [
+    9,
+    5
+  ],
+  "graine_signee": 4701,
+  "tailles_r_h": [
+    [
+      1,
+      5
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      9,
+      5
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      9,
+      3
+    ]
+  ],
+  "portee": "Comptage déterministe des tailles et opérations indiquées, hors chronométrage. Les insertions proposées comprennent les doublons. Les décisions comptent les visites de l’évaluateur commun pour des mots valides. Les deux voies reçoivent les mêmes octets et ports. L’oracle sur les mots utilise les coordonnées du générateur.",
+  "cas": {
+    "r1-h5-originale": {
+      "dimacs_sha256": "ea7c6d2f89a7ca8d7bfbf745e923599c47a9c46c72dfaa73dc93faf919bef764",
+      "octets_dimacs": 622,
+      "ports_ordonnes": [
+        1,
+        2
+      ],
+      "clauses": 63,
+      "occurrences": 156,
+      "occurrences_publiques": 32,
+      "prives": 62,
+      "relation": {
+        "clauses": 1,
+        "litteraux": 2,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 63,
+        "eliminations_privees": 62,
+        "litteraux_copies_au_depart": 32,
+        "litteraux_proposes_aux_unions_parents": 92
+      },
+      "D": {
+        "sommets_visites_compilation": 63,
+        "voisins_parcourus_compilation": 124,
+        "litteraux_proposes_aux_unions_composantes": 32
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 2,
+          "tests_de_clauses_par_voie": 1,
+          "tests_de_litteraux_par_voie": 2
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 2,
+          "tests_de_clauses_par_voie": 1,
+          "tests_de_litteraux_par_voie": 2
+        },
+        "lot": {
+          "mots_distincts": 4,
+          "OUI": 3,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 8,
+          "tests_de_clauses_par_voie": 4,
+          "tests_de_litteraux_par_voie": 8
+        }
+      }
+    },
+    "r1-h5-signee": {
+      "dimacs_sha256": "0975d30cbee1a15218ce5f522f37d1ae85f0a04dfba819777dee7c2b1f1359de",
+      "octets_dimacs": 666,
+      "ports_ordonnes": [
+        -59,
+        27
+      ],
+      "clauses": 63,
+      "occurrences": 156,
+      "occurrences_publiques": 32,
+      "prives": 62,
+      "relation": {
+        "clauses": 1,
+        "litteraux": 2,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 63,
+        "eliminations_privees": 62,
+        "litteraux_copies_au_depart": 32,
+        "litteraux_proposes_aux_unions_parents": 93
+      },
+      "D": {
+        "sommets_visites_compilation": 63,
+        "voisins_parcourus_compilation": 124,
+        "litteraux_proposes_aux_unions_composantes": 32
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 2,
+          "tests_de_clauses_par_voie": 1,
+          "tests_de_litteraux_par_voie": 2
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 2,
+          "tests_de_clauses_par_voie": 1,
+          "tests_de_litteraux_par_voie": 2
+        },
+        "lot": {
+          "mots_distincts": 4,
+          "OUI": 3,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 8,
+          "tests_de_clauses_par_voie": 4,
+          "tests_de_litteraux_par_voie": 8
+        }
+      }
+    },
+    "r3-h5-originale": {
+      "dimacs_sha256": "50eb6d22821a3d520c86b5c41472eb3c49646e44dce148dc793558b8bacf86b2",
+      "octets_dimacs": 2058,
+      "ports_ordonnes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "clauses": 189,
+      "occurrences": 468,
+      "occurrences_publiques": 96,
+      "prives": 186,
+      "relation": {
+        "clauses": 3,
+        "litteraux": 6,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 189,
+        "eliminations_privees": 186,
+        "litteraux_copies_au_depart": 96,
+        "litteraux_proposes_aux_unions_parents": 276
+      },
+      "D": {
+        "sommets_visites_compilation": 189,
+        "voisins_parcourus_compilation": 372,
+        "litteraux_proposes_aux_unions_composantes": 96
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 4,
+          "tests_de_clauses_par_voie": 3,
+          "tests_de_litteraux_par_voie": 6
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 4,
+          "tests_de_clauses_par_voie": 3,
+          "tests_de_litteraux_par_voie": 6
+        },
+        "lot": {
+          "mots_distincts": 16,
+          "OUI": 8,
+          "NON": 8,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 64,
+          "tests_de_clauses_par_voie": 48,
+          "tests_de_litteraux_par_voie": 96
+        }
+      }
+    },
+    "r3-h5-signee": {
+      "dimacs_sha256": "0fe37b4aa5f54ec7c580d20d2ac2496114e670116fbb7a6c0a79f31d36b9f47a",
+      "octets_dimacs": 2242,
+      "ports_ordonnes": [
+        -182,
+        -56,
+        -85,
+        -6
+      ],
+      "clauses": 189,
+      "occurrences": 468,
+      "occurrences_publiques": 96,
+      "prives": 186,
+      "relation": {
+        "clauses": 3,
+        "litteraux": 6,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 189,
+        "eliminations_privees": 186,
+        "litteraux_copies_au_depart": 96,
+        "litteraux_proposes_aux_unions_parents": 276
+      },
+      "D": {
+        "sommets_visites_compilation": 189,
+        "voisins_parcourus_compilation": 372,
+        "litteraux_proposes_aux_unions_composantes": 96
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 4,
+          "tests_de_clauses_par_voie": 3,
+          "tests_de_litteraux_par_voie": 6
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 4,
+          "tests_de_clauses_par_voie": 3,
+          "tests_de_litteraux_par_voie": 6
+        },
+        "lot": {
+          "mots_distincts": 16,
+          "OUI": 8,
+          "NON": 8,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 64,
+          "tests_de_clauses_par_voie": 48,
+          "tests_de_litteraux_par_voie": 96
+        }
+      }
+    },
+    "r6-h5-originale": {
+      "dimacs_sha256": "ca1ae94108d752636881c3e532493d271f3483dad7b7dfccbf0cd4e130ce89d2",
+      "octets_dimacs": 4314,
+      "ports_ordonnes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "clauses": 378,
+      "occurrences": 936,
+      "occurrences_publiques": 192,
+      "prives": 372,
+      "relation": {
+        "clauses": 6,
+        "litteraux": 12,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 378,
+        "eliminations_privees": 372,
+        "litteraux_copies_au_depart": 192,
+        "litteraux_proposes_aux_unions_parents": 552
+      },
+      "D": {
+        "sommets_visites_compilation": 378,
+        "voisins_parcourus_compilation": 744,
+        "litteraux_proposes_aux_unions_composantes": 192
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 7,
+          "tests_de_clauses_par_voie": 6,
+          "tests_de_litteraux_par_voie": 12
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 7,
+          "tests_de_clauses_par_voie": 6,
+          "tests_de_litteraux_par_voie": 12
+        },
+        "lot": {
+          "mots_distincts": 128,
+          "OUI": 34,
+          "NON": 94,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 896,
+          "tests_de_clauses_par_voie": 768,
+          "tests_de_litteraux_par_voie": 1536
+        }
+      }
+    },
+    "r6-h5-signee": {
+      "dimacs_sha256": "a12241cb4c268c2e4246ada9184ca3823a8391bc7af48e34bb9578b884be074a",
+      "octets_dimacs": 4662,
+      "ports_ordonnes": [
+        85,
+        -72,
+        -43,
+        131,
+        -346,
+        63,
+        214
+      ],
+      "clauses": 378,
+      "occurrences": 936,
+      "occurrences_publiques": 192,
+      "prives": 372,
+      "relation": {
+        "clauses": 6,
+        "litteraux": 12,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 378,
+        "eliminations_privees": 372,
+        "litteraux_copies_au_depart": 192,
+        "litteraux_proposes_aux_unions_parents": 556
+      },
+      "D": {
+        "sommets_visites_compilation": 378,
+        "voisins_parcourus_compilation": 744,
+        "litteraux_proposes_aux_unions_composantes": 192
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 7,
+          "tests_de_clauses_par_voie": 6,
+          "tests_de_litteraux_par_voie": 12
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 7,
+          "tests_de_clauses_par_voie": 6,
+          "tests_de_litteraux_par_voie": 12
+        },
+        "lot": {
+          "mots_distincts": 128,
+          "OUI": 34,
+          "NON": 94,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 896,
+          "tests_de_clauses_par_voie": 768,
+          "tests_de_litteraux_par_voie": 1536
+        }
+      }
+    },
+    "r9-h5-originale": {
+      "dimacs_sha256": "72b47ccd1f914fcff3907c3d275cf8218235cec8f3953c1910e1d2dfd2194dee",
+      "octets_dimacs": 6584,
+      "ports_ordonnes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "clauses": 567,
+      "occurrences": 1404,
+      "occurrences_publiques": 288,
+      "prives": 558,
+      "relation": {
+        "clauses": 9,
+        "litteraux": 18,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 567,
+        "eliminations_privees": 558,
+        "litteraux_copies_au_depart": 288,
+        "litteraux_proposes_aux_unions_parents": 828
+      },
+      "D": {
+        "sommets_visites_compilation": 567,
+        "voisins_parcourus_compilation": 1116,
+        "litteraux_proposes_aux_unions_composantes": 288
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "lot": {
+          "mots_distincts": 1024,
+          "OUI": 144,
+          "NON": 880,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10240,
+          "tests_de_clauses_par_voie": 9216,
+          "tests_de_litteraux_par_voie": 18432
+        }
+      }
+    },
+    "r9-h5-signee": {
+      "dimacs_sha256": "b8fb06aeb17af634dd59baa0cc85a3e0554b85096f3e2abe71d4e06351806a4b",
+      "octets_dimacs": 7140,
+      "ports_ordonnes": [
+        343,
+        -166,
+        494,
+        472,
+        133,
+        268,
+        554,
+        -45,
+        169,
+        333
+      ],
+      "clauses": 567,
+      "occurrences": 1404,
+      "occurrences_publiques": 288,
+      "prives": 558,
+      "relation": {
+        "clauses": 9,
+        "litteraux": 18,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 567,
+        "eliminations_privees": 558,
+        "litteraux_copies_au_depart": 288,
+        "litteraux_proposes_aux_unions_parents": 834
+      },
+      "D": {
+        "sommets_visites_compilation": 567,
+        "voisins_parcourus_compilation": 1116,
+        "litteraux_proposes_aux_unions_composantes": 288
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "lot": {
+          "mots_distincts": 1024,
+          "OUI": 144,
+          "NON": 880,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10240,
+          "tests_de_clauses_par_voie": 9216,
+          "tests_de_litteraux_par_voie": 18432
+        }
+      }
+    },
+    "r9-h1-originale": {
+      "dimacs_sha256": "74050f7fb3c5c7215a9fca4542c84d5c2c269aaf355356c57d5f8612fe3ba7c0",
+      "octets_dimacs": 229,
+      "ports_ordonnes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "clauses": 27,
+      "occurrences": 54,
+      "occurrences_publiques": 18,
+      "prives": 18,
+      "relation": {
+        "clauses": 9,
+        "litteraux": 18,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 27,
+        "eliminations_privees": 18,
+        "litteraux_copies_au_depart": 18,
+        "litteraux_proposes_aux_unions_parents": 18
+      },
+      "D": {
+        "sommets_visites_compilation": 27,
+        "voisins_parcourus_compilation": 36,
+        "litteraux_proposes_aux_unions_composantes": 18
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "lot": {
+          "mots_distincts": 1024,
+          "OUI": 144,
+          "NON": 880,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10240,
+          "tests_de_clauses_par_voie": 9216,
+          "tests_de_litteraux_par_voie": 18432
+        }
+      }
+    },
+    "r9-h1-signee": {
+      "dimacs_sha256": "11305aa99d1d65c96f82f3d3c4799f57016f95c26385988bc0cd76f32e8ecfa3",
+      "octets_dimacs": 240,
+      "ports_ordonnes": [
+        -24,
+        -7,
+        15,
+        4,
+        -2,
+        -5,
+        -17,
+        1,
+        -16,
+        -20
+      ],
+      "clauses": 27,
+      "occurrences": 54,
+      "occurrences_publiques": 18,
+      "prives": 18,
+      "relation": {
+        "clauses": 9,
+        "litteraux": 18,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 27,
+        "eliminations_privees": 18,
+        "litteraux_copies_au_depart": 18,
+        "litteraux_proposes_aux_unions_parents": 18
+      },
+      "D": {
+        "sommets_visites_compilation": 27,
+        "voisins_parcourus_compilation": 36,
+        "litteraux_proposes_aux_unions_composantes": 18
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "lot": {
+          "mots_distincts": 1024,
+          "OUI": 144,
+          "NON": 880,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10240,
+          "tests_de_clauses_par_voie": 9216,
+          "tests_de_litteraux_par_voie": 18432
+        }
+      }
+    },
+    "r9-h3-originale": {
+      "dimacs_sha256": "26f7822beee793722e8b57f354b99fb163781bf174dc8d78910bcb79e929d2b3",
+      "octets_dimacs": 1388,
+      "ports_ordonnes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "clauses": 135,
+      "occurrences": 324,
+      "occurrences_publiques": 72,
+      "prives": 126,
+      "relation": {
+        "clauses": 9,
+        "litteraux": 18,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 135,
+        "eliminations_privees": 126,
+        "litteraux_copies_au_depart": 72,
+        "litteraux_proposes_aux_unions_parents": 180
+      },
+      "D": {
+        "sommets_visites_compilation": 135,
+        "voisins_parcourus_compilation": 252,
+        "litteraux_proposes_aux_unions_composantes": 72
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "lot": {
+          "mots_distincts": 1024,
+          "OUI": 144,
+          "NON": 880,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10240,
+          "tests_de_clauses_par_voie": 9216,
+          "tests_de_litteraux_par_voie": 18432
+        }
+      }
+    },
+    "r9-h3-signee": {
+      "dimacs_sha256": "3342b4cbc5273b8da385fdaab6d7e994f16c64bd041832c45a59429772f83e67",
+      "octets_dimacs": 1486,
+      "ports_ordonnes": [
+        -87,
+        -9,
+        124,
+        -135,
+        59,
+        49,
+        -62,
+        -6,
+        -11,
+        -85
+      ],
+      "clauses": 135,
+      "occurrences": 324,
+      "occurrences_publiques": 72,
+      "prives": 126,
+      "relation": {
+        "clauses": 9,
+        "litteraux": 18,
+        "multiensemble_verifie_sur_P_D_et_paires_consecutives": true
+      },
+      "P": {
+        "sommets_postordre": 135,
+        "eliminations_privees": 126,
+        "litteraux_copies_au_depart": 72,
+        "litteraux_proposes_aux_unions_parents": 189
+      },
+      "D": {
+        "sommets_visites_compilation": 135,
+        "voisins_parcourus_compilation": 252,
+        "litteraux_proposes_aux_unions_composantes": 72
+      },
+      "decisions": {
+        "OUI": {
+          "mots_distincts": 1,
+          "OUI": 1,
+          "NON": 0,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "NON": {
+          "mots_distincts": 1,
+          "OUI": 0,
+          "NON": 1,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10,
+          "tests_de_clauses_par_voie": 9,
+          "tests_de_litteraux_par_voie": 18
+        },
+        "lot": {
+          "mots_distincts": 1024,
+          "OUI": 144,
+          "NON": 880,
+          "preparations_par_voie": 1,
+          "bits_valides_par_voie": 10240,
+          "tests_de_clauses_par_voie": 9216,
+          "tests_de_litteraux_par_voie": 18432
+        }
+      }
+    }
+  }
+}

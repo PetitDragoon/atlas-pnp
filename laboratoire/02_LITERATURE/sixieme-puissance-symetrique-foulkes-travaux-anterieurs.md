@@ -1,0 +1,27 @@
+# Travaux antérieurs employés · Sixièmes puissances symétriques et stabilisation de Foulkes–Howe
+
+Liste établie d’après les bibliographies des deux manuscrits et les passages qui appellent leurs références. [M1, p. 21](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Foulkes-Conjecture-for-the-Sixth-Symmetric-Power-September-25-2026/main.pdf#page=21) · [M2, p. 7](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Quadratic-Stabilization-of-the-Canonical-Foulkes-Howe-Map-September-25-2026/paper.pdf#page=7).
+
+Chaque ligne correspond à un travail. Les mentions M suivies d’un numéro reprennent les désignations de la [fiche de la famille 210](../../fiches/openai-math-210/README.md). Les numéros ou clés entre crochets sont ceux de la bibliographie du manuscrit indiqué.
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| J. M. Aldaz et H. Render, *A Fischer type decomposition theorem from the apolar inner product* | 2023 | M2 [1] · Fournit le produit scalaire apolaire qui rend adjoints les déplacements de degré. | à verser |
+| Károly J. Böröczky, Francisco Santos, Oriol Serra, *On sumsets and convex hull* | 2014 | M1 [1] · Minore la taille de l’ensemble des sommes de plusieurs éléments dans la comparaison de multiplicités. | à verser |
+| Peter Bürgisser, Matthias Christandl, Christian Ikenmeyer, *Even partitions in plethysms* | 2011 | M1 [4] · Donne l’occurrence rectangulaire et la construction déterminantielle des vecteurs de plus haut poids. | à verser |
+| Peter Bürgisser, Christian Ikenmeyer, Greta Panova, *No occurrence obstructions in geometric complexity theory* | 2019 | M1 [5] · Donne l’occurrence rectangulaire et la construction déterminantielle des vecteurs de plus haut poids. | [fiche de méthode sur les obstructions](../../fiches/2026-12-01-methode-geometrie-de-la-complexite.md) |
+| Yue Cao, Naihuan Jing, Ning Liu, *Plethystic Murnaghan–Nakayama rule via vertex operators* | 2025 | M1 [6] · Donne la règle de bandes utilisée dans le calcul exact des coefficients. | à verser |
+| M.-W. Cheung, C. Ikenmeyer, S. Mkrtchyan, *Symmetrizing tableaux and the 5th case of the Foulkes conjecture* | 2017 | M2 [4] · Donne les noyaux diagonaux qui délimitent la portée du résultat. | à verser |
+| Jacques Désarménien, Bernard Leclerc, Jean-Yves Thibon, *Hall–Littlewood functions and Kostka–Foulkes polynomials in representation theory* | 1994 | M1 [9] · Donne la règle de bandes utilisée dans le calcul exact des coefficients. | à verser |
+| Anton Evseev, Rowena Paget, Mark Wildon, *Character deflations and a generalization of the Murnaghan–Nakayama rule* | 2014 | M1 [10] · Fournit la formulation en caractères de la récurrence des coefficients à la source. | à verser |
+| William Fulton et Joe Harris, *Representation Theory: A First Course* · ISBN 9780387975276 | 1991 | M1 [12] · Donne la décomposition des représentations polynomiales et leur complète réductibilité. M2 [6] · Interprète l’injectivité de la dérivation en poids positif. | à verser |
+| Christian Ikenmeyer, *On McKay's propagation theorem for the Foulkes conjecture* | 2015 | M1 [14] · Guide le transfert successif de poids entre les blocs dans l’identité polarisée. M2 [7] · Guide l’utilisation de déplacements successifs entre deux blocs de variables. | à verser |
+| Kiumars Kaveh, Askold G. Khovanskii, *Newton–Okounkov bodies, semigroups of integral points, graded algebras and intersection theory* | 2012 | M1 [15] · Traduit une borne sur les dimensions en nombre de valeurs distinctes sous multiplication. | à verser |
+| J. M. Landsberg, *Geometric complexity theory: an introduction for geometers* | 2015 | M1 [16] · Identifie l’application canonique à la multiplication dans l’anneau de la normalisation. M2 [8] · Identifie l’application canonique à la multiplication dans la normalisation. | à verser |
+| I. G. Macdonald, *Symmetric Functions and Hall Polynomials* · ISBN 9780198534891 | 1995 | M1 [17] · Fournit la formule d’alternant employée pour extraire les coefficients. M2 [9] · Permet de choisir un supplémentaire invariant du noyau et de construire la section équivariante. | à verser |
+| Máté Matolcsi, Imre Z. Ruzsa, *Sumsets and the convex hull* | 2010 | M1 [18] · Minore la taille de l’ensemble des sommes de plusieurs éléments dans la comparaison de multiplicités. | à verser |
+| OpenAI, *Quadratic stabilization of the canonical Foulkes–Howe map* | 2026 | M1 [21] · Donne la surjectivité canonique à partir du degré trente. | [fiche de la famille 210](../../fiches/openai-math-210/README.md) |
+| Claudiu Raicu, Steven V. Sam, Jerzy Weyman, *On some modules supported in the Chow variety* | 2022 | M1 [22] · Identifie la multiplication canonique dans la réalisation polynomiale de la normalisation. M2 [11] · Identifie l’application canonique à la multiplication dans la normalisation. | à verser |
+| David Rydh, *A minimal set of generators for the ring of multisymmetric functions* | 2007 | M1 [24] · Donne les générateurs multisymétriques utilisés dans le contrôle de la longueur des produits. | à verser |
+| Francesco Vaccarino, *The ring of multisymmetric functions* | 2005 | M1 [26] · Donne les générateurs multisymétriques utilisés dans le contrôle de la longueur des produits. | à verser |
+| Mark Wildon, *A combinatorial proof of a plethystic Murnaghan–Nakayama rule* | 2016 | M1 [27] · Donne la règle de bandes utilisée dans le calcul exact des coefficients. | à verser |

@@ -1,0 +1,4 @@
+m=3 : familles admissibles de taille 2 : 6 ; de taille 3 : 0 ; 0.0 s
+m=4 : familles admissibles de taille 3 : 2 ; de taille 4 : 0 ; 0.0 s
+m=5 : familles admissibles de taille 3 : 5 ; de taille 4 : 0 ; 0.0 s
+m=6 : familles admissibles de taille 4 : 6 ; de taille 5 : 0 ; 9.5 s

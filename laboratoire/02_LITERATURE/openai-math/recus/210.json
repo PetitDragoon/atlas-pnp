@@ -1,0 +1,16 @@
+{
+  "famille": "210",
+  "modele_demande": "gpt-6.2-astra",
+  "effort_demande": "ultra",
+  "execution": "agent du chat",
+  "session": "/root/famille210",
+  "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "etat": "fiche déposée",
+  "usage": null,
+  "consigne_sha256": "34b6f07e7ba549bbdd3916408d8cfd3f19f63fd984b229084482f041aefc731b",
+  "debut_epoch": 1795880280.427247,
+  "paquet_agent_sha256": "177af875a8988cfeceabe7a86b3a947f3f3194d208506576a51ba1cc04024c0d",
+  "fiche_sha256": "5a194802fcf64fc316bbf5bc722d68b41d938c08fabd561e1a1647d215e98c36",
+  "duree_observee_s": 160,
+  "reprise_meme_agent": "Limite d’usage signalée avant dépôt le 28 novembre 2026. La session intégrée a repris sur demande, avec le même agent dédié."
+}

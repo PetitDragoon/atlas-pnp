@@ -1,0 +1,13 @@
+{
+  "longueur_maximale": 6,
+  "cas": 5461,
+  "erreurs_identite": 0,
+  "contre_exemples_addition_naive": 4368,
+  "premier": {
+    "longueur": 1,
+    "masque_a": 1,
+    "masque_b": 1,
+    "somme": 2,
+    "union": 1
+  }
+}

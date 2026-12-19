@@ -1,0 +1,27 @@
+{
+  "sha256_selecteur": "7a265b5fdcc967c9150dd4c7f8f353f416275dcbfe32cc255f24e9f78f055a1a",
+  "graines": [
+    0,
+    23
+  ],
+  "bilans": {
+    "original": {
+      "formules": 24,
+      "propositions": 24,
+      "blocs_confirmes": 24,
+      "reperages_exacts": 24,
+      "autres_blocs_confirmes": 0,
+      "reconnaissances_bloc_fourni": 24,
+      "reglages_controles": 384
+    },
+    "recable": {
+      "formules": 24,
+      "propositions": 0,
+      "blocs_confirmes": 0,
+      "reperages_exacts": 0,
+      "autres_blocs_confirmes": 0,
+      "reconnaissances_bloc_fourni": 24,
+      "reglages_controles": 384
+    }
+  }
+}

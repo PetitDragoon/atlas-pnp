@@ -1,0 +1,16 @@
+117 lignes ; énoncés numérotés couverts 24/24
+ligne 49 ([simulation d’une formule non commutative par un programme de branchement]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 62 (ΣΠΣ(k) circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 67 (Definition 4.1) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 68 (Definition 4.2) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 82 (multilinear ΣΠΣ(k) circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 86 (set-multilinear depth-3 circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 87 (diagonal depth-3 circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 88 (diagonal depth-4 circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 89 (multilinear ΣΠΣΠ(k) circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 96 (c-compressed circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 97 ([simplicité en profondeur quatre]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 115 (Definition 4.4) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 116 (read-once polynomial (ROP)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 117 (multiplicative ROF) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 118 (multiplicative ROP) : code MSC 68Q05 inexistant, remplacé par ?

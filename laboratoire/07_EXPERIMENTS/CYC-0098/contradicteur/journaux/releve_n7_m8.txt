@@ -1,0 +1,1 @@
+php_n7_m8_p3_e5.txt n=7 N=8 p=3 temoin ordinaire au degre 10: support=116180 couples=358356 echecs=0 L(1)=2 OK

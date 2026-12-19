@@ -1,0 +1,5 @@
+# Confrontation et choix
+
+A propose la propagation sur des paires signées, B des séparateurs de taille bornée dans le graphe primal et C une fermeture par résolution de largeur trois suivie d’un raffinement des couleurs. B et C utilisent la taille 25 dans leur sélection. Le bord extérieur de l’autarcie peut d’ailleurs dépasser les quatre ports du bloc. Le calcul retenu combine les sous-clauses certifiées de A et l’idée de point fixe de C, sans taille cible. Contrairement à A, il utilise l’implication par la formule entière, insère les sous-clauses dans la vue d’incidence et exploite toutes les classes du noyau, même si sa dimension dépasse un. Les deux premières sondes sur le tore historique ont éclairé ce choix avant gel de la règle. [Règle](regle.md)
+
+L’épreuve comprendra deux ajouts historiques, des ajouts de paires différentes sur chacun des 25 noms, une implication transitive entre les variables 7 et 8, puis une disjonction impliquée par l’incompatibilité de deux contraintes conditionnelles d’égalité et d’inégalité. La recherche sera rejouée sur les fichiers entiers mélangés. Les trois explorations proviennent de contextes distincts de la même famille.

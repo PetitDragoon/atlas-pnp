@@ -1,0 +1,1882 @@
+{
+  "controles": [
+    {
+      "cas": "chemin-40",
+      "graine": null,
+      "fichier": "06c2fd792dd910f8279024cfead9c85c5f2c8cf22a7da0add022c2ea379f945e",
+      "mots": 16,
+      "oui": 6,
+      "verdicts": "bebec873da3b4930c575af72c194207f6f2d43ce4e1729fc90de57af0e67a94f",
+      "aretes": 6,
+      "circuits": 1,
+      "visites": 3
+    },
+    {
+      "cas": "chemin-40",
+      "graine": 44017,
+      "fichier": "cc797321ad2c85e6f6f0e3e8869199b67725ce5e99fd5868489b2da295b07e58",
+      "mots": 16,
+      "oui": 6,
+      "verdicts": "bebec873da3b4930c575af72c194207f6f2d43ce4e1729fc90de57af0e67a94f",
+      "aretes": 6,
+      "circuits": 1,
+      "visites": 3
+    },
+    {
+      "cas": "cercle-r3-d1",
+      "graine": null,
+      "fichier": "c1a6c9aeaacd47a812bb940d3b03db97fcaa76c0c89b4cafe86b27920c25169f",
+      "mots": 64,
+      "oui": 32,
+      "verdicts": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+      "aretes": 9,
+      "circuits": 1,
+      "visites": 9
+    },
+    {
+      "cas": "cercle-r3-d1",
+      "graine": 44017,
+      "fichier": "0d860c55d3538033572ed71b6d3227817f58c1d019455d3b5cd2adc776cca158",
+      "mots": 64,
+      "oui": 32,
+      "verdicts": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+      "aretes": 9,
+      "circuits": 1,
+      "visites": 9
+    },
+    {
+      "cas": "cercle-r4-d1",
+      "graine": null,
+      "fichier": "39a57002c30a5d20f6f0a3fecc3e86b1feb963a7c1086271a4036ac2a9d92e98",
+      "mots": 256,
+      "oui": 128,
+      "verdicts": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+      "aretes": 12,
+      "circuits": 1,
+      "visites": 12
+    },
+    {
+      "cas": "cercle-r4-d1",
+      "graine": 44017,
+      "fichier": "e650dfac50b9bfedc5f72a6f909fc37c20894340a0565fda15fd9d9a3df39f0b",
+      "mots": 256,
+      "oui": 128,
+      "verdicts": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+      "aretes": 12,
+      "circuits": 1,
+      "visites": 12
+    },
+    {
+      "cas": "cercle-r6-d1",
+      "graine": null,
+      "fichier": "2e20ad242545146863d6c0c34231f416467b746e2b6748a1707b215bdc244179",
+      "mots": 4096,
+      "oui": 2048,
+      "verdicts": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+      "aretes": 18,
+      "circuits": 1,
+      "visites": 18
+    },
+    {
+      "cas": "cercle-r6-d1",
+      "graine": 44017,
+      "fichier": "0f8b824c9ed31cd85ab151a581f0a4cc37fc4a8b34d126ad2634561765ded6b4",
+      "mots": 4096,
+      "oui": 2048,
+      "verdicts": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+      "aretes": 18,
+      "circuits": 1,
+      "visites": 18
+    },
+    {
+      "cas": "cercle-r3-d7",
+      "graine": null,
+      "fichier": "f1875de7aa68fc983b0f6aa97e3f98475b131bac9a9b0babd44b242de7eaaa96",
+      "mots": 64,
+      "oui": 32,
+      "verdicts": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+      "aretes": 63,
+      "circuits": 1,
+      "visites": 63
+    },
+    {
+      "cas": "cercle-r3-d7",
+      "graine": 44017,
+      "fichier": "e41dd1fdf038e57df8e785917dfa4252e99f3c6efc3216d94512cb3c84df4f8b",
+      "mots": 64,
+      "oui": 32,
+      "verdicts": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+      "aretes": 63,
+      "circuits": 1,
+      "visites": 63
+    },
+    {
+      "cas": "cercle-r4-d9",
+      "graine": null,
+      "fichier": "3f5c7f688841ce7777e89d521a7837ff7e8a47b21580ed930f3e032666b324ac",
+      "mots": 256,
+      "oui": 128,
+      "verdicts": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+      "aretes": 108,
+      "circuits": 1,
+      "visites": 108
+    },
+    {
+      "cas": "cercle-r4-d9",
+      "graine": 44017,
+      "fichier": "b56d2769d2e6892cfeb9a9db1496c8605720818e0ddcba2f7f9a7b674ca279dd",
+      "mots": 256,
+      "oui": 128,
+      "verdicts": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+      "aretes": 108,
+      "circuits": 1,
+      "visites": 108
+    },
+    {
+      "cas": "cercle-r6-d13",
+      "graine": null,
+      "fichier": "40ab4742e42bf5d2a8cf7dad6028ebefd5a5696136a6ff498f855547f2f8c57a",
+      "mots": 4096,
+      "oui": 2048,
+      "verdicts": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+      "aretes": 234,
+      "circuits": 1,
+      "visites": 234
+    },
+    {
+      "cas": "cercle-r6-d13",
+      "graine": 44017,
+      "fichier": "1923da069818f57aaac70c75482622b25f5da88e18aad9d1f3c53fcf80bb70ed",
+      "mots": 4096,
+      "oui": 2048,
+      "verdicts": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+      "aretes": 234,
+      "circuits": 1,
+      "visites": 234
+    }
+  ],
+  "chronometres": [
+    {
+      "cas": "chemin-40",
+      "scenario": "oui",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 98959,
+            "decisions_ns": 3541,
+            "total_ns": 102500
+          },
+          {
+            "preparation_ns": 80292,
+            "decisions_ns": 2667,
+            "total_ns": 82959
+          },
+          {
+            "preparation_ns": 75583,
+            "decisions_ns": 2292,
+            "total_ns": 77875
+          },
+          {
+            "preparation_ns": 84583,
+            "decisions_ns": 2959,
+            "total_ns": 87542
+          },
+          {
+            "preparation_ns": 77666,
+            "decisions_ns": 2417,
+            "total_ns": 80083
+          },
+          {
+            "preparation_ns": 77875,
+            "decisions_ns": 3000,
+            "total_ns": 80875
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 218541,
+            "decisions_ns": 3959,
+            "total_ns": 222500
+          },
+          {
+            "preparation_ns": 169083,
+            "decisions_ns": 3542,
+            "total_ns": 172625
+          },
+          {
+            "preparation_ns": 162625,
+            "decisions_ns": 3250,
+            "total_ns": 165875
+          },
+          {
+            "preparation_ns": 153209,
+            "decisions_ns": 3291,
+            "total_ns": 156500
+          },
+          {
+            "preparation_ns": 156834,
+            "decisions_ns": 5625,
+            "total_ns": 162459
+          },
+          {
+            "preparation_ns": 151875,
+            "decisions_ns": 3333,
+            "total_ns": 155208
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 79083.5,
+          "decisions_ns": 2813.0,
+          "total_ns": 81917.0
+        },
+        "interfaces": {
+          "preparation_ns": 159729.5,
+          "decisions_ns": 3437.5,
+          "total_ns": 164167.0
+        }
+      }
+    },
+    {
+      "cas": "chemin-40",
+      "scenario": "non",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 79750,
+            "decisions_ns": 2791,
+            "total_ns": 82541
+          },
+          {
+            "preparation_ns": 92917,
+            "decisions_ns": 3333,
+            "total_ns": 96250
+          },
+          {
+            "preparation_ns": 74750,
+            "decisions_ns": 2500,
+            "total_ns": 77250
+          },
+          {
+            "preparation_ns": 72708,
+            "decisions_ns": 2583,
+            "total_ns": 75291
+          },
+          {
+            "preparation_ns": 73708,
+            "decisions_ns": 2334,
+            "total_ns": 76042
+          },
+          {
+            "preparation_ns": 80708,
+            "decisions_ns": 2708,
+            "total_ns": 83416
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 152584,
+            "decisions_ns": 3250,
+            "total_ns": 155834
+          },
+          {
+            "preparation_ns": 151834,
+            "decisions_ns": 3000,
+            "total_ns": 154834
+          },
+          {
+            "preparation_ns": 145792,
+            "decisions_ns": 2916,
+            "total_ns": 148708
+          },
+          {
+            "preparation_ns": 143667,
+            "decisions_ns": 2791,
+            "total_ns": 146458
+          },
+          {
+            "preparation_ns": 139709,
+            "decisions_ns": 2875,
+            "total_ns": 142584
+          },
+          {
+            "preparation_ns": 146041,
+            "decisions_ns": 3667,
+            "total_ns": 149708
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 77250.0,
+          "decisions_ns": 2645.5,
+          "total_ns": 79895.5
+        },
+        "interfaces": {
+          "preparation_ns": 145916.5,
+          "decisions_ns": 2958.0,
+          "total_ns": 149208.0
+        }
+      }
+    },
+    {
+      "cas": "chemin-40",
+      "scenario": "lot",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 76583,
+            "decisions_ns": 24625,
+            "total_ns": 101208
+          },
+          {
+            "preparation_ns": 76833,
+            "decisions_ns": 23834,
+            "total_ns": 100667
+          },
+          {
+            "preparation_ns": 73792,
+            "decisions_ns": 22958,
+            "total_ns": 96750
+          },
+          {
+            "preparation_ns": 75791,
+            "decisions_ns": 23292,
+            "total_ns": 99083
+          },
+          {
+            "preparation_ns": 73292,
+            "decisions_ns": 22958,
+            "total_ns": 96250
+          },
+          {
+            "preparation_ns": 78083,
+            "decisions_ns": 24917,
+            "total_ns": 103000
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 151250,
+            "decisions_ns": 26417,
+            "total_ns": 177667
+          },
+          {
+            "preparation_ns": 147000,
+            "decisions_ns": 25791,
+            "total_ns": 172791
+          },
+          {
+            "preparation_ns": 144416,
+            "decisions_ns": 25917,
+            "total_ns": 170333
+          },
+          {
+            "preparation_ns": 146375,
+            "decisions_ns": 25500,
+            "total_ns": 171875
+          },
+          {
+            "preparation_ns": 147500,
+            "decisions_ns": 27000,
+            "total_ns": 174500
+          },
+          {
+            "preparation_ns": 149750,
+            "decisions_ns": 26250,
+            "total_ns": 176000
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 76187.0,
+          "decisions_ns": 23563.0,
+          "total_ns": 99875.0
+        },
+        "interfaces": {
+          "preparation_ns": 147250.0,
+          "decisions_ns": 26083.5,
+          "total_ns": 173645.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d1",
+      "scenario": "oui",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 151625,
+            "decisions_ns": 2625,
+            "total_ns": 154250
+          },
+          {
+            "preparation_ns": 114167,
+            "decisions_ns": 2666,
+            "total_ns": 116833
+          },
+          {
+            "preparation_ns": 107500,
+            "decisions_ns": 2458,
+            "total_ns": 109958
+          },
+          {
+            "preparation_ns": 106250,
+            "decisions_ns": 2667,
+            "total_ns": 108917
+          },
+          {
+            "preparation_ns": 101167,
+            "decisions_ns": 2417,
+            "total_ns": 103584
+          },
+          {
+            "preparation_ns": 110375,
+            "decisions_ns": 2541,
+            "total_ns": 112916
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 212583,
+            "decisions_ns": 2625,
+            "total_ns": 215208
+          },
+          {
+            "preparation_ns": 219750,
+            "decisions_ns": 2917,
+            "total_ns": 222667
+          },
+          {
+            "preparation_ns": 212541,
+            "decisions_ns": 2625,
+            "total_ns": 215166
+          },
+          {
+            "preparation_ns": 201250,
+            "decisions_ns": 2625,
+            "total_ns": 203875
+          },
+          {
+            "preparation_ns": 198125,
+            "decisions_ns": 2583,
+            "total_ns": 200708
+          },
+          {
+            "preparation_ns": 198709,
+            "decisions_ns": 2708,
+            "total_ns": 201417
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 108937.5,
+          "decisions_ns": 2583.0,
+          "total_ns": 111437.0
+        },
+        "interfaces": {
+          "preparation_ns": 206895.5,
+          "decisions_ns": 2625.0,
+          "total_ns": 209520.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d1",
+      "scenario": "non",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 111875,
+            "decisions_ns": 2625,
+            "total_ns": 114500
+          },
+          {
+            "preparation_ns": 105917,
+            "decisions_ns": 2750,
+            "total_ns": 108667
+          },
+          {
+            "preparation_ns": 101250,
+            "decisions_ns": 2334,
+            "total_ns": 103584
+          },
+          {
+            "preparation_ns": 107084,
+            "decisions_ns": 2666,
+            "total_ns": 109750
+          },
+          {
+            "preparation_ns": 102042,
+            "decisions_ns": 2292,
+            "total_ns": 104334
+          },
+          {
+            "preparation_ns": 2390458,
+            "decisions_ns": 7000,
+            "total_ns": 2397458
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 201666,
+            "decisions_ns": 2917,
+            "total_ns": 204583
+          },
+          {
+            "preparation_ns": 199333,
+            "decisions_ns": 2709,
+            "total_ns": 202042
+          },
+          {
+            "preparation_ns": 195375,
+            "decisions_ns": 2708,
+            "total_ns": 198083
+          },
+          {
+            "preparation_ns": 203000,
+            "decisions_ns": 2792,
+            "total_ns": 205792
+          },
+          {
+            "preparation_ns": 197375,
+            "decisions_ns": 2875,
+            "total_ns": 200250
+          },
+          {
+            "preparation_ns": 201458,
+            "decisions_ns": 2708,
+            "total_ns": 204166
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 106500.5,
+          "decisions_ns": 2645.5,
+          "total_ns": 109208.5
+        },
+        "interfaces": {
+          "preparation_ns": 200395.5,
+          "decisions_ns": 2750.5,
+          "total_ns": 203104.0
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d1",
+      "scenario": "lot",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 147083,
+            "decisions_ns": 104375,
+            "total_ns": 251458
+          },
+          {
+            "preparation_ns": 116333,
+            "decisions_ns": 145542,
+            "total_ns": 261875
+          },
+          {
+            "preparation_ns": 150375,
+            "decisions_ns": 102959,
+            "total_ns": 253334
+          },
+          {
+            "preparation_ns": 118083,
+            "decisions_ns": 101209,
+            "total_ns": 219292
+          },
+          {
+            "preparation_ns": 106458,
+            "decisions_ns": 101292,
+            "total_ns": 207750
+          },
+          {
+            "preparation_ns": 112000,
+            "decisions_ns": 97708,
+            "total_ns": 209708
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 267792,
+            "decisions_ns": 100375,
+            "total_ns": 368167
+          },
+          {
+            "preparation_ns": 223958,
+            "decisions_ns": 100709,
+            "total_ns": 324667
+          },
+          {
+            "preparation_ns": 252125,
+            "decisions_ns": 109375,
+            "total_ns": 361500
+          },
+          {
+            "preparation_ns": 269542,
+            "decisions_ns": 103291,
+            "total_ns": 372833
+          },
+          {
+            "preparation_ns": 237166,
+            "decisions_ns": 105625,
+            "total_ns": 342791
+          },
+          {
+            "preparation_ns": 218625,
+            "decisions_ns": 97625,
+            "total_ns": 316250
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 117208.0,
+          "decisions_ns": 102125.5,
+          "total_ns": 235375.0
+        },
+        "interfaces": {
+          "preparation_ns": 244645.5,
+          "decisions_ns": 102000.0,
+          "total_ns": 352145.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d1",
+      "scenario": "oui",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 129959,
+            "decisions_ns": 2708,
+            "total_ns": 132667
+          },
+          {
+            "preparation_ns": 133833,
+            "decisions_ns": 2459,
+            "total_ns": 136292
+          },
+          {
+            "preparation_ns": 127834,
+            "decisions_ns": 2500,
+            "total_ns": 130334
+          },
+          {
+            "preparation_ns": 145083,
+            "decisions_ns": 2833,
+            "total_ns": 147916
+          },
+          {
+            "preparation_ns": 151416,
+            "decisions_ns": 2542,
+            "total_ns": 153958
+          },
+          {
+            "preparation_ns": 135750,
+            "decisions_ns": 2541,
+            "total_ns": 138291
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 252250,
+            "decisions_ns": 2833,
+            "total_ns": 255083
+          },
+          {
+            "preparation_ns": 246916,
+            "decisions_ns": 2834,
+            "total_ns": 249750
+          },
+          {
+            "preparation_ns": 268541,
+            "decisions_ns": 3084,
+            "total_ns": 271625
+          },
+          {
+            "preparation_ns": 268334,
+            "decisions_ns": 3208,
+            "total_ns": 271542
+          },
+          {
+            "preparation_ns": 313250,
+            "decisions_ns": 3459,
+            "total_ns": 316709
+          },
+          {
+            "preparation_ns": 2321458,
+            "decisions_ns": 2667,
+            "total_ns": 2324125
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 134791.5,
+          "decisions_ns": 2541.5,
+          "total_ns": 137291.5
+        },
+        "interfaces": {
+          "preparation_ns": 268437.5,
+          "decisions_ns": 2959.0,
+          "total_ns": 271583.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d1",
+      "scenario": "non",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 129250,
+            "decisions_ns": 2750,
+            "total_ns": 132000
+          },
+          {
+            "preparation_ns": 185875,
+            "decisions_ns": 3042,
+            "total_ns": 188917
+          },
+          {
+            "preparation_ns": 172291,
+            "decisions_ns": 39709,
+            "total_ns": 212000
+          },
+          {
+            "preparation_ns": 718041,
+            "decisions_ns": 7375,
+            "total_ns": 725416
+          },
+          {
+            "preparation_ns": 255167,
+            "decisions_ns": 3833,
+            "total_ns": 259000
+          },
+          {
+            "preparation_ns": 160042,
+            "decisions_ns": 3166,
+            "total_ns": 163208
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 249166,
+            "decisions_ns": 2875,
+            "total_ns": 252041
+          },
+          {
+            "preparation_ns": 301459,
+            "decisions_ns": 3291,
+            "total_ns": 304750
+          },
+          {
+            "preparation_ns": 775750,
+            "decisions_ns": 82000,
+            "total_ns": 857750
+          },
+          {
+            "preparation_ns": 418083,
+            "decisions_ns": 4375,
+            "total_ns": 422458
+          },
+          {
+            "preparation_ns": 329291,
+            "decisions_ns": 3709,
+            "total_ns": 333000
+          },
+          {
+            "preparation_ns": 314375,
+            "decisions_ns": 4625,
+            "total_ns": 319000
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 179083.0,
+          "decisions_ns": 3499.5,
+          "total_ns": 200458.5
+        },
+        "interfaces": {
+          "preparation_ns": 321833.0,
+          "decisions_ns": 4042.0,
+          "total_ns": 326000.0
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d1",
+      "scenario": "lot",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 161833,
+            "decisions_ns": 463583,
+            "total_ns": 625416
+          },
+          {
+            "preparation_ns": 205125,
+            "decisions_ns": 483250,
+            "total_ns": 688375
+          },
+          {
+            "preparation_ns": 167625,
+            "decisions_ns": 496250,
+            "total_ns": 663875
+          },
+          {
+            "preparation_ns": 220042,
+            "decisions_ns": 476625,
+            "total_ns": 696667
+          },
+          {
+            "preparation_ns": 184209,
+            "decisions_ns": 474666,
+            "total_ns": 658875
+          },
+          {
+            "preparation_ns": 204750,
+            "decisions_ns": 530959,
+            "total_ns": 735709
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 499125,
+            "decisions_ns": 471583,
+            "total_ns": 970708
+          },
+          {
+            "preparation_ns": 464125,
+            "decisions_ns": 464417,
+            "total_ns": 928542
+          },
+          {
+            "preparation_ns": 417458,
+            "decisions_ns": 431917,
+            "total_ns": 849375
+          },
+          {
+            "preparation_ns": 424125,
+            "decisions_ns": 532083,
+            "total_ns": 956208
+          },
+          {
+            "preparation_ns": 354209,
+            "decisions_ns": 454916,
+            "total_ns": 809125
+          },
+          {
+            "preparation_ns": 343792,
+            "decisions_ns": 458542,
+            "total_ns": 802334
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 194479.5,
+          "decisions_ns": 479937.5,
+          "total_ns": 676125.0
+        },
+        "interfaces": {
+          "preparation_ns": 420791.5,
+          "decisions_ns": 461479.5,
+          "total_ns": 888958.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d1",
+      "scenario": "oui",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 248542,
+            "decisions_ns": 4000,
+            "total_ns": 252542
+          },
+          {
+            "preparation_ns": 232666,
+            "decisions_ns": 3875,
+            "total_ns": 236541
+          },
+          {
+            "preparation_ns": 216292,
+            "decisions_ns": 3333,
+            "total_ns": 219625
+          },
+          {
+            "preparation_ns": 200917,
+            "decisions_ns": 3500,
+            "total_ns": 204417
+          },
+          {
+            "preparation_ns": 192792,
+            "decisions_ns": 3125,
+            "total_ns": 195917
+          },
+          {
+            "preparation_ns": 200000,
+            "decisions_ns": 3292,
+            "total_ns": 203292
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 412500,
+            "decisions_ns": 17833,
+            "total_ns": 430333
+          },
+          {
+            "preparation_ns": 512375,
+            "decisions_ns": 4834,
+            "total_ns": 517209
+          },
+          {
+            "preparation_ns": 428750,
+            "decisions_ns": 3916,
+            "total_ns": 432666
+          },
+          {
+            "preparation_ns": 394584,
+            "decisions_ns": 3583,
+            "total_ns": 398167
+          },
+          {
+            "preparation_ns": 440250,
+            "decisions_ns": 4500,
+            "total_ns": 444750
+          },
+          {
+            "preparation_ns": 404000,
+            "decisions_ns": 3667,
+            "total_ns": 407667
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 208604.5,
+          "decisions_ns": 3416.5,
+          "total_ns": 212021.0
+        },
+        "interfaces": {
+          "preparation_ns": 420625.0,
+          "decisions_ns": 4208.0,
+          "total_ns": 431499.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d1",
+      "scenario": "non",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 186958,
+            "decisions_ns": 3250,
+            "total_ns": 190208
+          },
+          {
+            "preparation_ns": 188167,
+            "decisions_ns": 3375,
+            "total_ns": 191542
+          },
+          {
+            "preparation_ns": 174250,
+            "decisions_ns": 3000,
+            "total_ns": 177250
+          },
+          {
+            "preparation_ns": 189458,
+            "decisions_ns": 3334,
+            "total_ns": 192792
+          },
+          {
+            "preparation_ns": 181750,
+            "decisions_ns": 3000,
+            "total_ns": 184750
+          },
+          {
+            "preparation_ns": 185333,
+            "decisions_ns": 3334,
+            "total_ns": 188667
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 374125,
+            "decisions_ns": 3375,
+            "total_ns": 377500
+          },
+          {
+            "preparation_ns": 347791,
+            "decisions_ns": 3292,
+            "total_ns": 351083
+          },
+          {
+            "preparation_ns": 338000,
+            "decisions_ns": 3166,
+            "total_ns": 341166
+          },
+          {
+            "preparation_ns": 342833,
+            "decisions_ns": 3209,
+            "total_ns": 346042
+          },
+          {
+            "preparation_ns": 354709,
+            "decisions_ns": 3333,
+            "total_ns": 358042
+          },
+          {
+            "preparation_ns": 353625,
+            "decisions_ns": 3250,
+            "total_ns": 356875
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 186145.5,
+          "decisions_ns": 3292.0,
+          "total_ns": 189437.5
+        },
+        "interfaces": {
+          "preparation_ns": 350708.0,
+          "decisions_ns": 3271.0,
+          "total_ns": 353979.0
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d1",
+      "scenario": "lot",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 186583,
+            "decisions_ns": 8830000,
+            "total_ns": 9016583
+          },
+          {
+            "preparation_ns": 225250,
+            "decisions_ns": 8668083,
+            "total_ns": 8893333
+          },
+          {
+            "preparation_ns": 198167,
+            "decisions_ns": 10189375,
+            "total_ns": 10387542
+          },
+          {
+            "preparation_ns": 258125,
+            "decisions_ns": 8967375,
+            "total_ns": 9225500
+          },
+          {
+            "preparation_ns": 267625,
+            "decisions_ns": 8896041,
+            "total_ns": 9163666
+          },
+          {
+            "preparation_ns": 283042,
+            "decisions_ns": 8847416,
+            "total_ns": 9130458
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 458333,
+            "decisions_ns": 9169750,
+            "total_ns": 9628083
+          },
+          {
+            "preparation_ns": 518667,
+            "decisions_ns": 8630000,
+            "total_ns": 9148667
+          },
+          {
+            "preparation_ns": 534958,
+            "decisions_ns": 8745208,
+            "total_ns": 9280166
+          },
+          {
+            "preparation_ns": 497958,
+            "decisions_ns": 8826334,
+            "total_ns": 9324292
+          },
+          {
+            "preparation_ns": 425500,
+            "decisions_ns": 8564042,
+            "total_ns": 8989542
+          },
+          {
+            "preparation_ns": 438417,
+            "decisions_ns": 8681917,
+            "total_ns": 9120334
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 241687.5,
+          "decisions_ns": 8871728.5,
+          "total_ns": 9147062.0
+        },
+        "interfaces": {
+          "preparation_ns": 478145.5,
+          "decisions_ns": 8713562.5,
+          "total_ns": 9214416.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d7",
+      "scenario": "oui",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 579750,
+            "decisions_ns": 3417,
+            "total_ns": 583167
+          },
+          {
+            "preparation_ns": 556625,
+            "decisions_ns": 2750,
+            "total_ns": 559375
+          },
+          {
+            "preparation_ns": 570333,
+            "decisions_ns": 2708,
+            "total_ns": 573041
+          },
+          {
+            "preparation_ns": 565708,
+            "decisions_ns": 2750,
+            "total_ns": 568458
+          },
+          {
+            "preparation_ns": 547208,
+            "decisions_ns": 2500,
+            "total_ns": 549708
+          },
+          {
+            "preparation_ns": 572125,
+            "decisions_ns": 2500,
+            "total_ns": 574625
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 1188375,
+            "decisions_ns": 3125,
+            "total_ns": 1191500
+          },
+          {
+            "preparation_ns": 1137416,
+            "decisions_ns": 3000,
+            "total_ns": 1140416
+          },
+          {
+            "preparation_ns": 1123583,
+            "decisions_ns": 2875,
+            "total_ns": 1126458
+          },
+          {
+            "preparation_ns": 1082042,
+            "decisions_ns": 2916,
+            "total_ns": 1084958
+          },
+          {
+            "preparation_ns": 1105334,
+            "decisions_ns": 3083,
+            "total_ns": 1108417
+          },
+          {
+            "preparation_ns": 1117542,
+            "decisions_ns": 3083,
+            "total_ns": 1120625
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 568020.5,
+          "decisions_ns": 2729.0,
+          "total_ns": 570749.5
+        },
+        "interfaces": {
+          "preparation_ns": 1120562.5,
+          "decisions_ns": 3041.5,
+          "total_ns": 1123541.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d7",
+      "scenario": "non",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 581167,
+            "decisions_ns": 3125,
+            "total_ns": 584292
+          },
+          {
+            "preparation_ns": 599917,
+            "decisions_ns": 2750,
+            "total_ns": 602667
+          },
+          {
+            "preparation_ns": 551167,
+            "decisions_ns": 2708,
+            "total_ns": 553875
+          },
+          {
+            "preparation_ns": 577625,
+            "decisions_ns": 2792,
+            "total_ns": 580417
+          },
+          {
+            "preparation_ns": 576834,
+            "decisions_ns": 2958,
+            "total_ns": 579792
+          },
+          {
+            "preparation_ns": 616417,
+            "decisions_ns": 2916,
+            "total_ns": 619333
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 1150875,
+            "decisions_ns": 3000,
+            "total_ns": 1153875
+          },
+          {
+            "preparation_ns": 1144000,
+            "decisions_ns": 3334,
+            "total_ns": 1147334
+          },
+          {
+            "preparation_ns": 1142458,
+            "decisions_ns": 3084,
+            "total_ns": 1145542
+          },
+          {
+            "preparation_ns": 1095459,
+            "decisions_ns": 3083,
+            "total_ns": 1098542
+          },
+          {
+            "preparation_ns": 1226958,
+            "decisions_ns": 3792,
+            "total_ns": 1230750
+          },
+          {
+            "preparation_ns": 1200625,
+            "decisions_ns": 4083,
+            "total_ns": 1204708
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 579396.0,
+          "decisions_ns": 2854.0,
+          "total_ns": 582354.5
+        },
+        "interfaces": {
+          "preparation_ns": 1147437.5,
+          "decisions_ns": 3209.0,
+          "total_ns": 1150604.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d7",
+      "scenario": "lot",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 590041,
+            "decisions_ns": 95917,
+            "total_ns": 685958
+          },
+          {
+            "preparation_ns": 572667,
+            "decisions_ns": 99917,
+            "total_ns": 672584
+          },
+          {
+            "preparation_ns": 560250,
+            "decisions_ns": 106125,
+            "total_ns": 666375
+          },
+          {
+            "preparation_ns": 601541,
+            "decisions_ns": 102667,
+            "total_ns": 704208
+          },
+          {
+            "preparation_ns": 572917,
+            "decisions_ns": 98750,
+            "total_ns": 671667
+          },
+          {
+            "preparation_ns": 555584,
+            "decisions_ns": 98541,
+            "total_ns": 654125
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 1066083,
+            "decisions_ns": 100250,
+            "total_ns": 1166333
+          },
+          {
+            "preparation_ns": 1081583,
+            "decisions_ns": 99917,
+            "total_ns": 1181500
+          },
+          {
+            "preparation_ns": 1122042,
+            "decisions_ns": 104666,
+            "total_ns": 1226708
+          },
+          {
+            "preparation_ns": 1155458,
+            "decisions_ns": 101292,
+            "total_ns": 1256750
+          },
+          {
+            "preparation_ns": 1109625,
+            "decisions_ns": 98041,
+            "total_ns": 1207666
+          },
+          {
+            "preparation_ns": 1098667,
+            "decisions_ns": 99458,
+            "total_ns": 1198125
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 572792.0,
+          "decisions_ns": 99333.5,
+          "total_ns": 672125.5
+        },
+        "interfaces": {
+          "preparation_ns": 1104146.0,
+          "decisions_ns": 100083.5,
+          "total_ns": 1202895.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d9",
+      "scenario": "oui",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 980542,
+            "decisions_ns": 3208,
+            "total_ns": 983750
+          },
+          {
+            "preparation_ns": 947916,
+            "decisions_ns": 3084,
+            "total_ns": 951000
+          },
+          {
+            "preparation_ns": 979750,
+            "decisions_ns": 2958,
+            "total_ns": 982708
+          },
+          {
+            "preparation_ns": 967791,
+            "decisions_ns": 3292,
+            "total_ns": 971083
+          },
+          {
+            "preparation_ns": 1015000,
+            "decisions_ns": 6000,
+            "total_ns": 1021000
+          },
+          {
+            "preparation_ns": 1010833,
+            "decisions_ns": 6958,
+            "total_ns": 1017791
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 1930208,
+            "decisions_ns": 4209,
+            "total_ns": 1934417
+          },
+          {
+            "preparation_ns": 1907166,
+            "decisions_ns": 3125,
+            "total_ns": 1910291
+          },
+          {
+            "preparation_ns": 1892292,
+            "decisions_ns": 4125,
+            "total_ns": 1896417
+          },
+          {
+            "preparation_ns": 1902792,
+            "decisions_ns": 4875,
+            "total_ns": 1907667
+          },
+          {
+            "preparation_ns": 2012791,
+            "decisions_ns": 3750,
+            "total_ns": 2016541
+          },
+          {
+            "preparation_ns": 2000500,
+            "decisions_ns": 3917,
+            "total_ns": 2004417
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 980146.0,
+          "decisions_ns": 3250.0,
+          "total_ns": 983229.0
+        },
+        "interfaces": {
+          "preparation_ns": 1918687.0,
+          "decisions_ns": 4021.0,
+          "total_ns": 1922354.0
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d9",
+      "scenario": "non",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 982291,
+            "decisions_ns": 3042,
+            "total_ns": 985333
+          },
+          {
+            "preparation_ns": 949666,
+            "decisions_ns": 3042,
+            "total_ns": 952708
+          },
+          {
+            "preparation_ns": 922125,
+            "decisions_ns": 2917,
+            "total_ns": 925042
+          },
+          {
+            "preparation_ns": 921291,
+            "decisions_ns": 3000,
+            "total_ns": 924291
+          },
+          {
+            "preparation_ns": 913583,
+            "decisions_ns": 2833,
+            "total_ns": 916416
+          },
+          {
+            "preparation_ns": 968125,
+            "decisions_ns": 3083,
+            "total_ns": 971208
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 1836625,
+            "decisions_ns": 3250,
+            "total_ns": 1839875
+          },
+          {
+            "preparation_ns": 1879375,
+            "decisions_ns": 5333,
+            "total_ns": 1884708
+          },
+          {
+            "preparation_ns": 1837458,
+            "decisions_ns": 3125,
+            "total_ns": 1840583
+          },
+          {
+            "preparation_ns": 1909917,
+            "decisions_ns": 3041,
+            "total_ns": 1912958
+          },
+          {
+            "preparation_ns": 1820709,
+            "decisions_ns": 3250,
+            "total_ns": 1823959
+          },
+          {
+            "preparation_ns": 1863667,
+            "decisions_ns": 6416,
+            "total_ns": 1870083
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 935895.5,
+          "decisions_ns": 3021.0,
+          "total_ns": 938875.0
+        },
+        "interfaces": {
+          "preparation_ns": 1850562.5,
+          "decisions_ns": 3250.0,
+          "total_ns": 1855333.0
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d9",
+      "scenario": "lot",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 970875,
+            "decisions_ns": 463917,
+            "total_ns": 1434792
+          },
+          {
+            "preparation_ns": 950375,
+            "decisions_ns": 449875,
+            "total_ns": 1400250
+          },
+          {
+            "preparation_ns": 940000,
+            "decisions_ns": 451708,
+            "total_ns": 1391708
+          },
+          {
+            "preparation_ns": 979708,
+            "decisions_ns": 457834,
+            "total_ns": 1437542
+          },
+          {
+            "preparation_ns": 957583,
+            "decisions_ns": 460625,
+            "total_ns": 1418208
+          },
+          {
+            "preparation_ns": 943542,
+            "decisions_ns": 451083,
+            "total_ns": 1394625
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 1836916,
+            "decisions_ns": 451959,
+            "total_ns": 2288875
+          },
+          {
+            "preparation_ns": 1848208,
+            "decisions_ns": 434583,
+            "total_ns": 2282791
+          },
+          {
+            "preparation_ns": 1912959,
+            "decisions_ns": 434375,
+            "total_ns": 2347334
+          },
+          {
+            "preparation_ns": 1918667,
+            "decisions_ns": 451542,
+            "total_ns": 2370209
+          },
+          {
+            "preparation_ns": 1956375,
+            "decisions_ns": 434542,
+            "total_ns": 2390917
+          },
+          {
+            "preparation_ns": 1847417,
+            "decisions_ns": 454042,
+            "total_ns": 2301459
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 953979.0,
+          "decisions_ns": 454771.0,
+          "total_ns": 1409229.0
+        },
+        "interfaces": {
+          "preparation_ns": 1880583.5,
+          "decisions_ns": 443062.5,
+          "total_ns": 2324396.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d13",
+      "scenario": "oui",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 2302583,
+            "decisions_ns": 4500,
+            "total_ns": 2307083
+          },
+          {
+            "preparation_ns": 2243333,
+            "decisions_ns": 7250,
+            "total_ns": 2250583
+          },
+          {
+            "preparation_ns": 2128208,
+            "decisions_ns": 4042,
+            "total_ns": 2132250
+          },
+          {
+            "preparation_ns": 2051584,
+            "decisions_ns": 3750,
+            "total_ns": 2055334
+          },
+          {
+            "preparation_ns": 2028458,
+            "decisions_ns": 3292,
+            "total_ns": 2031750
+          },
+          {
+            "preparation_ns": 2083375,
+            "decisions_ns": 3500,
+            "total_ns": 2086875
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 4166166,
+            "decisions_ns": 4167,
+            "total_ns": 4170333
+          },
+          {
+            "preparation_ns": 3926583,
+            "decisions_ns": 3667,
+            "total_ns": 3930250
+          },
+          {
+            "preparation_ns": 3956750,
+            "decisions_ns": 3958,
+            "total_ns": 3960708
+          },
+          {
+            "preparation_ns": 4183584,
+            "decisions_ns": 3833,
+            "total_ns": 4187417
+          },
+          {
+            "preparation_ns": 3940000,
+            "decisions_ns": 3583,
+            "total_ns": 3943583
+          },
+          {
+            "preparation_ns": 4332000,
+            "decisions_ns": 3667,
+            "total_ns": 4335667
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 2105791.5,
+          "decisions_ns": 3896.0,
+          "total_ns": 2109562.5
+        },
+        "interfaces": {
+          "preparation_ns": 4061458.0,
+          "decisions_ns": 3750.0,
+          "total_ns": 4065520.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d13",
+      "scenario": "non",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 1998709,
+            "decisions_ns": 3375,
+            "total_ns": 2002084
+          },
+          {
+            "preparation_ns": 2076417,
+            "decisions_ns": 4208,
+            "total_ns": 2080625
+          },
+          {
+            "preparation_ns": 2076209,
+            "decisions_ns": 4250,
+            "total_ns": 2080459
+          },
+          {
+            "preparation_ns": 2302208,
+            "decisions_ns": 4750,
+            "total_ns": 2306958
+          },
+          {
+            "preparation_ns": 2022708,
+            "decisions_ns": 3834,
+            "total_ns": 2026542
+          },
+          {
+            "preparation_ns": 2235500,
+            "decisions_ns": 5916,
+            "total_ns": 2241416
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 4249750,
+            "decisions_ns": 7667,
+            "total_ns": 4257417
+          },
+          {
+            "preparation_ns": 4224875,
+            "decisions_ns": 5875,
+            "total_ns": 4230750
+          },
+          {
+            "preparation_ns": 4850541,
+            "decisions_ns": 22459,
+            "total_ns": 4873000
+          },
+          {
+            "preparation_ns": 4933833,
+            "decisions_ns": 5125,
+            "total_ns": 4938958
+          },
+          {
+            "preparation_ns": 3924166,
+            "decisions_ns": 3917,
+            "total_ns": 3928083
+          },
+          {
+            "preparation_ns": 4180125,
+            "decisions_ns": 10792,
+            "total_ns": 4190917
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 2076313.0,
+          "decisions_ns": 4229.0,
+          "total_ns": 2080542.0
+        },
+        "interfaces": {
+          "preparation_ns": 4237312.5,
+          "decisions_ns": 6771.0,
+          "total_ns": 4244083.5
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d13",
+      "scenario": "lot",
+      "passages": {
+        "brut": [
+          {
+            "preparation_ns": 2173333,
+            "decisions_ns": 8629792,
+            "total_ns": 10803125
+          },
+          {
+            "preparation_ns": 2064334,
+            "decisions_ns": 8749625,
+            "total_ns": 10813959
+          },
+          {
+            "preparation_ns": 2086458,
+            "decisions_ns": 8982417,
+            "total_ns": 11068875
+          },
+          {
+            "preparation_ns": 2201583,
+            "decisions_ns": 8860834,
+            "total_ns": 11062417
+          },
+          {
+            "preparation_ns": 2073708,
+            "decisions_ns": 8693542,
+            "total_ns": 10767250
+          },
+          {
+            "preparation_ns": 2093791,
+            "decisions_ns": 8618750,
+            "total_ns": 10712541
+          }
+        ],
+        "interfaces": [
+          {
+            "preparation_ns": 4310708,
+            "decisions_ns": 8988625,
+            "total_ns": 13299333
+          },
+          {
+            "preparation_ns": 4293125,
+            "decisions_ns": 8709250,
+            "total_ns": 13002375
+          },
+          {
+            "preparation_ns": 4132375,
+            "decisions_ns": 8697375,
+            "total_ns": 12829750
+          },
+          {
+            "preparation_ns": 4016000,
+            "decisions_ns": 8726791,
+            "total_ns": 12742791
+          },
+          {
+            "preparation_ns": 4052500,
+            "decisions_ns": 8913583,
+            "total_ns": 12966083
+          },
+          {
+            "preparation_ns": 4109708,
+            "decisions_ns": 8687334,
+            "total_ns": 12797042
+          }
+        ]
+      },
+      "medianes": {
+        "brut": {
+          "preparation_ns": 2090124.5,
+          "decisions_ns": 8721583.5,
+          "total_ns": 10808542.0
+        },
+        "interfaces": {
+          "preparation_ns": 4121041.5,
+          "decisions_ns": 8718020.5,
+          "total_ns": 12897916.5
+        }
+      }
+    }
+  ]
+}

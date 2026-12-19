@@ -1,0 +1,12 @@
+E₄(4) : J=[(0, 5080), (1, 6560), (2, 1984)], |E₃(3)|=232, |E₂(2)|=16, B=112.
+Faces constantes : union=896, J=0 : 448, J=1 : 448, profil observé nul : 672.
+Quartique présent, a₀,a₁=2720,2720. Sans quartique par nombre de cubiques : [(0, 1432), (1, 3648), (2, 2784), (3, 320)].
+Énergie moyenne par translation=1023/1703, X=149769/2900209, écart=1592400/2900209.
+Modèle h uniforme sur toutes les tables, ℓ=2, k=1, E[énergie]=1/2.
+Modèle h uniforme sur toutes les tables, ℓ=3, k=2, E[énergie]=3/4.
+Modèle h uniforme sur toutes les tables, ℓ=4, k=2, E[énergie]=3/8.
+Couplages n=6, m=n, M=3, famille=1344, effectif par mot complet=84.
+Couplages n=7, m=n, M=15, famille=15360, effectif par mot complet=480.
+Calendrier n=52, m=104, circuit construit=104, 50 coefficients cubiques relus, J=14.
+Calendrier n=53, m=129, circuit construit=105, 51 coefficients cubiques relus, J=15.
+n=52, borne par mot cubique complet=26368858645519657241880641581317848083587692961781708657506914091232600047611483950500000, plancher log₂=293.

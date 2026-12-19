@@ -1,0 +1,179 @@
+{
+  "sous_ensembles": {
+    "SAT": 255,
+    "UNSAT": 1
+  },
+  "aleatoires_graine_240017": {
+    "UNSAT": 41,
+    "SAT": 139
+  },
+  "positif_10": {
+    "avant_integration_releve": {
+      "k": 10,
+      "limite_k": 7,
+      "taille": 129,
+      "statut": "INCONNU"
+    },
+    "apres": [
+      {
+        "coupures_testees": 1,
+        "ancres": [
+          2,
+          3
+        ],
+        "affectations_ancres": 1,
+        "max_voisins": 2,
+        "composante": 0,
+        "statut": "SAT"
+      }
+    ],
+    "modeles": 443
+  },
+  "exactement_une": {
+    "9": {
+      "statut": "SAT",
+      "modeles": 3,
+      "elimination_directe": {
+        "coupures_testees": 1,
+        "ancres": [
+          2,
+          3
+        ],
+        "affectations_ancres": 1,
+        "max_voisins": 2
+      }
+    },
+    "10": {
+      "statut": "UNSAT",
+      "modeles": 0,
+      "elimination_directe": {
+        "coupures_testees": 1,
+        "ancres": [
+          2,
+          3
+        ],
+        "affectations_ancres": 4,
+        "max_voisins": 2
+      }
+    }
+  },
+  "motif_signe_10_modeles": 277,
+  "motif_signe_80_recable": [
+    {
+      "coupures_testees": 2,
+      "ancres": [
+        270,
+        912
+      ],
+      "affectations_ancres": 1,
+      "max_voisins": 2,
+      "composante": 0,
+      "statut": "SAT"
+    }
+  ],
+  "K6": [
+    {
+      "coupures_testees": 0,
+      "ancres": null,
+      "affectations_ancres": 0,
+      "max_voisins": null,
+      "composante": 0,
+      "statut": "HORS_CLASSE",
+      "temoin_direct": "tout_allume"
+    }
+  ],
+  "K6_signes_purs": [
+    {
+      "coupures_testees": 0,
+      "ancres": null,
+      "affectations_ancres": 0,
+      "max_voisins": null,
+      "composante": 0,
+      "statut": "HORS_CLASSE",
+      "temoin_direct": "polarites"
+    }
+  ],
+  "composantes_mixtes": [
+    "HORS_CLASSE",
+    "UNSAT"
+  ],
+  "corde_1_4_7_positive": [
+    {
+      "coupures_testees": 32,
+      "ancres": null,
+      "affectations_ancres": 0,
+      "max_voisins": null,
+      "composante": 0,
+      "statut": "HORS_CLASSE",
+      "temoin_direct": "tout_allume"
+    }
+  ],
+  "corde_1_4_7_signee": {
+    "borne": "INCONNU",
+    "exact": "SAT",
+    "modeles": 101,
+    "eliminations": [
+      {
+        "coupures_testees": 32,
+        "ancres": null,
+        "affectations_ancres": 0,
+        "max_voisins": null,
+        "composante": 0,
+        "statut": "HORS_CLASSE"
+      }
+    ]
+  },
+  "triplets_ajoutes": 120,
+  "cordes_rejetees": [
+    [
+      1,
+      4,
+      7
+    ],
+    [
+      1,
+      4,
+      8
+    ],
+    [
+      1,
+      5,
+      8
+    ],
+    [
+      2,
+      5,
+      8
+    ],
+    [
+      2,
+      5,
+      9
+    ],
+    [
+      2,
+      6,
+      9
+    ],
+    [
+      3,
+      6,
+      9
+    ],
+    [
+      3,
+      6,
+      10
+    ],
+    [
+      3,
+      7,
+      10
+    ],
+    [
+      4,
+      7,
+      10
+    ]
+  ]
+}

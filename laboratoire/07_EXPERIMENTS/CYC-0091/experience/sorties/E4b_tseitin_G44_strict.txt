@@ -1,0 +1,21 @@
+G*_{4,4} : 45 faces, 90 arêtes, somme des charges = 7 (impaire)
+relache : d = 18 (etats visites 12220504)
+strict : PLAFOND d'états (150000001) au seuil 18
+      444.77 real       178.87 user       193.89 sys
+          3223027712  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            64920142  page reclaims
+                 203  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+              208498  voluntary context switches
+              752166  involuntary context switches
+            13594121  instructions retired
+             7428866  cycles elapsed
+             1147144  peak memory footprint

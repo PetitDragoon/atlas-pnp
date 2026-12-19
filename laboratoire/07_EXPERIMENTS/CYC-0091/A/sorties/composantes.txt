@@ -1,0 +1,7 @@
+r=1 : 6 états, 5 arêtes, 1 composantes, tailles [6] ; degré minimal sur les retournements : Q=2, F_3=2, F_5=2, F_7=2
+r=2 : 18 états, 21 arêtes, 1 composantes, tailles [18] ; degré minimal sur les retournements : Q=2, F_3=2, F_5=2, F_7=2
+r=3 : 54 états, 85 arêtes, 2 composantes, tailles [2, 52] ; degré minimal sur les retournements : Q=4, F_3=4, F_5=4, F_7=4
+r=4 : 162 états, 341 arêtes, 2 composantes, tailles [12, 150] ; degré minimal sur les retournements : Q=5, F_3=5, F_5=5, F_7=5
+r=5 : 486 états, 1365 arêtes, 2 composantes, tailles [54, 432] ; degré minimal sur les retournements : Q=6, F_3=6, F_5=6, F_7=6
+r=6 : 1458 états, 5461 arêtes, 3 composantes, tailles [2, 210, 1246] ; degré minimal sur les retournements : Q=7, F_3=6, F_5=7, F_7=6
+r=7 : 4374 états, 21845 arêtes, 3 composantes, tailles [18, 756, 3600] ; degré minimal sur les retournements : Q=8, F_3=6, F_5=8, F_7=6

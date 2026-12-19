@@ -1,0 +1,53 @@
+Python 3.14.8
+=== A3 · constantes
+  [OK] théorème 26, θ = 0.0539 : c_θ/κ² = 10858.9 > 584 ; c_θ/θ = 1.1887
+    θ = 0.0539 : hypothèse n ≥ 32Λ/(θ ln Λ) vraie à partir de log₂ n = 12 (entiers)
+  [OK]     et reste vraie de 12 à 299
+  [OK] théorème 26, θ = 0.5286 : c_θ/κ² = 1106.4 > 584 ; c_θ/θ = 1.1887
+    θ = 0.5286 : hypothèse n ≥ 32Λ/(θ ln Λ) vraie à partir de log₂ n = 8 (entiers)
+  [OK]     et reste vraie de 8 à 299
+  [OK] théorème 26, θ = 0.3333 : c_θ/κ² = 1754.5 > 584 ; c_θ/θ = 1.1887
+    θ = 0.3333 : hypothèse n ≥ 32Λ/(θ ln Λ) vraie à partir de log₂ n = 9 (entiers)
+  [OK]     et reste vraie de 9 à 299
+  [OK] max (ln Λ)⁴/Λ = 4.6888 = 256/e⁴ < 4,7
+  [OK] max (ln Λ)²/Λ = 0.5413 < 0,55 (ε_T < θ/2)
+  [OK] √Λ ≥ ln Λ sur ]0, 1000]
+  [OK] ε_T(log₂ n = 16, θ ≈ 0.0539) = 1.2538e-03
+  [OK] ε_T(log₂ log₂ n = 16) = 6.147e-06
+  [OK] théorème 27 : (3/2)·log₂ 3 = 2.37744 ≥ 2,377
+  [OK] théorème 28 : 1/34 = 0.02941 < 3/(4√2) − ½ = 0.03033, marge 9.18e-04 ; 1/33 = 0.030303, marge 2.71e-05
+  [OK] théorème 29 : A(16) = 2.63470, B(16) = 0.00879, κ₁ = 7.93049, κ₁/2 + 4,505/256 = 3.98284
+  [OK] théorème 29 : 9/N₀ + 3 ≤ 7,5 ≤ 0,03·256 (h ≤ 9,03·n/D)
+  [OK] théorème 29 : 9,03·2/12 = 1,505 ; 1,505 + 2 + 1 = 4,505
+  [OK] proposition 31 : 2·√(2·log₂3/6) = 1.4537 > 1,45
+  [OK] proposition 32 : 4/(1,1077 ln 2) = 5.2097, 3√· = 6.8474, (·−0,0038)/ln 2 = 9.8733, 9,8(ln 2)²/4 = 1.1771
+  [OK] proposition 7 : (9/16)/(13/4) = 9/52, 9/104 > 1/12
+  [OK] corollaire 9 : ⌈Q/6⌉ ≥ 16 dès Q ≥ 91, pas pour Q = 90
+=== A4 · lemme 22 sur le graphe de Heawood (plan de Fano)
+  [OK] BᵀB = 2I + J, donc σ₂ = √2, θ = 1 − √2/3
+    r = 2 : accord maximal 21 ≤ 30.90
+    r = 3 : accord maximal 15 ≤ 23.90
+    r = 4 : accord maximal 13 ≤ 20.40
+    r = 5 : accord maximal 10 ≤ 18.30
+    r = 6 : accord maximal 10 ≤ 16.90
+    r = 7 : accord maximal 10 ≤ 15.90
+  [OK] accord maximal ≤ M(2/r + σ₂/3) pour r = 2 à 7 (énumération complète)
+=== A5 · proposition 30 (clauses disjointes)
+  [OK] n = 1 à 80, 5 partages aléatoires chacun : r ≥ 2, équilibre tenu, q = 0, 2n/r ≤ 8
+    E : {3: 8.3, 5: 11.0, 8: 14.6, 12: 14.2, 30: 16.8, 80: 19.8}
+=== A6 · théorème 29 : construction gloutonne
+    (r, Q, n) = (3, 2, 2000), alea : équilibre True, h = 226, T + 2 = 226
+    (r, Q, n) = (4, 2, 3000), meme : équilibre True, h = 108, T + 2 = 108
+    (r, Q, n) = (2, 3, 1000), alea : équilibre True, h = 142, T + 2 = 143
+    (r, Q, n) = (2, 4, 2500), meme : équilibre True, h = 90, T + 2 = 91
+    (r, Q, n) = (3, 3, 4000), alea : équilibre True, h = 51, T + 2 = 52
+  [OK] équilibre tenu et h ≤ T + 2 dans les cinq cas (premier d admissible, ordre adverse)
+=== A7 · proposition 18 (i) : renumérotation du cube recopié
+  [OK] dist ≤ R − 1 ⟺ dist_k ≤ ⌈R/b⌉ − 1 sur 1120 couples (k, b ∈ {2, 3}, tout R)
+=== A2 · lemme 13 et théorème 14, probabilités exactes (méthode de l'auditeur)
+  [OK] lemme 13 (iii) : P exacte ≥ (g(Δ/4−ρ)/g(Δ/2+ρ))^(8ρ/Δ) ≥ N^(−8ρ/Δ), 284 cas ; rapport minimal à N^(−8ρ/Δ) pour ρ > 0 : 2.408
+  [OK] théorème 14 : E|U(ψ)| exacte (ordre des morceaux en 1/(k+1)) ≥ ½·N^(−8(R−1)/m_s)·|Far_s|, 120 cas ; rapport minimal 1.000
+=== A1 · rang minimal exact sur F_2 et F_3 contre les minorants
+  [OK] 661 cas (X, F_p) : théorème 4, prop. 10, théorème 14, prop. 21 ≤ plus grand sans cycle ≤ rang minimal exact sur F_p ; prop. 31 exacte ; sans cycle = rang minimal dans 661 cas
+
+Bilan : 28 vérifications, 0 échec(s) ; durée 13.5 s

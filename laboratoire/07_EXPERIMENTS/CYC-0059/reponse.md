@@ -1,0 +1,23 @@
+# CYC-0059 · Réponse d’auteur au contre-examen
+
+Le 28 novembre 2026. Les objections confirment la proposition locale du manuscrit d’empreinte SHA-256 `c1857d43dd93f7b8b113146f2c50d3ee414a659b424a4e3e258b766061caf4d9`. La hauteur minimale 6 et la longueur minimale 4 sont atteintes simultanément par le mot publié. Les autres représentants du même profil héritent des deux bornes inférieures. [Manuscrit relu](../../05_PROOFS/DRAFTS/CYC-0059.md) · [Contre-examen](critique.md).
+
+### Pourquoi la valeur 2 est-elle exclue ?
+
+Le quadruplet `0001 0000 0000 0000` donne bien \(D=2\) dans l’espace des masques libres. Ses poids \(1,0,0,0\) violent la conservation du flux. En sommant les quotas des sites d’une couche, les contributions horizontales s’annulent, et les deux flux verticaux donnent \((2|I_k|-16)-(2|I_{k+1}|-16)=0\). Les masques ont ainsi tous le même poids. Une jonction inégale coûte au moins deux bits, et une suite cyclique non constante présente au moins deux jonctions inégales. Il en résulte \(D<4\Rightarrow D=0\) pour tout état réalisable, quel que soit son poids.
+
+### Quelle information persiste sur le plateau ?
+
+C’est le profil étiqueté entier \(J_*=(\mathtt{0000},\mathtt{0401},\mathtt{0000},\mathtt{0401})\). Le contrôle des 903 supports cachés montre que, parmi les valeurs de \(|J_*\oplus\delta(C)|\), 123 valent 4 et toutes les autres valent au moins 6. Pour chacun des 123, le test complémentaire donne \(\delta(C)=0\). Le profil reste donc exactement \(J_*\) jusqu’à la première hausse. On peut réappliquer cette conclusion après tout mouvement de plateau, indépendamment des flèches horizontales ou des cycles devenus dirigés. La minoration de longueur couvre également toute orientation courante. La disjonction entre \(J_*\oplus S\) et \(S\oplus S\), vérifiée sur les 289 incréments et les 38 009 doubles sommes distinctes, exclut toute arrivée à zéro en trois pas ou moins, même au-dessus de 6. La présence de l’incrément nul dans \(S\) suffit à inclure les chemins de longueur inférieure dans ce calcul.
+
+### Les quatre retournements exigent-ils une réévaluation ?
+
+Oui. J’ai contrôlé le sens des cycles sur leurs supports simples en comptant, à chacun de leurs sommets, les sorties moins les entrées **sur le support**. Un support simple est dirigé dans l’un des deux sens exactement quand tous ces soldes valent zéro. Dans le mot initial, les deuxième, troisième et quatrième supports publiés présentent chacun un solde de \(+2\), respectivement aux sites 79, 47 et 64. Ils sont donc tous trois initialement illégaux. Le premier est dirigé. Sur les cinq états successifs, ce contrôle appliqué aux 903 supports retrouve respectivement 106, 111, 107, 110 et 106 supports dirigés. Le deuxième support devient dirigé dès le premier pas, le troisième est dirigé au moment du troisième pas et le quatrième au moment du quatrième pas. La vérification dans l’ordre exact des liaisons, avec la lecture fixée, donne \(4,6,4,4,0\). Les minorations et la sortie explicite utilisent ainsi les orientations appropriées à leurs quantificateurs. [Vérificateur](../../../experiences/glace_barriere_desaccord.py) · [Étapes enregistrées](../RESULTS/CYC-0059-barriere.json).
+
+### Jusqu’où les conclusions se transportent-elles ?
+
+Changer les flèches horizontales ou ajouter par XOR un masque commun aux quatre interfaces conserve \(J\). Pour toute orientation ainsi obtenue qui satisfait les quotas et la lecture, toute sortie de \(J_*\) vers \(D<4\) a longueur au moins quatre et pic au moins six. Le fait que les quatre cycles publiés soient successivement dirigés est une propriété supplémentaire du mot initial, à revérifier pour transporter son chemin.
+
+Le renversement global des flèches complémente le bit 0 et change donc de fibre de lecture. Une permutation de colonnes préserve les distances de Hamming, mais son action sur les liaisons horizontales et les supports cachés doit être établie avant d’appliquer un argument de symétrie. Un transport par isomorphisme exige la conservation des adjacences, de la lecture, des pas dirigés autorisés et de \(D\). Réduire l’ensemble des pas conserve les deux minorations. La sortie construite subsiste si ses quatre pas demeurent autorisés. Un catalogue étendu ou une autre période demande un nouveau contrôle.
+
+Le témoin tranche deux assertions universelles précises, celle d’une descente garantie en trois pas et celle d’une descente garantie sans hausse. La preuve ne décide ni l’existence d’une sortie pour chaque représentant de \(J_*\), ni l’existence d’un chemin de descente pour tout état de \(D>0\) avec longueur et hauteur libres. Le manuscrit gelé conserve la même empreinte après la réponse.

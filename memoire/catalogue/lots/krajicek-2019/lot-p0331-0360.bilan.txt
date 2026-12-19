@@ -1,0 +1,2 @@
+95 lignes ; énoncés numérotés couverts 12/14
+ligne 14 ([mise en arbre équilibré d’une preuve de Frege]) : type « transformation » hors liste

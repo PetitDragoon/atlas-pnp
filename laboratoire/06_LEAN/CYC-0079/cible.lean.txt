@@ -1,0 +1,5 @@
+(
+let R : Fin 5 → Fin 4 → Bool := fun r c => decide (r.val = c.val) || (decide (r.val = 4) && (decide (c.val = 2) || decide (c.val = 3)))
+let Poly : (n : Nat) → ((Fin n → Bool) → Bool) → Prop := fun n f => ∀ M : Fin n → Fin 5, ¬ (f (fun i => R (M i) 0) = f (fun i => R (M i) 1) ∧ f (fun i => R (M i) 1) = f (fun i => R (M i) 2) ∧ f (fun i => R (M i) 2) = f (fun i => R (M i) 3))
+∀ (n : Nat) (f : (Fin n → Bool) → Bool), Poly n f → f (fun _ => false) = false → ∃ i j : Fin n, ∀ x : Fin n → Bool, x i = true → x j = true → f x = true
+)

@@ -1,0 +1,2 @@
+101 lignes ; énoncés numérotés couverts 4/5
+ligne 11 ([représentation ensembliste d’une fonction booléenne]) : type « transformation » hors liste

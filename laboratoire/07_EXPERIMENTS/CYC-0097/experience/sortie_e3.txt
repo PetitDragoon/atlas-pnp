@@ -1,0 +1,19 @@
+B       n=1 exhaustif points=4 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 3} | non-détermination : 0
+B       n=2 exhaustif points=16 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 5} | non-détermination : 0
+B       n=3 échantillon points=3000 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=non calculé | tests max par |D| : {0: 1, 1: 7} | non-détermination : 0
+C3      n=1 exhaustif points=9 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 3} | non-détermination : 0
+C3      n=2 exhaustif points=81 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 5} | non-détermination : 0
+C3      n=3 échantillon points=3000 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=non calculé | tests max par |D| : {0: 1, 1: 7} | non-détermination : 0
+B2      n=1 exhaustif points=16 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 3, 2: 3} | non-détermination : 0
+B2      n=2 exhaustif points=256 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 5, 2: 7} | non-détermination : 0
+B2      n=3 échantillon points=3000 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=non calculé | tests max par |D| : {0: 1, 1: 7, 2: 11} | non-détermination : 0
+Lambda  n=1 exhaustif points=16 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 3} | non-détermination : 0
+Lambda  n=2 exhaustif points=256 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 5} | non-détermination : 0
+Lambda  n=3 échantillon points=3000 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=non calculé | tests max par |D| : {0: 1, 1: 7} | non-détermination : 0
+Pi3     n=1 exhaustif points=25 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 3, 2: 3} | non-détermination : 6
+Pi3     n=2 exhaustif points=625 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 5, 2: 7} | non-détermination : 72
+Pi3     n=3 échantillon points=3000 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=non calculé | tests max par |D| : {0: 1, 1: 7, 2: 11} | non-détermination : 139
+P(Z3)   n=1 exhaustif points=64 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 3, 2: 3} | non-détermination : 6
+P(Z3)   n=2 exhaustif points=4096 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=0 | tests max par |D| : {0: 1, 1: 5, 2: 7} | non-détermination : 72
+P(Z3)   n=3 échantillon points=3000 | écarts localisation=0 préfixes=0 tests>1+2n|D|=0 profondeur!=|D|=non calculé | tests max par |D| : {0: 1, 1: 7, 2: 11} | non-détermination : 6
+durée 4.0 s

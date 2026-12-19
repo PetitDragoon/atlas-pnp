@@ -1,0 +1,3682 @@
+[
+  [
+    "2026-11-29-contre-audit-du-contour-et-des-croisements",
+    "éprouve le routage, le contour et l’extraction depuis une formule non planaire de",
+    "2026-11-29-compter-sur-le-cercle-sans-croisement"
+  ],
+  [
+    "2026-11-29-glace-connexite-periode-six",
+    "prolonge la mobilité en période six par des trajets complets depuis deux familles uniformes dans",
+    "2026-11-29-glace-mobilite-au-plafond-douze"
+  ],
+  [
+    "2026-11-29-glace-connexite-periode-six",
+    "éprouve en période six la descente en distance employée pour la fibre de période quatre dans",
+    "2026-11-29-glace-decagones-et-connexite-de-la-fibre"
+  ],
+  [
+    "2026-11-29-glace-connexite-periode-six",
+    "utilise la borne inférieure de douze pour la paire de références étudiée dans",
+    "2026-11-28-glace-seuil-cycles-deux-orientations"
+  ],
+  [
+    "2026-11-29-glace-mobilite-au-plafond-douze",
+    "compare la mobilité en période six à la connexité établie en période quatre dans",
+    "2026-11-29-glace-decagones-et-connexite-de-la-fibre"
+  ],
+  [
+    "2026-11-29-glace-mobilite-au-plafond-douze",
+    "utilise le contrôle de la longueur du premier mouvement depuis P démontré dans",
+    "2026-11-28-glace-seuil-cycles-deux-orientations"
+  ],
+  [
+    "2026-11-29-glace-decagones-et-connexite-de-la-fibre",
+    "étend à la fibre entière en période quatre le seuil exact pour la paire de références de",
+    "2026-11-28-glace-seuil-cycles-deux-orientations"
+  ],
+  [
+    "2026-11-29-glace-decagones-et-connexite-de-la-fibre",
+    "établit la connexité de la fibre étiquetée étudiée dans",
+    "2026-11-28-glace-connexite-globale-au-plafond-huit"
+  ],
+  [
+    "2026-11-29-glace-decagones-et-connexite-de-la-fibre",
+    "étend à tous les poids et désaccords la connexité vérifiée sur les 720 profils de",
+    "2026-11-29-glace-couverture-des-720-profils"
+  ],
+  [
+    "2026-11-29-glace-couverture-des-720-profils",
+    "étend aux 720 profils de désaccord quatre le raccord démontré pour un profil dans",
+    "2026-11-28-glace-raccord-du-profil-0401"
+  ],
+  [
+    "2026-11-29-glace-couverture-des-720-profils",
+    "utilise les secteurs de poids extrême et les masques égaux reliés dans",
+    "2026-11-28-glace-connexite-globale-au-plafond-huit"
+  ],
+  [
+    "2026-11-28-glace-raccord-du-profil-0401",
+    "résout la question de couverture du profil de poids huit laissée par",
+    "2026-11-28-glace-barriere-du-desaccord"
+  ],
+  [
+    "2026-11-28-glace-raccord-du-profil-0401",
+    "utilise les composantes de couches et les familles rattachées à P dans",
+    "2026-11-28-glace-connexite-globale-au-plafond-huit"
+  ],
+  [
+    "2026-11-28-marge-stricte-couverture-support-masque",
+    "précise la première inégalité ouverte après le transfert conditionnel de",
+    "2026-11-28-gap-mcsp-restriction-entre-longueurs"
+  ],
+  [
+    "2026-11-28-marge-stricte-couverture-support-masque",
+    "prolonge le certificat affine par un rayon de mots de faible poids dans le support masqué étudié à partir de",
+    "30-certificats-affines-gap-mcsp"
+  ],
+  [
+    "2026-11-28-marge-stricte-couverture-support-masque",
+    "compare la condition cryptographique explicite à la barrière des propriétés naturelles de",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-11-28-gap-mcsp-restriction-entre-longueurs",
+    "précise le plafond à longueur fixée et résout le transfert entre longueurs laissé ouvert dans",
+    "2026-11-28-blocage-plafond-sous-le-seuil-de-magnification"
+  ],
+  [
+    "2026-11-28-gap-mcsp-restriction-entre-longueurs",
+    "prolonge le transfert du masque quadratique sur le quotient étudié dans",
+    "40-masque-quadratique-du-quotient-affine"
+  ],
+  [
+    "2026-11-28-gap-mcsp-restriction-entre-longueurs",
+    "applique aux seuils restreints le théorème de magnification exposé dans",
+    "07-magnification"
+  ],
+  [
+    "2026-11-28-cercle-cache-paire-signee",
+    "précise quand aucun support parasite ne peut tromper le reconnaisseur de",
+    "2026-11-28-cercle-cache-et-regles-transversales"
+  ],
+  [
+    "2026-11-28-cercle-cache-paire-signee",
+    "prolonge au DIMACS anonyme le comptage par paire signée de",
+    "2026-11-28-quatre-regles-et-deux-lampes-communes"
+  ],
+  [
+    "veille-cikp-2008/README",
+    "compare le coût des tirages nécessaires à une décision par témoin unique avec le test de positivité du compte exact de",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "veille-cikp-2008/README",
+    "précise pourquoi la promesse finale sur le nombre de témoins laisse ouverts les comptes intermédiaires du procédé étudié dans",
+    "openai-math-378/README"
+  ],
+  [
+    "veille-cikp-2008/README",
+    "complète la comparaison des réductions aléatoires de Valiant et Vazirani dans la bibliographie de",
+    "2026-11-28-panorama-p-contre-np"
+  ],
+  [
+    "2026-11-28-deux-minima-sur-base-2cnf-minimale",
+    "généralise à toute 2-CNF minimale les deux minima du cercle de",
+    "2026-11-28-partage-interne-et-deductions-quaternaires"
+  ],
+  [
+    "2026-11-28-deux-minima-sur-base-2cnf-minimale",
+    "utilise le lemme de restriction et le certificat local vérifiés dans",
+    "2026-11-28-lean-deux-minima-quaternaires"
+  ],
+  [
+    "2026-11-28-transferts-entre-cycles",
+    "éprouve sur le cercle à une transversale le sélecteur de",
+    "32-choisir-arbre-et-supports"
+  ],
+  [
+    "2026-11-28-transferts-entre-cycles",
+    "rejoue avec le moteur du cycle 6 le témoin hors du domaine du détecteur de",
+    "2026-11-28-deux-voisins-apres-coupure"
+  ],
+  [
+    "2026-11-28-transferts-entre-cycles",
+    "précise à quel moment le banc du cycle 33 pouvait reprendre le critère de",
+    "2026-11-28-autarcies-par-occurrences-binaires"
+  ],
+  [
+    "2026-11-28-transferts-entre-cycles",
+    "rapproche les tests par paires sur les lampes du témoin de parités circulantes de",
+    "43-cristallographie-tomographie-et-sat"
+  ],
+  [
+    "2026-11-28-transferts-entre-cycles",
+    "rapproche la fermeture des égalités dans les blocs SAT du cas de la glace à deux états de",
+    "2026-11-28-glace-ponderee-seuil-trois-etats"
+  ],
+  [
+    "2026-11-28-panorama-p-contre-np",
+    "prolonge la présentation de l’énoncé classique par les publications, tentatives et transferts autour de",
+    "01-probleme"
+  ],
+  [
+    "2026-11-28-panorama-p-contre-np",
+    "compare le transfert exact sur les réels ordonnés au passage arithmétique vers le booléen étudié dans",
+    "12-vp-vnp"
+  ],
+  [
+    "2026-11-28-panorama-p-contre-np",
+    "précise la place du comptage sous-exponentiel dans les tentatives de décider SAT recensées autour de",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "45ck-p-np-research/README",
+    "compare les signatures d’existence aux tables de comptage décrites dans",
+    "19-comptage-structure"
+  ],
+  [
+    "45ck-p-np-research/README",
+    "illustre par un témoin fini l’intérêt du contrôle indépendant décrit dans",
+    "21-benchmark-certificats"
+  ],
+  [
+    "11-sat-sous-exponentiel",
+    "éclaire par un algorithme sous-exponentiel le problème complet de",
+    "01-probleme"
+  ],
+  [
+    "14-limites-compression",
+    "borne le coût d’une variante de l’interpolation étudiée dans",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "11-sat-sous-exponentiel",
+    "motive, comme point de départ algorithmique, l’étude de",
+    "08-comptage-bornes"
+  ],
+  [
+    "08-comptage-bornes",
+    "illustre une autre application du lien entre algorithmes et bornes présenté dans",
+    "06-williams"
+  ],
+  [
+    "05-circuits",
+    "mesure dans le modèle booléen un coût différent de celui étudié dans",
+    "12-vp-vnp"
+  ],
+  [
+    "07-magnification",
+    "éprouve une voie vers des bornes booléennes générales contre les distinctions de",
+    "03-preuves-naturelles"
+  ],
+  [
+    "04-algebrisation",
+    "étend l’analyse par oracles introduite dans",
+    "02-relativisation"
+  ],
+  [
+    "09-complexite-preuves",
+    "situe la portée du système de preuve particulier étudié dans",
+    "10-parites"
+  ],
+  [
+    "13-decouverte-ia",
+    "illustre la recherche de témoins que l’on peut contrôler selon les principes de",
+    "18-audit-formel"
+  ],
+  [
+    "18-audit-formel",
+    "éprouve, par une méthode de lecture des formalisations, les annonces de",
+    "12-vp-vnp"
+  ],
+  [
+    "14-limites-compression",
+    "motive les contrôles de représentation décrits dans",
+    "15-controles-representation"
+  ],
+  [
+    "16-coupures-affines",
+    "renforce le contre-exemple à une seule coupure présenté dans",
+    "15-controles-representation"
+  ],
+  [
+    "17-clauses-mixtes",
+    "ajoute des contraintes non linéaires au cas facile analysé dans",
+    "16-coupures-affines"
+  ],
+  [
+    "10-parites",
+    "compare un autre usage de la structure linéaire avec le comptage traité dans",
+    "17-clauses-mixtes"
+  ],
+  [
+    "19-comptage-structure",
+    "compare la méthode publiée qu’il décrit avec celle de",
+    "17-clauses-mixtes"
+  ],
+  [
+    "19-comptage-structure",
+    "justifie de mesurer les objets intermédiaires évoqués dans",
+    "14-limites-compression"
+  ],
+  [
+    "20-recette-laboratoire",
+    "met en pratique le contrôle de correspondance préconisé dans",
+    "18-audit-formel"
+  ],
+  [
+    "20-recette-laboratoire",
+    "vérifie le principe de comptage à deux événements utilisé dans",
+    "17-clauses-mixtes"
+  ],
+  [
+    "21-benchmark-certificats",
+    "reprend le contrôle séparé des comptes mis en évidence dans",
+    "20-recette-laboratoire"
+  ],
+  [
+    "21-benchmark-certificats",
+    "relie le contrôle des projections au contre-exemple d’indépendance collective exposé dans",
+    "17-clauses-mixtes"
+  ],
+  [
+    "khanukov-p-np2/README",
+    "applique la lecture du type exact d’un théorème expliquée dans",
+    "18-audit-formel"
+  ],
+  [
+    "khanukov-p-np2/README",
+    "emploie pour ses solveurs le partage de sorties décrit dans",
+    "05-circuits"
+  ],
+  [
+    "DominicBreuker-p_versus_np/README",
+    "réfute un axiome en appliquant le contrôle de correspondance décrit dans",
+    "18-audit-formel"
+  ],
+  [
+    "DominicBreuker-p_versus_np/README",
+    "illustre pourquoi compter des fonctions difficiles laisse ouverte la borne sur une fonction explicite étudiée dans",
+    "05-circuits"
+  ],
+  [
+    "khanukov-p-np2/README",
+    "laisse à démontrer une hypothèse de borne sur les circuits, alors qu’un circuit constant réfute l’axiome de",
+    "DominicBreuker-p_versus_np/README"
+  ],
+  [
+    "22-fusion-clauses-parites",
+    "complète par une règle de fusion, qui conserve la dépendance collective, l’exemple de",
+    "17-clauses-mixtes"
+  ],
+  [
+    "26-recurrence-tests-et-largeur",
+    "vérifie les fibres de la fusion et mesure les limites des tables proposées dans",
+    "22-fusion-clauses-parites"
+  ],
+  [
+    "26-recurrence-tests-et-largeur",
+    "compare des familles de tables denses avec le cas, où même les clés positives sont nombreuses, de",
+    "23-largeur-clique-privee"
+  ],
+  [
+    "23-largeur-clique-privee",
+    "précise par une famille où tous les arbres imposent une grande table explicite la limite de",
+    "22-fusion-clauses-parites"
+  ],
+  [
+    "24-comptage-clique-privee",
+    "compte par symétrie la famille dont les tables explicites sont minorées dans",
+    "23-largeur-clique-privee"
+  ],
+  [
+    "23-largeur-clique-privee",
+    "isole une restriction de modèle absente de la prémisse de magnification étudiée dans",
+    "07-magnification"
+  ],
+  [
+    "24-comptage-clique-privee",
+    "illustre sur une famille explicite la nécessité de préciser le modèle de la borne comme dans",
+    "DominicBreuker-p_versus_np/README"
+  ],
+  [
+    "25-promesse-magnification",
+    "précise le seuil supérieur de la promesse dans",
+    "07-magnification"
+  ],
+  [
+    "25-promesse-magnification",
+    "distingue une implication établie de sa prémisse ouverte, comme l’analyse de",
+    "khanukov-p-np2/README"
+  ],
+  [
+    "23-largeur-clique-privee",
+    "étend aux tables limitées aux clés positives l’obstruction de largeur des tables denses de",
+    "26-recurrence-tests-et-largeur"
+  ],
+  [
+    "27-gap-mcsp-portes-non-affines",
+    "éprouve une minoration sur les DAG généraux aux seuils fixés dans",
+    "25-promesse-magnification"
+  ],
+  [
+    "30-certificats-affines-gap-mcsp",
+    "établit la minoration proposée dans",
+    "27-gap-mcsp-portes-non-affines"
+  ],
+  [
+    "31-partage-certificats-gap-mcsp",
+    "réfute deux renforcements de la minoration démontrée dans",
+    "30-certificats-affines-gap-mcsp"
+  ],
+  [
+    "33-partitions-affines-tables-oui",
+    "compte les blocs d’ancres et les portes variables pour traiter le partage observé dans",
+    "31-partage-certificats-gap-mcsp"
+  ],
+  [
+    "33-partitions-affines-tables-oui",
+    "compare une minoration simultanée candidate à la borne ponctuelle de",
+    "30-certificats-affines-gap-mcsp"
+  ],
+  [
+    "34-gain-partage-simplexe-gap-mcsp",
+    "démontre le lemme de partage soumis dans",
+    "33-partitions-affines-tables-oui"
+  ],
+  [
+    "34-gain-partage-simplexe-gap-mcsp",
+    "quantifie aux mêmes paramètres le gain additif sur la borne de volume de",
+    "30-certificats-affines-gap-mcsp"
+  ],
+  [
+    "36-distinction-tables-masquees-gap-mcsp",
+    "prolonge, en visant un coût total superlinéaire après son plafond, la borne de partage de",
+    "34-gain-partage-simplexe-gap-mcsp"
+  ],
+  [
+    "36-distinction-tables-masquees-gap-mcsp",
+    "utilise les seuils et le côté NON strict étudiés dans",
+    "25-promesse-magnification"
+  ],
+  [
+    "27-gap-mcsp-portes-non-affines",
+    "compte une ressource du séparateur général là où le cycle précédent comptait les écritures dans",
+    "23-largeur-clique-privee"
+  ],
+  [
+    "28-supports-sat-par-resolution",
+    "remplace la table dense par les clauses exactes sur la clique binaire étudiée dans",
+    "26-recurrence-tests-et-largeur"
+  ],
+  [
+    "28-supports-sat-par-resolution",
+    "retrouve par conditionnement le rôle des ensembles de variables traitables étudiés dans",
+    "45ck-p-np-research/README"
+  ],
+  [
+    "29-fusion-projection-diagrammes-sat",
+    "isole l’oubli comme obstacle pour une autre représentation que celle de",
+    "28-supports-sat-par-resolution"
+  ],
+  [
+    "29-fusion-projection-diagrammes-sat",
+    "précise la dépendance du minorant au choix de l’arbre, à comparer avec le minorant sur tous les arbres de",
+    "23-largeur-clique-privee"
+  ],
+  [
+    "32-choisir-arbre-et-supports",
+    "applique, à partir des clauses, le format binaire de",
+    "28-supports-sat-par-resolution"
+  ],
+  [
+    "32-choisir-arbre-et-supports",
+    "retrouve un ordre certifié en partant des seules clauses du compteur étudié dans",
+    "29-fusion-projection-diagrammes-sat"
+  ],
+  [
+    "32-choisir-arbre-et-supports",
+    "étend à une famille de contraintes ternaires signées l’obstruction aux clés explicites de",
+    "23-largeur-clique-privee"
+  ],
+  [
+    "35-compression-non-constante-aux-fusions",
+    "remplace par une CNF puis un intervalle les tables non constantes du même arbre étudié dans",
+    "32-choisir-arbre-et-supports"
+  ],
+  [
+    "35-compression-non-constante-aux-fusions",
+    "généralise la projection par résolution sous une condition de largeur au-delà de",
+    "28-supports-sat-par-resolution"
+  ],
+  [
+    "35-compression-non-constante-aux-fusions",
+    "montre une parité gardée compacte en diagramme ordonné et difficile en CNF, à rapprocher de",
+    "29-fusion-projection-diagrammes-sat"
+  ],
+  [
+    "38-quotient-et-tests-tables-masquees",
+    "précise, par le coût du quotient, les deux maxima sous budget et un contre-exemple à une longueur admissible, l’analyse de",
+    "36-distinction-tables-masquees-gap-mcsp"
+  ],
+  [
+    "38-quotient-et-tests-tables-masquees",
+    "isole l’écart entre le budget N log₂ N et le seuil requis par",
+    "25-promesse-magnification"
+  ],
+  [
+    "39-detection-parite-masquee",
+    "compile directement la parité gardée qui bloquait",
+    "35-compression-non-constante-aux-fusions"
+  ],
+  [
+    "41-substituer-les-copies-avant-parite",
+    "retrouve les portes de parité en substituant les copies qui bloquaient",
+    "39-detection-parite-masquee"
+  ],
+  [
+    "41-substituer-les-copies-avant-parite",
+    "rapproche, par le même bord conservé, la substitution des copies de la compression étudiée dans",
+    "35-compression-non-constante-aux-fusions"
+  ],
+  [
+    "41-substituer-les-copies-avant-parite",
+    "prolonge par deux présentations du même support les contrôles de",
+    "15-controles-representation"
+  ],
+  [
+    "39-detection-parite-masquee",
+    "retrouve des équations de parité à partir de clauses avant la projection de",
+    "22-fusion-clauses-parites"
+  ],
+  [
+    "39-detection-parite-masquee",
+    "éprouve la sensibilité au recodage sur le même sélecteur que",
+    "32-choisir-arbre-et-supports"
+  ],
+  [
+    "40-masque-quadratique-du-quotient-affine",
+    "sépare deux écarts de distinction sur les coordonnées construites dans",
+    "38-quotient-et-tests-tables-masquees"
+  ],
+  [
+    "40-masque-quadratique-du-quotient-affine",
+    "précise une majoration qui suffirait au transfert proposé dans",
+    "36-distinction-tables-masquees-gap-mcsp"
+  ],
+  [
+    "42-deux-avantages-au-meme-n",
+    "éprouve la somme des deux maxima à une première longueur admissible et borne leurs projections en croissance dans",
+    "40-masque-quadratique-du-quotient-affine"
+  ],
+  [
+    "42-deux-avantages-au-meme-n",
+    "relève un test cubique du quotient sur les tables grâce aux budgets établis dans",
+    "38-quotient-et-tests-tables-masquees"
+  ],
+  [
+    "43-cristallographie-tomographie-et-sat",
+    "identifie par les tranches affines le port de garde du témoin de",
+    "41-substituer-les-copies-avant-parite"
+  ],
+  [
+    "2026-11-28-regles-ternaires-dans-la-nature",
+    "compare un motif de glace protonique et des observations par quartets aux pistes de",
+    "43-cristallographie-tomographie-et-sat"
+  ],
+  [
+    "2026-11-28-regles-ternaires-dans-la-nature",
+    "teste sur deux oxygènes si un mot de bord a une extension, comme dans",
+    "44-tomographie-parite-et-mot-manquant"
+  ],
+  [
+    "43-cristallographie-tomographie-et-sat",
+    "compare des systèmes aux mêmes recouvrements triples pour prolonger le contrôle des dépendances de",
+    "17-clauses-mixtes"
+  ],
+  [
+    "44-tomographie-parite-et-mot-manquant",
+    "remplace l’énumération du petit témoin de tomographie proposé dans",
+    "43-cristallographie-tomographie-et-sat"
+  ],
+  [
+    "44-tomographie-parite-et-mot-manquant",
+    "retrouve la garde du bloc dont les portes OU et ET faisaient refuser le détecteur de",
+    "41-substituer-les-copies-avant-parite"
+  ],
+  [
+    "45-reperer-le-bloc-cache",
+    "teste un repérage automatique du bloc fourni à",
+    "44-tomographie-parite-et-mot-manquant"
+  ],
+  [
+    "46-recabler-le-compteur-de-parite",
+    "éprouve sur un câblage équivalent le sélecteur figé dans",
+    "45-reperer-le-bloc-cache"
+  ],
+  [
+    "47-localiser-le-compteur-par-ses-quatre-fils",
+    "retrouve par coupure et projection le témoin perdu dans",
+    "46-recabler-le-compteur-de-parite"
+  ],
+  [
+    "48-masses-des-profils-quadratiques-cubiques",
+    "calcule par orbites les deux distances sur la projection étudiée dans",
+    "42-deux-avantages-au-meme-n"
+  ],
+  [
+    "48-masses-des-profils-quadratiques-cubiques",
+    "prolonge en amont, en appariant les fibres du profil avant lui, le masque quadratique de",
+    "40-masque-quadratique-du-quotient-affine"
+  ],
+  [
+    "49-parite-par-groupes-de-portes",
+    "reconnaît les étages du contre-exemple OU/ET de",
+    "41-substituer-les-copies-avant-parite"
+  ],
+  [
+    "49-parite-par-groupes-de-portes",
+    "retrouve les étages sans orienter les fils du montage de",
+    "46-recabler-le-compteur-de-parite"
+  ],
+  [
+    "49-parite-par-groupes-de-portes",
+    "compose des parités à trois fils pour retrouver le compteur localisé à quatre fils dans",
+    "47-localiser-le-compteur-par-ses-quatre-fils"
+  ],
+  [
+    "2026-11-28-un-fil-du-compteur-sert-au-decor",
+    "teste ce qui arrive quand une règle extérieure utilise un fil intérieur du compteur de",
+    "47-localiser-le-compteur-par-ses-quatre-fils"
+  ],
+  [
+    "50-effectifs-et-frequences-des-profils",
+    "calcule les effectifs et teste une condition suffisante sur les masses proposées dans",
+    "48-masses-des-profils-quadratiques-cubiques"
+  ],
+  [
+    "50-effectifs-et-frequences-des-profils",
+    "quantifie chaque fibre de la projection mixte construite dans",
+    "42-deux-avantages-au-meme-n"
+  ],
+  [
+    "2026-11-28-plusieurs-fils-du-compteur",
+    "retrouve le compteur avec deux dérivations qui mettait en échec la recherche de",
+    "2026-11-28-un-fil-du-compteur-sert-au-decor"
+  ],
+  [
+    "2026-11-28-glace-fleche-forcee",
+    "étend au réseau périodique les deux oxygènes étudiés dans",
+    "2026-11-28-regles-ternaires-dans-la-nature"
+  ],
+  [
+    "2026-11-28-glace-fleche-forcee",
+    "vérifie les 256 mots d'un bord avec le projecteur de",
+    "44-tomographie-parite-et-mot-manquant"
+  ],
+  [
+    "52-collisions-du-profil-cubique",
+    "distingue la variation de la collision sur les classes des profils étudiées dans",
+    "50-effectifs-et-frequences-des-profils"
+  ],
+  [
+    "52-collisions-du-profil-cubique",
+    "isole la marginale cubique de la projection mixte définie dans",
+    "48-masses-des-profils-quadratiques-cubiques"
+  ],
+  [
+    "2026-11-28-parite-deux-clauses-impliquees",
+    "précise la sensibilité aux clauses impliquées du compilateur de",
+    "49-parite-par-groupes-de-portes"
+  ],
+  [
+    "2026-11-28-parite-deux-clauses-impliquees",
+    "retrouve le bloc entier dans les deux variantes par le localiseur de",
+    "2026-11-28-plusieurs-fils-du-compteur"
+  ],
+  [
+    "2026-11-28-deux-lampes-equilibrees",
+    "relie à 3-SAT l'impossibilité de combiner les observations individuelles étudiées dans",
+    "2026-11-28-plusieurs-fils-du-compteur"
+  ],
+  [
+    "2026-11-28-deux-lampes-equilibrees",
+    "complète par l’équilibre exact des marges le problème de décision sur deux ports de",
+    "39-detection-parite-masquee"
+  ],
+  [
+    "53-autarcies-privees-et-parite",
+    "retire les deux privés qui masquent la chaîne dans",
+    "49-parite-par-groupes-de-portes"
+  ],
+  [
+    "53-autarcies-privees-et-parite",
+    "explique le refus par autarcies et retrouve un chemin de redondance dans",
+    "2026-11-28-parite-deux-clauses-impliquees"
+  ],
+  [
+    "54-loi-du-poids-cubique-dans-la-boule",
+    "décompose par faces et par couplages la loi de poids proposée dans",
+    "52-collisions-du-profil-cubique"
+  ],
+  [
+    "54-loi-du-poids-cubique-dans-la-boule",
+    "compte les composantes binomiales du vecteur cubique complet au-delà du profil projeté de",
+    "50-effectifs-et-frequences-des-profils"
+  ],
+  [
+    "2026-11-28-garantie-decoupage-et-quota",
+    "éprouve la recherche d'un découpage logarithmique après double allumage dans",
+    "2026-11-28-deux-lampes-equilibrees"
+  ],
+  [
+    "2026-11-28-solveur-quotas-et-branchements",
+    "implémente et mesure sur les clauses brutes une garantie de branchement proposée dans",
+    "2026-11-28-garantie-decoupage-et-quota"
+  ],
+  [
+    "2026-11-28-deux-voisins-apres-coupure",
+    "décide par élimination le cercle qui dépassait le budget de",
+    "2026-11-28-solveur-quotas-et-branchements"
+  ],
+  [
+    "2026-11-28-cercle-cache-et-regles-transversales",
+    "décide le cercle à corde signée et explique la difficulté des transversales arbitraires du témoin de",
+    "2026-11-28-deux-voisins-apres-coupure"
+  ],
+  [
+    "2026-11-28-autarcies-par-occurrences-binaires",
+    "retrouve depuis les DIMACS entiers les domaines des deux témoins de",
+    "53-autarcies-privees-et-parite"
+  ],
+  [
+    "2026-11-28-glace-apres-propagation",
+    "rejoue à stabilisation les extinctions et isole le premier écart avec le flot du bilan",
+    "2026-11-28-glace-fleche-forcee"
+  ],
+  [
+    "2026-11-28-biais-cubique-et-paires",
+    "isole le premier biais et apparie les fonctions de la famille de couplages de",
+    "54-loi-du-poids-cubique-dans-la-boule"
+  ],
+  [
+    "55-masquer-les-binaires-du-tore",
+    "remplace la signature de largeur éprouvée dans",
+    "2026-11-28-autarcies-par-occurrences-binaires"
+  ],
+  [
+    "55-masquer-les-binaires-du-tore",
+    "masque puis retrouve le domaine du tore construit dans",
+    "53-autarcies-privees-et-parite"
+  ],
+  [
+    "2026-11-28-glace-quatrieme-coupe",
+    "démontre la minimalité en période deux et classifie les erreurs du filtre de",
+    "2026-11-28-glace-apres-propagation"
+  ],
+  [
+    "2026-11-28-couplage-par-masques-cubiques",
+    "compare les couplages de même surcoût au masque unique de",
+    "2026-11-28-biais-cubique-et-paires"
+  ],
+  [
+    "56-autarcie-du-tore-sous-clauses-impliquees",
+    "récupère les deux supports distincts qui bloquaient",
+    "55-masquer-les-binaires-du-tore"
+  ],
+  [
+    "56-autarcie-du-tore-sous-clauses-impliquees",
+    "précise l’effet des conséquences redondantes déjà observé dans",
+    "2026-11-28-parite-deux-clauses-impliquees"
+  ],
+  [
+    "2026-11-28-glace-huit-lectures-toutes-periodes",
+    "précise par une obstruction uniforme, qui lui échappe, la portée de la quatrième coupe étudiée dans",
+    "2026-11-28-glace-quatrieme-coupe"
+  ],
+  [
+    "2026-11-28-masse-relative-et-somme-signee",
+    "borne au rayon exact la contribution des petites tailles au biais de",
+    "2026-11-28-biais-cubique-et-paires"
+  ],
+  [
+    "2026-11-28-masse-relative-et-somme-signee",
+    "sépare sur deux familles de signes opposés les deux sommes introduites dans",
+    "2026-11-28-couplage-par-masques-cubiques"
+  ],
+  [
+    "2026-11-28-masse-relative-et-somme-signee",
+    "exprime le premier moment en influences de la dérivée seconde de",
+    "54-loi-du-poids-cubique-dans-la-boule"
+  ],
+  [
+    "2026-11-28-orientations-49-50",
+    "isole la première des six transitions de coût issues de",
+    "2026-11-28-masse-relative-et-somme-signee"
+  ],
+  [
+    "2026-11-28-orientations-49-50",
+    "certifie les deux tailles minimales des partenaires de",
+    "2026-11-28-biais-cubique-et-paires"
+  ],
+  [
+    "57-sondes-binaires-et-gardes-fraiches",
+    "retrouve le domaine du témoin à 1 597 clauses conservé dans",
+    "56-autarcie-du-tore-sous-clauses-impliquees"
+  ],
+  [
+    "57-sondes-binaires-et-gardes-fraiches",
+    "utilise la décision exacte des résidus de largeur au plus deux étudiés dans",
+    "28-supports-sat-par-resolution"
+  ],
+  [
+    "2026-11-28-solde-du-passage-au-rayon-prescrit",
+    "déduit le solde de l’union après comptage des recouvrements avec la famille de",
+    "2026-11-28-orientations-49-50"
+  ],
+  [
+    "2026-11-28-solde-du-passage-au-rayon-prescrit",
+    "isole par classe le reste signé du premier des six passages de",
+    "2026-11-28-masse-relative-et-somme-signee"
+  ],
+  [
+    "2026-11-28-solde-du-passage-au-rayon-prescrit",
+    "raffine les classes des trois pivots en un graphe entre deux couches de coûts de",
+    "2026-11-28-couplage-par-masques-cubiques"
+  ],
+  [
+    "58-tores-croissants-et-directions",
+    "remplace les vérifications à 71 noms utilisées dans",
+    "57-sondes-binaires-et-gardes-fraiches"
+  ],
+  [
+    "58-tores-croissants-et-directions",
+    "généralise les tores à domaine fourni étudiés dans",
+    "53-autarcies-privees-et-parite"
+  ],
+  [
+    "2026-11-28-masse-des-sources-a-controles-multiples",
+    "conserve le double comptage et réfute le plafond par source proposé dans",
+    "2026-11-28-solde-du-passage-au-rayon-prescrit"
+  ],
+  [
+    "2026-11-28-masse-des-sources-a-controles-multiples",
+    "compare les volumes à taille égale par une injection après restriction, en prolongement de",
+    "2026-11-28-masse-relative-et-somme-signee"
+  ],
+  [
+    "2026-11-28-masse-des-sources-a-controles-multiples",
+    "mesure les exceptions au rayon prescrit des deux repères de",
+    "2026-11-28-orientations-49-50"
+  ],
+  [
+    "2026-11-28-cercle-et-trio-de-regles",
+    "compte les recouvrements des règles ajoutées au cercle de",
+    "2026-11-28-cercle-cache-et-regles-transversales"
+  ],
+  [
+    "2026-11-28-cercle-et-trio-de-regles",
+    "sélectionne les intersections triples après le premier comptage d’inclusion-exclusion de",
+    "20-recette-laboratoire"
+  ],
+  [
+    "2026-11-28-pequalnp-circuits-coupures-et-parites",
+    "compare la minimalité d’un circuit donné aux passages entre fonctions étudiés dans",
+    "2026-11-28-orientations-49-50"
+  ],
+  [
+    "2026-11-28-pequalnp-circuits-coupures-et-parites",
+    "rapproche le rang des tables d’ensembles indépendants du rang calculé dans",
+    "16-coupures-affines"
+  ],
+  [
+    "2026-11-28-pequalnp-circuits-coupures-et-parites",
+    "complète par le minorant de Pang l’état des travaux sur",
+    "10-parites"
+  ],
+  [
+    "2026-11-28-pequalnp-circuits-coupures-et-parites",
+    "compare les statistiques d’ordre supérieur avec le témoin fini de",
+    "2026-11-28-cercle-et-trio-de-regles"
+  ],
+  [
+    "59-cloture-tores-comptage-signe",
+    "clôt l’extension en taille étudiée dans",
+    "58-tores-croissants-et-directions"
+  ],
+  [
+    "60-decision-du-bord-et-cout-du-retrait",
+    "compare son gain sur la décision avec le détecteur par comptage de",
+    "59-cloture-tores-comptage-signe"
+  ],
+  [
+    "60-decision-du-bord-et-cout-du-retrait",
+    "réemploie pour une décision au bord la méthode structurelle de",
+    "58-tores-croissants-et-directions"
+  ],
+  [
+    "2026-11-28-quatre-regles-et-deux-lampes-communes",
+    "traite le premier cas de quatre règles laissé ouvert par",
+    "2026-11-28-cercle-et-trio-de-regles"
+  ],
+  [
+    "2026-11-28-quatre-regles-et-deux-lampes-communes",
+    "reconnaît un quota de deux lampes en complément de",
+    "2026-11-28-garantie-decoupage-et-quota"
+  ],
+  [
+    "61-binaires-et-tomographie-du-cycle-attache",
+    "ajoute une référence binaire à la comparaison de",
+    "60-decision-du-bord-et-cout-du-retrait"
+  ],
+  [
+    "61-binaires-et-tomographie-du-cycle-attache",
+    "réemploie la projection du support sur un bloc cette fois localisé depuis le fichier de",
+    "44-tomographie-parite-et-mot-manquant"
+  ],
+  [
+    "2026-11-28-solde-du-complement-par-degre",
+    "traite, en détectant les contrôles masqués par un bloc XOR, le complément de",
+    "2026-11-28-masse-des-sources-a-controles-multiples"
+  ],
+  [
+    "2026-11-28-solde-du-complement-par-degre",
+    "utilise, en stratifiant les huit mintermes, les 128 places de chaque parité de",
+    "2026-11-28-solde-du-passage-au-rayon-prescrit"
+  ],
+  [
+    "2026-11-28-solde-du-complement-par-degre",
+    "retrouve le solde des noyaux et en sépare les signes par degré dans",
+    "2026-11-28-orientations-49-50"
+  ],
+  [
+    "2026-11-28-blocs-disjoints-trouver-et-compter",
+    "remplace sur le témoin disjoint le développement exponentiel de",
+    "2026-11-28-quatre-regles-et-deux-lampes-communes"
+  ],
+  [
+    "2026-11-28-blocs-disjoints-trouver-et-compter",
+    "applique à des frontières de deux lampes ou trois paires la méthode de",
+    "26-recurrence-tests-et-largeur"
+  ],
+  [
+    "62-composantes-privees-et-projection-par-resolution",
+    "précise la condition de découverte du bloc de",
+    "61-binaires-et-tomographie-du-cycle-attache"
+  ],
+  [
+    "62-composantes-privees-et-projection-par-resolution",
+    "applique après séparation des ports la projection exacte par résolution de",
+    "28-supports-sat-par-resolution"
+  ],
+  [
+    "openai-math-102/README",
+    "teste la saturation de la relaxation sur le cercle de",
+    "2026-11-28-blocs-disjoints-trouver-et-compter"
+  ],
+  [
+    "openai-math-112/README",
+    "compare une borne OU–ET–OU aux circuits généraux de",
+    "27-gap-mcsp-portes-non-affines"
+  ],
+  [
+    "openai-math-378/README",
+    "teste la multiplicité des prolongements lors du remplacement étudié dans",
+    "62-composantes-privees-et-projection-par-resolution"
+  ],
+  [
+    "openai-math-113/README",
+    "applique le comptage approché des sous-graphes à degrés prescrits aux prolongements de",
+    "2026-11-28-glace-apres-propagation"
+  ],
+  [
+    "openai-math-380/README",
+    "certifie par une inégalité linéaire le refus du flot dans",
+    "2026-11-28-glace-apres-propagation"
+  ],
+  [
+    "openai-math-379/README",
+    "retrouve par contraction le compte de la clique et teste le remplacement des clauses en tournesol de",
+    "24-comptage-clique-privee"
+  ],
+  [
+    "openai-math-114/README",
+    "compare les bases communes de deux matroïdes aux sous-graphes à degrés prescrits de",
+    "openai-math-113/README"
+  ],
+  [
+    "openai-math-115/README",
+    "compare les tableaux à capacités binaires aux sous-graphes à degrés prescrits de",
+    "openai-math-113/README"
+  ],
+  [
+    "openai-math-235/README",
+    "applique la loi du SAT aléatoire au double allumage sous le tirage spécifié dans la comparaison avec",
+    "2026-11-28-deux-lampes-equilibrees"
+  ],
+  [
+    "openai-math-126/README",
+    "borne la taille d’une factorisation sur la restriction bipartie comparée aux orientations de",
+    "2026-11-28-glace-apres-propagation"
+  ],
+  [
+    "openai-math-133/README",
+    "applique le test de compatibilité aux deux formules dont les signatures par paires coïncident dans",
+    "2026-11-28-cercle-et-trio-de-regles"
+  ],
+  [
+    "openai-math-006/README",
+    "retrouve par la parité des marges le mot manquant étudié dans",
+    "44-tomographie-parite-et-mot-manquant"
+  ],
+  [
+    "openai-math-007/README",
+    "explique par les intersections de fixations les 220 termes de fusion du témoin de",
+    "2026-11-28-quatre-regles-et-deux-lampes-communes"
+  ],
+  [
+    "openai-math-138/README",
+    "mesure la taille de la traduction vers la somme de sous-ensemble du cercle de",
+    "2026-11-28-cercle-cache-et-regles-transversales"
+  ],
+  [
+    "openai-math-071/README",
+    "borne par un histogramme partiel la fréquence de collision du profil de",
+    "52-collisions-du-profil-cubique"
+  ],
+  [
+    "openai-math-072/README",
+    "certifie par rang la compensation entre les types forts de",
+    "2026-11-28-masse-et-compensation-des-classes-fortes"
+  ],
+  [
+    "openai-math-077/README",
+    "borne l’effet des petites tailles sur la fréquence de collision étudiée dans",
+    "52-collisions-du-profil-cubique"
+  ],
+  [
+    "openai-math-078/README",
+    "justifie sous fixation des états communs le recollement des prolongements de",
+    "63-etats-partages-et-verdict-conditionnel"
+  ],
+  [
+    "openai-math-090/README",
+    "certifie par une somme de carrés la vacuité du premier cercle de",
+    "2026-11-28-cercle-et-trio-de-regles"
+  ],
+  [
+    "openai-math-095/README",
+    "justifie par le critère de Schur le certificat de Gram à matrice singulière calculé dans",
+    "openai-math-090/README"
+  ],
+  [
+    "openai-math-109/README",
+    "raffine le coût binaire du comptage pour le cercle périodique de",
+    "2026-11-28-blocs-disjoints-trouver-et-compter"
+  ],
+  [
+    "openai-math-107/README",
+    "établit le majorant complexe cité par le sixième manuscrit de",
+    "openai-math-379/README"
+  ],
+  [
+    "openai-math-107/README",
+    "mesure le nombre de multiplications scalaires sur le compteur périodique de",
+    "openai-math-109/README"
+  ],
+  [
+    "openai-math-106/README",
+    "teste l’influence des états essentiels reconnus dans",
+    "63-etats-partages-et-verdict-conditionnel"
+  ],
+  [
+    "openai-math-122/README",
+    "borne le nombre de requêtes aléatoires pour décider l’omission du modèle de",
+    "44-tomographie-parite-et-mot-manquant"
+  ],
+  [
+    "openai-math-131/README",
+    "précise comment échantillonner par quatre échanges disjoints les prolongements du témoin de",
+    "2026-11-28-glace-apres-propagation"
+  ],
+  [
+    "openai-math-160/README",
+    "complète par un certificat fondé sur les dépendances entre clauses le critère d’existence de",
+    "2026-11-28-blocs-disjoints-trouver-et-compter"
+  ],
+  [
+    "openai-math-172/README",
+    "exprime sous forme factorisée la différence entre les histogrammes complets du témoin de",
+    "2026-11-28-cercle-et-trio-de-regles"
+  ],
+  [
+    "openai-math-178/README",
+    "prolonge à des formules de taille linéaire le témoin de frontière de",
+    "32-choisir-arbre-et-supports"
+  ],
+  [
+    "openai-math-354/README",
+    "borne les petites coupes qui gardent les cellules entières dans",
+    "2026-11-28-glace-huit-lectures-toutes-periodes"
+  ],
+  [
+    "openai-math-325/README",
+    "exprime par une récurrence à trois termes le compteur périodique de",
+    "2026-11-28-blocs-disjoints-trouver-et-compter"
+  ],
+  [
+    "openai-math-298/README",
+    "déduit un déficit d’entropie du test cubique à 49 variables de",
+    "42-deux-avantages-au-meme-n"
+  ],
+  [
+    "openai-math-284/README",
+    "retrouve la borne de décision classique et précise ce que permet un oracle quantique pour le mot manquant de",
+    "openai-math-122/README"
+  ],
+  [
+    "openai-math-265/README",
+    "explique par un minorant de rang le changement d’ordre des bandes de",
+    "2026-11-28-blocs-disjoints-trouver-et-compter"
+  ],
+  [
+    "openai-math-257/README",
+    "précise comment choisir une coupure sur un graphe de variables planaire pour",
+    "32-choisir-arbre-et-supports"
+  ],
+  [
+    "openai-math-254/README",
+    "retrouve les 25 variables du noyau et teste la perte de ce signal sous une clause redondante dans",
+    "55-masquer-les-binaires-du-tore"
+  ],
+  [
+    "openai-math-248/README",
+    "borne l’annulation partielle par translation des classes de sélecteurs étudiées dans",
+    "2026-11-28-solde-signe-et-selecteurs-biaises"
+  ],
+  [
+    "openai-math-228/README",
+    "déduit un certificat d’arrêt de la densité du graphe de recouvrement de",
+    "2026-11-28-cercle-et-trio-de-regles"
+  ],
+  [
+    "openai-math-211/README",
+    "compte les affectations de deux blocs de parités reliés par un seul état libre dans",
+    "64-recollement-des-blocs-et-decision-par-parite"
+  ],
+  [
+    "openai-math-183/README",
+    "étend le compteur de clauses emboîtées en paramétrant les croisements du cercle de",
+    "2026-11-28-blocs-disjoints-trouver-et-compter"
+  ],
+  [
+    "openai-math-130/README",
+    "exprime par une convolution la conversion des effectifs par poids étudiés dans",
+    "54-loi-du-poids-cubique-dans-la-boule"
+  ],
+  [
+    "openai-math-119/README",
+    "compare la récupération par les marges au calcul de parité de",
+    "openai-math-006/README"
+  ],
+  [
+    "openai-math-081/README",
+    "vérifie par le nombre de désaccords la promesse du diagnostic de",
+    "44-tomographie-parite-et-mot-manquant"
+  ],
+  [
+    "openai-math-088/README",
+    "identifie par l’effacement d’un bit la branche de parité amputée décrite dans",
+    "44-tomographie-parite-et-mot-manquant"
+  ],
+  [
+    "openai-math-068/README",
+    "vérifie par un comptage des faces deux intersections du cycle décrit dans",
+    "2026-11-28-quatre-regles-et-deux-lampes-communes"
+  ],
+  [
+    "openai-math-069/README",
+    "explique par la moyenne des caractères la survie des tests de parité du",
+    "38-quotient-et-tests-tables-masquees"
+  ],
+  [
+    "openai-math-120/README",
+    "applique la recherche presque linéaire d’un facteur à degrés prescrits aux orientations de",
+    "2026-11-28-glace-apres-propagation"
+  ],
+  [
+    "63-etats-partages-et-verdict-conditionnel",
+    "prolonge la découverte de composantes séparées de",
+    "62-composantes-privees-et-projection-par-resolution"
+  ],
+  [
+    "63-etats-partages-et-verdict-conditionnel",
+    "applique aux états partagés la projection existentielle de",
+    "28-supports-sat-par-resolution"
+  ],
+  [
+    "63-etats-partages-et-verdict-conditionnel",
+    "reprend la vérification des mots du bord de",
+    "61-binaires-et-tomographie-du-cycle-attache"
+  ],
+  [
+    "2026-11-28-masse-et-compensation-des-classes-fortes",
+    "précise la masse et les annulations du résidu de",
+    "2026-11-28-solde-du-complement-par-degre"
+  ],
+  [
+    "2026-11-28-masse-et-compensation-des-classes-fortes",
+    "prolonge le contrôle de masse par triple de",
+    "2026-11-28-masse-des-sources-a-controles-multiples"
+  ],
+  [
+    "2026-11-28-masse-et-compensation-des-classes-fortes",
+    "vérifie les deux orientations au rayon prescrit de",
+    "2026-11-28-solde-du-passage-au-rayon-prescrit"
+  ],
+  [
+    "2026-11-28-glace-ponderee-seuil-trois-etats",
+    "complète par la projection inverse le couplage étudié dans",
+    "2026-11-28-glace-huit-lectures-toutes-periodes"
+  ],
+  [
+    "2026-11-28-glace-ponderee-seuil-trois-etats",
+    "illustre sur le tore de glace la complétude algébrique expliquée dans",
+    "12-vp-vnp"
+  ],
+  [
+    "2026-11-28-surcout-et-composantes-xor-des-pivots",
+    "établit le coût des 96 partenaires et généralise les noyaux de",
+    "2026-11-28-masse-et-compensation-des-classes-fortes"
+  ],
+  [
+    "2026-11-28-surcout-et-composantes-xor-des-pivots",
+    "décompose par composantes le solde des sources de",
+    "2026-11-28-solde-du-complement-par-degre"
+  ],
+  [
+    "2026-11-28-surcout-et-composantes-xor-des-pivots",
+    "étend le double comptage sur les triples de",
+    "2026-11-28-solde-du-passage-au-rayon-prescrit"
+  ],
+  [
+    "2026-11-28-glace-borne-quadratique-sites-ternaires",
+    "résout la question de la croissance du nombre de sites ternaires laissée ouverte dans",
+    "2026-11-28-glace-ponderee-seuil-trois-etats"
+  ],
+  [
+    "64-recollement-des-blocs-et-decision-par-parite",
+    "prolonge le remplacement conditionnel en une décision globale pour les blocs de",
+    "63-etats-partages-et-verdict-conditionnel"
+  ],
+  [
+    "64-recollement-des-blocs-et-decision-par-parite",
+    "applique la conservation exacte des états aux projections de",
+    "28-supports-sat-par-resolution"
+  ],
+  [
+    "64-recollement-des-blocs-et-decision-par-parite",
+    "compare les lots au solveur direct de",
+    "60-decision-du-bord-et-cout-du-retrait"
+  ],
+  [
+    "2026-11-28-solde-signe-et-selecteurs-biaises",
+    "prolonge le calcul du solde résiduel de",
+    "2026-11-28-surcout-et-composantes-xor-des-pivots"
+  ],
+  [
+    "2026-11-28-solde-signe-et-selecteurs-biaises",
+    "éprouve le seuil de capacité sur le passage de",
+    "2026-11-28-solde-du-complement-par-degre"
+  ],
+  [
+    "2026-11-28-solde-signe-et-selecteurs-biaises",
+    "utilise les classes quaternaires et le dénominateur de",
+    "2026-11-28-masse-et-compensation-des-classes-fortes"
+  ],
+  [
+    "2026-11-28-glace-minimum-huit-periode-quatre",
+    "résout la question de minimalité en période quatre laissée ouverte dans",
+    "2026-11-28-glace-huit-lectures-toutes-periodes"
+  ],
+  [
+    "2026-11-28-quigley-minimum-largeur-quatre",
+    "quantifie sur une famille connexe l'obstruction de Quigley signalée dans",
+    "2026-11-28-panorama-p-contre-np"
+  ],
+  [
+    "2026-11-28-quigley-minimum-largeur-quatre",
+    "compare la sélection des résolvantes à l'élimination employée dans",
+    "28-supports-sat-par-resolution"
+  ],
+  [
+    "65-projection-des-arbres-de-clauses",
+    "prolonge la comparaison avec un traitement direct réutilisable menée dans",
+    "64-recollement-des-blocs-et-decision-par-parite"
+  ],
+  [
+    "65-projection-des-arbres-de-clauses",
+    "applique le principe de projection existentielle par résolution étudié dans",
+    "28-supports-sat-par-resolution"
+  ],
+  [
+    "65-projection-des-arbres-de-clauses",
+    "précise le coût de la découverte depuis les incidences privées abordée dans",
+    "62-composantes-privees-et-projection-par-resolution"
+  ],
+  [
+    "2026-11-28-ecarts-de-degres-du-reste-cubique",
+    "prolonge l’appariement des degrés de",
+    "2026-11-28-solde-signe-et-selecteurs-biaises"
+  ],
+  [
+    "2026-11-28-ecarts-de-degres-du-reste-cubique",
+    "borne une population des composantes étudiées dans",
+    "2026-11-28-surcout-et-composantes-xor-des-pivots"
+  ],
+  [
+    "2026-11-28-ecarts-de-degres-du-reste-cubique",
+    "précise le coût par marges établi dans",
+    "2026-11-28-solde-du-complement-par-degre"
+  ],
+  [
+    "2026-11-28-contre-audit-du-budget-de-c238",
+    "éprouve la borne de population et chiffre les marges de",
+    "2026-11-28-ecarts-de-degres-du-reste-cubique"
+  ],
+  [
+    "2026-11-28-partage-interne-et-deductions-quaternaires",
+    "précise le rôle des variables privées dans le minorant de",
+    "2026-11-28-quigley-minimum-largeur-quatre"
+  ],
+  [
+    "2026-11-28-intervalle-collectif-par-restrictions",
+    "prolonge les écarts de degrés de",
+    "2026-11-28-ecarts-de-degres-du-reste-cubique"
+  ],
+  [
+    "2026-11-28-intervalle-collectif-par-restrictions",
+    "précise le budget signé étudié dans",
+    "2026-11-28-contre-audit-du-budget-de-c238"
+  ],
+  [
+    "2026-11-28-intervalle-collectif-par-restrictions",
+    "utilise les coupes sur les fonctions et la distance aux cubiques de",
+    "2026-11-28-surcout-et-composantes-xor-des-pivots"
+  ],
+  [
+    "2026-11-28-lean-deux-minima-quaternaires",
+    "certifie dans Lean les deux minima démontrés dans",
+    "2026-11-28-partage-interne-et-deductions-quaternaires"
+  ],
+  [
+    "2026-11-28-annulation-commune-aux-cibles",
+    "mesure la compensation laissée ouverte dans",
+    "2026-11-28-intervalle-collectif-par-restrictions"
+  ],
+  [
+    "2026-11-28-annulation-commune-aux-cibles",
+    "utilise le surcoût de",
+    "2026-11-28-surcout-et-composantes-xor-des-pivots"
+  ],
+  [
+    "2026-11-28-annulation-commune-aux-cibles",
+    "précise le budget global de",
+    "2026-11-28-contre-audit-du-budget-de-c238"
+  ],
+  [
+    "2026-11-28-glace-seuil-cycles-deux-orientations",
+    "établit le seuil de longueur des cycles entre les deux orientations de",
+    "openai-math-131/README"
+  ],
+  [
+    "2026-11-28-glace-connexite-globale-au-plafond-huit",
+    "étend à des familles entières la connexité de la paire étudiée dans",
+    "2026-11-28-glace-seuil-cycles-deux-orientations"
+  ],
+  [
+    "2026-11-28-desequilibre-pondere-cibles-unilaterales",
+    "éprouve le second moment proposé dans",
+    "2026-11-28-annulation-commune-aux-cibles"
+  ],
+  [
+    "2026-11-28-desequilibre-pondere-cibles-unilaterales",
+    "précise les limites de l’encadrement du solde de",
+    "2026-11-28-intervalle-collectif-par-restrictions"
+  ],
+  [
+    "2026-11-28-desequilibre-pondere-cibles-unilaterales",
+    "utilise le surcoût contrôlé dans",
+    "2026-11-28-surcout-et-composantes-xor-des-pivots"
+  ],
+  [
+    "66-precision-decision-compteur-de-zeros",
+    "précise la précision consommée par les requêtes de comptage de",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "66-precision-decision-compteur-de-zeros",
+    "applique le comptage de paramètres libres dans les fibres conditionnelles de",
+    "17-clauses-mixtes"
+  ],
+  [
+    "66-precision-decision-compteur-de-zeros",
+    "utilise la structure de fibre d’une projection linéaire illustrée dans",
+    "16-coupures-affines"
+  ],
+  [
+    "2026-11-28-blocage-plafond-sous-le-seuil-de-magnification",
+    "isole l’écart entre la borne N log N que vise la chaîne et le seuil N^(1+ε) exigé par",
+    "07-magnification"
+  ],
+  [
+    "2026-11-28-blocage-plafond-sous-le-seuil-de-magnification",
+    "précise que le budget nN des tests plafonne le transfert conditionnel de",
+    "36-distinction-tables-masquees-gap-mcsp"
+  ],
+  [
+    "2026-11-28-blocage-plafond-sous-le-seuil-de-magnification",
+    "relie le seuil de taille des circuits à la convention de promesse de",
+    "25-promesse-magnification"
+  ],
+  [
+    "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee",
+    "isole le dépassement du critère à la longueur 49, laissé ouvert aux grandes longueurs par",
+    "36-distinction-tables-masquees-gap-mcsp"
+  ],
+  [
+    "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee",
+    "précise l’enjeu d’un dépassement de 1/4 à toute grande longueur posé dans",
+    "48-masses-des-profils-quadratiques-cubiques"
+  ],
+  [
+    "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee",
+    "relie le sort du lemme distributionnel au plafond décrit dans",
+    "2026-11-28-blocage-plafond-sous-le-seuil-de-magnification"
+  ],
+  [
+    "2026-11-28-blocage-somme-signee-sans-annulation",
+    "isole la somme signée restée sans contrôle au seuil dans",
+    "2026-11-28-masse-relative-et-somme-signee"
+  ],
+  [
+    "2026-11-28-blocage-somme-signee-sans-annulation",
+    "précise l’écart entre l’intervalle obtenu et le seuil du passage étudié dans",
+    "2026-11-28-orientations-49-50"
+  ],
+  [
+    "2026-11-28-blocage-somme-signee-sans-annulation",
+    "relie l’annulation manquante au plafond de la chaîne décrit dans",
+    "2026-11-28-blocage-plafond-sous-le-seuil-de-magnification"
+  ],
+  [
+    "2026-11-28-glace-barriere-du-desaccord",
+    "précise la difficulté de rattacher les états mixtes étudiés dans",
+    "2026-11-28-glace-connexite-globale-au-plafond-huit"
+  ],
+  [
+    "67-selection-deterministe-des-controles",
+    "prolonge la sélection et l’arrêt sur le nombre de faux survivants étudiés dans",
+    "66-precision-decision-compteur-de-zeros"
+  ],
+  [
+    "67-selection-deterministe-des-controles",
+    "utilise le théorème de comptage des zéros communs de la version rationnelle de",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee",
+    "relie le critère de pseudo-aléa des tables masquées à la grille de densité et de reconnaissance de",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-11-28-blocage-somme-signee-sans-annulation",
+    "reprend le verdict sur les signes imposés, qui ferme la voie du réarrangement, rendu dans",
+    "openai-math-097/README"
+  ],
+  [
+    "2026-11-28-blocage-plafond-sous-le-seuil-de-magnification",
+    "compare la borne N log N visée aux bornes linéaires annoncées dans",
+    "05-circuits"
+  ],
+  [
+    "2026-11-28-blocage-plafond-sous-le-seuil-de-magnification",
+    "compare la borne N log N visée à la borne superlinéaire pour E^NP annoncée dans",
+    "08-comptage-bornes"
+  ],
+  [
+    "68-sparsification-partition-et-recouvrement",
+    "précise le coût du découpage préalable aux deux algorithmes de",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "68-sparsification-partition-et-recouvrement",
+    "complète la mesure du coût par feuille après clôture du choix des contrôles de",
+    "67-selection-deterministe-des-controles"
+  ],
+  [
+    "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits",
+    "généralise à tout temps de solveur le corollaire sur les circuits rapporté dans",
+    "08-comptage-bornes"
+  ],
+  [
+    "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits",
+    "s’appuie sur l’argument de vérification d’un circuit deviné décrit dans",
+    "06-williams"
+  ],
+  [
+    "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits",
+    "mesure ce que vaudrait en portes de circuit le gain d’exposant étudié dans",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits",
+    "reprend la démonstration du corollaire 1.4 lue dans",
+    "openai-math-378/README"
+  ],
+  [
+    "2026-11-29-blocage-temoin-choisi-par-oracle",
+    "isole l’usage de l’oracle dans le choix du témoin laissé ouvert par",
+    "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits"
+  ],
+  [
+    "2026-11-29-blocage-temoin-choisi-par-oracle",
+    "relie la classe du langage difficile à l’écart entre NEXP et NP noté dans",
+    "06-williams"
+  ],
+  [
+    "2026-11-29-blocage-temoin-choisi-par-oracle",
+    "précise par classe l’hypothèse que demande la descente sous E^NP laissée ouverte dans",
+    "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits"
+  ],
+  [
+    "2026-11-29-detecteur-unilateral-boules-et-circuits",
+    "remplace le rejet d’une demi-table uniforme par le seuil exact des faces de",
+    "2026-11-28-marge-stricte-couverture-support-masque"
+  ],
+  [
+    "2026-11-29-detecteur-unilateral-boules-et-circuits",
+    "compare la couverture quantitative des producteurs exponentiels à la notion d’utilité de",
+    "03-preuves-naturelles"
+  ],
+  [
+    "69-existence-et-annulations-dans-la-contraction",
+    "éprouve le passage du comptage à la décision au sein du réseau tensoriel direct de",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "69-existence-et-annulations-dans-la-contraction",
+    "complète la comparaison avec le traitement tensoriel à densité bornée de",
+    "68-sparsification-partition-et-recouvrement"
+  ],
+  [
+    "2026-11-29-blocage-borne-a-toute-longueur",
+    "isole la garantie « pour une infinité de longueurs » laissée ouverte par",
+    "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits"
+  ],
+  [
+    "2026-11-29-blocage-borne-a-toute-longueur",
+    "relie le goulot des longueurs au goulot de la classe décrit dans",
+    "2026-11-29-blocage-temoin-choisi-par-oracle"
+  ],
+  [
+    "2026-11-29-blocage-borne-a-toute-longueur",
+    "précise l’écart entre « utile à certaines longueurs » et « presque partout » évoqué dans",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art",
+    "relie les classes faciles de parités du carnet à la classification des contraintes absente de",
+    "10-parites"
+  ],
+  [
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art",
+    "compare le relèvement de la largeur de résolution vers les circuits monotones avec les bornes de preuves de",
+    "09-complexite-preuves"
+  ],
+  [
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art",
+    "compare quatre transformations candidates au transfert algorithme vers borne déjà instruit dans",
+    "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits"
+  ],
+  [
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art",
+    "précise par des théorèmes de classification ce que le changement de base peut encore apporter au comptage de",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "2026-11-29-problemes-a-promesse-booleens-etat-de-l-art",
+    "précise l’état des catalogues de petits gabarits et les cas laissés ouverts annoncés dans",
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art"
+  ],
+  [
+    "2026-11-29-symetries-des-contraintes-du-carnet",
+    "applique la classification des langages de contraintes vérifiée dans",
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art"
+  ],
+  [
+    "2026-11-29-symetries-des-contraintes-du-carnet",
+    "explique par la structure, et non par le langage, le comptage sur peu de clauses hors parités de",
+    "17-clauses-mixtes"
+  ],
+  [
+    "2026-11-29-symetries-des-contraintes-du-carnet",
+    "explique par la fixation de quelques variables vers des 2-CNF les projections de",
+    "28-supports-sat-par-resolution"
+  ],
+  [
+    "2026-11-29-symetries-des-contraintes-du-carnet",
+    "isole comme résidu le comptage pour tout câblage disjoint laissé ouvert par",
+    "2026-11-28-blocs-disjoints-trouver-et-compter"
+  ],
+  [
+    "2026-11-29-symetries-des-contraintes-du-carnet",
+    "isole comme résidu l’origine du minimum de clauses démontré dans",
+    "2026-11-28-quigley-minimum-largeur-quatre"
+  ],
+  [
+    "2026-11-29-symetries-des-contraintes-du-carnet",
+    "précise par un critère de parité la décision de la glace signée étudiée dans",
+    "2026-11-28-glace-fleche-forcee"
+  ],
+  [
+    "2026-11-29-compter-sur-le-cercle-est-difficile",
+    "résout la question du comptage pour tout câblage disjoint laissée ouverte par",
+    "2026-11-28-blocs-disjoints-trouver-et-compter"
+  ],
+  [
+    "2026-11-29-compter-sur-le-cercle-est-difficile",
+    "prolonge par un résultat de dureté le résidu isolé dans",
+    "2026-11-29-symetries-des-contraintes-du-carnet"
+  ],
+  [
+    "2026-11-29-compter-sur-le-cercle-est-difficile",
+    "compare la dureté du comptage à la facilité de la décision, comme le fait pour les formules",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "2026-11-29-compter-sur-le-cercle-est-difficile",
+    "utilise le comptage par matrice de transfert des mots du cercle établi dans",
+    "2026-11-28-cercle-cache-et-regles-transversales"
+  ],
+  [
+    "2026-11-29-compter-sur-le-cercle-sans-croisement",
+    "résout le cas des incidences planaires laissé ouvert par",
+    "2026-11-29-compter-sur-le-cercle-est-difficile"
+  ],
+  [
+    "2026-11-29-compter-sur-le-cercle-sans-croisement",
+    "complète la carte des sources de facilité, en écartant l’absence de croisement, dressée dans",
+    "2026-11-29-symetries-des-contraintes-du-carnet"
+  ],
+  [
+    "2026-11-29-compter-sur-le-cercle-sans-croisement",
+    "compare son comptage planaire difficile au comptage planaire exact de la glace par couplages décrit dans",
+    "43-cristallographie-tomographie-et-sat"
+  ],
+  [
+    "2026-11-29-compter-sur-le-cercle-est-difficile",
+    "rapproche l’information qu’il faut conserver pour revenir à la question initiale, ici plusieurs comptes et leurs coefficients, là la seule présence des contributions qui perd le verdict, de",
+    "69-existence-et-annulations-dans-la-contraction"
+  ],
+  [
+    "2026-11-29-un-couple-a-promesse-classe-difficile",
+    "résout pour un couple précis la question des petits cas indécis recensés dans",
+    "2026-11-29-problemes-a-promesse-booleens-etat-de-l-art"
+  ],
+  [
+    "2026-11-29-un-couple-a-promesse-classe-difficile",
+    "utilise le calcul des polymorphismes à promesse introduit par",
+    "2026-11-29-symetries-des-contraintes-du-carnet"
+  ],
+  [
+    "2026-11-29-un-couple-a-promesse-classe-difficile",
+    "compare une preuve de dureté par les symétries au comptage difficile obtenu par interpolation dans",
+    "2026-11-29-compter-sur-le-cercle-sans-croisement"
+  ],
+  [
+    "2026-11-29-le-lemme-de-forcage-verifie-par-lean",
+    "vérifie par une preuve Lean le lemme de forçage qui porte la dureté établie dans",
+    "2026-11-29-un-couple-a-promesse-classe-difficile"
+  ],
+  [
+    "2026-11-29-le-lemme-de-forcage-verifie-par-lean",
+    "reprend la méthode de la cible figée et de l’audit d’adéquation décrite dans",
+    "18-audit-formel"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "éclaire par un catalogue de techniques la difficulté de prouver une absence posée dans",
+    "01-probleme"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "compare la technique de la barrière aux trois barrières décrites dans",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "relie la borne cubique annoncée sur le permanent à une formalisation indépendante de son théorème central, depuis",
+    "openai-math-108/README"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "relie la paire indiscernable de Weisfeiler et Leman à la forme logique du problème, depuis",
+    "openai-math-133/README"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "relie les obstructions de symétrie du calcul sans choix à la forme logique du problème, depuis",
+    "openai-math-243/README"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "relie le certificat de Farkas à la complexité des preuves, depuis",
+    "openai-math-380/README"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "relie le certificat dual de l’optimalité du réseau triangulaire à la complexité des preuves, depuis",
+    "openai-math-090/README"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "relie la séparation algébrique annoncée à la forme permanent contre déterminant, depuis",
+    "openai-math-379/README"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "relie le solveur sous-exponentiel annoncé au dictionnaire du temps vers la borne de",
+    "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "illustre la recherche exhaustive certifiée par le lemme vérifié dans",
+    "2026-11-29-le-lemme-de-forcage-verifie-par-lean"
+  ],
+  [
+    "2026-11-29-formes-de-p-contre-np",
+    "complète par un critère de construction la présentation du problème de",
+    "01-probleme"
+  ],
+  [
+    "2026-11-29-formes-de-p-contre-np",
+    "s’appuie sur le catalogue des preuves d’absence de",
+    "2026-11-29-prouver-une-absence"
+  ],
+  [
+    "2026-11-29-formes-de-p-contre-np",
+    "reprend la voie où un algorithme donne une borne, décrite dans",
+    "06-williams"
+  ],
+  [
+    "2026-11-29-formes-de-p-contre-np",
+    "reprend la forme algébrique décrite dans",
+    "12-vp-vnp"
+  ],
+  [
+    "2026-11-29-formes-de-p-contre-np",
+    "reprend l’état des transformations candidates dressé dans",
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art"
+  ],
+  [
+    "2026-11-29-formes-de-p-contre-np",
+    "illustre la forme des symétries par le cas classé dans",
+    "2026-11-29-un-couple-a-promesse-classe-difficile"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "complète la veille de pequalnp.com par sa chaîne de bornes vérifiées sur le permanent, absente de",
+    "2026-11-28-pequalnp-circuits-coupures-et-parites"
+  ],
+  [
+    "2026-11-29-formes-de-p-contre-np",
+    "reprend la forme des systèmes de preuve décrite dans",
+    "09-complexite-preuves"
+  ],
+  [
+    "2026-11-29-formes-de-p-contre-np",
+    "relie la forme de la méta-complexité à la barrière décrite dans",
+    "veille-barriere-localite/README"
+  ],
+  [
+    "2026-11-29-le-degre-du-certificat-croit-avec-le-cercle",
+    "prolonge le certificat quadratique par des produits de règles de degré quelconque, introduit dans",
+    "2026-11-28-cercle-et-trio-de-regles"
+  ],
+  [
+    "2026-11-29-le-degre-du-certificat-croit-avec-le-cercle",
+    "résout la question du degré de certificat posée par le pont des certificats duaux de",
+    "2026-11-29-prouver-une-absence"
+  ],
+  [
+    "2026-11-29-le-degre-du-certificat-croit-avec-le-cercle",
+    "précise une borne inférieure de degré pour un système de preuve particulier, au sens de",
+    "09-complexite-preuves"
+  ],
+  [
+    "2026-11-29-la-forme-logique-sur-les-cercles",
+    "éprouve la paire de formules jumelles du cercle par le raffinement de Weisfeiler et Leman, à partir de",
+    "2026-11-28-cercle-et-trio-de-regles"
+  ],
+  [
+    "2026-11-29-la-forme-logique-sur-les-cercles",
+    "résout la question d’invariance posée par le pont de la forme logique de",
+    "2026-11-29-prouver-une-absence"
+  ],
+  [
+    "2026-11-29-la-forme-logique-sur-les-cercles",
+    "précise où la forme logique perd sa prise, forme ouverte par",
+    "2026-11-29-formes-de-p-contre-np"
+  ],
+  [
+    "2026-11-29-la-forme-logique-sur-les-cercles",
+    "prolonge la traduction des deux formules du cycle 32 étudiée dans",
+    "openai-math-133/README"
+  ],
+  [
+    "2026-11-29-les-grilles-de-parites-et-la-forme-logique",
+    "précise que nommer les valeurs, et non l’ordre seul, lève l’indiscernabilité constatée dans",
+    "2026-11-29-la-forme-logique-sur-les-cercles"
+  ],
+  [
+    "2026-11-29-les-grilles-de-parites-et-la-forme-logique",
+    "applique la technique de la paire indiscernable du catalogue de",
+    "2026-11-29-prouver-une-absence"
+  ],
+  [
+    "2026-11-29-les-grilles-de-parites-et-la-forme-logique",
+    "établit un premier résultat audité pour la forme logique recensée dans",
+    "2026-11-29-formes-de-p-contre-np"
+  ],
+  [
+    "2026-11-29-les-grilles-de-parites-et-la-forme-logique",
+    "rapproche les grilles de parités des grilles de charge modulo trois de",
+    "openai-math-243/README"
+  ],
+  [
+    "2026-11-29-blocage-point-d-appui-qui-grandit",
+    "isole l’obstacle à l’emploi du critère de fixation bornée relevé dans",
+    "2026-11-29-problemes-a-promesse-booleens-etat-de-l-art"
+  ],
+  [
+    "2026-11-29-blocage-point-d-appui-qui-grandit",
+    "relie ce blocage au choix borné qui a suffi pour le couple classé dans",
+    "2026-11-29-un-couple-a-promesse-classe-difficile"
+  ],
+  [
+    "2026-11-29-blocage-certificat-qui-paie-les-recouvrements",
+    "isole l’obstacle des recouvrements constaté dans",
+    "2026-11-29-le-degre-du-certificat-croit-avec-le-cercle"
+  ],
+  [
+    "2026-11-29-blocage-certificat-qui-paie-les-recouvrements",
+    "relie ce blocage au découpage en paquets disjoints annoncé par",
+    "openai-math-378/README"
+  ],
+  [
+    "2026-11-29-blocage-indiscernables-seulement-sans-noms",
+    "isole la limite de la technique établie dans",
+    "2026-11-29-les-grilles-de-parites-et-la-forme-logique"
+  ],
+  [
+    "2026-11-29-blocage-indiscernables-seulement-sans-noms",
+    "relie ce blocage au constat fait sur les objets ordonnés dans",
+    "2026-11-29-la-forme-logique-sur-les-cercles"
+  ],
+  [
+    "2026-11-29-blocage-indiscernables-seulement-sans-noms",
+    "motive l’ouverture des formes cryptographie et pseudo-aléa recensées dans",
+    "2026-11-29-formes-de-p-contre-np"
+  ],
+  [
+    "2026-11-29-blocage-indiscernables-seulement-sans-noms",
+    "rapproche l’indiscernabilité sans noms de l’indiscernabilité calculatoire conjecturée dans",
+    "36-distinction-tables-masquees-gap-mcsp"
+  ],
+  [
+    "openai-math-379/README",
+    "précise les énoncés et la portée formelle de la séparation présentée dans",
+    "12-vp-vnp"
+  ],
+  [
+    "openai-math-108/README",
+    "borne la taille d’un déterminant qui approche le permanent, question posée dans",
+    "12-vp-vnp"
+  ],
+  [
+    "2026-11-29-prouver-une-absence",
+    "vérifie par compilation une borne sur le permanent liée à la conjecture de",
+    "12-vp-vnp"
+  ],
+  [
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+    "précise la méthode des deux preuves annoncées dans",
+    "12-vp-vnp"
+  ],
+  [
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+    "relie la propagation de la borne à toutes les tailles au blocage décrit dans",
+    "2026-11-29-blocage-borne-a-toute-longueur"
+  ],
+  [
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+    "relie la somme sur tous les calculs au blocage décrit dans",
+    "2026-11-29-blocage-temoin-choisi-par-oracle"
+  ],
+  [
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+    "compare la preuve d’OpenAI aux manuscrits recensés dans",
+    "openai-math-379/README"
+  ],
+  [
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+    "complète par un exemple récent la diagonalisation du catalogue de",
+    "2026-11-29-prouver-une-absence"
+  ],
+  [
+    "2026-11-29-blocage-partie-multilineaire",
+    "isole l’obstacle du passage au booléen laissé ouvert par",
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode"
+  ],
+  [
+    "2026-11-29-blocage-partie-multilineaire",
+    "précise ce qui manque pour passer au booléen depuis",
+    "12-vp-vnp"
+  ],
+  [
+    "2026-11-29-bibliotheque-transversale-des-methodes",
+    "complète par les lectures de transferts d’autres sphères l’état de l’art de",
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art"
+  ],
+  [
+    "2026-11-29-bibliotheque-transversale-des-methodes",
+    "s’appuie sur les formes de P contre NP et leurs ponts relevés dans",
+    "2026-11-29-prouver-une-absence"
+  ],
+  [
+    "2026-11-29-resolution-sensibilite-par-le-spectre",
+    "compare la conjecture de sensibilité résolue par le spectre aux définitions de sensibilité par blocs de",
+    "openai-math-132/README"
+  ],
+  [
+    "2026-11-29-resolution-kakeya-sur-les-corps-finis",
+    "illustre la méthode décrite dans",
+    "2026-11-29-methode-polynomiale"
+  ],
+  [
+    "2026-11-29-resolution-cap-set-par-le-rang",
+    "illustre le geste du rang de la méthode décrite dans",
+    "2026-11-29-methode-polynomiale"
+  ],
+  [
+    "2026-11-29-resolution-kakeya-sur-les-corps-finis",
+    "compare la version sur les corps finis aux résultats euclidiens de",
+    "openai-math-074/README"
+  ],
+  [
+    "2026-11-29-methode-polynomiale",
+    "rapproche ses extensions de bas degré de la barrière décrite dans",
+    "04-algebrisation"
+  ],
+  [
+    "2026-11-29-methode-polynomiale",
+    "compare l’échec des modules composés à la route algorithmique de",
+    "06-williams"
+  ],
+  [
+    "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+    "s’appuie sur la lecture comparée des deux preuves dans",
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode"
+  ],
+  [
+    "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+    "relie la borne obtenue à toute taille assez grande à l’obstacle décrit dans",
+    "2026-11-29-blocage-borne-a-toute-longueur"
+  ],
+  [
+    "2026-11-29-resolution-eth-par-deformation-et-interpolation",
+    "s’appuie sur l’énoncé, les annexes et le contrôle Lean de",
+    "openai-math-378/README"
+  ],
+  [
+    "2026-11-29-resolution-eth-par-deformation-et-interpolation",
+    "complète par le mécanisme de déformation et d’interpolation",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "2026-11-29-pequalnp-organisation-du-travail-et-memoire",
+    "complète par l’organisation du site la veille des contenus de",
+    "2026-11-28-pequalnp-circuits-coupures-et-parites"
+  ],
+  [
+    "2026-11-29-pequalnp-organisation-du-travail-et-memoire",
+    "compare la mémoire de travail d’un autre dispositif à la recette décrite dans",
+    "20-recette-laboratoire"
+  ],
+  [
+    "2026-12-01-resolution-ip-pspace-par-l-arithmetisation",
+    "précise par les théorèmes 3.7 et 3.8 la barrière décrite dans",
+    "04-algebrisation"
+  ],
+  [
+    "2026-12-01-resolution-ip-pspace-par-l-arithmetisation",
+    "illustre un théorème non relativisant face à la barrière de",
+    "02-relativisation"
+  ],
+  [
+    "2026-12-01-resolution-maexp-hors-de-ppoly",
+    "s’appuie sur l’arithmétisation des preuves interactives de",
+    "2026-12-01-resolution-ip-pspace-par-l-arithmetisation"
+  ],
+  [
+    "2026-12-01-resolution-maexp-hors-de-ppoly",
+    "illustre une borne de circuits qui évite la barrière de",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+    "complète par le rapport aux barrières la séparation décrite dans",
+    "06-williams"
+  ],
+  [
+    "2026-12-01-methode-magnification",
+    "s’appuie sur l’implication exacte et l’obstacle de",
+    "07-magnification"
+  ],
+  [
+    "2026-12-01-methode-magnification",
+    "s’appuie sur la barrière de localité lue dans",
+    "veille-barriere-localite/README"
+  ],
+  [
+    "2026-12-01-methode-geometrie-de-la-complexite",
+    "compare la voie par représentations à la voie métrique de",
+    "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique"
+  ],
+  [
+    "2026-12-01-methode-verification-locale",
+    "éclaire le débat sur la non-relativisation de",
+    "2026-12-01-resolution-ip-pspace-par-l-arithmetisation"
+  ],
+  [
+    "2026-12-01-resolution-riemann-par-releves-theta-iteres",
+    "prolonge la ligne de Stepanov décrite par la méthode polynomiale, en transposant l’étape de multiplicité en relèvements thêta itérés",
+    "2026-11-29-methode-polynomiale"
+  ],
+  [
+    "2026-12-01-resolution-riemann-par-releves-theta-iteres",
+    "complète le compte rendu de vérification par la description de l’argument d’après l’annonce de l’auteur",
+    "18-audit-formel"
+  ],
+  [
+    "2026-12-01-resolution-riemann-par-releves-theta-iteres",
+    "rapproche l’argument de Siegel, que l’annonce lit comme « Stepanov sans multiplicité », du déterminant d’interpolation et de la divisibilité rapportés dans",
+    "openai-math-003/README"
+  ],
+  [
+    "2026-12-01-resolution-navier-stokes-explosion-avec-force-lisse",
+    "compare une explosion où la force est le reste d’une construction analytique aux écoulements forcés dont la force code un programme dans",
+    "openai-math-376/README"
+  ],
+  [
+    "2026-12-01-resolution-navier-stokes-explosion-avec-force-lisse",
+    "rapproche l’explosion auto-similaire de Navier–Stokes forcé de l’explosion auto-similaire stable de Schrödinger sur un tore décrite dans",
+    "openai-math-371/README"
+  ],
+  [
+    "2026-12-02-influence-bornee-suffit-pour-le-cas-16",
+    "précise le blocage du point d’appui : pour la méthode par l’influence uniforme, il se ramène à la seule conjecture C2 (borne finie de l’influence totale, au moins 393/128), décrit dans",
+    "2026-11-29-blocage-point-d-appui-qui-grandit"
+  ],
+  [
+    "2026-12-02-influence-bornee-suffit-pour-le-cas-16",
+    "applique au cas nº 16 la préservation de l’influence de Banakh et Michno recensée dans",
+    "2026-11-29-problemes-a-promesse-booleens-etat-de-l-art"
+  ],
+  [
+    "2026-12-02-influence-bornee-suffit-pour-le-cas-16",
+    "utilise l’identité spectrale de l’influence totale (somme des |S| f̂(S)²), rappelée dans",
+    "openai-math-357/README"
+  ],
+  [
+    "2026-12-02-influence-bornee-suffit-pour-le-cas-16",
+    "compare la conjecture C2 à la borne d’influence des seuils polynomiaux de degré d (au plus 8d√n) établie dans",
+    "openai-math-127/README"
+  ],
+  [
+    "2026-11-28-garantie-decoupage-et-quota",
+    "compare la clique de clauses positives qui défait la borne logarithmique du découpage à la famille clique dont la profondeur vers une largeur d’incidence fixée est rapportée dans",
+    "45ck-p-np-research/README"
+  ],
+  [
+    "2026-11-29-resolution-eth-par-deformation-et-interpolation",
+    "borne, pour les formules à clauses de largeur fixée, le coût du comptage par groupes reliés par quelques mesures partagées que demande",
+    "17-clauses-mixtes"
+  ],
+  [
+    "DominicBreuker-p_versus_np/README",
+    "rapproche la forme correcte d’une minoration, où chaque petit circuit se trompe sur une entrée, des ensembles d’entrées témoins de la preuve exposée dans",
+    "07-magnification"
+  ],
+  [
+    "2026-11-28-pequalnp-circuits-coupures-et-parites",
+    "compare le seuil 4n + n/d de L-meta-12318 vers NP hors de P/poly au seuil N^(1+ε) de la magnification exposée dans",
+    "07-magnification"
+  ],
+  [
+    "15-controles-representation",
+    "illustre, par le rang de la table à une coupure, mesure qui ne dépend que des valeurs sur {0,1} et que l’ordre de lecture fait varier, la mesure fonctionnelle demandée dans",
+    "2026-11-29-blocage-partie-multilineaire"
+  ],
+  [
+    "openai-math-285/README",
+    "illustre, par la parité de huit adresses masquées, invisible à la variance mais lue par sept portes XOR, la fragilité d’une indiscernabilité locale décrite dans",
+    "2026-11-29-blocage-indiscernables-seulement-sans-noms"
+  ],
+  [
+    "veille-hirahara-2018/README",
+    "rapproche l’exigence d’une heuristique contrôlée à chaque longueur, au théorème 50, de l’écart entre longueurs difficiles décrit dans",
+    "2026-11-29-blocage-borne-a-toute-longueur"
+  ],
+  [
+    "2026-12-03-aucune-symetrie-cyclique-du-cas-16-de-9-a-23",
+    "précise, par des certificats vérifiés aux arités impaires de 9 à 23, le contre-exemple cyclique envisagé contre la méthode étudiée dans",
+    "2026-12-02-influence-bornee-suffit-pour-le-cas-16"
+  ],
+  [
+    "63-etats-partages-et-verdict-conditionnel",
+    "éclaire, par un test de parité porté sur la projection existentielle du bloc sur ses ports, qui ne dépend que des solutions et résiste donc à l'ajout d'une clause impliquée, le manque constaté dans (pont jugé fort à l'aveugle le 3 décembre 2026, non démontré)",
+    "2026-11-28-parite-deux-clauses-impliquees"
+  ],
+  [
+    "openai-math-068/README",
+    "éclaire, par la descente d'une section le long d'un revêtement fini puis la norme une fois la monodromie finie, le passage de la classe numérique à une puissance du fibré qui manque à (pont jugé fort à l'aveugle le 3 décembre 2026 ; finitude à vérifier pour le fibré adjoint)",
+    "openai-math-036/README"
+  ],
+  [
+    "2026-12-03-aucune-symetrie-cyclique-du-cas-16-a-toute-arite",
+    "résout l'argument uniforme pour toute taille impaire au moins égale à neuf qui manquait dans",
+    "2026-12-03-aucune-symetrie-cyclique-du-cas-16-de-9-a-23"
+  ],
+  [
+    "2026-12-03-aucune-symetrie-cyclique-du-cas-16-a-toute-arite",
+    "précise, pour toutes les arités, le contre-exemple cyclique envisagé contre la méthode étudiée dans",
+    "2026-12-02-influence-bornee-suffit-pour-le-cas-16"
+  ],
+  [
+    "openai-math-249/README",
+    "éclaire, par un test qui fixe les états le long d'un arbre couvrant puis vérifie la fermeture de chaque cycle fondamental, le défaut global de parité sur un anneau sans triangle que ne voient pas les tests de parité de (pont jugé fort à l'aveugle au pilote du 3 décembre 2026, non démontré)",
+    "openai-math-177/README"
+  ],
+  [
+    "2026-12-03-resolution-clique-monotone-par-approximation-et-interpolation",
+    "relie, par l'interpolation de Pudlák qui change une réfutation en circuit monotone réel, l'obstacle des fonctions tranches rencontré par la piste du relèvement de la largeur dans",
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art"
+  ],
+  [
+    "2026-12-03-resolution-clique-monotone-par-approximation-et-interpolation",
+    "précise, par les tournesols et les deux lois de graphes test, l'exemple de la borne monotone de Razborov cité de mémoire dans",
+    "2026-11-29-prouver-une-absence"
+  ],
+  [
+    "2026-12-03-resolution-clique-monotone-par-approximation-et-interpolation",
+    "illustre par une borne constructive hors de portée de la définition, faute de fonction monotone aléatoire, la barrière de",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-12-03-resolution-clique-monotone-par-approximation-et-interpolation",
+    "illustre par les plans sécants une borne pour un système de preuve précis tirée d'une borne de circuits, telle que la décrit",
+    "09-complexite-preuves"
+  ],
+  [
+    "2026-12-03-resolution-parite-hors-de-ac0p-par-polynomes",
+    "complète, par une lecture des sources, la ligne Razborov–Smolensky restée de mémoire dans",
+    "2026-11-29-methode-polynomiale"
+  ],
+  [
+    "2026-12-03-resolution-parite-hors-de-ac0p-par-polynomes",
+    "relie l'arrêt de l'approximation polynomiale aux modules composés à son contournement par un algorithme SAT dans",
+    "2026-12-01-resolution-williams-un-algorithme-donne-une-borne"
+  ],
+  [
+    "2026-12-03-resolution-parite-hors-de-ac0p-par-polynomes",
+    "rapproche le comptage de monômes de petit degré sur un corps fini de celui de",
+    "2026-11-29-resolution-cap-set-par-le-rang"
+  ],
+  [
+    "2026-12-03-resolution-parite-hors-de-ac0p-par-polynomes",
+    "étend aux portes modulo un premier, là où les restrictions échouent, la parité hors de AC⁰ obtenue par",
+    "2026-12-03-resolution-lemme-de-commutation-par-codage"
+  ],
+  [
+    "2026-12-03-resolution-parite-hors-de-ac0p-par-polynomes",
+    "illustre par une preuve naturalisée après coup la barrière de",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-12-03-resolution-lemme-de-commutation-par-codage",
+    "illustre par la propriété naturelle qu'en tirent Arora et Barak la barrière de",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-12-03-resolution-lemme-de-commutation-par-codage",
+    "rapproche la simplification aléatoire en profondeur bornée de l'élimination de portes contre un disperseur affine dans",
+    "05-circuits"
+  ],
+  [
+    "2026-12-03-resolution-taille-par-la-largeur-en-resolution",
+    "relie, en sens inverse de l'interpolation, la largeur en résolution aux circuits monotones dont part",
+    "2026-12-03-resolution-clique-monotone-par-approximation-et-interpolation"
+  ],
+  [
+    "2026-12-03-resolution-taille-par-la-largeur-en-resolution",
+    "relie le compromis taille–largeur à la piste du relèvement de la largeur en taille monotone de",
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art"
+  ],
+  [
+    "2026-12-03-resolution-taille-par-la-largeur-en-resolution",
+    "précise ce qu'une borne dans un système précis apporte, par la largeur, au cadre de",
+    "09-complexite-preuves"
+  ],
+  [
+    "2026-12-03-resolution-taille-par-la-largeur-en-resolution",
+    "motive par le compromis taille–largeur une lecture asymptotique des largeurs minimales mesurées dans",
+    "2026-11-28-deux-minima-sur-base-2cnf-minimale"
+  ],
+  [
+    "2026-12-03-resolution-weil-ii-par-la-transformation-de-fourier",
+    "compare la voie de la cohomologie p-adique et de la transformation de Fourier à la voie des relèvements thêta pour transporter Riemann depuis les corps finis dans",
+    "2026-12-01-resolution-riemann-par-releves-theta-iteres"
+  ],
+  [
+    "2026-12-03-resolution-weil-ii-par-la-transformation-de-fourier",
+    "compare le rôle de la transformation de Fourier dans les poids à son rôle dans l'équation fonctionnelle de",
+    "2026-12-03-resolution-these-de-tate"
+  ],
+  [
+    "2026-12-03-resolution-weil-ii-par-la-transformation-de-fourier",
+    "prolonge à la pureté générale de Weil II le résultat sur les variétés projectives lisses de",
+    "2026-12-03-resolution-deligne-weil-i"
+  ],
+  [
+    "2026-12-03-resolution-dichotomie-csp-par-l-algebre-universelle",
+    "généralise en dichotomie sur tout domaine fini le théorème de Schaefer présenté dans",
+    "2026-11-29-symetries-des-contraintes-du-carnet"
+  ],
+  [
+    "2026-12-03-resolution-dichotomie-csp-par-l-algebre-universelle",
+    "précise pourquoi seul le théorème des gadgets et des homomorphismes de minions passe aux promesses, faute de composition des polymorphismes, dans",
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art"
+  ],
+  [
+    "2026-12-03-resolution-dichotomie-csp-par-l-algebre-universelle",
+    "éclaire le cadre sans promesse dont le couple (R, NAE₄) hérite ses outils dans",
+    "2026-11-29-un-couple-a-promesse-classe-difficile"
+  ],
+  [
+    "2026-12-03-resolution-arbres-algebriques-par-les-composantes-connexes",
+    "compare une borne inférieure par comptage d'un invariant topologique sur les feuilles aux bornes par comptage de",
+    "08-comptage-bornes"
+  ],
+  [
+    "2026-12-03-resolution-pcp-par-amplification-de-l-ecart",
+    "compare la preuve combinatoire par expanseurs d'une vérification probabiliste à la preuve par arithmétisation de",
+    "2026-12-01-resolution-ip-pspace-par-l-arithmetisation"
+  ],
+  [
+    "2026-12-03-resolution-pcp-par-amplification-de-l-ecart",
+    "illustre par un théorème de vérification locale donné pour non relativisant la méthode de",
+    "2026-12-01-methode-verification-locale"
+  ],
+  [
+    "openai-math-105/README",
+    "s'appuie sur le théorème PCP, qui fournit le jeu initial à complétude parfaite, établi dans",
+    "2026-12-03-resolution-pcp-par-amplification-de-l-ecart"
+  ],
+  [
+    "2026-12-03-resolution-szemeredi-par-la-recurrence-multiple",
+    "compare la preuve qualitative de Szemerédi par passage à la limite à la preuve quantitative par les normes U^k de",
+    "2026-12-03-resolution-szemeredi-quantitatif-par-les-normes-de-gowers"
+  ],
+  [
+    "2026-12-03-resolution-szemeredi-par-la-recurrence-multiple",
+    "éclaire l'origine des moyennes ergodiques multiples dont la convergence ponctuelle est étudiée dans",
+    "openai-math-154/README"
+  ],
+  [
+    "2026-12-03-resolution-szemeredi-par-la-recurrence-multiple",
+    "éclaire par la dichotomie structure contre mélange le mélange multiple de Rokhlin étudié dans",
+    "openai-math-145/README"
+  ],
+  [
+    "openai-math-159/README",
+    "prolonge l'incrément de densité jusqu'à une borne quasi polynomiale annoncée en 2026, au-delà de",
+    "2026-12-03-resolution-szemeredi-quantitatif-par-les-normes-de-gowers"
+  ],
+  [
+    "2026-12-03-resolution-szemeredi-quantitatif-par-les-normes-de-gowers",
+    "compare deux limites de l'analyse de Fourier, contournées l'une par les normes U³ dans les entiers, l'autre par le rang dans 𝔽₃ⁿ, à",
+    "2026-11-29-resolution-cap-set-par-le-rang"
+  ],
+  [
+    "2026-12-03-resolution-szemeredi-quantitatif-par-les-normes-de-gowers",
+    "éclaire l'origine du cube de Gowers employé pour la transformée de Hilbert trilinéaire dans",
+    "openai-math-086/README"
+  ],
+  [
+    "2026-12-03-resolution-szemeredi-quantitatif-par-les-normes-de-gowers",
+    "éclaire l'origine de l'uniformité quadratique utilisée via Gowers et Wolf dans",
+    "openai-math-161/README"
+  ],
+  [
+    "2026-12-03-resolution-poincare-par-le-flot-de-ricci-avec-chirurgie",
+    "illustre par une quantité monotone, le volume réduit, qui interdit l'effondrement et force l'extinction, la démarche de",
+    "2026-11-29-prouver-une-absence"
+  ],
+  [
+    "openai-math-351/README",
+    "précise qu'en grande dimension une courbure scalaire bornée n'empêche pas l'explosion, ce qui délimite l'hypothèse de dimension trois de",
+    "2026-12-03-resolution-poincare-par-le-flot-de-ricci-avec-chirurgie"
+  ],
+  [
+    "openai-math-345/README",
+    "s'appuie sur l'elliptisation de Morgan et Tian, pour le passage au revêtement sphérique, issue de",
+    "2026-12-03-resolution-poincare-par-le-flot-de-ricci-avec-chirurgie"
+  ],
+  [
+    "2026-12-03-resolution-kneser-par-borsuk-ulam",
+    "illustre par l'obstruction de Borsuk–Ulam, qui exclut un coloriage à peu de couleurs, la démarche de",
+    "2026-11-29-prouver-une-absence"
+  ],
+  [
+    "2026-12-03-resolution-kneser-par-borsuk-ulam",
+    "relie une preuve topologique, rendue combinatoire par le lemme de Tucker, aux tautologies courtes en Frege étendu et longues en résolution du cadre de",
+    "09-complexite-preuves"
+  ],
+  [
+    "2026-12-03-resolution-stepanov-bombieri",
+    "éclaire, par le cas Stepanov–Bombieri d'une fonction auxiliaire qui s'annule avec multiplicité, la méthode de",
+    "2026-11-29-methode-polynomiale"
+  ],
+  [
+    "2026-12-01-resolution-riemann-par-releves-theta-iteres",
+    "s'appuie sur la preuve de Stepanov et Bombieri, prise comme modèle à transporter vers les entiers, de",
+    "2026-12-03-resolution-stepanov-bombieri"
+  ],
+  [
+    "2026-12-03-resolution-deligne-weil-i",
+    "généralise aux variétés projectives lisses, par la cohomologie ℓ-adique et non par une fonction auxiliaire, l'hypothèse de Riemann des courbes établie dans",
+    "2026-12-03-resolution-stepanov-bombieri"
+  ],
+  [
+    "2026-12-03-resolution-these-de-tate",
+    "compare la formule de Poisson sur les adèles, qui donne la symétrie des fonctions L de Hecke mais rien sur leurs zéros, à la preuve des zéros de",
+    "2026-12-01-resolution-riemann-par-releves-theta-iteres"
+  ],
+  [
+    "2026-12-03-resolution-nombres-premiers-sans-zeros",
+    "s'appuie sur la distance prétentieuse entre fonctions multiplicatives, pour la branche de Granville et Soundararajan, de",
+    "openai-math-007/README"
+  ],
+  [
+    "2026-12-04-corbeaux-les-manques-des-blocages-face-au-catalogue",
+    "prolonge le test des lignes « Fournit » et « Manque » en confrontant les manques des blocages au catalogue tiré des livres, comme le demandait sa condition de réexamen",
+    "2026-12-03-lignes-neutres-fournit-manque-ne-trouvent-pas-de-ponts"
+  ],
+  [
+    "2026-12-04-corbeaux-les-manques-des-blocages-face-au-catalogue",
+    "précise la masse θₙ par une piste non vérifiée : le comptage des circuits, le coût d'une modification ponctuelle et l'inégalité isopérimétrique du cube donneraient θₙ → 0",
+    "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee"
+  ],
+  [
+    "2026-12-04-corbeaux-les-manques-des-blocages-face-au-catalogue",
+    "éclaire le découpage en paquets disjoints par les arbres DPLL et les programmes de branchement, sans dire comment l'obtenir des seuls comptes locaux",
+    "2026-11-29-blocage-certificat-qui-paie-les-recouvrements"
+  ],
+  [
+    "2026-12-04-corbeaux-les-manques-des-blocages-face-au-catalogue",
+    "compare le critère des chaînes de mineurs retrouvé dans le catalogue au critère que la fiche décrivait déjà, employé au cycle 78",
+    "2026-11-29-blocage-point-d-appui-qui-grandit"
+  ],
+  [
+    "2026-12-04-la-masse-garantie-par-c-133-tend-vers-zero",
+    "résout la condition de réexamen de la fiche : θₙ tend vers zéro, et la comparaison à 1/4 était mal posée",
+    "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee"
+  ],
+  [
+    "2026-12-04-la-masse-garantie-par-c-133-tend-vers-zero",
+    "éprouve le corbeau de la longueur 49 dans un cycle complet et retrouve son antériorité (Chow 2011)",
+    "2026-12-04-corbeaux-les-manques-des-blocages-face-au-catalogue"
+  ],
+  [
+    "2026-12-04-la-masse-garantie-par-c-133-tend-vers-zero",
+    "éclaire la grille des preuves naturelles : le même mécanisme sert chez Chow aux preuves presque naturelles, à relire",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-12-04-pequalnp-portes-non-cliques-et-plan-projectif",
+    "prolonge la borne monotone de la clique aux circuits qui ont peu de portes NON (lemme L115547 de pequalnp)",
+    "2026-12-03-resolution-clique-monotone-par-approximation-et-interpolation"
+  ],
+  [
+    "2026-12-04-pequalnp-portes-non-cliques-et-plan-projectif",
+    "prolonge la veille du 28 novembre sur la méthode de la dernière porte",
+    "2026-11-28-pequalnp-circuits-coupures-et-parites"
+  ],
+  [
+    "2026-12-04-pequalnp-portes-non-cliques-et-plan-projectif",
+    "éclaire la formalisation de la seconde preuve du cycle 84 : la combinatoire additive est dans Mathlib",
+    "2026-12-04-la-masse-garantie-par-c-133-tend-vers-zero"
+  ],
+  [
+    "2026-12-04-le-profil-sous-la-boule-et-la-stabilite-par-formes",
+    "prolonge le cycle 84 : après la garantie par θₙ rendue vide, borne la distance du profil par la stabilité de Eₘ",
+    "2026-12-04-la-masse-garantie-par-c-133-tend-vers-zero"
+  ],
+  [
+    "2026-12-04-le-profil-sous-la-boule-et-la-stabilite-par-formes",
+    "précise la condition de réexamen : Q et K ne témoignent que si Δ⁽²⁾ + Δ⁽³⁾ > 1/4",
+    "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee"
+  ],
+  [
+    "2026-12-04-le-profil-sous-la-boule-et-la-stabilite-par-formes",
+    "explique pourquoi la loi du poids cubique dans toute la boule est restée ouverte : cardinal et symétries ne décident pas",
+    "54-loi-du-poids-cubique-dans-la-boule"
+  ],
+  [
+    "2026-12-04-le-profil-sous-la-boule-et-la-stabilite-par-formes",
+    "généralise l'involution de complémentation d'une entrée en identités de Fourier sur tous les caractères",
+    "48-masses-des-profils-quadratiques-cubiques"
+  ],
+  [
+    "2026-12-04-le-profil-sous-la-boule-et-la-stabilite-par-formes",
+    "prolonge l'identité des classes complètes de corrections par la majoration 1 − η₂₃ ≤ 1 − λ_H",
+    "50-effectifs-et-frequences-des-profils"
+  ],
+  [
+    "2026-12-04-le-profil-sous-la-boule-et-la-stabilite-par-formes",
+    "rapproche la question d'un écart persistant du profil de la barrière des preuves naturelles",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-12-06-veille-rumeur-p-egale-bqp-et-alerte-nsa",
+    "illustre par le cas P = BQP, que des oracles séparent, la barrière de relativisation décrite dans",
+    "02-relativisation"
+  ],
+  [
+    "2026-12-06-veille-rumeur-p-egale-bqp-et-alerte-nsa",
+    "rapproche, d'après une note du CIRG, des attaques classiques contre les réseaux structurés la réfutation de l'ETH établie dans",
+    "2026-11-29-resolution-eth-par-deformation-et-interpolation"
+  ],
+  [
+    "2026-12-06-veille-rumeur-p-egale-bqp-et-alerte-nsa",
+    "compare la simulation classique du calcul quantique, objet de la rumeur, à la synthèse unitaire avec oracle booléen de",
+    "openai-math-283/README"
+  ],
+  [
+    "2026-12-06-pequalnp-tranche-de-clique-et-annonce-p-egale-np",
+    "reprend en Lean, pour la tranche de la clique, le transfert de Berkowitz décrit à la piste 3 de",
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art"
+  ],
+  [
+    "2026-12-06-pequalnp-tranche-de-clique-et-annonce-p-egale-np",
+    "prolonge le transport des bornes monotones aux circuits généraux, après l'élimination des portes NON de",
+    "2026-12-04-pequalnp-portes-non-cliques-et-plan-projectif"
+  ],
+  [
+    "2026-12-06-pequalnp-tranche-de-clique-et-annonce-p-egale-np",
+    "illustre par une réfutation algébrique de degré non borné la frontière entre systèmes de preuve décrite dans",
+    "09-complexite-preuves"
+  ],
+  [
+    "2026-12-06-recablage-des-portes-et-test-de-densite-sur-la-sphere",
+    "prolonge la question du profil sous la boule par une mesure sur les circuits minimaux et ramène le recâblage à la stabilité η₂₃ posée dans",
+    "2026-12-04-le-profil-sous-la-boule-et-la-stabilite-par-formes"
+  ],
+  [
+    "2026-12-06-recablage-des-portes-et-test-de-densite-sur-la-sphere",
+    "précise l'ingrédient propre aux circuits qui manquait à la loi du poids cubique, en montrant que la multiplicité des descriptions n'est pas concentrée, contrairement à ce qu'espérait",
+    "54-loi-du-poids-cubique-dans-la-boule"
+  ],
+  [
+    "2026-12-06-recablage-des-portes-et-test-de-densite-sur-la-sphere",
+    "compare au biais d'un coefficient par appariement un test de densité de F sur la sphère de rayon 3, qui minore la distance du profil étudiée dans",
+    "52-collisions-du-profil-cubique"
+  ],
+  [
+    "2026-12-06-recablage-des-portes-et-test-de-densite-sur-la-sphere",
+    "s'appuie sur les masses des profils quadratiques et cubiques pour lire le profil comme restriction de F à la boule de rayon 3, comme dans",
+    "48-masses-des-profils-quadratiques-cubiques"
+  ],
+  [
+    "2026-12-07-test-de-la-conjecture-h-aux-tailles-accessibles",
+    "éprouve aux tailles n ≤ 10, sans la décider, la conjecture de déséquilibre local posée dans",
+    "2026-12-06-recablage-des-portes-et-test-de-densite-sur-la-sphere"
+  ],
+  [
+    "2026-12-07-test-de-la-conjecture-h-aux-tailles-accessibles",
+    "prolonge jusqu'à n = 6, k = 7 les valeurs exactes de la loi du profil sous la boule calculées dans",
+    "2026-12-04-le-profil-sous-la-boule-et-la-stabilite-par-formes"
+  ],
+  [
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct",
+    "précise l’ingrédient qui a manqué à l’arrêt des cercles XOR, un écart démontré avec le traitement direct, et montre que 2-CNF et affine n’ont pas de notation commune, ce qui borne le recollement par interfaces de",
+    "64-recollement-des-blocs-et-decision-par-parite"
+  ],
+  [
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct",
+    "précise pourquoi le direct égale la projection sur les arbres : deux occurrences opposées par variable placent dans une classe polynomiale connue la famille de",
+    "65-projection-des-arbres-de-clauses"
+  ],
+  [
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct",
+    "prolonge par les décompositions publiées en termes stabilisateurs, trois termes pour deux clauses binaires et cinq pour trois, l’inclusion-exclusion sur clauses mixtes de",
+    "17-clauses-mixtes"
+  ],
+  [
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct",
+    "précise par une famille à largeur croissante, parités de largeur quelconque et clauses binaires, où des décompositions déjà publiées battent la référence, la cible posée dans",
+    "19-comptage-structure"
+  ],
+  [
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct",
+    "relie le rang de coupure aux représentations structurées qu’il borne, OBDD, SDD et d-DNNF, que l’élimination de Gauss contourne, question laissée ouverte dans",
+    "16-coupures-affines"
+  ],
+  [
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct",
+    "s'appuie sur le classement de Schaefer des contraintes du carnet pour montrer que les deux îles faciles de la route engendrent ensemble toutes les relations, à partir de",
+    "2026-11-29-symetries-des-contraintes-du-carnet"
+  ],
+  [
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct",
+    "rapproche de la ps-largeur publiée, mesure exacte des états à retenir à une coupure, les clés positives de",
+    "23-largeur-clique-privee"
+  ],
+  [
+    "2026-12-07-ce-que-la-branche-de-rejeu-lit-du-circuit",
+    "établit la réponse à T1 : la branche de rejeu ne lit le circuit qu'en structure, aux cases du motif, et casse dès le degré n + 1, pour la question posée dans",
+    "2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits"
+  ],
+  [
+    "2026-12-07-ce-que-la-branche-de-rejeu-lit-du-circuit",
+    "précise la bande intermédiaire : la lecture est juste exactement quand le défaut de repliement est nul (degré formel ≤ n), dans",
+    "2026-11-29-blocage-partie-multilineaire"
+  ],
+  [
+    "2026-12-07-ce-que-la-branche-de-rejeu-lit-du-circuit",
+    "précise ce que lit la preuve d'OpenAI : les seules cases du motif de la composante de degré n (l. 743), décrite dans",
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode"
+  ],
+  [
+    "2026-12-07-ce-que-la-branche-de-rejeu-lit-du-circuit",
+    "prolonge par la table des lectures de la branche d'étirement le passage au booléen de",
+    "12-vp-vnp"
+  ],
+  [
+    "2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits",
+    "précise que la composante de degré n reste libre jusqu'à l'ordre n d'accord, dans le blocage décrit par",
+    "2026-11-29-blocage-partie-multilineaire"
+  ],
+  [
+    "2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits",
+    "s'appuie sur l'oracle NEXP^Ã ⊆ P^A/poly pour exiger une étape non algébrisante, d'après",
+    "04-algebrisation"
+  ],
+  [
+    "2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits",
+    "prolonge par un filtre d'algébrisation la question du passage au booléen posée dans",
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode"
+  ],
+  [
+    "2026-12-07-cadrage-t1-une-seule-structure-pour-toutes-les-tailles",
+    "prolonge par le critère d'Euler de Krajíček 2000 la transformation T1 retenue comme lecture dans",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-07-cadrage-t1-une-seule-structure-pour-toutes-les-tailles",
+    "s'appuie sur l'obstruction 2-adique et le lemme ouvert L(d) pour choisir son premier test, d'après",
+    "2026-12-07-degre-de-refutation-de-la-3-coloration-sur-les-mycielski-generalises"
+  ],
+  [
+    "2026-12-07-cadrage-t1-une-seule-structure-pour-toutes-les-tailles",
+    "rapproche le manque d'uniformité de la route algébrique, décrit dans",
+    "2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits"
+  ],
+  [
+    "2026-12-07-cadrage-t1-une-seule-structure-pour-toutes-les-tailles",
+    "rapproche le manque d'uniformité de la route 3-SAT, décrit dans",
+    "2026-12-07-blocage-accelerer-3-sat-l-ecart-type-qui-fixe-l-exposant"
+  ],
+  [
+    "2026-12-07-cadrage-t1-une-seule-structure-pour-toutes-les-tailles",
+    "rapproche le manque d'uniformité de la route des blocs, décrit dans",
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct"
+  ],
+  [
+    "2026-12-07-degre-de-refutation-de-la-3-coloration-sur-les-mycielski-generalises",
+    "précise la question transformée : non sur 𝔽₂ (degré 3), ouverte sur ℚ (5 ≤ degré ≤ min(2k + 4, r + 5)), posée dans",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-07-degre-de-refutation-de-la-3-coloration-sur-les-mycielski-generalises",
+    "explique par la caractéristique impaire ou nulle le témoin de pequalnp (G_{3,2}, degré 5) relevé dans",
+    "2026-12-06-pequalnp-tranche-de-clique-et-annonce-p-egale-np"
+  ],
+  [
+    "2026-12-07-degre-de-refutation-de-la-3-coloration-sur-les-mycielski-generalises",
+    "s'appuie sur le critère dual du Nullstellensatz (designs) pour borner le degré sur une famille explicite, présenté dans",
+    "09-complexite-preuves"
+  ],
+  [
+    "2026-12-07-degre-de-refutation-de-la-3-coloration-sur-les-mycielski-generalises",
+    "isole la parité de l'enroulement comme ce qui sépare la caractéristique 2 de la caractéristique 0, en regard de",
+    "10-parites"
+  ],
+  [
+    "2026-12-07-degre-de-refutation-de-la-3-coloration-sur-les-mycielski-generalises",
+    "compare la borne topologique du nombre chromatique au degré de réfutation : la topologie garantit l'absence de coloration sans forcer un degré élevé sur 𝔽₂, d'après",
+    "2026-12-03-resolution-kneser-par-borsuk-ulam"
+  ],
+  [
+    "2026-12-07-degre-de-refutation-de-la-3-coloration-sur-les-mycielski-generalises",
+    "rapproche le degré constant sur 𝔽₂ du certificat de degré croissant du cycle 32, décrit dans",
+    "2026-11-29-blocage-certificat-qui-paie-les-recouvrements"
+  ],
+  [
+    "2026-12-07-clique-negations-a380-et-kardes",
+    "prolonge la comparaison des bornes à négations limitées par une projection conservant le budget, au-delà de la restriction de sommets de",
+    "2026-12-04-pequalnp-portes-non-cliques-et-plan-projectif"
+  ],
+  [
+    "2026-12-07-clique-negations-a380-et-kardes",
+    "précise comment la borne sur une approximation monotone intervient après avoir limité les négations, en lien avec",
+    "2026-12-03-resolution-clique-monotone-par-approximation-et-interpolation"
+  ],
+  [
+    "2026-12-08-deux-clauses-ternaires-exigent-quatre-termes",
+    "résout par la négative, pour les clauses sans variable commune, la question restée ouverte des deux clauses ternaires en moins de quatre termes, posée dans",
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct"
+  ],
+  [
+    "2026-12-08-deux-clauses-ternaires-exigent-quatre-termes",
+    "précise que regrouper par paires des clauses ternaires disjointes ne fait rien gagner sur les 2ᵗ termes de l'inclusion-exclusion de",
+    "17-clauses-mixtes"
+  ],
+  [
+    "2026-12-08-deux-clauses-ternaires-exigent-quatre-termes",
+    "borne ce qu'un regroupement de clauses rapporte sur une famille à parités de largeur quelconque, trois termes pour deux clauses binaires et quatre pour deux ternaires, cible posée dans",
+    "19-comptage-structure"
+  ],
+  [
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct",
+    "précise que les trois cas de rang trois avec chevauchement s'écrivent sans phase, par inclusion-exclusion",
+    "2026-12-08-deux-clauses-ternaires-exigent-quatre-termes"
+  ],
+  [
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct",
+    "rapproche le rang exponentiel d'un système facile du nombre exponentiel de termes pour des clauses sans variable commune (Ryan 2026)",
+    "16-coupures-affines"
+  ],
+  [
+    "2026-12-08-blocage-grouper-les-requetes-du-rejeu",
+    "précise l'ingrédient manquant : aucun traitement par lots connu n'évalue un circuit booléen quelconque sous le coût du degré par requête",
+    "2026-12-07-ce-que-la-branche-de-rejeu-lit-du-circuit"
+  ],
+  [
+    "2026-12-08-blocage-grouper-les-requetes-du-rejeu",
+    "prolonge le cadrage : Hrubeš ne fait obstacle à aucune échelle du rejeu, et le blocage devient l'inclusion SIZE(M) ⊆ ⊕_pTIME(Õ(n))/poly(M)",
+    "2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits"
+  ],
+  [
+    "2026-12-08-blocage-grouper-les-requetes-du-rejeu",
+    "précise que la dureté de la multilinéarisation chez Hrubeš tient à la multilinéarité, non au degré",
+    "2026-11-29-blocage-partie-multilineaire"
+  ],
+  [
+    "2026-12-08-blocage-grouper-les-requetes-du-rejeu",
+    "s'appuie sur la vérification groupée de Williams 2016, qui facture le degré par requête",
+    "2026-12-01-resolution-williams-un-algorithme-donne-une-borne"
+  ],
+  [
+    "2026-12-08-pont-vers-tseitin-et-maille-impaire-sur-les-mycielski-generalises",
+    "prolonge le cycle 87 en caractéristique impaire : pont vers Tseitin du graphe des cases, témoins G_{4,3} = G_{5,3} = 7 à maille impaire 9 et majorant sur ℚ ramené à 7 pour G_{4,3}",
+    "2026-12-07-degre-de-refutation-de-la-3-coloration-sur-les-mycielski-generalises"
+  ],
+  [
+    "2026-12-08-pont-vers-tseitin-et-maille-impaire-sur-les-mycielski-generalises",
+    "résout l'issue (a) du cadrage : la famille n'est pas uniforme au sens de Krajíček 2000, et T1 se ferme sur elle",
+    "2026-12-07-cadrage-t1-une-seule-structure-pour-toutes-les-tailles"
+  ],
+  [
+    "2026-12-08-pont-vers-tseitin-et-maille-impaire-sur-les-mycielski-generalises",
+    "précise sur une famille que les majorants croissent en min(k, r) tandis que les minorants restent constants, dans le blocage décrit par",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-08-blocage-relever-les-pas-vers-les-couleurs",
+    "isole l'ingrédient qui manque au cycle 91 : relever les pas en couleurs de façon cohérente à toute distance (L_𝒫(d)), après",
+    "2026-12-08-pont-vers-tseitin-et-maille-impaire-sur-les-mycielski-generalises"
+  ],
+  [
+    "2026-12-08-blocage-relever-les-pas-vers-les-couleurs",
+    "précise pour la 3-coloration des Mycielski généralisés le blocage général décrit par",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "s’appuie sur la dichotomie rigide ou contracté, où la preuve couvre les deux cas, décrite dans",
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "s’appuie sur le schéma où un algorithme rapide bute contre la hiérarchie en temps non déterministe, exposé dans",
+    "2026-12-01-resolution-williams-un-algorithme-donne-une-borne"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "rapproche l’effondrement fermé par la diagonalisation de Kannan des deux autres paris à deux issues, à partir de",
+    "2026-12-01-resolution-maexp-hors-de-ppoly"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "rapproche le transfert d’un comptage rapide vers une borne de circuits du pari à deux issues, déjà joué dans ce sens par",
+    "08-comptage-bornes"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "complète le diagnostic d’uniformité commun aux quatre routes par celui du théorème de fermeture, absent de",
+    "2026-12-07-cadrage-t1-une-seule-structure-pour-toutes-les-tailles"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "précise que les deux issues du nombre de termes restent dans le même modèle et ne butent sur aucun théorème, ce que ne disait pas",
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "précise ce que donne un degré borné, un algorithme polynomial de certification, et l’absence de théorème contre lequel le fermer dans",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "précise que l’échec de la lecture sur les bits ne fournit aucun objet exploitable, seulement un énoncé de borne, pour",
+    "2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "compare le plancher du schéma, mesure d’une écriture, au transfert algorithme vers borne déjà obtenu par la source de",
+    "2026-12-07-blocage-accelerer-3-sat-l-ecart-type-qui-fixe-l-exposant"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "précise que les mesures des quatre routes ne sont pas des propriétés de tables de vérité au sens de",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-12-08-cadrage-c496-la-borne-d-openai-au-dela-du-degre-n",
+    "prolonge la question du seuil n : borne visée pour les circuits justes sur le cube de degré formel D > n",
+    "2026-12-07-ce-que-la-branche-de-rejeu-lit-du-circuit"
+  ],
+  [
+    "2026-12-08-cadrage-c496-la-borne-d-openai-au-dela-du-degre-n",
+    "précise la bande intermédiaire par le degré formel, avec une base additive par repliement de Hasse",
+    "2026-11-29-blocage-partie-multilineaire"
+  ],
+  [
+    "2026-12-08-cadrage-c496-la-borne-d-openai-au-dela-du-degre-n",
+    "s'appuie sur le constat que le rejeu paie le degré par requête",
+    "2026-12-08-blocage-grouper-les-requetes-du-rejeu"
+  ],
+  [
+    "2026-12-09-inventaire-des-transformations-globales-trois-lois-du-vide",
+    "prolonge les douze formes par la carte de ce qui n'a jamais été évoqué et le tri de ce que chaque dictionnaire transporte, à partir de",
+    "2026-11-29-formes-de-p-contre-np"
+  ],
+  [
+    "2026-12-09-inventaire-des-transformations-globales-trois-lois-du-vide",
+    "précise que tout dictionnaire qui transporte fidèlement la composition de P relativise, ce qui rejoint le constat sur les reformulations de",
+    "2026-12-07-cadrage-t1-une-seule-structure-pour-toutes-les-tailles"
+  ],
+  [
+    "2026-12-09-inventaire-des-transformations-globales-trois-lois-du-vide",
+    "complète le théorème de fermeture manquant par sa condition préalable, une lecture locale du calcul qui garde l'existence, après",
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus"
+  ],
+  [
+    "2026-12-09-inventaire-des-transformations-globales-trois-lois-du-vide",
+    "précise que trois arithmétisations indépendantes aboutissent au comptage modulaire, première candidate déjà nommée dans",
+    "2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits"
+  ],
+  [
+    "2026-12-09-inventaire-des-transformations-globales-trois-lois-du-vide",
+    "s'appuie sur le geste de la multiplicité fabriquée ailleurs, décrit dans",
+    "2026-12-01-resolution-riemann-par-releves-theta-iteres"
+  ],
+  [
+    "2026-12-09-inventaire-des-transformations-globales-trois-lois-du-vide",
+    "s'appuie sur le geste du flot avec chirurgie, décrit dans",
+    "2026-12-03-resolution-poincare-par-le-flot-de-ricci-avec-chirurgie"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "précise la loi de transfert entre l'exposant du comptage et la taille de circuit exclue pour E^NP, par déduction à vérifier, au-delà du seul point donné dans",
+    "08-comptage-bornes"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "rapproche le prix des théorèmes de fermeture, cible nommée ou modèle général, de la troisième loi énoncée dans",
+    "2026-12-09-inventaire-des-transformations-globales-trois-lois-du-vide"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "complète par quatre faits lus sur la réflexion et la cohérence des systèmes de preuve, et par un pari à deux issues publié, le cadrage de",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "précise qu'un représentant de bas degré et de petite taille pour tout circuit entraînerait un effondrement en petite profondeur, déduction à relire, pour",
+    "2026-12-08-blocage-grouper-les-requetes-du-rejeu"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "compare l'exposant n^{2/3} du schéma hypothétique à la taille de circuit qu'il exclurait pour E^NP d'après la loi de transfert, pour",
+    "2026-12-11-blocage-entre-n-deux-tiers-et-n-sur-racine-de-log-n-la-methode-des-familles-est-epuisee"
+  ],
+  [
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus",
+    "précise que le pari à deux issues est déjà joué pour des sommes de termes voisins, et relève une constante annoncée pour le rang, ce qui touche une condition de réexamen de",
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct"
+  ],
+  [
+    "2026-12-11-resolution-formules-de-borne-inferieure-iterees",
+    "précise la transformation T2 : les formules itérées sont un quatrième type de candidat explicite, à côté des générateurs, de la réflexion et des bornes de circuits",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-11-resolution-formules-de-borne-inferieure-iterees",
+    "établit le pari à deux issues publié en complexité des preuves que la fiche signalait comme non lu",
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus"
+  ],
+  [
+    "2026-12-11-resolution-formules-de-borne-inferieure-iterees",
+    "prolonge la fiche de fond par une dichotomie sur les formules qui parlent de leurs propres preuves",
+    "09-complexite-preuves"
+  ],
+  [
+    "2026-12-11-resolution-formules-de-borne-inferieure-iterees",
+    "éclaire le cadre de diagonalisation que Lu, Santhanam et Tzameret rendent inconditionnel",
+    "2026-12-11-resolution-ac0p-frege-et-bornes-de-profondeur-constante"
+  ],
+  [
+    "2026-12-11-resolution-ac0p-frege-et-bornes-de-profondeur-constante",
+    "prolonge le cadre de diagonalisation en le rendant inconditionnel pour AC⁰[p]-Frege, grâce à une borne de circuits déjà démontrée",
+    "2026-12-11-resolution-formules-de-borne-inferieure-iterees"
+  ],
+  [
+    "2026-12-11-resolution-ac0p-frege-et-bornes-de-profondeur-constante",
+    "établit un pari à deux issues inconditionnel en complexité des preuves",
+    "2026-12-09-que-donne-l-echec-de-la-mesure-quatre-blocages-relus"
+  ],
+  [
+    "2026-12-11-resolution-ac0p-frege-et-bornes-de-profondeur-constante",
+    "précise la transformation T2 : le principe du rang tensoriel sert de générateur pour la validité des formules diagonales",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler",
+    "contredit la forme littérale de la deuxième loi et précise les deux autres, ainsi que l'objet manquant, énoncés dans",
+    "2026-12-09-inventaire-des-transformations-globales-trois-lois-du-vide"
+  ],
+  [
+    "2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler",
+    "éclaire pourquoi l'amplification par l'arithmétisation exige une addition qui cumule les témoins, dans",
+    "2026-12-01-resolution-ip-pspace-par-l-arithmetisation"
+  ],
+  [
+    "2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler",
+    "compare l'absence d'amplification dans les semi-anneaux idempotents séparés par peu de chaînes à l'amplification de l'écart de",
+    "2026-12-03-resolution-pcp-par-amplification-de-l-ecart"
+  ],
+  [
+    "2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler",
+    "s'appuie sur la barrière que subit toute convention d'oracle prolongée par une somme calculable en espace polynomial, décrite dans",
+    "04-algebrisation"
+  ],
+  [
+    "2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler",
+    "précise qu'une lecture fidèle à la négation tombe dans une algèbre de Boole et relativise, au sens de",
+    "02-relativisation"
+  ],
+  [
+    "2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler",
+    "rapproche la lecture d'un circuit par polytopes de Newton, dont la taille redonne la taille de circuit, du blocage de",
+    "2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits"
+  ],
+  [
+    "2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler",
+    "compare la recherche d'un analogue de la multiplicité, qui garderait le quantificateur existentiel, au geste de",
+    "2026-12-01-resolution-riemann-par-releves-theta-iteres"
+  ],
+  [
+    "2026-12-11-cadrage-t2-une-famille-difficile-pour-tous-les-crans",
+    "précise la transformation T2 : le principe du rang devient le pivot entre générateurs, bornes de circuits et formules diagonales",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-11-cadrage-t2-une-famille-difficile-pour-tous-les-crans",
+    "s'appuie sur le pari inconditionnel pour AC⁰[p]-Frege, dont la validité dépend du principe du rang tensoriel",
+    "2026-12-11-resolution-ac0p-frege-et-bornes-de-profondeur-constante"
+  ],
+  [
+    "2026-12-11-cadrage-t2-une-famille-difficile-pour-tous-les-crans",
+    "complète le cadrage T1 par la seconde moitié de l'ingrédient, une famille sans preuve Frege courte connue",
+    "2026-12-07-cadrage-t1-une-seule-structure-pour-toutes-les-tailles"
+  ],
+  [
+    "2026-12-11-cadrage-t2-une-famille-difficile-pour-tous-les-crans",
+    "rapproche Tseitin des générateurs : formules τ d'une application qui raccourcit au lieu d'allonger",
+    "2026-12-08-pont-vers-tseitin-et-maille-impaire-sur-les-mycielski-generalises"
+  ],
+  [
+    "2026-12-11-la-borne-d-etirement-au-dela-du-degre-n",
+    "prolonge le seuil du cycle 88 : la lecture par sommes de support porte la borne jusqu'au degré formel n^(1+ε)",
+    "2026-12-07-ce-que-la-branche-de-rejeu-lit-du-circuit"
+  ],
+  [
+    "2026-12-11-la-borne-d-etirement-au-dela-du-degre-n",
+    "résout la question du cadrage C-496 pour D = 2n et D = n^(1+ε), ε < 2τ/3",
+    "2026-12-08-cadrage-c496-la-borne-d-openai-au-dela-du-degre-n"
+  ],
+  [
+    "2026-12-11-la-borne-d-etirement-au-dela-du-degre-n",
+    "s'appuie sur le constat que le rejeu paie le degré par requête, qui fixe la limite",
+    "2026-12-08-blocage-grouper-les-requetes-du-rejeu"
+  ],
+  [
+    "2026-12-11-la-borne-d-etirement-au-dela-du-degre-n",
+    "précise la bande intermédiaire : corrections de degré formel ≤ n^(1+ε) couvertes, au-delà ouvert",
+    "2026-11-29-blocage-partie-multilineaire"
+  ],
+  [
+    "2026-12-11-resolution-principe-du-rang-faible-generateurs-pcr-et-sherali-adams",
+    "précise le pivot du cadrage : le principe du rang emprunte au principe des tiroirs fonctionnel ses bornes de degré, par substitution, mais ses bornes de taille sur 𝔽₂ et pour Sherali–Adams ne viennent d'aucune borne de taille du principe des tiroirs ; la caractéristique impaire n'est pas traitée",
+    "2026-12-11-cadrage-t2-une-famille-difficile-pour-tous-les-crans"
+  ],
+  [
+    "2026-12-11-resolution-principe-du-rang-faible-generateurs-pcr-et-sherali-adams",
+    "précise la transformation T2 : le principe du rang donne des générateurs difficiles pour PCR sur 𝔽₂ et pour Sherali–Adams, et il suffit, dans V⁰(p), à dériver la borne de Smolensky",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-11-resolution-principe-du-rang-faible-generateurs-pcr-et-sherali-adams",
+    "reprend la preuve de Smolensky et isole le pas de dimension comme le seul usage du principe du rang faible sur 𝔽_p",
+    "2026-12-03-resolution-parite-hors-de-ac0p-par-polynomes"
+  ],
+  [
+    "2026-12-11-resolution-principe-du-rang-faible-generateurs-pcr-et-sherali-adams",
+    "éclaire les corollaires 1.4 et 1.5, qui invoquent le principe du rang itéré en PCR sur 𝔽₂ (identité des manuscrits non vérifiée)",
+    "2026-12-11-resolution-ac0p-frege-et-bornes-de-profondeur-constante"
+  ],
+  [
+    "2026-12-11-resolution-meta-mathematiques-des-bornes-de-circuits-algebriques",
+    "précise le pivot du cadrage : la borne PCR du principe du rang tensoriel ne vaut que pour des tenseurs diagonaux sur 𝔽₂ et passe par le principe des tiroirs",
+    "2026-12-11-cadrage-t2-une-famille-difficile-pour-tous-les-crans"
+  ],
+  [
+    "2026-12-11-resolution-meta-mathematiques-des-bornes-de-circuits-algebriques",
+    "précise la réduction annoncée par Lu, Santhanam et Tzameret : dans sa version publiée, elle vaut sur 𝔽₂, pour des tenseurs diagonaux et le codage AlgCircuit",
+    "2026-12-11-resolution-ac0p-frege-et-bornes-de-profondeur-constante"
+  ],
+  [
+    "2026-12-11-resolution-meta-mathematiques-des-bornes-de-circuits-algebriques",
+    "éclaire la transformation T2 : l'hypothèse tensorielle publiée découlerait d'une borne du principe des tiroirs en IPS de profondeur constante, donc ne dépasse pas ce principe",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-11-resolution-meta-mathematiques-des-bornes-de-circuits-algebriques",
+    "rapproche les méthodes du rang, formalisables dans VNC², des preuves annoncées de VP ≠ VNP, qui les quittent pour la géométrie",
+    "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique"
+  ],
+  [
+    "2026-12-11-resolution-degre-sos-des-principes-du-rang",
+    "précise le contrôle de cohérence de la question (a) : à l'ordre 2, le degré 6 est celui d'un certificat du Nullstellensatz, et le cas de base de la preuve le minore sans positivité",
+    "2026-12-11-cadrage-t2-une-famille-difficile-pour-tous-les-crans"
+  ],
+  [
+    "2026-12-11-resolution-degre-sos-des-principes-du-rang",
+    "éclaire le témoin 2 : en sommes de carrés, le principe des tiroirs faible se réfute en degré 4, alors que le principe du rang qui le contient demande le degré 2r + 2",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-11-resolution-degre-sos-des-principes-du-rang",
+    "relie la question de rigidité Y3 à une borne de degré : le codage polynomial de la rigidité exacte ne se réfute pas en sommes de carrés sous le degré 2r + 2",
+    "2026-12-11-blocage-entre-n-deux-tiers-et-n-sur-racine-de-log-n-la-methode-des-familles-est-epuisee"
+  ],
+  [
+    "2026-12-11-resolution-generateurs-de-nisan-wigderson-contre-ac0-frege",
+    "précise la case des générateurs : la borne de Khaniki 2022 contre AC⁰-Frege transporte le principe des tiroirs bijectif par la symétrie de f et ne passe pas à AC⁰[p]-Frege",
+    "2026-12-11-cadrage-t2-une-famille-difficile-pour-tous-les-crans"
+  ],
+  [
+    "2026-12-11-resolution-generateurs-de-nisan-wigderson-contre-ac0-frege",
+    "précise l'antériorité de T2 et la condition de réexamen sur les générateurs : borne à chaque profondeur fixée, exposant non explicite, hors du seuil δ = ω(1/d)",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-11-resolution-generateurs-de-nisan-wigderson-contre-ac0-frege",
+    "s'appuie sur le minorant exponentiel du principe des tiroirs en profondeur bornée dont la fiche décrit le transport par restrictions adaptées",
+    "2026-12-03-resolution-lemme-de-commutation-par-codage"
+  ],
+  [
+    "2026-12-11-resolution-generateurs-de-nisan-wigderson-contre-ac0-frege",
+    "compare deux voies vers des formules difficiles en profondeur bornée : transport du principe des tiroirs par un modèle non standard, ou diagonalisation appuyée sur une borne de circuits",
+    "2026-12-11-resolution-ac0p-frege-et-bornes-de-profondeur-constante"
+  ],
+  [
+    "2026-12-11-resolution-barriere-de-pich-et-santhanam",
+    "prolonge la barrière des preuves naturelles à la complexité des preuves, avec une constructivité non déterministe et des tautologies touchantes à la place des générateurs",
+    "03-preuves-naturelles"
+  ],
+  [
+    "2026-12-11-resolution-barriere-de-pich-et-santhanam",
+    "éclaire le théorème 4.12 : le lemme 3 en est le premier cran, contre tout système vérificateur mais pour un système construit",
+    "2026-12-11-resolution-formules-de-borne-inferieure-iterees"
+  ],
+  [
+    "2026-12-11-resolution-barriere-de-pich-et-santhanam",
+    "précise le rapport aux barrières de T2 : la barrière vaut pour des lois aléatoires et un système fort, pas pour une suite explicite comme le principe du rang",
+    "2026-12-11-cadrage-t2-une-famille-difficile-pour-tous-les-crans"
+  ],
+  [
+    "2026-12-11-resolution-barriere-de-pich-et-santhanam",
+    "précise la ligne « preuves naturelles : soumis » de T2, lue jusque-là par résumé",
+    "2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran"
+  ],
+  [
+    "2026-12-11-resolution-barriere-de-pich-et-santhanam",
+    "prolonge le programme de Cook–Reckhow par sa version faisable et par l'obstacle démontré pour des tautologies aléatoires",
+    "09-complexite-preuves"
+  ],
+  [
+    "2026-12-11-veille-opengoat-fusions-simultanees-des-bornes-en-trois-couleurs",
+    "prolonge au comptage des colorations la perte observée quand deux liaisons compatibles une à une ne le sont pas ensemble",
+    "63-etats-partages-et-verdict-conditionnel"
+  ],
+  [
+    "2026-12-11-veille-opengoat-fusions-simultanees-des-bornes-en-trois-couleurs",
+    "précise, par des témoins vérifiés, qu'un résumé fait de relations deux à deux ne suffit pas à recoller des pièces",
+    "64-recollement-des-blocs-et-decision-par-parite"
+  ],
+  [
+    "2026-12-11-veille-opengoat-fusions-simultanees-des-bornes-en-trois-couleurs",
+    "rapproche le coût d'un nœud à trois bornes (quatre états intérieurs) de la dimension des liens d'un réseau tensoriel",
+    "69-existence-et-annulations-dans-la-contraction"
+  ],
+  [
+    "2026-12-11-veille-opengoat-detecteurs-a-annulation-pour-trois-couleurs",
+    "prolonge le constat que la présence d'un terme ne décide pas, en cherchant un déterminant dont les termes faux s'annulent",
+    "69-existence-et-annulations-dans-la-contraction"
+  ],
+  [
+    "2026-12-11-veille-opengoat-detecteurs-a-annulation-pour-trois-couleurs",
+    "complète l'alternative de la passe par une quatrième voie : garder « il existe » par la non-nullité d'un polynôme formel",
+    "2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler"
+  ],
+  [
+    "2026-12-11-veille-opengoat-detecteurs-a-annulation-pour-trois-couleurs",
+    "relie le besoin d'une vraie annulation au blocage où aucun mécanisme ne force la compensation des signes",
+    "2026-11-28-blocage-somme-signee-sans-annulation"
+  ],
+  [
+    "2026-12-11-veille-opengoat-jeu-de-karchmer-wigderson-formalise",
+    "complète la piste « Composition » par la formalisation publique du jeu et de la composition universelle",
+    "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art"
+  ],
+  [
+    "2026-12-11-veille-opengoat-karp-lipton-formalise",
+    "éprouve en Lean l'effondrement à la Karp–Lipton qu'emploie la résolution de MA_EXP",
+    "2026-12-01-resolution-maexp-hors-de-ppoly"
+  ],
+  [
+    "2026-12-11-veille-opengoat-karp-lipton-formalise",
+    "complète la cible Lean commune envisagée par la veille du 28 novembre",
+    "2026-11-28-pequalnp-circuits-coupures-et-parites"
+  ],
+  [
+    "2026-12-11-veille-opengoat-karp-lipton-formalise",
+    "prolonge la veille pequalnp du 6 décembre au passage du projet à la version 2",
+    "2026-12-06-pequalnp-tranche-de-clique-et-annonce-p-egale-np"
+  ],
+  [
+    "2026-12-08-blocage-horaires-partiels-le-nombre-d-horaires-remplace-le-nombre-de-points",
+    "précise l'obligation ouverte du cycle 89 : la bonne échelle est le logarithme du nombre d'horaires et non le nombre de points, et la forme en R²/Q se démontre par moyenne, deux points laissés ouverts dans",
+    "2026-12-07-mesures-partagees-le-plancher-du-comptage-par-interpolation"
+  ],
+  [
+    "2026-12-08-blocage-horaires-partiels-le-nombre-d-horaires-remplace-le-nombre-de-points",
+    "précise la seconde contrainte du blocage : sans étiquettes toutes peuplées, un théorème de séparation remplace Q ≤ c′·log n par R/Q ≥ b/√log N, ce que ne disait pas",
+    "2026-12-07-blocage-accelerer-3-sat-l-ecart-type-qui-fixe-l-exposant"
+  ],
+  [
+    "2026-12-08-blocage-horaires-partiels-le-nombre-d-horaires-remplace-le-nombre-de-points",
+    "applique la borne par ensemble sans arc à deux parties éloignées fournies par un théorème de géométrie métrique, emploi absent de",
+    "2026-12-07-resolution-codage-d-index-par-le-minrang"
+  ],
+  [
+    "openai-math-117/README",
+    "précise ce que l'écart d'intégralité c√log n/(log log n)³ de M2 dit du théorème de structure employé : par l'arrondi d'Arora, Rao et Vazirani, aucune séparation meilleure que (log log n)³/√log n ne vaut pour toutes les métriques de type négatif, borne plus faible que l'échelle 1/√log N que le cube binaire impose déjà dans",
+    "2026-12-08-blocage-horaires-partiels-le-nombre-d-horaires-remplace-le-nombre-de-points"
+  ],
+  [
+    "2026-12-08-horaires-libres-le-plancher-tient-sans-etiquettes-toutes-peuplees",
+    "résout pour l'essentiel le blocage : le plancher tient sans étiquettes toutes peuplées, à un facteur log log n près, ce que demandait",
+    "2026-12-08-blocage-horaires-partiels-le-nombre-d-horaires-remplace-le-nombre-de-points"
+  ],
+  [
+    "2026-12-08-horaires-libres-le-plancher-tient-sans-etiquettes-toutes-peuplees",
+    "prolonge le plancher du cycle 89 aux horaires qui ne peuplent pas toutes les étiquettes, sur les formules expansives et à un facteur log log n près, et lève l'obligation C-510 laissée ouverte par",
+    "2026-12-07-mesures-partagees-le-plancher-du-comptage-par-interpolation"
+  ],
+  [
+    "2026-12-08-horaires-libres-le-plancher-tient-sans-etiquettes-toutes-peuplees",
+    "précise la seconde contrainte du blocage : le nombre d'horaires distincts joue le rôle du nombre de points, constat absent de",
+    "2026-12-07-blocage-accelerer-3-sat-l-ecart-type-qui-fixe-l-exposant"
+  ],
+  [
+    "2026-12-08-horaires-libres-le-plancher-tient-sans-etiquettes-toutes-peuplees",
+    "applique la borne par ensemble sans cycle à des ensembles tirés d'un découpage aléatoire des horaires, emploi absent de",
+    "2026-12-07-resolution-codage-d-index-par-le-minrang"
+  ],
+  [
+    "2026-12-08-horaires-libres-le-plancher-tient-sans-etiquettes-toutes-peuplees",
+    "borne, sur les formules expansives et dans le modèle de coût du manuscrit qui compte r·h·c lignes de mesure, ce que peut donner le choix des horaires dans le comptage par interpolation rappelé dans",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "2026-12-09-blocage-hors-des-horaires-le-modele-general-n-a-qu-un-plancher-en-racine-de-n",
+    "précise que le schéma par horaires des cycles 89 et 93 n'emploie ni terme mesuré variable, ni mesures propres à chaque point, ni points gratuits, que permet le modèle publié de Dias et Lima, ce que ne disait pas",
+    "2026-12-08-horaires-libres-le-plancher-tient-sans-etiquettes-toutes-peuplees"
+  ],
+  [
+    "2026-12-09-blocage-hors-des-horaires-le-modele-general-n-a-qu-un-plancher-en-racine-de-n",
+    "complète la lecture de Dias et Lima par leur définition, leur borne d'absorption et leur conception hypothétique, et par une inégalité de chute de rang qui les généralise, absentes de",
+    "14-limites-compression"
+  ],
+  [
+    "2026-12-09-blocage-hors-des-horaires-le-modele-general-n-a-qu-un-plancher-en-racine-de-n",
+    "précise, d'après l'analyse non relue du bibliothécaire K, que l'annexe de contraction d'OpenAI sort de la classe « réécrire et fusionner » sans passer par les configurations à trois groupes, et que sa racine de logarithme vient d'un dénombrement de modes, ce que résumait en une ligne",
+    "2026-12-07-resolution-seuils-et-limites-de-la-contraction-pour-3-sat"
+  ],
+  [
+    "2026-12-09-blocage-hors-des-horaires-le-modele-general-n-a-qu-un-plancher-en-racine-de-n",
+    "précise, d'après une lecture non relue du bibliothécaire K, que la contraction de l'annexe plafonne son nombre de niveaux en O(log n) par la même exigence d'étiquettes toutes peuplées (M ≥ 2·D²·Δ) que celle qui plafonne Q dans la voie par interpolation (12D² ≤ M), constat absent de",
+    "2026-12-07-blocage-accelerer-3-sat-l-ecart-type-qui-fixe-l-exposant"
+  ],
+  [
+    "2026-12-10-schemas-a-produit-de-clauses-le-plancher-monte-de-racine-de-n-a-n-deux-tiers",
+    "résout en partie le blocage : le plancher du modèle général monte à n puissance deux tiers sur les formules expansives, et l'idée que la chute de rang s'arrête à racine de n est réfutée, contre ce qu'écrivait",
+    "2026-12-09-blocage-hors-des-horaires-le-modele-general-n-a-qu-un-plancher-en-racine-de-n"
+  ],
+  [
+    "2026-12-10-schemas-a-produit-de-clauses-le-plancher-monte-de-racine-de-n-a-n-deux-tiers",
+    "précise la portée du plancher du cycle 93 : il porte sur le compte de lignes du manuscrit, pas sur le coût du modèle publié, ce que ne disait pas",
+    "2026-12-08-horaires-libres-le-plancher-tient-sans-etiquettes-toutes-peuplees"
+  ],
+  [
+    "2026-12-10-schemas-a-produit-de-clauses-le-plancher-monte-de-racine-de-n-a-n-deux-tiers",
+    "précise la portée du plancher du cycle 89 : il porte sur le compte de lignes du manuscrit, pas sur le coût du modèle publié, ce que ne disait pas",
+    "2026-12-07-mesures-partagees-le-plancher-du-comptage-par-interpolation"
+  ],
+  [
+    "2026-12-10-schemas-a-produit-de-clauses-le-plancher-monte-de-racine-de-n-a-n-deux-tiers",
+    "prolonge les limites de Dias et Lima par l'absorption à plusieurs lignes et par un plancher en n puissance deux tiers sur une famille expansive, au-delà de ce que résume",
+    "14-limites-compression"
+  ],
+  [
+    "2026-12-10-schemas-a-produit-de-clauses-le-plancher-monte-de-racine-de-n-a-n-deux-tiers",
+    "applique au déterminant d'une matrice de polynômes, en comptant les zéros avec leur multiplicité, le principe qu'un polynôme non nul d'une variable a au plus autant de zéros que son degré, énoncé sans multiplicité dans",
+    "2026-11-29-methode-polynomiale"
+  ],
+  [
+    "2026-12-10-schemas-a-produit-de-clauses-le-plancher-monte-de-racine-de-n-a-n-deux-tiers",
+    "borne par en dessous, sur les formules expansives du cycle 93 et pour le coût de type produit, le coût de tout schéma à produit de clauses, famille qui contient le comptage par interpolation rappelé dans",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "2026-12-11-blocage-entre-n-deux-tiers-et-n-sur-racine-de-log-n-la-methode-des-familles-est-epuisee",
+    "précise pourquoi le plancher du cycle 95 s'arrête à n^{2/3} : une conception par plans parallèles satisfait l'inégalité de chute de rang pour toute famille, ce que ne disait pas",
+    "2026-12-10-schemas-a-produit-de-clauses-le-plancher-monte-de-racine-de-n-a-n-deux-tiers"
+  ],
+  [
+    "2026-12-11-blocage-entre-n-deux-tiers-et-n-sur-racine-de-log-n-la-methode-des-familles-est-epuisee",
+    "rapproche l'inégalité Σ m_t ≤ R·deg G, borne de Bézout entre une courbe de degré R et une hypersurface à multiplicités imposées le long de plusieurs lieux, du même compromis entre degré et multiplicités que mesurent les constantes de Seshadri à plusieurs points, sans transport des énoncés sur des points très généraux, dans",
+    "openai-math-039/README"
+  ],
+  [
+    "2026-12-07-mesures-partagees-le-plancher-du-comptage-par-interpolation",
+    "s'appuie sur la borne du sous-graphe induit acyclique, redémontrée en version linéaire sur tout corps par un bloc triangulaire, de",
+    "2026-12-07-resolution-codage-d-index-par-le-minrang"
+  ],
+  [
+    "2026-12-07-mesures-partagees-le-plancher-du-comptage-par-interpolation",
+    "résout les points (a) et (b) de la question T2 du cadrage : toute matrice admissible demande au moins D·P[X − X′ ≥ R] mesures, et l'exposant du schéma vaut Θ(n(log log n)²/√log n) dans son modèle, au-delà de la borne par A × D que proposait sans audit",
+    "2026-12-07-blocage-accelerer-3-sat-l-ecart-type-qui-fixe-l-exposant"
+  ],
+  [
+    "2026-12-07-mesures-partagees-le-plancher-du-comptage-par-interpolation",
+    "borne le nombre de mesures du remplacement spectral : pour tout f de degré au plus R − 1, la matrice V f(W) est admissible au sens du cycle 89 (lemme 3.3), donc c ≥ rang(I − A) ≥ D·P[X − X′ ≥ R], et le plus petit rang possible est au plus 2D·e^{−R²/(2Q)} sur les rationnels, contre la borne en R²/(8Q) du lemme 3.2 de",
+    "2026-12-07-resolution-eth-preuve-simplifiee-par-remplacement-spectral"
+  ],
+  [
+    "2026-12-07-mesures-partagees-le-plancher-du-comptage-par-interpolation",
+    "précise le schéma par mesures du manuscrit : dans son modèle de coût, étiquettes toutes peuplées, aucune matrice admissible ni aucun choix de r, Q, R ne baisse l'exposant n(log log n)²/√log n de plus qu'un facteur constant, optimalité absente de",
+    "2026-11-29-resolution-eth-par-deformation-et-interpolation"
+  ],
+  [
+    "2026-12-07-resolution-eth-preuve-simplifiee-par-remplacement-spectral",
+    "reprend le remplacement spectral et la récupération de Taylor du manuscrit, restreints à la décision de 3-SAT avec des paramètres fixés par un seul entier, que résume",
+    "2026-11-29-resolution-eth-par-deformation-et-interpolation"
+  ],
+  [
+    "2026-12-07-resolution-eth-preuve-simplifiee-par-remplacement-spectral",
+    "illustre la limite du recouvrement : sa sparsification de décision, dont les branches partagent des modèles, ne conserve que le verdict, d'où un théorème de décision seulement, distinction étudiée dans",
+    "68-sparsification-partition-et-recouvrement"
+  ],
+  [
+    "2026-12-03-resolution-parite-hors-de-ac0p-par-polynomes",
+    "borne le degré du théorème 5.1 par le comptage de monômes de Smolensky, valable sur ℚ : si la correction E est diagonale dans la base de Hadamard, toute famille de degré d en t a rang(E) ≥ 2^ℓ·P[Bin(ℓ, ½) > (ℓ + d)/2], donc d ≥ c√(ℓ log ℓ) pour rang(E) ≤ 2^ℓ/ℓ^100, optimalité laissée ouverte dans",
+    "2026-12-07-resolution-eth-vue-comme-un-permanent-creux"
+  ],
+  [
+    "2026-12-07-resolution-eth-vue-comme-un-permanent-creux",
+    "reprend le schéma déformation puis interpolation du manuscrit en le portant sur le permanent d'une matrice creuse, avec une correction de petit rang à la place des mesures entières de",
+    "2026-11-29-resolution-eth-par-deformation-et-interpolation"
+  ],
+  [
+    "2026-12-07-resolution-eth-vue-comme-un-permanent-creux",
+    "rapproche la correction X^{⊗ℓ} − p(X₁ + ⋯ + X_ℓ), de degré d en ℓ points, de la correction I − V f(W) des mesures partagées, de degré R − 1 en Q points : deux polynômes en involutions qui commutent, dont le rang compte les vecteurs propres hors de la fenêtre d'interpolation, d'où la même queue binomiale, sans que le plancher à support admissible se transporte, dans",
+    "2026-12-07-mesures-partagees-le-plancher-du-comptage-par-interpolation"
+  ],
+  [
+    "2026-12-07-resolution-seuils-et-limites-de-la-contraction-pour-3-sat",
+    "précise que les gains annoncés n'agissent qu'à des tailles astronomiques : seuils log₂ m* de 417 à 2,2·10¹² selon le cas pour la récursion d'Anthropic, et recherche exhaustive à toute taille écrivable pour la voie principale d'OpenAI d'après Szeider 2026, absents de",
+    "11-sat-sous-exponentiel"
+  ],
+  [
+    "2026-12-07-resolution-seuils-et-limites-de-la-contraction-pour-3-sat",
+    "complète la section T3 du cadrage par le théorème 4.13, le lemme des trois cellules et les sept problèmes ouverts, lus depuis en entier, que résumait d'après trois sections",
+    "2026-12-07-blocage-accelerer-3-sat-l-ecart-type-qui-fixe-l-exposant"
+  ],
+  [
+    "veille-liu-pass-2020/README",
+    "distingue la difficulté moyenne de K^t, équivalente aux fonctions à sens unique, de la séparation des tailles de circuit : les conversions entre programme et circuit ne donnent que des majorations, et le transfert vers le séparateur de Gap-MCSP reste à établir, séparateur étudié dans",
+    "27-gap-mcsp-portes-non-affines"
+  ],
+  [
+    "veille-liu-pass-2020/README",
+    "rapproche l'heuristique moyenne pour K^t que donne l'absence de fonction à sens unique de l'algorithme moyen sur les tables uniformes qui suffit à approcher la taille minimale d'un circuit, à deux écarts non comblés près (K^t contre taille de circuit, échec 1/p contre erreur bornée par table et abstentions limitées), dans",
+    "veille-hirahara-2018/README"
+  ],
+  [
+    "veille-pequalnp-a167/README",
+    "éprouve le bit d'existence de A-167 sur l'étape de choix du cycle 57 : deux contrôles laissant 4 et 6 survivants reçoivent tous deux OUI, de sorte que ce bit ne classe pas les comptes que compare",
+    "66-precision-decision-compteur-de-zeros"
+  ],
+  [
+    "veille-pequalnp-a167/README",
+    "rapproche les marques de signes opposés, seules variables partagées à consulter avec une même valeur à une porte ET, de l'exigence d'un témoin commun pour les états partagés, sous l'hypothèse d'un circuit signé que ne fournit pas",
+    "63-etats-partages-et-verdict-conditionnel"
+  ],
+  [
+    "veille-pequalnp-a169/README",
+    "éprouve le critère de représentation sur la forêt du cycle 47 : après le masque 0101010101, les 144 mots visibles sont fermés par union et intersection, et un graphe biparti de 20 sommets les représente exactement, dans",
+    "65-projection-des-arbres-de-clauses"
+  ],
+  [
+    "veille-pequalnp-a169/README",
+    "éprouve le critère de représentation sur le bloc attaché : la relation x₁ ∨ (x₂ = x₃) échoue pour chacun des huit masques, donc aucun graphe de couvertures minimums ne la représente, dans",
+    "61-binaires-et-tomographie-du-cycle-attache"
+  ],
+  [
+    "openai-math-022/README",
+    "éprouve l'information de second moment sur les deux cercles du cycle 32 : ΣX = 29 et ΣX² = 49 dans les deux, d'où au plus deux survivants par Cauchy–Schwarz (au plus un par Bonferroni), sans séparer zéro de un, ce que tranche l'intersection triple des règles 6, 7 et 8 de",
+    "2026-11-28-cercle-et-trio-de-regles"
+  ],
+  [
+    "openai-math-381/README",
+    "illustre les lignes Invariant, Estimation et rigidité et Obstruction topologique de la rubrique Une quantité tranche : un espace de dimension un sur la sphère standard et infinie sur la sphère construite, puis une borne de courbure valable pour toute métrique, excluent tout difféomorphisme",
+    "2026-11-29-prouver-une-absence"
+  ],
+  [
+    "openai-math-381/README",
+    "rapproche deux preuves de non-existence d’une identification, entre variétés de dimension quatre par difféomorphisme ici, entre variétés de dimension trois par homéomorphisme préservant l’orientation dans 306, toutes deux par un compte signé non nul de solutions de jauge confronté à l’annulation orientée du bord d’un espace de modules",
+    "openai-math-306/README"
+  ],
+  [
+    "2026-12-12-le-degre-de-decomposition-tensorielle-vaut-3d-sauf-en-caracteristique-2",
+    "résout la question (a) du cadrage : le degré ne voit pas le rang limite",
+    "2026-12-11-cadrage-t2-une-famille-difficile-pour-tous-les-crans"
+  ],
+  [
+    "2026-12-12-le-degre-de-decomposition-tensorielle-vaut-3d-sauf-en-caracteristique-2",
+    "prolonge le cas d = 2 (degré 6) à tout ordre et à tout corps",
+    "2026-12-11-resolution-degre-sos-des-principes-du-rang"
+  ],
+  [
+    "2026-12-12-le-degre-de-decomposition-tensorielle-vaut-3d-sauf-en-caracteristique-2",
+    "rapproche le rôle de la caractéristique 2 de celui du mécanisme de degré 3 sur 𝔽₂",
+    "2026-12-08-pont-vers-tseitin-et-maille-impaire-sur-les-mycielski-generalises"
+  ],
+  [
+    "2026-12-12-le-degre-de-decomposition-tensorielle-vaut-3d-sauf-en-caracteristique-2",
+    "s'appuie sur la lecture du principe du rang comme famille algébrique",
+    "2026-12-11-resolution-principe-du-rang-faible-generateurs-pcr-et-sherali-adams"
+  ],
+  [
+    "2026-12-12-alpoge-41-enonces-arithmetiques",
+    "précise la différence entre les fonctions L de Dirichlet contrôlées en novembre et la nouvelle cible de Dedekind annoncée en décembre",
+    "2026-12-01-resolution-riemann-par-releves-theta-iteres"
+  ],
+  [
+    "2026-12-12-alpoge-41-enonces-arithmetiques",
+    "applique le contrôle du statut de chaque cible à une archive dont les 41 théorèmes principaux contiennent sorry",
+    "18-audit-formel"
+  ],
+  [
+    "2026-12-12-alpoge-skolem-borne-premier-zero",
+    "précise les hypothèses pour passer d’une borne effective du premier zéro à une décision sur les récurrences entières",
+    "2026-12-12-alpoge-41-enonces-arithmetiques"
+  ],
+  [
+    "2026-12-12-alpoge-sutherland-sphere-exotique-quatre",
+    "complète la lecture de la famille OpenAI par la vérification des deux développements et le raccord formel entre leurs conclusions",
+    "openai-math-381/README"
+  ],
+  [
+    "2026-12-12-alpoge-sutherland-sphere-exotique-quatre",
+    "illustre la comparaison des cibles par des implications qui séparent compacité, homotopie et homéomorphisme",
+    "18-audit-formel"
+  ],
+  [
+    "2026-12-12-alpoge-mordell-faltings-hauteur-points",
+    "précise la différence entre le nombre de points et la hauteur des coordonnées dans les cibles de Mordell et Faltings",
+    "2026-12-12-alpoge-41-enonces-arithmetiques"
+  ],
+  [
+    "2026-12-12-alpoge-roth-effectif-sous-espaces",
+    "précise les seuils proposés pour les dénominateurs et la taille des hyperplans exceptionnels",
+    "2026-12-12-alpoge-41-enonces-arithmetiques"
+  ],
+  [
+    "2026-12-12-alpoge-vojta-bombieri-lang-zilber-pink",
+    "précise les dépendances des lieux exceptionnels et des bornes de complexité en géométrie diophantienne",
+    "2026-12-12-alpoge-41-enonces-arithmetiques"
+  ],
+  [
+    "2026-12-12-alpoge-abc-szpiro-radical",
+    "précise les quantificateurs de la borne sur le radical et les hypothèses de minimalité du modèle elliptique",
+    "2026-12-12-alpoge-41-enonces-arithmetiques"
+  ],
+  [
+    "2026-12-12-alpoge-mordell-faltings-hauteur-points",
+    "compare la recherche bornée des points sur un corps de nombres et leur reconnaissance par les sections sur un corps local",
+    "openai-math-019/README"
+  ],
+  [
+    "2026-12-12-alpoge-mordell-faltings-hauteur-points",
+    "rapproche deux conditions d’arrêt, couvrir toutes les coordonnées possibles ou couvrir un premier indice d’annulation",
+    "2026-12-12-alpoge-skolem-borne-premier-zero"
+  ],
+  [
+    "2026-12-12-alpoge-roth-effectif-sous-espaces",
+    "compare le seuil calculable annoncé pour une racine algébrique et le seuil existentiel du manuscrit sur π",
+    "openai-math-017/README"
+  ],
+  [
+    "2026-12-12-alpoge-vojta-bombieri-lang-zilber-pink",
+    "compare la finitude des composantes atypiques maximales dans le cadre abélien aux bornes proposées sur les sous-variétés optimales",
+    "openai-math-016/README"
+  ],
+  [
+    "2026-12-12-alpoge-abc-szpiro-radical",
+    "illustre le comptage tronqué sur la droite projective par une identité qui retrouve le radical du produit de trois entiers",
+    "2026-12-12-alpoge-vojta-bombieri-lang-zilber-pink"
+  ],
+  [
+    "2026-12-12-alpoge-roth-effectif-sous-espaces",
+    "rapproche le problème de décrire les hyperplans exceptionnels de celui de borner les équations des lieux à écarter",
+    "2026-12-12-alpoge-vojta-bombieri-lang-zilber-pink"
+  ],
+  [
+    "2026-12-13-veille-openai-382-schanuel-periodes-et-tenseurs",
+    "prolonge le coût géométrique du partage exact par une comparaison autorisant deux erreurs dans le cadre arithmétique de la famille 382",
+    "openai-math-379/README"
+  ],
+  [
+    "2026-12-13-methode-rang-de-coupure-et-deux-erreurs",
+    "précise par un calcul de rang un et une famille à dénominateurs croissants la limite du lemme matriciel de",
+    "2026-12-13-veille-openai-382-schanuel-periodes-et-tenseurs"
+  ],
+  [
+    "2026-12-13-methode-rang-de-coupure-et-deux-erreurs",
+    "compare le rang avant sommation à la détection d’une annulation après contraction dans",
+    "69-existence-et-annulations-dans-la-contraction"
+  ],
+  [
+    "2026-12-13-veille-openai-383-abc-effectif-et-exceptions",
+    "utilise dans l’argument direct la comparaison adélique des tenseurs pour traiter simultanément les positions d’une contribution dans",
+    "2026-12-13-veille-openai-382-schanuel-periodes-et-tenseurs"
+  ],
+  [
+    "2026-12-13-veille-openai-383-abc-effectif-et-exceptions",
+    "compare pour le même exposant le seuil calculable et la constante demandée par",
+    "2026-12-12-alpoge-abc-szpiro-radical"
+  ],
+  [
+    "2026-12-13-veille-openai-383-abc-effectif-et-exceptions",
+    "précise quelles mesures de complexité du lieu exceptionnel doivent être traduites pour confronter les résultats à",
+    "2026-12-12-alpoge-vojta-bombieri-lang-zilber-pink"
+  ],
+  [
+    "2026-12-13-veille-openai-384-riemann-etendue-dedekind",
+    "utilise le placement des indices dans le plan pour mesurer le gain de multiplicité par la méthode de",
+    "2026-12-13-veille-openai-382-schanuel-periodes-et-tenseurs"
+  ],
+  [
+    "2026-12-13-veille-openai-384-riemann-etendue-dedekind",
+    "compare l’existence du prolongement régularisé à une propriété universelle de ses zéros dans",
+    "2026-12-12-alpoge-41-enonces-arithmetiques"
+  ],
+  [
+    "2026-12-13-veille-openai-384-riemann-etendue-dedekind",
+    "reprend le comptage global par multiplicité locale sur un objet auxiliaire non nul étudié dans",
+    "2026-12-03-resolution-stepanov-bombieri"
+  ],
+  [
+    "2026-12-13-veille-openai-384-riemann-etendue-dedekind",
+    "compare la transposition de la multiplicité aux entiers par des tenseurs aux relèvements employés dans",
+    "2026-12-01-resolution-riemann-par-releves-theta-iteres"
+  ],
+  [
+    "2026-12-13-veille-openai-383-abc-effectif-et-exceptions",
+    "illustre la différence entre le contrôle des dépendances formelles et la comparaison de la cible dans",
+    "18-audit-formel"
+  ],
+  [
+    "2026-12-15-le-masque-rend-le-prolongement-idempotent-muet",
+    "prolonge la proposition M à tout semi-anneau idempotent, et lui ajoute le masque qui sépare les sommes 0 et 1, après la passe consignée dans",
+    "2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler"
+  ],
+  [
+    "2026-12-15-le-masque-rend-le-prolongement-idempotent-muet",
+    "précise la troisième loi (sans soustraction, pas d'amplification) par une simulation exacte en boîte noire, pour la loi énoncée dans",
+    "2026-12-09-inventaire-des-transformations-globales-trois-lois-du-vide"
+  ],
+  [
+    "2026-12-15-le-masque-rend-le-prolongement-idempotent-muet",
+    "compare le prolongement idempotent qui reste muet hors du cube à l'arithmétisation sur un corps, qui ne l'est pas, décrite dans",
+    "2026-12-01-resolution-ip-pspace-par-l-arithmetisation"
+  ],
+  [
+    "2026-12-15-le-masque-rend-le-prolongement-idempotent-muet",
+    "rapproche sa borne de décision en boîte noire du coût de décision du mot manquant établi dans",
+    "openai-math-284/README"
+  ],
+  [
+    "2026-12-15-erreur-optimale-a-q-evaluations-du-prolongement-masque",
+    "résout la question laissée en attente, l'erreur optimale à q évaluations, par la valeur exacte (N − C_q)/(2N − C_q) sous la symétrie des deux rails, pour le prolongement construit dans",
+    "2026-12-15-le-masque-rend-le-prolongement-idempotent-muet"
+  ],
+  [
+    "2026-12-15-erreur-optimale-a-q-evaluations-du-prolongement-masque",
+    "généralise le couplage de la décision du mot manquant, où une lecture voit un mot, au cas où une évaluation voit un ensemble de témoins, pour la borne établie dans",
+    "openai-math-284/README"
+  ],
+  [
+    "2026-12-15-erreur-optimale-a-q-evaluations-du-prolongement-masque",
+    "précise la réserve sur la sûreté d'une épreuve de somme idempotente par la région exacte des couples complétude et sûreté en boîte noire, pour la passe consignée dans",
+    "2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler"
+  ],
+  [
+    "2026-12-15-erreur-optimale-a-q-evaluations-du-prolongement-masque",
+    "compare la boîte noire idempotente, où le prouveur n'apporte rien, à l'épreuve de somme sur un corps décrite dans",
+    "2026-12-01-resolution-ip-pspace-par-l-arithmetisation"
+  ],
+  [
+    "2026-12-15-separer-les-copies-du-degre-aux-valeurs-conservees",
+    "prolonge la question de l’accès aux témoins en donnant au lecteur les écarts entre copies, au-delà des seules évaluations étudiées dans",
+    "2026-12-15-le-masque-rend-le-prolongement-idempotent-muet"
+  ],
+  [
+    "2026-12-15-separer-les-copies-du-degre-aux-valeurs-conservees",
+    "compare les informations linéaires sur les valeurs au nombre de requêtes masquées de",
+    "2026-12-15-erreur-optimale-a-q-evaluations-du-prolongement-masque"
+  ],
+  [
+    "2026-12-15-separer-les-copies-du-degre-aux-valeurs-conservees",
+    "compare le degré en caractéristique deux, occurrences séparées, à la mesure en caractéristique impaire de",
+    "2026-12-08-pont-vers-tseitin-et-maille-impaire-sur-les-mycielski-generalises"
+  ],
+  [
+    "2026-12-15-separer-les-copies-du-degre-aux-valeurs-conservees",
+    "compare les désaccords conservés à la suppression de copies cohérentes de",
+    "41-substituer-les-copies-avant-parite"
+  ],
+  [
+    "2026-12-15-separer-les-copies-du-degre-aux-valeurs-conservees",
+    "éclaire la différence entre un défaut fixé et une famille entière de défauts soulevée par",
+    "2026-12-15-veille-opengoat-lectures-partielles-et-colorations"
+  ],
+  [
+    "2026-12-15-veille-opengoat-lectures-partielles-et-colorations",
+    "prolonge le contrôle du passage de cinq à six et sept sommets présenté dans",
+    "2026-12-11-veille-opengoat-detecteurs-a-annulation-pour-trois-couleurs"
+  ],
+  [
+    "2026-12-15-cadrage-t2b-la-taille-du-principe-du-rang-hors-de-f2",
+    "précise la question (b) du cadrage : trois cas connus ou réduits à un codage, deux questions ouvertes bien posées",
+    "2026-12-11-cadrage-t2-une-famille-difficile-pour-tous-les-crans"
+  ],
+  [
+    "2026-12-15-cadrage-t2b-la-taille-du-principe-du-rang-hors-de-f2",
+    "prolonge la section sur la caractéristique 2 : une restriction sans colonne de uns supprime la parité dans le codage algébrique (inférence non vérifiée)",
+    "2026-12-11-resolution-principe-du-rang-faible-generateurs-pcr-et-sherali-adams"
+  ],
+  [
+    "2026-12-15-cadrage-t2b-la-taille-du-principe-du-rang-hors-de-f2",
+    "s'appuie sur la conjecture C-559 et sur le solveur modulo p pour poser le degré exact de XY = I sur 𝔽_p",
+    "2026-12-12-le-degre-de-decomposition-tensorielle-vaut-3d-sauf-en-caracteristique-2"
+  ],
+  [
+    "2026-12-15-cadrage-t2b-la-taille-du-principe-du-rang-hors-de-f2",
+    "rapproche la difficulté du codage bamboo-tree pour m = O(n) de celle de Tseitin modulo 2 en caractéristique impaire",
+    "2026-12-08-pont-vers-tseitin-et-maille-impaire-sur-les-mycielski-generalises"
+  ],
+  [
+    "2026-12-15-la-geometrie-arithmetique-des-tenseurs-ne-passe-pas-au-booleen",
+    "éprouve la géométrie arithmétique des tenseurs sur le passage au booléen : le théorème plan exige un produit d'indices partagés",
+    "2026-12-13-veille-openai-382-schanuel-periodes-et-tenseurs"
+  ],
+  [
+    "2026-12-15-la-geometrie-arithmetique-des-tenseurs-ne-passe-pas-au-booleen",
+    "précise le blocage par un dilemme entre lecture fonctionnelle, ramenée à la table de f, et lecture formelle, perturbée par l'idéal du cube",
+    "2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits"
+  ],
+  [
+    "2026-12-15-la-geometrie-arithmetique-des-tenseurs-ne-passe-pas-au-booleen",
+    "précise les conditions de réouverture : une réduction de degré générale entraînerait P/poly ⊆ NC²/poly",
+    "2026-12-11-la-borne-d-etirement-au-dela-du-degre-n"
+  ],
+  [
+    "2026-12-15-la-geometrie-arithmetique-des-tenseurs-ne-passe-pas-au-booleen",
+    "prolonge la limite de transfert : la partie 2-adique est déjà dans M2 sur F2, seuls les dénominateurs et l'erreur en norme restent",
+    "2026-12-13-methode-rang-de-coupure-et-deux-erreurs"
+  ],
+  [
+    "2026-12-15-la-geometrie-arithmetique-des-tenseurs-ne-passe-pas-au-booleen",
+    "s'appuie sur la décomposition de M2 pour situer où la taille du circuit entre dans la preuve",
+    "openai-math-379/README"
+  ],
+  [
+    "2026-12-15-deux-lectures-et-rang-des-differences",
+    "prolonge l’analyse à une lecture choisie après les écarts de",
+    "2026-12-15-separer-les-copies-du-degre-aux-valeurs-conservees"
+  ],
+  [
+    "2026-12-15-deux-lectures-et-rang-des-differences",
+    "compare le rang des différences secondes au rang d’une matrice de communication dans",
+    "16-coupures-affines"
+  ],
+  [
+    "2026-12-15-deux-lectures-et-chaines-implication",
+    "applique après réservation des variables pivots le couplage étudié dans",
+    "2026-11-28-blocs-disjoints-trouver-et-compter"
+  ],
+  [
+    "2026-12-15-deux-lectures-et-chaines-implication",
+    "utilise le passage aux identités polynomiales sur les mots cohérents de",
+    "2026-12-15-separer-les-copies-du-degre-aux-valeurs-conservees"
+  ],
+  [
+    "2026-12-15-deux-lectures-et-chaines-implication",
+    "compare l’effet des deux mêmes lectures sur des formules différentes de celles de",
+    "2026-12-15-deux-lectures-et-rang-des-differences"
+  ],
+  [
+    "2026-12-15-deux-lectures-et-chaines-implication",
+    "rapproche l’élimination des variables privées de la projection des clauses étudiée dans",
+    "65-projection-des-arbres-de-clauses"
+  ],
+  [
+    "2026-12-15-reutilisation-des-fils-et-decision-sat",
+    "utilise la conservation du verdict pour chaque affectation de",
+    "63-etats-partages-et-verdict-conditionnel"
+  ],
+  [
+    "2026-12-15-reutilisation-des-fils-et-decision-sat",
+    "compare le coût de connexion au degré pour les clauses privées de",
+    "2026-12-15-deux-lectures-et-chaines-implication"
+  ],
+  [
+    "2026-12-15-reutilisation-des-fils-et-decision-sat",
+    "précise comment facturer les arbres privés dont la projection est une clause dans",
+    "65-projection-des-arbres-de-clauses"
+  ],
+  [
+    "2026-12-15-traces-decision-et-conflits-de-lecture",
+    "prolonge la comparaison des coûts sur les mêmes permissions de",
+    "2026-12-15-reutilisation-des-fils-et-decision-sat"
+  ],
+  [
+    "2026-12-15-traces-decision-et-conflits-de-lecture",
+    "compare le prix de la compilation décomposable au traitement direct étudié dans",
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct"
+  ],
+  [
+    "2026-12-15-traces-decision-et-conflits-de-lecture",
+    "reprend l’exigence d’un témoin commun aux blocs de",
+    "64-recollement-des-blocs-et-decision-par-parite"
+  ],
+  [
+    "2026-12-15-cycle-97-le-prolongement-masque-reste-muet-borne-affinee-et-restitution-exacte",
+    "renforce la borne par la largeur en |D(z)| ≤ ν(S) ≤ β(S), confirme la localisation et l'identité de 3-SAT par un cycle audité au niveau 3, et corrige la commutativité de l'extraction, pour le théorème de",
+    "2026-12-15-le-masque-rend-le-prolongement-idempotent-muet"
+  ],
+  [
+    "2026-12-15-cycle-97-le-prolongement-masque-reste-muet-borne-affinee-et-restitution-exacte",
+    "démontre la valeur exacte de la décision par trois calculs indépendants de toutes les stratégies, et précise que la borne de restitution n'est qu'une minoration, pour le résultat de",
+    "2026-12-15-erreur-optimale-a-q-evaluations-du-prolongement-masque"
+  ],
+  [
+    "2026-12-15-cycle-97-le-prolongement-masque-reste-muet-borne-affinee-et-restitution-exacte",
+    "résout la troisième porte laissée ouverte, en la ramenant à un algorithme pour SAT, et la première suite proposée (rédiger et faire relire la proposition M), pour la passe consignée dans",
+    "2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler"
+  ],
+  [
+    "2026-12-15-cycle-97-le-prolongement-masque-reste-muet-borne-affinee-et-restitution-exacte",
+    "précise la troisième loi (sans soustraction, pas d'amplification) par un théorème audité en boîte noire, pour la loi énoncée dans",
+    "2026-12-09-inventaire-des-transformations-globales-trois-lois-du-vide"
+  ],
+  [
+    "2026-12-15-cycle-97-le-prolongement-masque-reste-muet-borne-affinee-et-restitution-exacte",
+    "compare la boîte noire idempotente, où ni le prouveur ni l'interaction n'apportent rien, à l'épreuve de somme sur un corps décrite dans",
+    "2026-12-01-resolution-ip-pspace-par-l-arithmetisation"
+  ],
+  [
+    "2026-12-16-clique-ponderee-implications-et-parites",
+    "compare les clauses binaires augmentées de parités à la combinaison inverse de",
+    "17-clauses-mixtes"
+  ],
+  [
+    "2026-12-16-clique-ponderee-implications-et-parites",
+    "précise comment conserver les poids des choix lors de la fusion abordée dans",
+    "22-fusion-clauses-parites"
+  ],
+  [
+    "2026-12-16-clique-ponderee-implications-et-parites",
+    "compare la taille des tables à la décision par rang de",
+    "16-coupures-affines"
+  ],
+  [
+    "2026-12-16-cout-exact-compilation-permissions",
+    "prolonge le minorant sur les paires par un coût exact sur les familles de supports de",
+    "2026-12-15-traces-decision-et-conflits-de-lecture"
+  ],
+  [
+    "2026-12-16-cout-exact-compilation-permissions",
+    "utilise la distinction entre verdict public et compatibilité conditionnelle de",
+    "63-etats-partages-et-verdict-conditionnel"
+  ],
+  [
+    "2026-12-16-cout-exact-compilation-permissions",
+    "précise le prix du recollement en compilation face au direct de",
+    "2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct"
+  ],
+  [
+    "2026-12-16-le-degre-du-principe-du-rang-chute-hors-de-la-caracteristique-par-la-retenue-de-lucas",
+    "prolonge la frontière « r! inversible » du cycle 96 au cas d = 2, r = n, et démontre la conjecture C-559 pour d = 2 hors des n + 1 = m·p^T",
+    "2026-12-12-le-degre-de-decomposition-tensorielle-vaut-3d-sauf-en-caracteristique-2"
+  ],
+  [
+    "2026-12-16-le-degre-du-principe-du-rang-chute-hors-de-la-caracteristique-par-la-retenue-de-lucas",
+    "résout presque la question Q-b2 du cadrage : seuil exact p > n, chute démontrée sauf aux n + 1 = m·p^T",
+    "2026-12-15-cadrage-t2b-la-taille-du-principe-du-rang-hors-de-f2"
+  ],
+  [
+    "2026-12-16-le-degre-du-principe-du-rang-chute-hors-de-la-caracteristique-par-la-retenue-de-lucas",
+    "s'appuie sur le certificat déterminantiel et la forme L_q de Kunisky et Yu pour la frontière haute",
+    "2026-12-11-resolution-degre-sos-des-principes-du-rang"
+  ],
+  [
+    "2026-12-16-le-degre-du-principe-du-rang-chute-hors-de-la-caracteristique-par-la-retenue-de-lucas",
+    "précise le degré du Nullstellensatz du principe du rang en caractéristique p, que les conséquences PCR laissent ouvert",
+    "2026-12-11-resolution-principe-du-rang-faible-generateurs-pcr-et-sherali-adams"
+  ],
+  [
+    "2026-12-19-demi-clique-partitions-ordonnees",
+    "utilise le budget mobile de la demi-clique pour minorer le nombre de coupures dans toute petite réalisation",
+    "2026-12-07-clique-negations-a380-et-kardes"
+  ],
+  [
+    "2026-12-19-demi-clique-partitions-ordonnees",
+    "compare la sélection par les coupes de rang à l’élimination d’une négation par réduction de moitié des sommets",
+    "2026-12-04-pequalnp-portes-non-cliques-et-plan-projectif"
+  ],
+  [
+    "2026-12-19-traces-et-simulation-monotone",
+    "précise pourquoi les négations pertinentes pour une simulation dépassent celles de la coupe de",
+    "2026-12-15-traces-decision-et-conflits-de-lecture"
+  ],
+  [
+    "2026-12-19-traces-et-simulation-monotone",
+    "utilise les permissions et le coût des changements de représentation de",
+    "2026-12-15-reutilisation-des-fils-et-decision-sat"
+  ],
+  [
+    "2026-12-19-traces-et-simulation-monotone",
+    "complète le contrôle binaire par une borne sans condition sur les traces dès une coordonnée dans le modèle de",
+    "2026-12-16-cout-exact-compilation-permissions"
+  ]
+]

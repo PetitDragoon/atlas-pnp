@@ -1,0 +1,10 @@
+# Conserver les octets et les fins de ligne des pièces dont le registre fixe les empreintes.
+* -text
+*.sqlite3 binary
+*.gz binary
+*.xz binary
+*.zip binary
+*.bin binary
+*.js -text
+acces-rapide/donnees/* -diff
+second_cerveau_obsidian/atelier_3d/app/hors-ligne.js -diff

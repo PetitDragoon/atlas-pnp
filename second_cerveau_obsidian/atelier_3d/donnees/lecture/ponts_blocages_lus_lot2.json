@@ -1,0 +1,14 @@
+[
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-temoin-choisi-par-oracle.md",
+  "note": "4 - Dépôts extérieurs/veille-liu-pass-2020.md",
+  "verdict": "faible",
+  "phrase": "La note relie la difficulté moyenne de mesurer une description courte aux fonctions à sens unique. Elle ne donne aucune règle pour choisir un témoin cohérent sans recherche."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-temoin-choisi-par-oracle.md",
+  "note": "3 - Veille OpenAI Math/openai-math-244.md",
+  "verdict": "evident",
+  "phrase": "Même mécanisme que celui qui bloque : désigner un représentant par « le premier dans un ordre fixé ». La note l'emploie pour partitionner des mots rejetés ; elle ne dit pas comment éviter le coût de la recherche du premier."
+ }
+]

@@ -1,0 +1,3 @@
+# Acquis et transfert à vérifier
+
+CYC-0059 donne des minorations pour chaque représentant du profil et une seule construction de raccord pour ce profil. CYC-0056 prouve que chaque orientation dont les quatre masques coïncident rejoint P. Son quotient par composantes de couches peut être instancié avec deux masques de bord différents. Une transition exige une orientation compatible dans les quatre couches pour un même support. Il faut obtenir un débouché pour chaque classe initiale de la présente famille. Sources primaires locales : laboratoire/05_PROOFS/DRAFTS/CYC-0059.md et laboratoire/07_EXPERIMENTS/CYC-0056/colonnes.md.

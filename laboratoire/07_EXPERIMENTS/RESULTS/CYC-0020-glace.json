@@ -1,0 +1,1300 @@
+{
+  "archive": "CYC-0016-glace.json",
+  "sha256_archive": "18a35e6d5df9a9db36858691857095f6a84fa399080c42f740064559f295f1aa",
+  "tailles": [
+    {
+      "periode": 2,
+      "trajectoires": [
+        {
+          "graine": 20261328,
+          "lecture_terminale": [
+            19,
+            0
+          ],
+          "deductions_avant": 18,
+          "sens_deduit_avant": 1,
+          "flot": 15,
+          "sites_un_passage": 15,
+          "sites_tranches_un_passage": 15,
+          "propagation": 15,
+          "propagation_et_tranches": 15
+        },
+        {
+          "graine": 20261329,
+          "lecture_terminale": [
+            12,
+            0
+          ],
+          "deductions_avant": 18,
+          "sens_deduit_avant": 1,
+          "flot": 11,
+          "sites_un_passage": 11,
+          "sites_tranches_un_passage": 11,
+          "propagation": 11,
+          "propagation_et_tranches": 11
+        },
+        {
+          "graine": 20261330,
+          "lecture_terminale": [
+            25,
+            0
+          ],
+          "deductions_avant": 11,
+          "sens_deduit_avant": 1,
+          "flot": 11,
+          "sites_un_passage": 13,
+          "sites_tranches_un_passage": 11,
+          "propagation": 11,
+          "propagation_et_tranches": 11
+        },
+        {
+          "graine": 20261331,
+          "lecture_terminale": [
+            30,
+            1
+          ],
+          "deductions_avant": 6,
+          "sens_deduit_avant": 0,
+          "flot": 11,
+          "sites_un_passage": 25,
+          "sites_tranches_un_passage": 14,
+          "propagation": 11,
+          "propagation_et_tranches": 11
+        },
+        {
+          "graine": 20261332,
+          "lecture_terminale": [
+            1,
+            0
+          ],
+          "deductions_avant": 2,
+          "sens_deduit_avant": 1,
+          "flot": 9,
+          "sites_un_passage": 9,
+          "sites_tranches_un_passage": 9,
+          "propagation": 9,
+          "propagation_et_tranches": 9
+        },
+        {
+          "graine": 20261333,
+          "lecture_terminale": [
+            11,
+            1
+          ],
+          "deductions_avant": 10,
+          "sens_deduit_avant": 0,
+          "flot": 12,
+          "sites_un_passage": 20,
+          "sites_tranches_un_passage": 20,
+          "propagation": 12,
+          "propagation_et_tranches": 12
+        },
+        {
+          "graine": 20261334,
+          "lecture_terminale": [
+            10,
+            0
+          ],
+          "deductions_avant": 9,
+          "sens_deduit_avant": 1,
+          "flot": 24,
+          "sites_un_passage": 25,
+          "sites_tranches_un_passage": 24,
+          "propagation": 24,
+          "propagation_et_tranches": 24
+        },
+        {
+          "graine": 20261335,
+          "lecture_terminale": [
+            14,
+            1
+          ],
+          "deductions_avant": 8,
+          "sens_deduit_avant": 0,
+          "flot": 6,
+          "sites_un_passage": 6,
+          "sites_tranches_un_passage": 6,
+          "propagation": 6,
+          "propagation_et_tranches": 6
+        },
+        {
+          "graine": 20261336,
+          "lecture_terminale": [
+            5,
+            1
+          ],
+          "deductions_avant": 20,
+          "sens_deduit_avant": 0,
+          "flot": 13,
+          "sites_un_passage": 13,
+          "sites_tranches_un_passage": 13,
+          "propagation": 13,
+          "propagation_et_tranches": 13
+        },
+        {
+          "graine": 20261337,
+          "lecture_terminale": [
+            9,
+            0
+          ],
+          "deductions_avant": 7,
+          "sens_deduit_avant": 1,
+          "flot": 10,
+          "sites_un_passage": 10,
+          "sites_tranches_un_passage": 10,
+          "propagation": 10,
+          "propagation_et_tranches": 10
+        },
+        {
+          "graine": 20261338,
+          "lecture_terminale": [
+            21,
+            0
+          ],
+          "deductions_avant": 2,
+          "sens_deduit_avant": 1,
+          "flot": 7,
+          "sites_un_passage": 7,
+          "sites_tranches_un_passage": 7,
+          "propagation": 7,
+          "propagation_et_tranches": 7
+        },
+        {
+          "graine": 20261339,
+          "lecture_terminale": [
+            7,
+            1
+          ],
+          "deductions_avant": 6,
+          "sens_deduit_avant": 0,
+          "flot": 7,
+          "sites_un_passage": 17,
+          "sites_tranches_un_passage": 17,
+          "propagation": 7,
+          "propagation_et_tranches": 7
+        }
+      ],
+      "paires": {
+        "couche": {
+          "rang": 8,
+          "lecture_terminale": [
+            31,
+            1
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": true,
+          "refus_propagation": false,
+          "refus_propagation_et_tranches": true
+        },
+        "anneau": {
+          "rang": 8,
+          "lecture_terminale": [
+            23,
+            1
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": false,
+          "refus_propagation": true,
+          "refus_propagation_et_tranches": true
+        },
+        "arbre": {
+          "rang": 18,
+          "lecture_terminale": [
+            0,
+            0
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": false,
+          "refus_propagation": true,
+          "refus_propagation_et_tranches": true
+        }
+      }
+    },
+    {
+      "periode": 4,
+      "trajectoires": [
+        {
+          "graine": 20261528,
+          "lecture_terminale": [
+            198,
+            1
+          ],
+          "deductions_avant": 2,
+          "sens_deduit_avant": 0,
+          "flot": 9,
+          "sites_un_passage": 9,
+          "sites_tranches_un_passage": 9,
+          "propagation": 9,
+          "propagation_et_tranches": 9
+        },
+        {
+          "graine": 20261529,
+          "lecture_terminale": [
+            160,
+            1
+          ],
+          "deductions_avant": 19,
+          "sens_deduit_avant": 0,
+          "flot": 44,
+          "sites_un_passage": 44,
+          "sites_tranches_un_passage": 44,
+          "propagation": 44,
+          "propagation_et_tranches": 44
+        },
+        {
+          "graine": 20261530,
+          "lecture_terminale": [
+            193,
+            1
+          ],
+          "deductions_avant": 82,
+          "sens_deduit_avant": 0,
+          "flot": 64,
+          "sites_un_passage": 88,
+          "sites_tranches_un_passage": 88,
+          "propagation": 64,
+          "propagation_et_tranches": 64
+        },
+        {
+          "graine": 20261531,
+          "lecture_terminale": [
+            201,
+            1
+          ],
+          "deductions_avant": 23,
+          "sens_deduit_avant": 0,
+          "flot": 35,
+          "sites_un_passage": 35,
+          "sites_tranches_un_passage": 35,
+          "propagation": 35,
+          "propagation_et_tranches": 35
+        },
+        {
+          "graine": 20261532,
+          "lecture_terminale": [
+            58,
+            1
+          ],
+          "deductions_avant": 9,
+          "sens_deduit_avant": 0,
+          "flot": 31,
+          "sites_un_passage": 31,
+          "sites_tranches_un_passage": 31,
+          "propagation": 31,
+          "propagation_et_tranches": 31
+        },
+        {
+          "graine": 20261533,
+          "lecture_terminale": [
+            10,
+            1
+          ],
+          "deductions_avant": 11,
+          "sens_deduit_avant": 0,
+          "flot": 30,
+          "sites_un_passage": 30,
+          "sites_tranches_un_passage": 30,
+          "propagation": 30,
+          "propagation_et_tranches": 30
+        },
+        {
+          "graine": 20261534,
+          "lecture_terminale": [
+            55,
+            0
+          ],
+          "deductions_avant": 10,
+          "sens_deduit_avant": 1,
+          "flot": 19,
+          "sites_un_passage": 54,
+          "sites_tranches_un_passage": 54,
+          "propagation": 19,
+          "propagation_et_tranches": 19
+        },
+        {
+          "graine": 20261535,
+          "lecture_terminale": [
+            111,
+            1
+          ],
+          "deductions_avant": 49,
+          "sens_deduit_avant": 0,
+          "flot": 70,
+          "sites_un_passage": 72,
+          "sites_tranches_un_passage": 72,
+          "propagation": 70,
+          "propagation_et_tranches": 70
+        },
+        {
+          "graine": 20261536,
+          "lecture_terminale": [
+            210,
+            0
+          ],
+          "deductions_avant": 6,
+          "sens_deduit_avant": 1,
+          "flot": 22,
+          "sites_un_passage": 22,
+          "sites_tranches_un_passage": 22,
+          "propagation": 22,
+          "propagation_et_tranches": 22
+        },
+        {
+          "graine": 20261537,
+          "lecture_terminale": [
+            240,
+            0
+          ],
+          "deductions_avant": 46,
+          "sens_deduit_avant": 1,
+          "flot": 54,
+          "sites_un_passage": 58,
+          "sites_tranches_un_passage": 58,
+          "propagation": 54,
+          "propagation_et_tranches": 54
+        },
+        {
+          "graine": 20261538,
+          "lecture_terminale": [
+            140,
+            0
+          ],
+          "deductions_avant": 40,
+          "sens_deduit_avant": 1,
+          "flot": 46,
+          "sites_un_passage": 46,
+          "sites_tranches_un_passage": 46,
+          "propagation": 46,
+          "propagation_et_tranches": 46
+        },
+        {
+          "graine": 20261539,
+          "lecture_terminale": [
+            92,
+            1
+          ],
+          "deductions_avant": 51,
+          "sens_deduit_avant": 0,
+          "flot": 50,
+          "sites_un_passage": 59,
+          "sites_tranches_un_passage": 59,
+          "propagation": 50,
+          "propagation_et_tranches": 50
+        }
+      ],
+      "paires": {
+        "couche": {
+          "rang": 32,
+          "lecture_terminale": [
+            127,
+            1
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": true,
+          "refus_propagation": false,
+          "refus_propagation_et_tranches": true
+        },
+        "anneau": {
+          "rang": 16,
+          "lecture_terminale": [
+            79,
+            1
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": false,
+          "refus_propagation": true,
+          "refus_propagation_et_tranches": true
+        },
+        "arbre": {
+          "rang": 130,
+          "lecture_terminale": [
+            0,
+            0
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": false,
+          "refus_propagation": true,
+          "refus_propagation_et_tranches": true
+        }
+      }
+    },
+    {
+      "periode": 6,
+      "trajectoires": [
+        {
+          "graine": 20261728,
+          "lecture_terminale": [
+            155,
+            1
+          ],
+          "deductions_avant": 42,
+          "sens_deduit_avant": 0,
+          "flot": 109,
+          "sites_un_passage": 109,
+          "sites_tranches_un_passage": 109,
+          "propagation": 109,
+          "propagation_et_tranches": 109
+        },
+        {
+          "graine": 20261729,
+          "lecture_terminale": [
+            283,
+            0
+          ],
+          "deductions_avant": 28,
+          "sens_deduit_avant": 1,
+          "flot": 95,
+          "sites_un_passage": 95,
+          "sites_tranches_un_passage": 95,
+          "propagation": 95,
+          "propagation_et_tranches": 95
+        },
+        {
+          "graine": 20261730,
+          "lecture_terminale": [
+            588,
+            0
+          ],
+          "deductions_avant": 58,
+          "sens_deduit_avant": 1,
+          "flot": 119,
+          "sites_un_passage": 147,
+          "sites_tranches_un_passage": 147,
+          "propagation": 119,
+          "propagation_et_tranches": 119
+        },
+        {
+          "graine": 20261731,
+          "lecture_terminale": [
+            378,
+            0
+          ],
+          "deductions_avant": 98,
+          "sens_deduit_avant": 1,
+          "flot": 139,
+          "sites_un_passage": 173,
+          "sites_tranches_un_passage": 173,
+          "propagation": 139,
+          "propagation_et_tranches": 139
+        },
+        {
+          "graine": 20261732,
+          "lecture_terminale": [
+            798,
+            0
+          ],
+          "deductions_avant": 60,
+          "sens_deduit_avant": 1,
+          "flot": 101,
+          "sites_un_passage": 114,
+          "sites_tranches_un_passage": 114,
+          "propagation": 101,
+          "propagation_et_tranches": 101
+        },
+        {
+          "graine": 20261733,
+          "lecture_terminale": [
+            366,
+            0
+          ],
+          "deductions_avant": 6,
+          "sens_deduit_avant": 1,
+          "flot": 27,
+          "sites_un_passage": 27,
+          "sites_tranches_un_passage": 27,
+          "propagation": 27,
+          "propagation_et_tranches": 27
+        },
+        {
+          "graine": 20261734,
+          "lecture_terminale": [
+            315,
+            0
+          ],
+          "deductions_avant": 34,
+          "sens_deduit_avant": 1,
+          "flot": 111,
+          "sites_un_passage": 142,
+          "sites_tranches_un_passage": 142,
+          "propagation": 111,
+          "propagation_et_tranches": 111
+        },
+        {
+          "graine": 20261735,
+          "lecture_terminale": [
+            685,
+            0
+          ],
+          "deductions_avant": 38,
+          "sens_deduit_avant": 1,
+          "flot": 79,
+          "sites_un_passage": 79,
+          "sites_tranches_un_passage": 79,
+          "propagation": 79,
+          "propagation_et_tranches": 79
+        },
+        {
+          "graine": 20261736,
+          "lecture_terminale": [
+            764,
+            1
+          ],
+          "deductions_avant": 63,
+          "sens_deduit_avant": 0,
+          "flot": 111,
+          "sites_un_passage": 111,
+          "sites_tranches_un_passage": 111,
+          "propagation": 111,
+          "propagation_et_tranches": 111
+        },
+        {
+          "graine": 20261737,
+          "lecture_terminale": [
+            295,
+            1
+          ],
+          "deductions_avant": 135,
+          "sens_deduit_avant": 0,
+          "flot": 165,
+          "sites_un_passage": 170,
+          "sites_tranches_un_passage": 170,
+          "propagation": 165,
+          "propagation_et_tranches": 165
+        },
+        {
+          "graine": 20261738,
+          "lecture_terminale": [
+            757,
+            0
+          ],
+          "deductions_avant": 14,
+          "sens_deduit_avant": 1,
+          "flot": 64,
+          "sites_un_passage": 64,
+          "sites_tranches_un_passage": 64,
+          "propagation": 64,
+          "propagation_et_tranches": 64
+        },
+        {
+          "graine": 20261739,
+          "lecture_terminale": [
+            16,
+            1
+          ],
+          "deductions_avant": 144,
+          "sens_deduit_avant": 0,
+          "flot": 149,
+          "sites_un_passage": 181,
+          "sites_tranches_un_passage": 181,
+          "propagation": 149,
+          "propagation_et_tranches": 149
+        }
+      ],
+      "paires": {
+        "couche": {
+          "rang": 72,
+          "lecture_terminale": [
+            287,
+            1
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": true,
+          "refus_propagation": false,
+          "refus_propagation_et_tranches": true
+        },
+        "anneau": {
+          "rang": 24,
+          "lecture_terminale": [
+            167,
+            1
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": false,
+          "refus_propagation": true,
+          "refus_propagation_et_tranches": true
+        },
+        "arbre": {
+          "rang": 434,
+          "lecture_terminale": [
+            0,
+            0
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": false,
+          "refus_propagation": true,
+          "refus_propagation_et_tranches": true
+        }
+      }
+    },
+    {
+      "periode": 8,
+      "trajectoires": [
+        {
+          "graine": 20261928,
+          "lecture_terminale": [
+            98,
+            0
+          ],
+          "deductions_avant": 34,
+          "sens_deduit_avant": 1,
+          "flot": 139,
+          "sites_un_passage": 139,
+          "sites_tranches_un_passage": 139,
+          "propagation": 139,
+          "propagation_et_tranches": 139
+        },
+        {
+          "graine": 20261929,
+          "lecture_terminale": [
+            914,
+            0
+          ],
+          "deductions_avant": 147,
+          "sens_deduit_avant": 1,
+          "flot": 262,
+          "sites_un_passage": 262,
+          "sites_tranches_un_passage": 262,
+          "propagation": 262,
+          "propagation_et_tranches": 262
+        },
+        {
+          "graine": 20261930,
+          "lecture_terminale": [
+            557,
+            0
+          ],
+          "deductions_avant": 99,
+          "sens_deduit_avant": 1,
+          "flot": 212,
+          "sites_un_passage": 212,
+          "sites_tranches_un_passage": 212,
+          "propagation": 212,
+          "propagation_et_tranches": 212
+        },
+        {
+          "graine": 20261931,
+          "lecture_terminale": [
+            1766,
+            0
+          ],
+          "deductions_avant": 81,
+          "sens_deduit_avant": 1,
+          "flot": 221,
+          "sites_un_passage": 221,
+          "sites_tranches_un_passage": 221,
+          "propagation": 221,
+          "propagation_et_tranches": 221
+        },
+        {
+          "graine": 20261932,
+          "lecture_terminale": [
+            59,
+            0
+          ],
+          "deductions_avant": 81,
+          "sens_deduit_avant": 1,
+          "flot": 221,
+          "sites_un_passage": 221,
+          "sites_tranches_un_passage": 221,
+          "propagation": 221,
+          "propagation_et_tranches": 221
+        },
+        {
+          "graine": 20261933,
+          "lecture_terminale": [
+            1544,
+            1
+          ],
+          "deductions_avant": 27,
+          "sens_deduit_avant": 0,
+          "flot": 102,
+          "sites_un_passage": 226,
+          "sites_tranches_un_passage": 226,
+          "propagation": 102,
+          "propagation_et_tranches": 102
+        },
+        {
+          "graine": 20261934,
+          "lecture_terminale": [
+            789,
+            0
+          ],
+          "deductions_avant": 31,
+          "sens_deduit_avant": 1,
+          "flot": 116,
+          "sites_un_passage": 116,
+          "sites_tranches_un_passage": 116,
+          "propagation": 116,
+          "propagation_et_tranches": 116
+        },
+        {
+          "graine": 20261935,
+          "lecture_terminale": [
+            476,
+            1
+          ],
+          "deductions_avant": 79,
+          "sens_deduit_avant": 0,
+          "flot": 203,
+          "sites_un_passage": 203,
+          "sites_tranches_un_passage": 203,
+          "propagation": 203,
+          "propagation_et_tranches": 203
+        },
+        {
+          "graine": 20261936,
+          "lecture_terminale": [
+            1592,
+            1
+          ],
+          "deductions_avant": 69,
+          "sens_deduit_avant": 0,
+          "flot": 207,
+          "sites_un_passage": 290,
+          "sites_tranches_un_passage": 290,
+          "propagation": 207,
+          "propagation_et_tranches": 207
+        },
+        {
+          "graine": 20261937,
+          "lecture_terminale": [
+            926,
+            0
+          ],
+          "deductions_avant": 54,
+          "sens_deduit_avant": 1,
+          "flot": 195,
+          "sites_un_passage": 195,
+          "sites_tranches_un_passage": 195,
+          "propagation": 195,
+          "propagation_et_tranches": 195
+        },
+        {
+          "graine": 20261938,
+          "lecture_terminale": [
+            103,
+            1
+          ],
+          "deductions_avant": 58,
+          "sens_deduit_avant": 0,
+          "flot": 207,
+          "sites_un_passage": 207,
+          "sites_tranches_un_passage": 207,
+          "propagation": 207,
+          "propagation_et_tranches": 207
+        },
+        {
+          "graine": 20261939,
+          "lecture_terminale": [
+            1346,
+            1
+          ],
+          "deductions_avant": 91,
+          "sens_deduit_avant": 0,
+          "flot": 200,
+          "sites_un_passage": 200,
+          "sites_tranches_un_passage": 200,
+          "propagation": 200,
+          "propagation_et_tranches": 200
+        }
+      ],
+      "paires": {
+        "couche": {
+          "rang": 128,
+          "lecture_terminale": [
+            511,
+            1
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": true,
+          "refus_propagation": false,
+          "refus_propagation_et_tranches": true
+        },
+        "anneau": {
+          "rang": 32,
+          "lecture_terminale": [
+            287,
+            1
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": false,
+          "refus_propagation": true,
+          "refus_propagation_et_tranches": true
+        },
+        "arbre": {
+          "rang": 1026,
+          "lecture_terminale": [
+            0,
+            0
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": false,
+          "refus_propagation": true,
+          "refus_propagation_et_tranches": true
+        }
+      }
+    },
+    {
+      "periode": 12,
+      "trajectoires": [
+        {
+          "graine": 20262328,
+          "lecture_terminale": [
+            2300,
+            0
+          ],
+          "deductions_avant": 82,
+          "sens_deduit_avant": 1,
+          "flot": 439,
+          "sites_un_passage": 439,
+          "sites_tranches_un_passage": 439,
+          "propagation": 439,
+          "propagation_et_tranches": 439
+        },
+        {
+          "graine": 20262329,
+          "lecture_terminale": [
+            6892,
+            1
+          ],
+          "deductions_avant": 89,
+          "sens_deduit_avant": 0,
+          "flot": 409,
+          "sites_un_passage": 409,
+          "sites_tranches_un_passage": 409,
+          "propagation": 409,
+          "propagation_et_tranches": 409
+        },
+        {
+          "graine": 20262330,
+          "lecture_terminale": [
+            1780,
+            1
+          ],
+          "deductions_avant": 102,
+          "sens_deduit_avant": 0,
+          "flot": 480,
+          "sites_un_passage": 480,
+          "sites_tranches_un_passage": 480,
+          "propagation": 480,
+          "propagation_et_tranches": 480
+        },
+        {
+          "graine": 20262331,
+          "lecture_terminale": [
+            1152,
+            1
+          ],
+          "deductions_avant": 98,
+          "sens_deduit_avant": 0,
+          "flot": 426,
+          "sites_un_passage": 426,
+          "sites_tranches_un_passage": 426,
+          "propagation": 426,
+          "propagation_et_tranches": 426
+        },
+        {
+          "graine": 20262332,
+          "lecture_terminale": [
+            5632,
+            1
+          ],
+          "deductions_avant": 52,
+          "sens_deduit_avant": 0,
+          "flot": 354,
+          "sites_un_passage": 354,
+          "sites_tranches_un_passage": 354,
+          "propagation": 354,
+          "propagation_et_tranches": 354
+        },
+        {
+          "graine": 20262333,
+          "lecture_terminale": [
+            913,
+            1
+          ],
+          "deductions_avant": 95,
+          "sens_deduit_avant": 0,
+          "flot": 390,
+          "sites_un_passage": 390,
+          "sites_tranches_un_passage": 390,
+          "propagation": 390,
+          "propagation_et_tranches": 390
+        },
+        {
+          "graine": 20262334,
+          "lecture_terminale": [
+            6543,
+            1
+          ],
+          "deductions_avant": 85,
+          "sens_deduit_avant": 0,
+          "flot": 474,
+          "sites_un_passage": 474,
+          "sites_tranches_un_passage": 474,
+          "propagation": 474,
+          "propagation_et_tranches": 474
+        },
+        {
+          "graine": 20262335,
+          "lecture_terminale": [
+            3430,
+            1
+          ],
+          "deductions_avant": 26,
+          "sens_deduit_avant": 0,
+          "flot": 247,
+          "sites_un_passage": 247,
+          "sites_tranches_un_passage": 247,
+          "propagation": 247,
+          "propagation_et_tranches": 247
+        },
+        {
+          "graine": 20262336,
+          "lecture_terminale": [
+            1694,
+            0
+          ],
+          "deductions_avant": 93,
+          "sens_deduit_avant": 1,
+          "flot": 440,
+          "sites_un_passage": 440,
+          "sites_tranches_un_passage": 440,
+          "propagation": 440,
+          "propagation_et_tranches": 440
+        },
+        {
+          "graine": 20262337,
+          "lecture_terminale": [
+            6429,
+            1
+          ],
+          "deductions_avant": 40,
+          "sens_deduit_avant": 0,
+          "flot": 263,
+          "sites_un_passage": 398,
+          "sites_tranches_un_passage": 398,
+          "propagation": 263,
+          "propagation_et_tranches": 263
+        },
+        {
+          "graine": 20262338,
+          "lecture_terminale": [
+            6257,
+            0
+          ],
+          "deductions_avant": 24,
+          "sens_deduit_avant": 1,
+          "flot": 209,
+          "sites_un_passage": 209,
+          "sites_tranches_un_passage": 209,
+          "propagation": 209,
+          "propagation_et_tranches": 209
+        },
+        {
+          "graine": 20262339,
+          "lecture_terminale": [
+            2459,
+            1
+          ],
+          "deductions_avant": 71,
+          "sens_deduit_avant": 0,
+          "flot": 391,
+          "sites_un_passage": 391,
+          "sites_tranches_un_passage": 391,
+          "propagation": 391,
+          "propagation_et_tranches": 391
+        }
+      ],
+      "paires": {
+        "couche": {
+          "rang": 288,
+          "lecture_terminale": [
+            1151,
+            1
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": true,
+          "refus_propagation": false,
+          "refus_propagation_et_tranches": true
+        },
+        "anneau": {
+          "rang": 48,
+          "lecture_terminale": [
+            623,
+            1
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": false,
+          "refus_propagation": true,
+          "refus_propagation_et_tranches": true
+        },
+        "arbre": {
+          "rang": 3458,
+          "lecture_terminale": [
+            0,
+            0
+          ],
+          "avant_possible": true,
+          "sens_oppose_possible": true,
+          "refus_flot": true,
+          "refus_sites_un_passage": false,
+          "refus_sites_tranches_un_passage": false,
+          "refus_propagation": true,
+          "refus_propagation_et_tranches": true
+        }
+      }
+    }
+  ],
+  "trajectoires": 60,
+  "rangs_exacts": {
+    "sites_un_passage": 41,
+    "sites_tranches_un_passage": 43,
+    "propagation": 60,
+    "propagation_et_tranches": 60
+  },
+  "paires": 15,
+  "refus_construits": {
+    "sites_un_passage": 0,
+    "sites_tranches_un_passage": 5,
+    "propagation": 10,
+    "propagation_et_tranches": 15
+  },
+  "temoin_periode_deux": {
+    "masques": {
+      "racine": {
+        "observations": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            12,
+            0
+          ]
+        ],
+        "orientations_completes": 16,
+        "deductions": 0,
+        "sites_acceptent": true,
+        "tranches_acceptent": true,
+        "flot_accepte": true,
+        "temoin_flot": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "16=0": {
+        "observations": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            16,
+            0
+          ]
+        ],
+        "orientations_completes": 16,
+        "deductions": 0,
+        "sites_acceptent": true,
+        "tranches_acceptent": true,
+        "flot_accepte": true,
+        "temoin_flot": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "16=1": {
+        "observations": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            16,
+            1
+          ]
+        ],
+        "orientations_completes": 0,
+        "deductions": 0,
+        "sites_acceptent": true,
+        "tranches_acceptent": true,
+        "flot_accepte": false,
+        "temoin_flot": null
+      }
+    },
+    "extremites_distinctes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "memes_mots_racine_et_branche_zero": true,
+    "frontiere": {
+      "region": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        11,
+        13,
+        14
+      ],
+      "entrantes": [],
+      "sortantes": [
+        0,
+        4,
+        8,
+        12,
+        16
+      ],
+      "libres": [
+        20,
+        24,
+        28
+      ],
+      "exces_sortant_minimal": 2
+    }
+  }
+}

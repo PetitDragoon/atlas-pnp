@@ -1,0 +1,10 @@
+{
+  "pertinence": "Reprendre le support de parité gardée qui forçait une CNF exponentielle au cycle 8.",
+  "nouveaute": "Tester le moment de la compilation sur le même arbre et attaquer la dépendance à la présentation.",
+  "faisabilite": "Paquets d'au plus huit signes et algèbre linéaire sur des masques de bits.",
+  "verifiabilite": "Oracles du bord, témoins de refus, mesures de travail et contre-encodage explicite.",
+  "progres_attendu": "Établir une bascule exacte, puis séparer l'échec de détection de celui du format.",
+  "temoin_de_progres": "Une parité comprimée et un cas adverse avec les feuilles de la coupure vérifiées.",
+  "plafond_appels": 10,
+  "niveau_vise": 3
+}

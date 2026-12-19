@@ -1,0 +1,1724 @@
+{
+  "cas": {
+    "arbre_quatre": {
+      "arbre": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          4,
+          4
+        ]
+      ],
+      "clauses": [
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          1,
+          -2,
+          -5
+        ],
+        [
+          1,
+          -3,
+          4
+        ],
+        [
+          1,
+          -3,
+          -6
+        ]
+      ],
+      "clique_quatre": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coefficients": [
+        "0",
+        "5/6",
+        "0",
+        "5/6"
+      ],
+      "couts_avec_modele": {
+        "additions_dp": 433,
+        "appels": 59,
+        "conflits": 26
+      },
+      "couts_certificats": {
+        "additions_dp": 184,
+        "appels": 11,
+        "conflits": 0
+      },
+      "couts_moments": {
+        "additions_dp": 184,
+        "appels": 11,
+        "conflits": 0
+      },
+      "gram": [
+        [
+          5,
+          4,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          5,
+          4
+        ],
+        [
+          2,
+          1,
+          4,
+          5
+        ]
+      ],
+      "modele_arbre": "010101",
+      "n": 6,
+      "oracle": {
+        "histogramme": [
+          11,
+          2,
+          4,
+          2,
+          1
+        ],
+        "premier_modele": "010101",
+        "survivants": 11,
+        "valuations_essayees": 64
+      },
+      "population": 20,
+      "rang_gram": 4,
+      "residu": "35/3",
+      "score_arbre": 11,
+      "statut_paires": "SAT",
+      "statut_triples": "INCONNU",
+      "survivants_triples": null,
+      "tailles": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "triangles": []
+    },
+    "aucune_clause": {
+      "arbre": [],
+      "clauses": [],
+      "clique_quatre": null,
+      "coefficients": [],
+      "couts_avec_modele": {
+        "additions_dp": 75,
+        "appels": 6,
+        "conflits": 0
+      },
+      "couts_certificats": {
+        "additions_dp": 40,
+        "appels": 1,
+        "conflits": 0
+      },
+      "couts_moments": {
+        "additions_dp": 40,
+        "appels": 1,
+        "conflits": 0
+      },
+      "gram": [],
+      "modele_arbre": "00101",
+      "n": 5,
+      "oracle": {
+        "histogramme": [
+          10
+        ],
+        "premier_modele": "00101",
+        "survivants": 10,
+        "valuations_essayees": 32
+      },
+      "population": 10,
+      "rang_gram": 0,
+      "residu": "10",
+      "score_arbre": 10,
+      "statut_paires": "SAT",
+      "statut_triples": "SAT",
+      "survivants_triples": 10,
+      "tailles": [],
+      "triangles": []
+    },
+    "deux_evenements": {
+      "arbre": [
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "clauses": [
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          2,
+          5,
+          8
+        ]
+      ],
+      "clique_quatre": null,
+      "coefficients": [
+        "21/22",
+        "21/22"
+      ],
+      "couts_avec_modele": {
+        "additions_dp": 754,
+        "appels": 44,
+        "conflits": 13
+      },
+      "couts_certificats": {
+        "additions_dp": 267,
+        "appels": 4,
+        "conflits": 0
+      },
+      "couts_moments": {
+        "additions_dp": 267,
+        "appels": 4,
+        "conflits": 0
+      },
+      "gram": [
+        [
+          21,
+          1
+        ],
+        [
+          1,
+          21
+        ]
+      ],
+      "modele_arbre": "0010101001",
+      "n": 10,
+      "oracle": {
+        "histogramme": [
+          81,
+          40,
+          1
+        ],
+        "premier_modele": "0010101001",
+        "survivants": 81,
+        "valuations_essayees": 1024
+      },
+      "population": 122,
+      "rang_gram": 2,
+      "residu": "901/11",
+      "score_arbre": 81,
+      "statut_paires": "SAT",
+      "statut_triples": "SAT",
+      "survivants_triples": 81,
+      "tailles": [
+        21,
+        21
+      ],
+      "triangles": []
+    },
+    "jumeau_sat": {
+      "arbre": [
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          7,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          6,
+          1
+        ],
+        [
+          7,
+          8,
+          1
+        ],
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "clauses": [
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          -1,
+          3,
+          6
+        ],
+        [
+          -1,
+          -3,
+          5
+        ],
+        [
+          2,
+          -3,
+          -5
+        ],
+        [
+          1,
+          -2,
+          -5
+        ],
+        [
+          1,
+          -4,
+          5
+        ],
+        [
+          2,
+          -4,
+          5
+        ],
+        [
+          3,
+          -4,
+          -6
+        ]
+      ],
+      "clique_quatre": null,
+      "coefficients": [
+        "5/9",
+        "20/21",
+        "53/63",
+        "1",
+        "5/9",
+        "37/63",
+        "5/21",
+        "37/63"
+      ],
+      "couts_avec_modele": {
+        "additions_dp": 220,
+        "appels": 38,
+        "conflits": 21
+      },
+      "couts_certificats": {
+        "additions_dp": 220,
+        "appels": 38,
+        "conflits": 21
+      },
+      "couts_moments": {
+        "additions_dp": 220,
+        "appels": 37,
+        "conflits": 21
+      },
+      "gram": [
+        [
+          5,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      ],
+      "modele_arbre": null,
+      "n": 6,
+      "oracle": {
+        "histogramme": [
+          1,
+          9,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "premier_modele": "001001",
+        "survivants": 1,
+        "valuations_essayees": 64
+      },
+      "permutation_verifiee": true,
+      "population": 20,
+      "rang_gram": 8,
+      "residu": "34/21",
+      "score_arbre": 0,
+      "statut_paires": "INCONNU",
+      "statut_triples": "SAT",
+      "survivants_triples": 1,
+      "tailles": [
+        5,
+        5,
+        3,
+        2,
+        5,
+        2,
+        5,
+        2
+      ],
+      "triangles": [
+        [
+          6,
+          7,
+          8,
+          0
+        ]
+      ]
+    },
+    "jumeau_unsat": {
+      "arbre": [
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          7,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          6,
+          1
+        ],
+        [
+          7,
+          8,
+          1
+        ],
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "clauses": [
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          -1,
+          3,
+          6
+        ],
+        [
+          -1,
+          -3,
+          5
+        ],
+        [
+          2,
+          -3,
+          -5
+        ],
+        [
+          1,
+          -2,
+          -5
+        ],
+        [
+          1,
+          -4,
+          5
+        ],
+        [
+          2,
+          -4,
+          5
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "clique_quatre": null,
+      "coefficients": [
+        "5/9",
+        "20/21",
+        "53/63",
+        "1",
+        "5/9",
+        "37/63",
+        "5/21",
+        "37/63"
+      ],
+      "couts_avec_modele": {
+        "additions_dp": 217,
+        "appels": 38,
+        "conflits": 22
+      },
+      "couts_certificats": {
+        "additions_dp": 217,
+        "appels": 38,
+        "conflits": 22
+      },
+      "couts_moments": {
+        "additions_dp": 211,
+        "appels": 37,
+        "conflits": 22
+      },
+      "gram": [
+        [
+          5,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      ],
+      "modele_arbre": null,
+      "n": 6,
+      "oracle": {
+        "histogramme": [
+          0,
+          12,
+          7,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "premier_modele": null,
+        "survivants": 0,
+        "valuations_essayees": 64
+      },
+      "permutation_verifiee": true,
+      "population": 20,
+      "rang_gram": 8,
+      "residu": "34/21",
+      "score_arbre": 0,
+      "statut_paires": "INCONNU",
+      "statut_triples": "UNSAT",
+      "survivants_triples": 0,
+      "tailles": [
+        5,
+        5,
+        3,
+        2,
+        5,
+        2,
+        5,
+        2
+      ],
+      "temoin_triangle": "001101",
+      "triangles": [
+        [
+          6,
+          7,
+          8,
+          1
+        ]
+      ]
+    },
+    "k4_intersection_non_vide": {
+      "arbre": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          1
+        ]
+      ],
+      "clauses": [
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          -3,
+          4
+        ],
+        [
+          1,
+          4,
+          -5
+        ],
+        [
+          2,
+          -3,
+          4
+        ]
+      ],
+      "clique_quatre": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coefficients": [
+        "-1",
+        "0",
+        "1",
+        "1"
+      ],
+      "couts_avec_modele": {
+        "additions_dp": 248,
+        "appels": 51,
+        "conflits": 19
+      },
+      "couts_certificats": {
+        "additions_dp": 110,
+        "appels": 11,
+        "conflits": 0
+      },
+      "couts_moments": {
+        "additions_dp": 110,
+        "appels": 11,
+        "conflits": 0
+      },
+      "gram": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3
+        ]
+      ],
+      "modele_arbre": "01010",
+      "n": 5,
+      "oracle": {
+        "histogramme": [
+          5,
+          3,
+          1,
+          0,
+          1
+        ],
+        "premier_modele": "01010",
+        "survivants": 5,
+        "valuations_essayees": 32
+      },
+      "population": 10,
+      "rang_gram": 4,
+      "residu": "5",
+      "score_arbre": 5,
+      "statut_paires": "SAT",
+      "statut_triples": "INCONNU",
+      "survivants_triples": null,
+      "tailles": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "triangles": []
+    },
+    "k4_intersection_vide": {
+      "arbre": [
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          4,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ]
+      ],
+      "clauses": [
+        [
+          1,
+          -2,
+          3
+        ],
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          -2,
+          5,
+          -6
+        ],
+        [
+          1,
+          -2,
+          -6
+        ]
+      ],
+      "clique_quatre": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coefficients": [
+        "16/29",
+        "20/29",
+        "10/29",
+        "1/29"
+      ],
+      "couts_avec_modele": {
+        "additions_dp": 314,
+        "appels": 59,
+        "conflits": 35
+      },
+      "couts_certificats": {
+        "additions_dp": 172,
+        "appels": 11,
+        "conflits": 0
+      },
+      "couts_moments": {
+        "additions_dp": 172,
+        "appels": 11,
+        "conflits": 0
+      },
+      "gram": [
+        [
+          4,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          5,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          2,
+          4
+        ]
+      ],
+      "modele_arbre": "001001",
+      "n": 6,
+      "oracle": {
+        "histogramme": [
+          13,
+          2,
+          2,
+          3,
+          0
+        ],
+        "premier_modele": "001001",
+        "survivants": 13,
+        "valuations_essayees": 64
+      },
+      "population": 20,
+      "rang_gram": 4,
+      "residu": "392/29",
+      "score_arbre": 12,
+      "statut_paires": "SAT",
+      "statut_triples": "INCONNU",
+      "survivants_triples": null,
+      "tailles": [
+        4,
+        5,
+        2,
+        4
+      ],
+      "triangles": []
+    },
+    "partition": {
+      "arbre": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          7,
+          0
+        ],
+        [
+          1,
+          8,
+          0
+        ]
+      ],
+      "clauses": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          -5
+        ],
+        [
+          1,
+          -3,
+          5
+        ],
+        [
+          1,
+          -3,
+          -5
+        ],
+        [
+          -1,
+          3,
+          5
+        ],
+        [
+          -1,
+          3,
+          -5
+        ],
+        [
+          -1,
+          -3,
+          5
+        ],
+        [
+          -1,
+          -3,
+          -5
+        ]
+      ],
+      "clique_quatre": null,
+      "coefficients": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "couts_avec_modele": {
+        "additions_dp": 154,
+        "appels": 37,
+        "conflits": 28
+      },
+      "couts_certificats": {
+        "additions_dp": 154,
+        "appels": 37,
+        "conflits": 28
+      },
+      "couts_moments": {
+        "additions_dp": 154,
+        "appels": 37,
+        "conflits": 28
+      },
+      "gram": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "modele_arbre": null,
+      "n": 6,
+      "oracle": {
+        "histogramme": [
+          0,
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "premier_modele": null,
+        "survivants": 0,
+        "valuations_essayees": 64
+      },
+      "population": 20,
+      "rang_gram": 8,
+      "residu": "0",
+      "score_arbre": 0,
+      "statut_paires": "UNSAT",
+      "statut_triples": "UNSAT",
+      "survivants_triples": 0,
+      "tailles": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1
+      ],
+      "triangles": []
+    },
+    "residu_strictement_fractionnaire": {
+      "arbre": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          6,
+          2
+        ],
+        [
+          6,
+          8,
+          2
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          8,
+          7,
+          1
+        ],
+        [
+          7,
+          4,
+          1
+        ]
+      ],
+      "clauses": [
+        [
+          -3,
+          4,
+          -5
+        ],
+        [
+          1,
+          -2,
+          -5
+        ],
+        [
+          1,
+          -2,
+          -4
+        ],
+        [
+          -1,
+          -3,
+          -4
+        ],
+        [
+          1,
+          2,
+          -3
+        ],
+        [
+          -2,
+          3,
+          -4
+        ],
+        [
+          -1,
+          2,
+          5
+        ],
+        [
+          3,
+          -4,
+          5
+        ]
+      ],
+      "clique_quatre": null,
+      "coefficients": [
+        "5/7",
+        "4/7",
+        "-1/7",
+        "1/7",
+        "2/7",
+        "5/7",
+        "6/7",
+        "2/7"
+      ],
+      "couts_avec_modele": {
+        "additions_dp": 164,
+        "appels": 39,
+        "conflits": 19
+      },
+      "couts_certificats": {
+        "additions_dp": 164,
+        "appels": 39,
+        "conflits": 19
+      },
+      "couts_moments": {
+        "additions_dp": 156,
+        "appels": 37,
+        "conflits": 19
+      },
+      "gram": [
+        [
+          3,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          1,
+          3
+        ]
+      ],
+      "modele_arbre": null,
+      "n": 5,
+      "oracle": {
+        "histogramme": [
+          0,
+          3,
+          5,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "premier_modele": null,
+        "survivants": 0,
+        "valuations_essayees": 32
+      },
+      "population": 10,
+      "rang_gram": 8,
+      "residu": "3/7",
+      "score_arbre": 0,
+      "statut_paires": "UNSAT",
+      "statut_triples": "UNSAT",
+      "survivants_triples": 0,
+      "tailles": [
+        3,
+        3,
+        2,
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "triangles": [
+        [
+          2,
+          3,
+          6,
+          1
+        ],
+        [
+          3,
+          6,
+          8,
+          1
+        ]
+      ]
+    },
+    "seuil_un": {
+      "arbre": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          7,
+          0
+        ]
+      ],
+      "clauses": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          1,
+          -2,
+          -4
+        ],
+        [
+          -1,
+          2,
+          4
+        ],
+        [
+          -1,
+          2,
+          -4
+        ],
+        [
+          -1,
+          -2,
+          4
+        ],
+        [
+          -1,
+          -2,
+          -4
+        ]
+      ],
+      "clique_quatre": null,
+      "coefficients": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "couts_avec_modele": {
+        "additions_dp": 248,
+        "appels": 113,
+        "conflits": 93
+      },
+      "couts_certificats": {
+        "additions_dp": 134,
+        "appels": 29,
+        "conflits": 21
+      },
+      "couts_moments": {
+        "additions_dp": 134,
+        "appels": 29,
+        "conflits": 21
+      },
+      "gram": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "modele_arbre": "001101",
+      "n": 6,
+      "oracle": {
+        "histogramme": [
+          1,
+          19,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "premier_modele": "001101",
+        "survivants": 1,
+        "valuations_essayees": 64
+      },
+      "population": 20,
+      "rang_gram": 7,
+      "residu": "1",
+      "score_arbre": 1,
+      "statut_paires": "SAT",
+      "statut_triples": "SAT",
+      "survivants_triples": 1,
+      "tailles": [
+        2,
+        5,
+        2,
+        2,
+        5,
+        1,
+        2
+      ],
+      "triangles": []
+    },
+    "singuliere_et_vide": {
+      "arbre": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "clauses": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "clique_quatre": null,
+      "coefficients": [
+        "1",
+        "0",
+        "0"
+      ],
+      "couts_avec_modele": {
+        "additions_dp": 168,
+        "appels": 43,
+        "conflits": 15
+      },
+      "couts_certificats": {
+        "additions_dp": 85,
+        "appels": 7,
+        "conflits": 0
+      },
+      "couts_moments": {
+        "additions_dp": 85,
+        "appels": 7,
+        "conflits": 0
+      },
+      "gram": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "modele_arbre": "001001",
+      "n": 6,
+      "oracle": {
+        "histogramme": [
+          19,
+          0,
+          1,
+          0
+        ],
+        "premier_modele": "001001",
+        "survivants": 19,
+        "valuations_essayees": 64
+      },
+      "population": 20,
+      "rang_gram": 1,
+      "residu": "19",
+      "score_arbre": 19,
+      "statut_paires": "SAT",
+      "statut_triples": "SAT",
+      "survivants_triples": 19,
+      "tailles": [
+        1,
+        1,
+        0
+      ],
+      "triangles": []
+    }
+  },
+  "controles_independants": {
+    "cas": 66,
+    "graine": 320629,
+    "mesures": {
+      "additions_dp_certificats": 22508,
+      "appels_certificats": 1419,
+      "valuations_essayees": 22176
+    },
+    "n_de_5_a_10": true,
+    "statuts_paires": {
+      "SAT": 66
+    },
+    "statuts_triples": {
+      "INCONNU": 8,
+      "SAT": 58
+    },
+    "t_de_0_a_10": true
+  }
+}

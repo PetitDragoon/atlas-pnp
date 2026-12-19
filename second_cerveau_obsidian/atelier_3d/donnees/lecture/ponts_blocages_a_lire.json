@@ -1,0 +1,260 @@
+[
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee.md",
+  "note": "2 - Constatations du laboratoire/2026-12-03-resolution-taille-par-la-largeur-en-resolution.md",
+  "sim_simple": 0.6,
+  "z": 3.11
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-plafond-sous-le-seuil-de-magnification.md",
+  "note": "2 - Constatations du laboratoire/2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler.md",
+  "sim_simple": 0.639,
+  "z": 3.07
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-plafond-sous-le-seuil-de-magnification.md",
+  "note": "2 - Constatations du laboratoire/2026-12-15-separer-les-copies-du-degre-aux-valeurs-conservees.md",
+  "sim_simple": 0.614,
+  "z": 2.43
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-plafond-sous-le-seuil-de-magnification.md",
+  "note": "2 - Constatations du laboratoire/2026-12-15-traces-decision-et-conflits-de-lecture.md",
+  "sim_simple": 0.614,
+  "z": 2.42
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-somme-signee-sans-annulation.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-formes-de-p-contre-np.md",
+  "sim_simple": 0.624,
+  "z": 2.4
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-borne-a-toute-longueur.md",
+  "note": "2 - Constatations du laboratoire/2026-12-03-resolution-dichotomie-csp-par-l-algebre-universelle.md",
+  "sim_simple": 0.607,
+  "z": 2.86
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-borne-a-toute-longueur.md",
+  "note": "2 - Constatations du laboratoire/2026-12-01-resolution-williams-un-algorithme-donne-une-borne.md",
+  "sim_simple": 0.595,
+  "z": 2.54
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-borne-a-toute-longueur.md",
+  "note": "2 - Constatations du laboratoire/2026-12-03-resolution-pcp-par-amplification-de-l-ecart.md",
+  "sim_simple": 0.586,
+  "z": 2.33
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-certificat-qui-paie-les-recouvrements.md",
+  "note": "2 - Constatations du laboratoire/2026-12-15-traces-decision-et-conflits-de-lecture.md",
+  "sim_simple": 0.64,
+  "z": 2.54
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-indiscernables-seulement-sans-noms.md",
+  "note": "2 - Constatations du laboratoire/2026-12-11-objet-manquant-garder-il-existe-c-est-additionner-sans-cumuler.md",
+  "sim_simple": 0.648,
+  "z": 2.35
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-indiscernables-seulement-sans-noms.md",
+  "note": "2 - Constatations du laboratoire/2026-12-03-resolution-clique-monotone-par-approximation-et-interpolation.md",
+  "sim_simple": 0.639,
+  "z": 2.11
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-partie-multilineaire.md",
+  "note": "2 - Constatations du laboratoire/2026-12-15-traces-decision-et-conflits-de-lecture.md",
+  "sim_simple": 0.621,
+  "z": 2.6
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-partie-multilineaire.md",
+  "note": "2 - Constatations du laboratoire/2026-12-16-clique-ponderee-implications-et-parites.md",
+  "sim_simple": 0.611,
+  "z": 2.36
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-point-d-appui-qui-grandit.md",
+  "note": "2 - Constatations du laboratoire/2026-11-28-masse-relative-et-somme-signee.md",
+  "sim_simple": 0.638,
+  "z": 3.39
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-point-d-appui-qui-grandit.md",
+  "note": "2 - Constatations du laboratoire/2026-12-07-test-de-la-conjecture-h-aux-tailles-accessibles.md",
+  "sim_simple": 0.614,
+  "z": 2.82
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-temoin-choisi-par-oracle.md",
+  "note": "2 - Constatations du laboratoire/2026-12-16-clique-ponderee-implications-et-parites.md",
+  "sim_simple": 0.585,
+  "z": 2.62
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits.md",
+  "note": "2 - Constatations du laboratoire/2026-12-16-clique-ponderee-implications-et-parites.md",
+  "sim_simple": 0.638,
+  "z": 2.42
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits.md",
+  "note": "2 - Constatations du laboratoire/2026-12-15-deux-lectures-et-chaines-implication.md",
+  "sim_simple": 0.636,
+  "z": 2.37
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-06-blocage-lire-une-separation-algebrique-sur-les-bits.md",
+  "note": "2 - Constatations du laboratoire/2026-12-08-deux-clauses-ternaires-exigent-quatre-termes.md",
+  "sim_simple": 0.635,
+  "z": 2.35
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct.md",
+  "note": "2 - Constatations du laboratoire/2026-11-28-quatre-regles-et-deux-lampes-communes.md",
+  "sim_simple": 0.635,
+  "z": 2.56
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct.md",
+  "note": "2 - Constatations du laboratoire/2026-11-28-cercle-et-trio-de-regles.md",
+  "sim_simple": 0.634,
+  "z": 2.54
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-06-blocage-recombiner-les-blocs-ecart-avec-le-direct.md",
+  "note": "2 - Constatations du laboratoire/2026-11-28-garantie-decoupage-et-quota.md",
+  "sim_simple": 0.626,
+  "z": 2.36
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-deux-preuves-de-vp-vnp-par-la-methode.md",
+  "sim_simple": 0.595,
+  "z": 2.08
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran.md",
+  "note": "2 - Constatations du laboratoire/2026-12-15-traces-decision-et-conflits-de-lecture.md",
+  "sim_simple": 0.591,
+  "z": 2.0
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-06-blocage-une-borne-qui-tombe-quand-le-systeme-monte-d-un-cran.md",
+  "note": "2 - Constatations du laboratoire/2026-12-08-deux-clauses-ternaires-exigent-quatre-termes.md",
+  "sim_simple": 0.584,
+  "z": 1.84
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-07-blocage-accelerer-3-sat-l-ecart-type-qui-fixe-l-exposant.md",
+  "note": "3 - Veille OpenAI Math/openai-math-026.md",
+  "sim_simple": 0.617,
+  "z": 2.29
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-07-blocage-accelerer-3-sat-l-ecart-type-qui-fixe-l-exposant.md",
+  "note": "2 - Constatations du laboratoire/2026-11-28-surcout-et-composantes-xor-des-pivots.md",
+  "sim_simple": 0.617,
+  "z": 2.28
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-07-blocage-accelerer-3-sat-l-ecart-type-qui-fixe-l-exposant.md",
+  "note": "3 - Veille OpenAI Math/openai-math-373.md",
+  "sim_simple": 0.615,
+  "z": 2.23
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-08-blocage-grouper-les-requetes-du-rejeu.md",
+  "note": "3 - Veille OpenAI Math/openai-math-115.md",
+  "sim_simple": 0.567,
+  "z": 3.02
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-08-blocage-grouper-les-requetes-du-rejeu.md",
+  "note": "3 - Veille OpenAI Math/openai-math-191.md",
+  "sim_simple": 0.549,
+  "z": 2.51
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-08-blocage-grouper-les-requetes-du-rejeu.md",
+  "note": "3 - Veille OpenAI Math/openai-math-110.md",
+  "sim_simple": 0.546,
+  "z": 2.44
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-08-blocage-horaires-partiels-le-nombre-d-horaires-remplace-le-nombre-de-points.md",
+  "note": "3 - Veille OpenAI Math/openai-math-166.md",
+  "sim_simple": 0.635,
+  "z": 3.29
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-08-blocage-horaires-partiels-le-nombre-d-horaires-remplace-le-nombre-de-points.md",
+  "note": "3 - Veille OpenAI Math/openai-math-167.md",
+  "sim_simple": 0.632,
+  "z": 3.2
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-08-blocage-horaires-partiels-le-nombre-d-horaires-remplace-le-nombre-de-points.md",
+  "note": "3 - Veille OpenAI Math/openai-math-344.md",
+  "sim_simple": 0.604,
+  "z": 2.5
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-08-blocage-relever-les-pas-vers-les-couleurs.md",
+  "note": "2 - Constatations du laboratoire/2026-12-15-deux-lectures-et-chaines-implication.md",
+  "sim_simple": 0.591,
+  "z": 2.53
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-08-blocage-relever-les-pas-vers-les-couleurs.md",
+  "note": "3 - Veille OpenAI Math/openai-math-170.md",
+  "sim_simple": 0.588,
+  "z": 2.44
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-08-blocage-relever-les-pas-vers-les-couleurs.md",
+  "note": "2 - Constatations du laboratoire/2026-12-11-resolution-barriere-de-pich-et-santhanam.md",
+  "sim_simple": 0.581,
+  "z": 2.27
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-09-blocage-hors-des-horaires-le-modele-general-n-a-qu-un-plancher-en-racine-de-n.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-compter-sur-le-cercle-sans-croisement.md",
+  "sim_simple": 0.628,
+  "z": 2.86
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-09-blocage-hors-des-horaires-le-modele-general-n-a-qu-un-plancher-en-racine-de-n.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-la-forme-logique-sur-les-cercles.md",
+  "sim_simple": 0.62,
+  "z": 2.64
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-09-blocage-hors-des-horaires-le-modele-general-n-a-qu-un-plancher-en-racine-de-n.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-contre-audit-du-contour-et-des-croisements.md",
+  "sim_simple": 0.616,
+  "z": 2.53
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-11-blocage-entre-n-deux-tiers-et-n-sur-racine-de-log-n-la-methode-des-familles-est-epuisee.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-compter-sur-le-cercle-sans-croisement.md",
+  "sim_simple": 0.688,
+  "z": 3.83
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-11-blocage-entre-n-deux-tiers-et-n-sur-racine-de-log-n-la-methode-des-familles-est-epuisee.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-contre-audit-du-contour-et-des-croisements.md",
+  "sim_simple": 0.652,
+  "z": 2.93
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-12-11-blocage-entre-n-deux-tiers-et-n-sur-racine-de-log-n-la-methode-des-familles-est-epuisee.md",
+  "note": "2 - Constatations du laboratoire/2026-11-28-blocs-disjoints-trouver-et-compter.md",
+  "sim_simple": 0.641,
+  "z": 2.65
+ }
+]

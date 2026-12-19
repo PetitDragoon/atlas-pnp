@@ -1,0 +1,6 @@
+php_n7_m8_p3_e5.txt n=7 N=8 p=3 deg=5 support=79040 mu=44592 relations=356736 echecs=0 l(r1^deg)=2 OK
+php_n7_p2_e4.txt n=7 N=8 p=2 deg=4 support=10107 mu=5531 relations=44248 echecs=0 l(r1^deg)=1 OK
+php_n6_p3_e4.txt n=6 N=7 p=3 deg=4 support=5502 mu=2774 relations=19418 echecs=0 l(r1^deg)=1 OK
+php_n5_p3_e3.txt n=5 N=6 p=3 deg=3 support=463 mu=196 relations=1176 echecs=0 l(r1^deg)=1 OK
+php_n4_p2_e3.txt n=4 N=5 p=2 deg=3 support=155 mu=91 relations=455 echecs=0 l(r1^deg)=1 OK
+php_n3_p2_e2.txt n=3 N=4 p=2 deg=2 support=19 mu=9 relations=36 echecs=0 l(r1^deg)=1 OK

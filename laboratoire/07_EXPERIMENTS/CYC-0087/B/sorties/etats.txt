@@ -1,0 +1,6 @@
+r=1 : 6 états, 5 compatibilités, 1 composantes (0 isolées), biparti=True
+r=2 : 18 états, 21 compatibilités, 1 composantes (0 isolées), biparti=True
+r=3 : 54 états, 85 compatibilités, 2 composantes (0 isolées), biparti=True
+r=4 : 162 états, 341 compatibilités, 2 composantes (0 isolées), biparti=True
+r=5 : 486 états, 1365 compatibilités, 2 composantes (0 isolées), biparti=True
+r=6 : 1458 états, 5461 compatibilités, 3 composantes (0 isolées), biparti=True

@@ -1,0 +1,2 @@
+81 lignes ; énoncés numérotés couverts 42/42
+ligne 66 ([relaxation aux niveaux inférieurs au demi-degré]) : code MSC FlemingMSC inexistant, remplacé par ?

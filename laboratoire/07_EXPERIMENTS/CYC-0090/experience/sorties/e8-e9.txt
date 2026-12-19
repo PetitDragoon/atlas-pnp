@@ -1,0 +1,9 @@
+E8 (a) C3(x)C3 = 1(x)1 - d(x)1 - 1(x)d + d(x)d sur les 64 points : OK
+       termes : 1(x)1 [A=F_2^6, l=0, q=0], d(x)1 [A={x=0}, |A|=8], 1(x)d [A={y=0}, |A|=8], d(x)d [A={0}, |A|=1] ; tous A affines (controle de stabilite)
+E8 (b) C2^(x)3 = 1/4(1(x)1(x)1 + 1(x)v(x)v + v(x)1(x)v + v(x)v(x)1) - d(x)d(x)d sur les 64 points : OK
+       v = (-1)^d avec d(z1,z2) = 1 + z1 + z2 + z1 z2 (degre 2) ; controle v = 1 - 2d : OK
+       termes : 1(x)v(x)v, v(x)1(x)v, v(x)v(x)1 [A=F_2^6, l=0, q = somme de deux d(bloc), degre 2], d(x)d(x)d [A={0}]
+E9 (a) x3=0, somme sur y2,y3 de C3(x)C3 = Psi = C2 (x) (3,4) sur les 8 points : OK
+E9 (b) x3=0, somme sur y3 de C3(x)C3 = (1-d) (x) (2-d) sur les 16 points : OK
+VERDICT : tout OK
+python3 -B e8_e9_identites.py  0.07s user 0.01s system 84% cpu 0.092 total

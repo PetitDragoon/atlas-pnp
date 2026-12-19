@@ -1,0 +1,2 @@
+O7 : additives True ; séparantes True ; multiplicatives (min) False
+   z = ({0},{1}) : D = [(0,), (1,)]  G_0 = G_1 : True

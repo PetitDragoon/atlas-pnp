@@ -1,0 +1,16 @@
+B       n=1: 4 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 3} ; points non injectifs : 0
+B       n=2: 16 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 5} ; points non injectifs : 0
+C3      n=1: 9 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 3} ; points non injectifs : 0
+C3      n=2: 81 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 5} ; points non injectifs : 0
+B2      n=1: 16 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 3, 2: 3} ; points non injectifs : 0
+B2      n=2: 256 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 5, 2: 7} ; points non injectifs : 0
+Lambda  n=1: 16 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 3} ; points non injectifs : 0
+Lambda  n=2: 256 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 5} ; points non injectifs : 0
+Pi3     n=1: 25 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 3, 2: 3} ; points non injectifs : 6
+        témoin de non-injectivité : z=((frozenset({0}), frozenset({1})),), f=1 sur ((0,),) et sur ((1,),) donnent frozenset({0, 1, 2})
+Pi3     n=2: 625 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 5, 2: 7} ; points non injectifs : 72
+        témoin de non-injectivité : z=((frozenset(), frozenset({0})), (frozenset({0}), frozenset({1}))), f=1 sur ((1, 0),) et sur ((1, 1),) donnent frozenset({0, 1, 2})
+PZ3     n=1: 64 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 3, 2: 3} ; points non injectifs : 6
+        témoin de non-injectivité : z=((frozenset({0}), frozenset({1, 2})),), f=1 sur ((0,),) et sur ((1,),) donnent frozenset({0, 1, 2})
+PZ3     n=2: 4096 points ; dépendance = D(z) vérifiée ; H récurrent = H brut ; préfixes = D brut ; profondeur exacte = |D| ; tests max par |D| : {0: 1, 1: 5, 2: 7} ; points non injectifs : 72
+        témoin de non-injectivité : z=((frozenset(), frozenset({0})), (frozenset({0}), frozenset({1, 2}))), f=1 sur ((1, 0),) et sur ((1, 1),) donnent frozenset({0, 1, 2})

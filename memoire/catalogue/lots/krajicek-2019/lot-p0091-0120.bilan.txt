@@ -1,0 +1,5 @@
+95 lignes ; énoncés numérotés couverts 16/17
+ligne 39 (Boolean program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 68 (DPLL) : code MSC 68T15 inexistant, remplacé par ?
+ligne 74 (branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 75 (read-once branching program) : code MSC 68Q05 inexistant, remplacé par ?

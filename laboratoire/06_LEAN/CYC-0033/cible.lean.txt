@@ -1,0 +1,1 @@
+∀ xs : List Bool, (∃ s : Bool, xs.foldl Bool.xor s = s) ↔ xs.foldl Bool.xor false = false

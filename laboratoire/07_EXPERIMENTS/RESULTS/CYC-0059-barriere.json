@@ -1,0 +1,118 @@
+{
+  "periode": 4,
+  "lecture": {
+    "liaison": 0,
+    "bit_A_vers_B": 1
+  },
+  "mot_hex_bit_e_de_poids_2_puissance_e": "5c5a5ca555c5ccc55a3c3ac535c3cca35c5c55c563c5ccc95a3c63c365a3cc99",
+  "longueurs_des_supports": {
+    "6": 250,
+    "8": 653
+  },
+  "J_initial_hex_par_interface": [
+    "0000",
+    "0401",
+    "0000",
+    "0401"
+  ],
+  "D_apres_un_support_meme_non_dirige": {
+    "4": 123,
+    "6": 160,
+    "8": 540,
+    "10": 16,
+    "12": 64
+  },
+  "increments_distincts": 289,
+  "sommes_de_deux_increments_distinctes": 38009,
+  "chemin_en_liaisons": [
+    [
+      89,
+      159,
+      156,
+      174,
+      173,
+      168,
+      171,
+      90
+    ],
+    [
+      223,
+      220,
+      217,
+      218,
+      232,
+      235,
+      173,
+      174
+    ],
+    [
+      64,
+      131,
+      129,
+      158,
+      159,
+      92,
+      93,
+      66
+    ],
+    [
+      128,
+      195,
+      194,
+      221,
+      223,
+      156,
+      158,
+      129
+    ]
+  ],
+  "etapes": [
+    {
+      "masques_hex": [
+        "522f",
+        "522f",
+        "562e",
+        "562e"
+      ],
+      "D": 4
+    },
+    {
+      "masques_hex": [
+        "522f",
+        "522f",
+        "52ae",
+        "562e"
+      ],
+      "D": 6
+    },
+    {
+      "masques_hex": [
+        "522f",
+        "522f",
+        "52ae",
+        "52ae"
+      ],
+      "D": 4
+    },
+    {
+      "masques_hex": [
+        "522f",
+        "522f",
+        "522f",
+        "52ae"
+      ],
+      "D": 4
+    },
+    {
+      "masques_hex": [
+        "522f",
+        "522f",
+        "522f",
+        "522f"
+      ],
+      "D": 0
+    }
+  ],
+  "longueur_minimale_pour_D_inferieur_a_4": 4,
+  "plus_petit_pic_de_D_pour_ce_temoin": 6
+}

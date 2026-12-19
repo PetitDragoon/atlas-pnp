@@ -1,0 +1,4 @@
+49 lignes ; énoncés numérotés couverts 0/0
+ligne 3 (Turing machine) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 19 (Computational modeling) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 30 (Boolean circuits) : code MSC 68Q05 inexistant, remplacé par ?

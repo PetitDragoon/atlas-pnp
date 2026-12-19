@@ -1,0 +1,16 @@
+n=5 p=3 D=4 : 336 colonnes (0.0 s)
+  pas de certificat ; témoin de support 58, 0.0 s
+temoin sorties/I6_F3_D4.dual.json 0.0 s
+python3 -I ns.py 5 3 4  0.02s user 0.01s system 79% cpu 0.042 total
+n=5 p=3 D=6 : 11826 colonnes (0.0 s)
+  pas de certificat ; témoin de support 1194, 0.5 s
+temoin sorties/I6_F3_D6.dual.json 0.5 s
+python3 -I ns.py 5 3 6  0.52s user 0.01s system 99% cpu 0.534 total
+n=4 p=2 D=6 : 4155 colonnes (0.0 s)
+  pas de certificat ; témoin de support 244, 0.1 s
+temoin sorties/I5_F2_D6.dual.json 0.1 s
+python3 -I ns.py 4 2 6  0.16s user 0.01s system 98% cpu 0.169 total
+n=4 p=2 D=8 : 68015 colonnes (0.2 s)
+  certificat trouvé après 34146 colonnes, 2.0 s
+certificat sorties/I5_F2_D8.cert.json 2.0 s
+python3 -I ns.py 4 2 8  1.96s user 0.05s system 99% cpu 2.016 total

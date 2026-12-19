@@ -1,0 +1,24 @@
+arité 3 : pliée True, idempotente True, cyclique True
+   symétrie (SAT par bits de lignes, kissat, 98 clauses) : True
+   symétrie (énumération élaguée des 6^3 matrices) : True
+   égale à la majorité MAJ_3 : True
+   uniforme : influence totale 3/2 (≈ 1.500000), maximale 1/2 (≈ 0.500000), toutes égales : True
+   mu_4/9 : influence totale 40/27 (≈ 1.481481), maximale 40/81 (≈ 0.493827), toutes égales : True
+   durée 0.0 s
+arité 5 : pliée True, idempotente True, cyclique True
+   symétrie (SAT par bits de lignes, kissat, 210 clauses) : True
+   symétrie (énumération élaguée des 6^5 matrices) : True
+   égale à la majorité MAJ_5 : True
+   uniforme : influence totale 15/8 (≈ 1.875000), maximale 3/8 (≈ 0.375000), toutes égales : True
+   mu_4/9 : influence totale 4000/2187 (≈ 1.828989), maximale 800/2187 (≈ 0.365798), toutes égales : True
+   durée 0.0 s
+arité 7 : pliée True, idempotente True, cyclique True
+   symétrie (SAT par bits de lignes, kissat, 502 clauses) : True
+   symétrie (énumération élaguée des 6^7 matrices) : True
+   égale à la majorité MAJ_7 : True
+   uniforme : influence totale 35/16 (≈ 2.187500), maximale 5/16 (≈ 0.312500), toutes égales : True
+   mu_4/9 : influence totale 1120000/531441 (≈ 2.107478), maximale 160000/531441 (≈ 0.301068), toutes égales : True
+   durée 0.0 s
+arité 3 : 2 fonctions pliées, idempotentes et cycliques ; 1 symétries ; majorité parmi elles : True
+arité 5 : 8 fonctions pliées, idempotentes et cycliques ; 1 symétries ; majorité parmi elles : True
+arité 7 : 512 fonctions pliées, idempotentes et cycliques ; 1 symétries ; majorité parmi elles : True

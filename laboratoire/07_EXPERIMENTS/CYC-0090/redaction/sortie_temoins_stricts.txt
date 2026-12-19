@@ -1,0 +1,22 @@
+(1) trois bits, trois termes, recherche complète
+   plantée 0 : termes [64, 342, 1046], coefficients [(3, 0), (2, -2), (3, 1)] ; écritures plus courtes : rang 1 0, paires 0 ; triplet planté retrouvé : True ; coefficients exacts recalculés [3, (2-2i), (3+1i)]
+   plantée 1 : termes [479, 541, 1061], coefficients [(3, 1), (3, 1), (2, -2)] ; écritures plus courtes : rang 1 0, paires 0 ; triplet planté retrouvé : True ; coefficients exacts recalculés [(3+1i), (3+1i), (2-2i)]
+   plantée 2 : termes [117, 422, 1060], coefficients [(2, -1), (3, 0), (1, -2)] ; écritures plus courtes : rang 1 0, paires 0 ; triplet planté retrouvé : True ; coefficients exacts recalculés [(2-1i), 3, (1-2i)]
+   plantée 3 : termes [318, 650, 914], coefficients [(1, -1), (1, -1), (2, -1)] ; écritures plus courtes : rang 1 0, paires 0 ; triplet planté retrouvé : True ; coefficients exacts recalculés [(1-1i), (1-1i), (2-1i)]
+   plantée 4 : termes [176, 313, 384], coefficients [(1, -2), (2, 0), (1, -2)] ; écritures plus courtes : rang 1 0, paires 0 ; triplet planté retrouvé : True ; coefficients exacts recalculés [(1-2i), 2, (1-2i)]
+   plantée 5 : termes [554, 661, 838], coefficients [(2, 0), (2, -1), (2, 0)] ; écritures plus courtes : rang 1 0, paires 0 ; triplet planté retrouvé : True ; coefficients exacts recalculés [2, (2-1i), 2]
+(2) quatre bits, trois termes, g1 = premier terme planté
+   plantée 0 : termes [1197, 3960, 20540] ; clé1 égale non nulle et clés2 différentes : True
+   plantée 1 : termes [8324, 14650, 27421] ; clé1 égale non nulle et clés2 différentes : True
+   plantée 2 : termes [26884, 30007, 32931] ; clé1 égale non nulle et clés2 différentes : True
+   plantée 3 : termes [1022, 18968, 34179] ; clé1 égale non nulle et clés2 différentes : True
+   plantée 4 : termes [6134, 9126, 14476] ; clé1 égale non nulle et clés2 différentes : True
+   plantée 5 : termes [1512, 15068, 24310] ; clé1 égale non nulle et clés2 différentes : True
+(3) trois bits, quatre termes, {g1, g2} = deux premiers termes plantés
+   plantée 0 : termes [234, 291, 322, 375] ; clé1 égale non nulle et clés2 différentes : True
+   plantée 1 : termes [149, 324, 624, 1072] ; clé1 égale non nulle et clés2 différentes : True
+   plantée 2 : termes [232, 339, 989, 1042] ; clé1 égale non nulle et clés2 différentes : True
+   plantée 3 : termes [36, 81, 403, 711] ; clé1 égale non nulle et clés2 différentes : True
+   plantée 4 : termes [346, 571, 693, 746] ; clé1 égale non nulle et clés2 différentes : True
+   plantée 5 : termes [34, 63, 401, 1045] ; clé1 égale non nulle et clés2 différentes : True
+python3 -B temoins_stricts.py  29.16s user 0.16s system 99% cpu 29.355 total

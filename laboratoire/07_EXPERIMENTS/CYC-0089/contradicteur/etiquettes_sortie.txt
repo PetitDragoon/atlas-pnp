@@ -1,0 +1,12 @@
+18(iv) equilibre (r=4) True |X cap B'| 6 clique admissible True rang 1 1/36 < 9/256
+18(ii) Q 3 equilibre r=3 True diametre 2 2Q/3 2
+18(ii) Q 6 equilibre r=3 True diametre 4 2Q/3 4
+18(iii) equilibre r=4 True diametre 2
+17 code ternaire : |K| 9 dist min 2 acyclique mu(a)<mu(d) True |S| 36
+17 grappes [4]^5 R=3 : equilibre True |X cap B'| 72 acyclique True 36 |X|/4 36
+16(iii) : 20 essais aleatoires sans contre-exemple
+19 aleatoire r 3 Q 100 |K| 300 R 2 equilibre True meilleur compte xi 36253 borne 18.75 OK
+19 aleatoire r 5 Q 64 |K| 300 R 3 equilibre True meilleur compte xi 29463 borne 52.734 OK
+19 demi-alphabet r 4 Q 64 |K| 2 R 2 equilibre True meilleur compte xi 1 borne 0.002 OK
+19 demi-alphabet r 6 Q 100 |K| 3 R 4 equilibre True meilleur compte xi 3 borne 0.004 OK
+19 deux-mots-repetes r 4 Q 64 |K| 2 R 2 equilibre True meilleur compte xi 1 borne 0.002 OK

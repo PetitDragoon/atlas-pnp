@@ -1,0 +1,198 @@
+CYC-0085 · expérience du rédacteur · arithmétique exacte
+Python 3.14.8
+
+== 1. Coûts exacts ==
+    n=1 niveau 1 (un pas depuis 1 états) : |N_1| = 0, 0.0 s
+  n=1 : |E_j| pour j = 0..1 : [3, 4]  (0.0 s)
+    n=2 niveau 1 (un pas depuis 1 états) : |N_1| = 5, 0.0 s
+  n=2 : |E_j| pour j = 0..1 : [4, 16]  (0.0 s)
+    n=3 niveau 1 (un pas depuis 1 états) : |N_1| = 15, 0.0 s
+    n=3 niveau 2 (un pas depuis 2 états) : |N_2| = 72, 0.0 s
+    n=3 niveau 3 (un pas depuis 12 états) : |N_3| = 112, 0.0 s
+    n=3 niveau 4 (un pas depuis 77 états) : |N_4| = 124, 0.2 s
+  n=3 : |E_j| pour j = 0..4 : [5, 38, 152, 232, 256]  (0.2 s)
+    n=4 niveau 1 (un pas depuis 1 états) : |N_1| = 30, 0.0 s
+    n=4 niveau 2 (un pas depuis 2 états) : |N_2| = 258, 0.0 s
+    n=4 niveau 3 (un pas depuis 15 états) : |N_3| = 1495, 0.3 s
+    n=4 niveau 4 (un pas depuis 156 états) : |N_4| = 6807, 5.6 s
+    n=4 niveau 5 (un pas depuis 2396 états) : |N_5| = 18899, 5.7 s
+    n=4 niveau 6 (deux pas depuis 2396 états) : |N_6| = 31403, 6.4 s
+    certification : 1360 normales restantes, 12 orbites
+    toutes les orbites certifiées, 51.9 s
+  n=4 : |E_j| pour j = 0..7 : [6, 70, 526, 3000, 13624, 37808, 62816, 65536]  (58.4 s)
+    n=5 niveau 1 (un pas depuis 1 états) : |N_1| = 50, 0.2 s
+    n=5 niveau 2 (un pas depuis 2 états) : |N_2| = 620, 1.0 s
+    n=5 niveau 3 (un pas depuis 15 états) : |N_3| = 6405, 11.6 s
+    n=5 niveau 4 (un pas depuis 174 états) : |N_4| = 61318, 11.9 s
+    n=5 niveau 5 (deux pas depuis 174 états) : |N_5| = 558938, 14.0 s
+  n=5 : |E_j| pour j = 0..5 : [7, 112, 1252, 12822, 122648, 1117888]  (16.3 s)
+    n=4, orbite 0 de coût 7 : témoin 0x0886 ; portes ('0xaa', '0xcc', '0xa0a', '0xc0c') + 3
+    n=4, orbite 1 de coût 7 : témoin 0x088e ; portes ('0xaa', '0xcc', '0xa0a', '0xc0c') + 3
+    n=4, orbite 2 de coût 7 : témoin 0x48d6 ; portes ('0xaa', '0xcc', '0x33cc', '0x5a5a') + 3
+    n=4, orbite 3 de coût 7 : témoin 0x7c94 ; portes ('0xaa', '0xcc', '0x3c3c', '0xaa66') + 3
+    n=4, orbite 4 de coût 7 : témoin 0x6ad6 ; portes ('0xaa', '0xcc', '0x33cc', '0xaa66') + 3
+    n=4, orbite 5 de coût 7 : témoin 0x1876 ; portes ('0xaa', '0xcc', '0x3c3c', '0x6666') + 3
+    n=4, orbite 6 de coût 7 : témoin 0x3ed6 ; portes ('0xaa', '0xcc', '0xa0a', '0x3c3c') + 3
+    n=4, orbite 7 de coût 7 : témoin 0x2d98 ; portes ('0xaa', '0xcc', '0xff0', '0x2222') + 3
+    n=4, orbite 8 de coût 7 : témoin 0x3e98 ; portes ('0xaa', '0xcc', '0x2222', '0x3c3c') + 3
+    n=4, orbite 9 de coût 7 : témoin 0x1886 ; portes ('0xaa', '0xff0', '0x3c3c', '0xa55a') + 3
+    n=4, orbite 10 de coût 7 : témoin 0x18b6 ; portes ('0xaa', '0xcc', '0x3c3c', '0x6666') + 3
+    n=4, orbite 11 de coût 7 : témoin 0x3e92 ; portes ('0xaa', '0xcc', '0xa0a', '0xcc66') + 3
+  Contrôle brut à n = 2, 3 (tous les ensembles de portes, sans normalisation ni symétrie) :
+    n=2, coûts <= 10 : accord sur les 16 fonctions
+    n=3, coûts <= 3 : accord sur les 256 fonctions
+
+== 2. Tables par (n, j) ==
+  n=2 j=0 |E|=4 profils=1/2 Delta=1/2 (0.500000) kappa=0 TV(nu,eta23)=0.500000 = 1-eta23(E) Dq=0.5000 kq=0 TV(nu,eta)=0.500000 rho=3/4 nu(existe)=1 (1.0000) nu(Deg)=1.0000 nu(Deg')=1.0000  [0.0 s]
+  n=2 j=1 |E|=16 profils=2/2 Delta=0 (0.000000) kappa=1 TV(nu,eta23)=0.000000 = 1-eta23(E) Dq=0.0000 kq=1 TV(nu,eta)=0.000000 rho=1/4 nu(existe)=3/8 (0.3750) nu(Deg)=0.5000 nu(Deg')=1.0000  [0.0 s]
+  n=3 j=0 |E|=5 profils=1/16 Delta=15/16 (0.937500) kappa=0 TV(nu,eta23)=0.937500 = 1-eta23(E) Dq=0.8750 kq=0 TV(nu,eta)=0.875000 rho=4/5 nu(existe)=1 (1.0000) nu(Deg)=1.0000 nu(Deg')=1.0000 Fourier=True(48) vue_locale=True clos=(False, False) biais_u12=1 biais_t123=1  [0.0 s]
+  n=3 j=1 |E|=38 profils=4/16 Delta=3/4 (0.750000) kappa=0 TV(nu,eta23)=0.819079 = 1-eta23(E) Dq=0.5000 kq=0 TV(nu,eta)=0.638158 rho=8/19 nu(existe)=1 (1.0000) nu(Deg)=1.0000 nu(Deg')=1.0000 T_k(u,t_Theta_k)=True T_k(profil complet)=True cor(a)=True Fourier=True(48) vue_locale=True clos=(True, True) biais_u12=11/19 biais_t123=1  [0.0 s]
+  n=3 j=2 |E|=152 profils=15/16 Delta=13/76 (0.171053) kappa=0 TV(nu,eta23)=0.381579 = 1-eta23(E) Dq=0.1316 kq=8/19 TV(nu,eta)=0.342105 rho=2/19 nu(existe)=1/4 (0.2500) nu(Deg)=0.4211 nu(Deg')=0.5789 T_k(u,t_Theta_k)=True T_k(profil complet)=True cor(a)=True Fourier=True(48) vue_locale=True clos=(True, True) biais_u12=3/19 biais_t123=3/19  [0.0 s]
+  n=3 j=3 |E|=232 profils=16/16 Delta=21/464 (0.045259) kappa=16/29 TV(nu,eta23)=0.086207 = 1-eta23(E) Dq=0.0302 kq=22/29 TV(nu,eta)=0.077586 rho=2/29 nu(existe)=19/116 (0.1638) nu(Deg)=0.2759 nu(Deg')=0.5172 T_k(u,t_Theta_k)=True T_k(profil complet)=True cor(a)=True Fourier=True(48) vue_locale=True clos=(True, True) biais_u12=1/29 biais_t123=1/29  [0.0 s]
+  n=3 j=4 |E|=256 profils=16/16 Delta=0 (0.000000) kappa=1 TV(nu,eta23)=0.000000 = 1-eta23(E) Dq=0.0000 kq=1 TV(nu,eta)=0.000000 rho=1/16 nu(existe)=19/128 (0.1484) nu(Deg)=0.2500 nu(Deg')=0.5000 T_k(u,t_Theta_k)=True T_k(profil complet)=True cor(a)=True Fourier=True(48) vue_locale=True clos=(True, True) biais_u12=0 biais_t123=0  [0.0 s]
+  n=4 j=0 |E|=6 profils=1/1024 Delta=1023/1024 (0.999023) kappa=0 TV(nu,eta23)=0.999023 = 1-eta23(E) Dq=0.9844 kq=0 TV(nu,eta)=0.984375 rho=5/6 nu(existe)=1 (1.0000) nu(Deg)=1.0000 nu(Deg')=1.0000 Fourier=True(2048) vue_locale=True clos=(False, False) biais_u12=1 biais_t123=1  [0.0 s]
+  n=4 j=1 |E|=70 profils=7/1024 Delta=1017/1024 (0.993164) kappa=0 TV(nu,eta23)=0.996177 = 1-eta23(E) Dq=0.8906 kq=0 TV(nu,eta)=0.938839 rho=19/35 nu(existe)=1 (1.0000) nu(Deg)=1.0000 nu(Deg')=1.0000 T_k(u,t_Theta_k)=True T_k(profil complet)=True cor(a)=True Fourier=True(2048) vue_locale=True clos=(True, True) biais_u12=27/35 biais_t123=1  [0.0 s]
+  n=4 j=2 |E|=526 profils=51/1024 Delta=973/1024 (0.950195) kappa=0 TV(nu,eta23)=0.977197 = 1-eta23(E) Dq=0.6423 kq=0 TV(nu,eta)=0.884209 rho=76/263 nu(existe)=1 (1.0000) nu(Deg)=1.0000 nu(Deg')=1.0000 T_k(u,t_Theta_k)=True T_k(profil complet)=True cor(a)=True Fourier=True(2048) vue_locale=True clos=(True, True) biais_u12=143/263 biais_t123=199/263  [0.0 s]
+  n=4 j=3 |E|=3000 profils=307/1024 Delta=45467/64000 (0.710422) kappa=0 TV(nu,eta23)=0.933141 = 1-eta23(E) Dq=0.4084 kq=16/75 TV(nu,eta)=0.835375 rho=29/375 nu(existe)=141/500 (0.2820) nu(Deg)=0.4160 nu(Deg')=0.5947 T_k(u,t_Theta_k)=True T_k(profil complet)=False cor(a)=True Fourier=True(2048) vue_locale=True clos=(True, True) biais_u12=131/375 biais_t123=31/75  [0.0 s]
+  n=4 j=4 |E|=13624 profils=761/1024 Delta=14749/33536 (0.439796) kappa=0 TV(nu,eta23)=0.768007 = 1-eta23(E) Dq=0.2100 kq=688/1703 TV(nu,eta)=0.670948 rho=32/1703 nu(existe)=471/6812 (0.0691) nu(Deg)=0.1221 nu(Deg')=0.3729 T_k(u,t_Theta_k)=True T_k(profil complet)=False cor(a)=True Fourier=True(2048) vue_locale=True clos=(True, True) biais_u12=335/1703 biais_t123=387/1703  [0.2 s]
+  n=4 j=5 |E|=37808 profils=1022/1024 Delta=3583/18904 (0.189537) kappa=0 TV(nu,eta23)=0.415600 = 1-eta23(E) Dq=0.0807 kq=1504/2363 TV(nu,eta)=0.371009 rho=16/2363 nu(existe)=471/18904 (0.0249) nu(Deg)=0.0466 nu(Deg')=0.2260 T_k(u,t_Theta_k)=True T_k(profil complet)=False cor(a)=True Fourier=True(2048) vue_locale=True clos=(True, True) biais_u12=193/2363 biais_t123=217/2363  [0.5 s]
+  n=4 j=6 |E|=62816 profils=1024/1024 Delta=38851/2010112 (0.019328) kappa=1600/1963 TV(nu,eta23)=0.041099 = 1-eta23(E) Dq=0.0070 kq=1892/1963 TV(nu,eta)=0.038367 rho=8/1963 nu(existe)=471/31408 (0.0150) nu(Deg)=0.0280 nu(Deg')=0.1630 T_k(u,t_Theta_k)=True T_k(profil complet)=False cor(a)=True Fourier=True(2048) vue_locale=True clos=(True, True) biais_u12=11/1963 biais_t123=19/1963  [0.8 s]
+  n=4 j=7 |E|=65536 profils=1024/1024 Delta=0 (0.000000) kappa=1 TV(nu,eta23)=0.000000 = 1-eta23(E) Dq=0.0000 kq=1 TV(nu,eta)=0.000000 rho=1/256 nu(existe)=471/32768 (0.0144) nu(Deg)=0.0269 nu(Deg')=0.1562 T_k(u,t_Theta_k)=True T_k(profil complet)=True cor(a)=True Fourier=True(2048) vue_locale=True clos=(True, True) biais_u12=0 biais_t123=0  [0.8 s]
+  n=5 j=0 |E|=7 profils=1/1048576 Delta=1048575/1048576 (0.999999) kappa=0 TV(nu,eta23)=0.999999 = 1-eta23(E) Dq=0.9990 kq=0 TV(nu,eta)=0.999023 rho=6/7 nu(existe)=1 (1.0000) nu(Deg)=1.0000 nu(Deg')=1.0000  [0.0 s]
+  n=5 j=1 |E|=112 profils=11/1048576 Delta=1048565/1048576 (0.999990) kappa=0 TV(nu,eta23)=0.999995 = 1-eta23(E) Dq=0.9893 kq=0 TV(nu,eta)=0.995013 rho=5/8 nu(existe)=1 (1.0000) nu(Deg)=1.0000 nu(Deg')=1.0000 T_k(u,t_Theta_k)=True T_k(profil complet)=True cor(a)=True  [0.0 s]
+  n=5 j=2 |E|=1252 profils=121/1048576 Delta=1048455/1048576 (0.999885) kappa=0 TV(nu,eta23)=0.999957 = 1-eta23(E) Dq=0.9502 kq=0 TV(nu,eta)=0.990100 rho=263/626 nu(existe)=1 (1.0000) nu(Deg)=1.0000 nu(Deg')=1.0000 T_k(u,t_Theta_k)=True T_k(profil complet)=True cor(a)=True  [0.0 s]
+  n=5 j=3 |E|=12822 profils=1391/1048576 Delta=1047185/1048576 (0.998673) kappa=0 TV(nu,eta23)=0.999842 = 1-eta23(E) Dq=0.7746 kq=0 TV(nu,eta)=0.985652 rho=500/2137 nu(existe)=1 (1.0000) nu(Deg)=1.0000 nu(Deg')=1.0000 T_k(u,t_Theta_k)=True T_k(profil complet)=False cor(a)=True  [0.0 s]
+  n=5 j=4 |E|=122648 profils=10147/1048576 Delta=1038429/1048576 (0.990323) kappa=0 TV(nu,eta23)=0.999428 = 1-eta23(E) Dq=0.6417 kq=0 TV(nu,eta)=0.975659 rho=1703/15331 nu(existe)=32851/61324 (0.5357) nu(Deg)=0.6150 nu(Deg')=0.7177 T_k(u,t_Theta_k)=True T_k(profil complet)=False cor(a)=True  [0.4 s]
+  n=5 j=5 |E|=1117888 profils=75787/1048576 Delta=972789/1048576 (0.927724) kappa=0 TV(nu,eta23)=0.998037 = 1-eta23(E) Dq=0.4979 kq=320/17467 TV(nu,eta)=0.963460 rho=2363/69868 nu(existe)=93311/558944 (0.1669) nu(Deg)=0.2220 nu(Deg')=0.3743 T_k(u,t_Theta_k)=True T_k(profil complet)=False cor(a)=True  [3.8 s]
+
+== 2 bis. Version 2 : quotient affine, degré 3, lambda_H, corollaire 5 sans epsilon ==
+  n=3 j=0 : Dq=0.8750 <= TV(Phi nu,Phi eta)=0.8750 <= 1-eta(E)=0.8750 ; Dc=0.5000 <= 1-eta3(E)=0.5000 ; (1-eta)+(1-eta3)=1.3750 > 1/4 ; Dq+Dc=1.3750 ; 1-eta23=0.9375 <= 1-lambda_H=1.0000
+  n=3 j=1 : Dq=0.5000 <= TV(Phi nu,Phi eta)=0.5000 <= 1-eta(E)=0.6382 ; Dc=0.5000 <= 1-eta3(E)=0.5000 ; (1-eta)+(1-eta3)=1.1382 > 1/4 ; Dq+Dc=1.0000 ; 1-eta23=0.8191 <= 1-lambda_H=1.0000
+  n=3 j=2 : Dq=0.1316 <= TV(Phi nu,Phi eta)=0.1316 <= 1-eta(E)=0.3421 ; Dc=0.0789 <= 1-eta3(E)=0.2105 ; (1-eta)+(1-eta3)=0.5526 > 1/4 ; Dq+Dc=0.2105 ; 1-eta23=0.3816 <= 1-lambda_H=1.0000
+  n=3 j=3 : Dq=0.0302 <= TV(Phi nu,Phi eta)=0.0302 <= 1-eta(E)=0.0776 ; Dc=0.0172 <= 1-eta3(E)=0.0431 ; (1-eta)+(1-eta3)=0.1207 <= 1/4 ; Dq+Dc=0.0474 ; 1-eta23=0.0862 <= 1-lambda_H=0.5862
+  n=3 j=4 : Dq=0.0000 <= TV(Phi nu,Phi eta)=0.0000 <= 1-eta(E)=0.0000 ; Dc=0.0000 <= 1-eta3(E)=0.0000 ; (1-eta)+(1-eta3)=0.0000 <= 1/4 ; Dq+Dc=0.0000 ; 1-eta23=0.0000 <= 1-lambda_H=0.0000
+  n=4 j=0 : Dq=0.9844 <= TV(Phi nu,Phi eta)=0.9844 <= 1-eta(E)=0.9844 ; Dc=0.9375 <= 1-eta3(E)=0.9375 ; (1-eta)+(1-eta3)=1.9219 > 1/4 ; Dq+Dc=1.9219 ; 1-eta23=0.9990 <= 1-lambda_H=1.0000
+  n=4 j=1 : Dq=0.8906 <= TV(Phi nu,Phi eta)=0.8906 <= 1-eta(E)=0.9388 ; Dc=0.9375 <= 1-eta3(E)=0.9375 ; (1-eta)+(1-eta3)=1.8763 > 1/4 ; Dq+Dc=1.8281 ; 1-eta23=0.9962 <= 1-lambda_H=1.0000
+  n=4 j=2 : Dq=0.6423 <= TV(Phi nu,Phi eta)=0.7868 <= 1-eta(E)=0.8842 ; Dc=0.6875 <= 1-eta3(E)=0.8786 ; (1-eta)+(1-eta3)=1.7628 > 1/4 ; Dq+Dc=1.3298 ; 1-eta23=0.9772 <= 1-lambda_H=1.0000
+  n=4 j=3 : Dq=0.4084 <= TV(Phi nu,Phi eta)=0.6583 <= 1-eta(E)=0.8354 ; Dc=0.3688 <= 1-eta3(E)=0.7961 ; (1-eta)+(1-eta3)=1.6315 > 1/4 ; Dq+Dc=0.7772 ; 1-eta23=0.9331 <= 1-lambda_H=1.0000
+  n=4 j=4 : Dq=0.2100 <= TV(Phi nu,Phi eta)=0.4591 <= 1-eta(E)=0.6709 ; Dc=0.1852 <= 1-eta3(E)=0.6433 ; (1-eta)+(1-eta3)=1.3142 > 1/4 ; Dq+Dc=0.3952 ; 1-eta23=0.7680 <= 1-lambda_H=1.0000
+  n=4 j=5 : Dq=0.0807 <= TV(Phi nu,Phi eta)=0.2102 <= 1-eta(E)=0.3710 ; Dc=0.0707 <= 1-eta3(E)=0.3509 ; (1-eta)+(1-eta3)=0.7219 > 1/4 ; Dq+Dc=0.1514 ; 1-eta23=0.4156 <= 1-lambda_H=1.0000
+  n=4 j=6 : Dq=0.0070 <= TV(Phi nu,Phi eta)=0.0206 <= 1-eta(E)=0.0384 ; Dc=0.0068 <= 1-eta3(E)=0.0366 ; (1-eta)+(1-eta3)=0.0750 <= 1/4 ; Dq+Dc=0.0138 ; 1-eta23=0.0411 <= 1-lambda_H=1.0000
+  n=4 j=7 : Dq=0.0000 <= TV(Phi nu,Phi eta)=0.0000 <= 1-eta(E)=0.0000 ; Dc=0.0000 <= 1-eta3(E)=0.0000 ; (1-eta)+(1-eta3)=0.0000 <= 1/4 ; Dq+Dc=0.0000 ; 1-eta23=0.0000 <= 1-lambda_H=0.0000
+  n=5 j=0 : Dq=0.9990 <= TV(Phi nu,Phi eta)=0.9990 <= 1-eta(E)=0.9990 ; Dc=0.9990 <= 1-eta3(E)=0.9990 ; (1-eta)+(1-eta3)=1.9980 > 1/4 ; Dq+Dc=1.9980 ; 1-eta23=1.0000 <= 1-lambda_H=1.0000
+  n=5 j=1 : Dq=0.9893 <= TV(Phi nu,Phi eta)=0.9893 <= 1-eta(E)=0.9950 ; Dc=0.9990 <= 1-eta3(E)=0.9990 ; (1-eta)+(1-eta3)=1.9940 > 1/4 ; Dq+Dc=1.9883 ; 1-eta23=1.0000 <= 1-lambda_H=1.0000
+  n=5 j=2 : Dq=0.9502 <= TV(Phi nu,Phi eta)=0.9764 <= 1-eta(E)=0.9901 ; Dc=0.9893 <= 1-eta3(E)=0.9977 ; (1-eta)+(1-eta3)=1.9878 > 1/4 ; Dq+Dc=1.9395 ; 1-eta23=1.0000 <= 1-lambda_H=1.0000
+  n=5 j=3 : Dq=0.7746 <= TV(Phi nu,Phi eta)=0.9586 <= 1-eta(E)=0.9857 ; Dc=0.9355 <= 1-eta3(E)=0.9957 ; (1-eta)+(1-eta3)=1.9813 > 1/4 ; Dq+Dc=1.7101 ; 1-eta23=0.9998 <= 1-lambda_H=1.0000
+  n=5 j=4 : Dq=0.6417 <= TV(Phi nu,Phi eta)=0.9334 <= 1-eta(E)=0.9757 ; Dc=0.7844 <= 1-eta3(E)=0.9930 ; (1-eta)+(1-eta3)=1.9687 > 1/4 ; Dq+Dc=1.4260 ; 1-eta23=0.9994 <= 1-lambda_H=1.0000
+  n=5 j=5 : Dq=0.4979 <= TV(Phi nu,Phi eta)=0.9053 <= 1-eta(E)=0.9635 ; Dc=0.5916 <= 1-eta3(E)=0.9884 ; (1-eta)+(1-eta3)=1.9518 > 1/4 ; Dq+Dc=1.0895 ; 1-eta23=0.9980 <= 1-lambda_H=1.0000
+
+== 3. Proposition 5 de A (injection à une porte) ==
+  n=3 j=1 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=4, somme des ess=2, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=3 j=1 : |E'_(j-1)(n-1)|=2, images=2 = somme des ess=2, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.42105 <= 1/(1+sigma' e)=0.88889
+  n=3 j=2 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=14, somme des ess=20, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=3 j=2 : |E'_(j-1)(n-1)|=12, images=20 = somme des ess=20, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.10526 <= 1/(1+sigma' e)=0.44444
+  n=3 j=3 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=14, somme des ess=20, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=3 j=3 : |E'_(j-1)(n-1)|=12, images=20 = somme des ess=20, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.06897 <= 1/(1+sigma' e)=0.44444
+  n=3 j=4 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=14, somme des ess=20, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=3 j=4 : |E'_(j-1)(n-1)|=12, images=20 = somme des ess=20, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.06250 <= 1/(1+sigma' e)=0.44444
+  n=4 j=1 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=5, somme des ess=3, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=4 j=1 : |E'_(j-1)(n-1)|=0, images=0 = somme des ess=0, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.54286 <= 1/(1+sigma' e)=1.00000
+  n=4 j=2 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=32, somme des ess=54, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=4 j=2 : |E'_(j-1)(n-1)|=24, images=48 = somme des ess=48, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.28897 <= 1/(1+sigma' e)=0.76000
+  n=4 j=3 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=120, somme des ess=318, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=4 j=3 : |E'_(j-1)(n-1)|=112, images=312 = somme des ess=312, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.07733 <= 1/(1+sigma' e)=0.42647
+  n=4 j=4 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=200, somme des ess=558, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=4 j=4 : |E'_(j-1)(n-1)|=192, images=552 = somme des ess=552, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.01879 <= 1/(1+sigma' e)=0.31683
+  n=4 j=5 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=224, somme des ess=630, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=4 j=5 : |E'_(j-1)(n-1)|=216, images=624 = somme des ess=624, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.00677 <= 1/(1+sigma' e)=0.29091
+  n=4 j=6 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=224, somme des ess=630, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=4 j=6 : |E'_(j-1)(n-1)|=216, images=624 = somme des ess=624, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.00408 <= 1/(1+sigma' e)=0.29091
+  n=4 j=7 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=224, somme des ess=630, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=4 j=7 : |E'_(j-1)(n-1)|=216, images=624 = somme des ess=624, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.00391 <= 1/(1+sigma' e)=0.29091
+  n=5 j=1 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=6, somme des ess=4, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=5 j=1 : |E'_(j-1)(n-1)|=0, images=0 = somme des ess=0, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.62500 <= 1/(1+sigma' e)=1.00000
+  n=5 j=2 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=58, somme des ess=104, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=5 j=2 : |E'_(j-1)(n-1)|=0, images=0 = somme des ess=0, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.42013 <= 1/(1+sigma' e)=1.00000
+  n=5 j=3 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=410, somme des ess=1160, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=5 j=3 : |E'_(j-1)(n-1)|=352, images=1056 = somme des ess=1056, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.23397 <= 1/(1+sigma' e)=0.73964
+  n=5 j=4 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=2298, somme des ess=8392, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=5 j=4 : |E'_(j-1)(n-1)|=2240, images=8288 = somme des ess=8288, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.11108 <= 1/(1+sigma' e)=0.62176
+  n=5 j=5 : hypothèse affaiblie (paires d'essentielles seulement) : |E''|=12442, somme des ess=48872, injective=True, dans E_j=True, dépend de x_0=True, borne : True
+  n=5 j=5 : |E'_(j-1)(n-1)|=12384, images=48768 = somme des ess=48768, injective=True, dans E_j=True, dépend de x_0=True, |E_j(n)| >= |E_j(n-1)| + somme : True ; rho=0.03382 <= 1/(1+sigma' e)=0.43670
+
+== 4. Inégalités de comptage (A, proposition 2 ; C-488, proposition 3 ; B, injection unique) ==
+  n=2 j=0 : E_x nu(F+e_x dans E) = 0.000000 <= log2|E|/N = 0.500000 : True
+  n=2 j=1 : E_x nu(F+e_x dans E) = 1.000000 <= log2|E|/N = 1.000000 : True
+  n=2 : N|E_(j-n)| <= |E_j| log2|E_j| et theta_k(j) <= (log2|E_j|/N)^floor(k/n) contrôlés pour tous j, k (j >= k >= n)
+  n=3 j=0 : E_x nu(F+e_x dans E) = 0.000000 <= log2|E|/N = 0.290222 : True
+  n=3 j=1 : E_x nu(F+e_x dans E) = 0.000000 <= log2|E|/N = 0.655975 : True
+  n=3 j=2 : E_x nu(F+e_x dans E) = 0.578947 <= log2|E|/N = 0.905975 : True
+  n=3 j=3 : E_x nu(F+e_x dans E) = 0.913793 <= log2|E|/N = 0.982239 : True
+  n=3 j=4 : E_x nu(F+e_x dans E) = 1.000000 <= log2|E|/N = 1.000000 : True
+  n=3 : N|E_(j-n)| <= |E_j| log2|E_j| et theta_k(j) <= (log2|E_j|/N)^floor(k/n) contrôlés pour tous j, k (j >= k >= n)
+  n=4 j=0 : E_x nu(F+e_x dans E) = 0.000000 <= log2|E|/N = 0.161560 : True
+  n=4 j=1 : E_x nu(F+e_x dans E) = 0.000000 <= log2|E|/N = 0.383072 : True
+  n=4 j=2 : E_x nu(F+e_x dans E) = 0.000000 <= log2|E|/N = 0.564926 : True
+  n=4 j=3 : E_x nu(F+e_x dans E) = 0.189333 <= log2|E|/N = 0.721909 : True
+  n=4 j=4 : E_x nu(F+e_x dans E) = 0.391075 <= log2|E|/N = 0.858353 : True
+  n=4 j=5 : E_x nu(F+e_x dans E) = 0.668747 <= log2|E|/N = 0.950394 : True
+  n=4 j=6 : E_x nu(F+e_x dans E) = 0.961793 <= log2|E|/N = 0.996170 : True
+  n=4 j=7 : E_x nu(F+e_x dans E) = 1.000000 <= log2|E|/N = 1.000000 : True
+  n=4 : N|E_(j-n)| <= |E_j| log2|E_j| et theta_k(j) <= (log2|E_j|/N)^floor(k/n) contrôlés pour tous j, k (j >= k >= n)
+  n=5 j=0 : E_x nu(F+e_x dans E) = 0.000000 <= log2|E|/N = 0.087723 : True
+  n=5 j=1 : E_x nu(F+e_x dans E) = 0.000000 <= log2|E|/N = 0.212723 : True
+  n=5 j=2 : E_x nu(F+e_x dans E) = 0.000000 <= log2|E|/N = 0.321556 : True
+  n=5 j=3 : E_x nu(F+e_x dans E) = 0.000000 <= log2|E|/N = 0.426445 : True
+  n=5 j=4 : E_x nu(F+e_x dans E) = 0.034766 <= log2|E|/N = 0.528252 : True
+  n=5 j=5 : E_x nu(F+e_x dans E) = 0.088599 <= log2|E|/N = 0.627884 : True
+  n=5 : N|E_(j-n)| <= |E_j| log2|E_j| et theta_k(j) <= (log2|E_j|/N)^floor(k/n) contrôlés pour tous j, k (j >= k >= n)
+
+== 5. Raffinement par classes de B (projections sur un ou deux monômes) ==
+  n=3 j=2 monômes ['11'] (d=2) : theta=0.0329 <= 2^s c/|E|=0.0658 <= kappa=16/19 (0.8421) : True
+  n=3 j=3 monômes ['11'] (d=2) : theta=0.1638 <= 2^s c/|E|=0.2586 <= kappa=28/29 (0.9655) : True
+  n=3 j=4 monômes ['11'] (d=2) : theta=0.5938 <= 2^s c/|E|=0.7812 <= kappa=1 (1.0000) : True
+  n=4 j=2 monômes ['11'] (d=2) : theta=0.0114 <= 2^s c/|E|=0.0228 <= kappa=120/263 (0.4563) : True
+  n=4 j=3 monômes ['11'] (d=2) : theta=0.0233 <= 2^s c/|E|=0.0413 <= kappa=244/375 (0.6507) : True
+  n=4 j=4 monômes ['11'] (d=2) : theta=0.0386 <= 2^s c/|E|=0.0631 <= kappa=1368/1703 (0.8033) : True
+  n=4 j=5 monômes ['11'] (d=2) : theta=0.0793 <= 2^s c/|E|=0.1308 <= kappa=2170/2363 (0.9183) : True
+  n=4 j=6 monômes ['11'] (d=2) : theta=0.2169 <= 2^s c/|E|=0.3206 <= kappa=1952/1963 (0.9944) : True
+  n=4 j=7 monômes ['11'] (d=2) : theta=0.5769 <= 2^s c/|E|=0.7305 <= kappa=1 (1.0000) : True
+  n=4 j=5 monômes ['11', '111'] (d=5) : theta=0.0002 <= 2^s c/|E|=0.0006 <= kappa=2146/2363 (0.9082) : True
+  n=4 j=6 monômes ['11', '111'] (d=5) : theta=0.0011 <= 2^s c/|E|=0.0039 <= kappa=1944/1963 (0.9903) : True
+  n=4 j=7 monômes ['11', '111'] (d=5) : theta=0.0080 <= 2^s c/|E|=0.0238 <= kappa=1 (1.0000) : True
+  profil complet à n=2 : d = 2p + 3t = 2 > j max = 1 : le raffinement est vide aux longueurs calculées
+  profil complet à n=3 : d = 2p + 3t = 9 > j max = 4 : le raffinement est vide aux longueurs calculées
+  profil complet à n=4 : d = 2p + 3t = 24 > j max = 7 : le raffinement est vide aux longueurs calculées
+  profil complet à n=5 : d = 2p + 3t = 50 > j max = 5 : le raffinement est vide aux longueurs calculées
+
+== 6. Proposition 7 de C (orbites) ==
+  n=3 : 2^(n+1) n! = 96, 2^(p+t) = 2^4 ; borne 1 - |O|/2^(p+t) >= vide
+  n=4 : 2^(n+1) n! = 768, 2^(p+t) = 2^10 ; borne 1 - |O|/2^(p+t) >= 1 - 7.500e-01
+  n=5 : 2^(n+1) n! = 7680, 2^(p+t) = 2^20 ; borne 1 - |O|/2^(p+t) >= 1 - 7.324e-03
+  n=6 : 2^(n+1) n! = 92160, 2^(p+t) = 2^35 ; borne 1 - |O|/2^(p+t) >= 1 - 2.682e-06
+  n=7 : 2^(n+1) n! = 1290240, 2^(p+t) = 2^56 ; borne 1 - |O|/2^(p+t) >= 1 - 1.791e-11
+  n=8 : 2^(n+1) n! = 20643840, 2^(p+t) = 2^84 ; borne 1 - |O|/2^(p+t) >= 1 - 1.067e-18
+  n=3 : toutes les orbites (groupe et négation) vérifient TV >= 1 - |O|/2^(p+t) ; plus petite TV = 0.5000 (orbite de 16)
+  n=4 : toutes les orbites (groupe et négation) vérifient TV >= 1 - |O|/2^(p+t) ; plus petite TV = 0.8125 (orbite de 384)
+
+== 7. Loi des descriptions (circuits tirés au hasard), petits j, calcul exact ==
+  n=3 j=1 : 400 descriptions ; mu(constante)=0.4900 >= 1/8 ; mu(existe)=1.0000 contre nu(existe)=1.0000 ; TV(mu_pi,U)=0.8175 contre Delta=0.7500 ; TV(mu,nu_j)=0.6395 ; support dans E_j : True ; min_chi mu^(chi)=0.7600
+  n=3 j=2 : 230400 descriptions ; mu(constante)=0.5044 >= 1/8 ; mu(existe)=0.9948 contre nu(existe)=0.2500 ; TV(mu_pi,U)=0.8117 contre Delta=0.1711 ; TV(mu,nu_j)=0.7928 ; support dans E_j : True ; min_chi mu^(chi)=0.7533
+  n=4 j=1 : 576 descriptions ; mu(constante)=0.4306 >= 1/8 ; mu(existe)=1.0000 contre nu(existe)=1.0000 ; TV(mu_pi,U)=0.9932 contre Delta=0.9932 ; TV(mu,nu_j)=0.6488 ; support dans E_j : True ; min_chi mu^(chi)=0.6667
+  n=4 j=2 : 451584 descriptions ; mu(constante)=0.4433 >= 1/8 ; mu(existe)=1.0000 contre nu(existe)=1.0000 ; TV(mu_pi,U)=0.9847 contre Delta=0.9502 ; TV(mu,nu_j)=0.8563 ; support dans E_j : True ; min_chi mu^(chi)=0.6633
+
+== 8. Constantes de A à (c, beta) = (1, 1/4) ==
+  n=103 : a=547879, m=547775, log2(L_n/N) <= -78.5400 ; (L_n/N)^(1/n) <= 2^(-0.7625)
+    [Inférence, heuristique des descriptions] n((n+1)/(m+n+1))^2 = 3.71e-06
+  n=200 : a=5629499534213, m=5629499534012, log2(L_n/N) <= -151.1726 ; (L_n/N)^(1/n) <= 2^(-0.7559)
+    [Inférence, heuristique des descriptions] n((n+1)/(m+n+1))^2 = 2.55e-19
+
+== 8 bis. Proposition 7' (familles G-invariantes T1 et T2) ==
+  n=3 : R=RM(3,n) et J stables par G et la négation : True ; 1 classe(s) F+R, chaque profil 2^(n+1)=16 fois : True ; |J|=38 ; éléments de J hors de l'union des Z_i : 0 ; U(union Z_i)=1/4 ; TV(profil sur J, U)=3/4 (0.7500) >= 1-U(union)=0.7500 >= 1-n 2^-(n-1+C(n-1,2))=0.6250
+  n=4 : R=RM(3,n) et J stables par G et la négation : True ; 2 classe(s) F+R, chaque profil 2^(n+1)=32 fois : True ; |J|=942 ; éléments de J hors de l'union des Z_i : 0 ; U(union Z_i)=55/1024 ; TV(profil sur J, U)=969/1024 (0.9463) >= 1-U(union)=0.9463 >= 1-n 2^-(n-1+C(n-1,2))=0.9375
+
+== 9. Comparaison avec les tables des explorateurs ==
+  154 valeurs comparées, 0 désaccords
+
+Échecs de contrôle : 0
+Durée totale : 97.8 s

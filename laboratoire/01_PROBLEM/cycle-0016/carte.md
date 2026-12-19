@@ -1,0 +1,3 @@
+# Obligations et réfutations possibles
+
+Vérifier la coordination quatre, l'empilement hexagonal périodique et la convention d'orientation. Contrôler les diagnostics par deux représentations indépendantes aux petites tailles. Éprouver les projections par des états valides, des contradictions locales et des coupures dont les sites isolés sont cohérents. Distinguer une condition nécessaire d'un test exact. Si une lecture additionnelle provoque un premier échec, contrôler le préfixe précédent par un témoin valide. Une contradiction d'une projection doit toujours se retrouver dans le flot. Comptabiliser les tailles, les cas, les désaccords et les temps observés.

@@ -1,0 +1,39 @@
+134 lignes ; énoncés numérotés couverts 6/6
+ligne 2 (Corollary 1.36) : code MSC 2010 94C10 remplacé par 94C11
+ligne 3 (Magnification Lemma) : code MSC 2010 94C10 remplacé par 94C11
+ligne 4 (Corollary 1.35) : code MSC 2010 94C10 remplacé par 94C11
+ligne 5 ([transfert d’une borne linéaire sur les graphes]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 10 ([comparaison des mesures de complexité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 13 ([majoration des formules pour les fonctions symétriques]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 14 ([majoration à coefficient 4,5 pour les circuits binaires]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 15 ([majoration à coefficient cinq pour les circuits binaires]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 16 ([nombre de contacts pour la parité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 17 ([nombre de portes pour la parité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 18 ([majoration quadratique des formules pour la parité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 19 ([minoration des formules pour la parité à l’exposant trois demis]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 20 ([minoration quadratique des formules pour la parité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 21 ([minoration quadratique corrigée pour la parité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 22 ([minoration de Krichevskii pour le seuil deux]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 23 ([minoration de Lozhkin pour le seuil deux]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 24 ([majoration monotone pour le seuil deux]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 25 ([minoration des formules pour un seuil quelconque]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 26 ([minoration des formules binaires pour la majorité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 27 ([minoration des formules binaires pour le seuil deux]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 28 ([majoration des formules binaires pour les seuils]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 29 ([majoration des formules de De Morgan pour la majorité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 31 ([majoration des réseaux de commutation pour les seuils]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 35 ([minoration superlinéaire des réseaux pour la majorité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 37 ([forme minimale monotone pour le seuil deux]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 38 ([taille nondéterministe monotone exacte des seuils]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 41 ([nombre exact de contacts monotones pour le seuil deux]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 42 ([réseau linéaire pour le seuil deux]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 43 ([majoration des réseaux monotones pour la majorité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 44 ([majoration des formules monotones pour la majorité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 45 ([majoration de Lozhkin et Semenov pour les seuils monotones]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 46 ([majoration de Friedman pour les seuils monotones]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 47 ([majoration de Boppana pour les seuils monotones]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 48 ([majoration de Dunne pour les circuits de seuil]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 49 ([majoration de Kochol pour les circuits de seuil]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 50 ([calcul monotone simultané de tous les seuils]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 115 ([sensibilité moyenne et circuits de profondeur constante]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 116 (Theorem 6.27) : code MSC 2010 94C10 remplacé par 94C11

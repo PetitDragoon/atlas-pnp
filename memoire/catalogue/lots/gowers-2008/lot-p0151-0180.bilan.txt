@@ -1,0 +1,4 @@
+133 lignes ; énoncés numérotés couverts 0/0
+ligne 96 (theory of types) : code MSC 03B15 inexistant, remplacé par ?
+ligne 97 (ramification) : code MSC 03B15 inexistant, remplacé par ?
+ligne 98 (simple type theory) : code MSC 03B15 inexistant, remplacé par ?

@@ -1,0 +1,130 @@
+[
+  {
+    "clauses": 1593,
+    "ajouts": [
+      [
+        -1,
+        7,
+        11
+      ]
+    ],
+    "rang": 71,
+    "dimension": 0,
+    "classes_certifiees_directes": 0,
+    "omissions_essayees": 71,
+    "domaines_certifies_apres_omission": [
+      [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    ],
+    "occurrences_du_support_omis": [
+      1593
+    ],
+    "retrouve": true,
+    "occurrences_certifiees_si_fourni": 251,
+    "mots_admis": 12
+  },
+  {
+    "clauses": 1594,
+    "ajouts": [
+      [
+        -1,
+        7,
+        11
+      ],
+      [
+        11,
+        -1,
+        7
+      ]
+    ],
+    "rang": 71,
+    "dimension": 0,
+    "classes_certifiees_directes": 0,
+    "omissions_essayees": 71,
+    "domaines_certifies_apres_omission": [
+      [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    ],
+    "occurrences_du_support_omis": [
+      1593,
+      1594
+    ],
+    "retrouve": true,
+    "occurrences_certifiees_si_fourni": 252,
+    "mots_admis": 12
+  },
+  {
+    "clauses": 1594,
+    "ajouts": [
+      [
+        -1,
+        7,
+        11
+      ],
+      [
+        -1,
+        7,
+        12
+      ]
+    ],
+    "rang": 71,
+    "dimension": 0,
+    "classes_certifiees_directes": 0,
+    "omissions_essayees": 71,
+    "domaines_certifies_apres_omission": [],
+    "occurrences_du_support_omis": null,
+    "retrouve": false,
+    "occurrences_certifiees_si_fourni": 252,
+    "mots_admis": 12
+  }
+]

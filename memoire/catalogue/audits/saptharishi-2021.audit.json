@@ -1,0 +1,241 @@
+{
+ "source": "Saptharishi 2021",
+ "fichier": "bibliotheque/04-circuits-arithmetiques/Saptharishi - A survey of known lower bounds in arithmetic circuits (v9.0.3, 2021).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "[taille d’une formule binaire en fonction des feuilles]",
+   "Page": "64",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Incise de la preuve du lemme 6.7 : la taille d'une formule de fan-in deux est au plus le double du nombre de feuilles ; conforme."
+  },
+  {
+   "Outil": "LOGCFL or SAC¹",
+   "Page": "28",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page affirme que les fonctions calculées par circuits de taille et degré polynomiaux coïncident avec LOGCFL ou SAC¹ ; conforme."
+  },
+  {
+   "Outil": "Theorem 9.8",
+   "Page": "87",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 9.8 [KST16] : polynôme explicite à n variables, tout circuit ΣΠΣ de taille Ω(n³) à un facteur polylog près ; le degré d est omis sans conséquence."
+  },
+  {
+   "Outil": "arc partitions",
+   "Page": "136",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Processus des pages 136-137 restitué : paires prises sur un n-cycle, départ {0,1}, trois extensions équiprobables de l'arc, puis bicoloration aléatoire ; les partitions en arcs sont le support de D."
+  },
+  {
+   "Outil": "[borne de rang du déterminant et du permanent avant restriction]",
+   "Page": "124",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page affirme que le rang de la matrice des dérivées partielles de Det_n ou Perm_n ne dépasse jamais 2^{2n}, pour n² variables ; conforme."
+  },
+  {
+   "Outil": "[simulation des circuits multilinéaires par des formules]",
+   "Page": "135",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Remarque de la page : tout circuit multilinéaire de taille poly(n) se convertit en formule multilinéaire de taille n^{O(log n)} ; conforme."
+  },
+  {
+   "Outil": "Lemma 5.4 (Homogeneous component computations)",
+   "Page": "44",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 5.4 : substitution y·x, composantes homogènes combinaisons linéaires de d+1 évaluations à scalaires distincts, taille s(d+1) dans la classe ΣC (p. 45) ; conforme."
+  },
+  {
+   "Outil": "[estimation du nombre de partitions]",
+   "Page": "229",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Nombre de partitions de k borné par 2^{Θ(√k)} d'après [HR18] ; conforme."
+  },
+  {
+   "Outil": "[coupure de degré adaptée au circuit des coloriages]",
+   "Page": "158",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Expression monotone de P_{m,d} en poly(m,d) produits g_i h_i avec deg g_i = 2^d et deg h_i = 2^d − 1 ; l'arbre T_d a 2^d feuilles (p. 157), la reformulation est exacte."
+  },
+  {
+   "Outil": "[borne de transcendance par les occurrences d’un bloc]",
+   "Page": "66",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fin de la preuve du lemme 6.7 : td_Y(f) ≤ 4|Leaf_Y(Φ)| ; conforme."
+  },
+  {
+   "Outil": "right heavy circuits",
+   "Page": "49",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Circuits « right heavy » : multiplications de fan-in au plus 2, fils droit de degré au moins celui du fils gauche ; conforme. MSC laissé à « ? »."
+  },
+  {
+   "Outil": "relative-rank",
+   "Page": "272",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "rel-rank = rang de M(f) divisé par la racine du produit lignes·colonnes ; conforme."
+  },
+  {
+   "Outil": "[borne de profondeur trois sur les corps finis pour le déterminant et le permanent]",
+   "Page": "227",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page cite [GR00, GK98] : borne 2^{Ω(n)} pour les circuits ΣΠΣ sur corps finis calculant Det_n ou Perm_n ; conforme."
+  },
+  {
+   "Outil": "inclusion-exclusion",
+   "Page": "178",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Inclusion-exclusion tronquée de la preuve du lemme 19.16 et majoration |A_i ∩ A_j| page 179 ; conforme."
+  },
+  {
+   "Outil": "Theorem 19.23",
+   "Page": "182",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 19.23 [FLMS15] : circuit ΣΠ^{[O(√d)]}ΣΠ^{[√d]} pour IMM_{n,d}, d ≤ n^δ, fan-in de sortie exp(Ω(√d log n)) ; conforme."
+  },
+  {
+   "Outil": "Observation 8.1",
+   "Page": "76",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Observation 8.1 et sa conséquence (espace des dérivées d'ordre k de ℓ^d de dimension 1) ; conforme."
+  },
+  {
+   "Outil": "[distance entre monômes multilinéaires]",
+   "Page": "178",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Δ(m1,m2) = min{|m1| − |m1∩m2|, |m2| − |m1∩m2|} pour des monômes multilinéaires identifiés à leurs supports ; conforme."
+  },
+  {
+   "Outil": "Definition 15.1 (Multilinear ABPs)",
+   "Page": "135",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition 15.1 : ABP multilinéaire si tout chemin de s à t porte des poids à variables disjointes ; conforme. MSC laissé à « ? »."
+  },
+  {
+   "Outil": "AM-GM inequality",
+   "Page": "234",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Preuve de la proposition 23.15 : somme des i(1+a_i) au plus 2d, AM-GM donne le produit au plus (2d/r)^r ; conforme."
+  },
+  {
+   "Outil": "[déficit de rang d’un log-produit sous une partition équilibrée]",
+   "Page": "124",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Haut de page : probabilité au plus |X|^{−ε log|X|} que Γ dépasse 2^{|X|/2 − |X|^{1/20}} pour un log-produit multilinéaire ; conforme."
+  }
+ ],
+ "compte": {
+  "juste": 20,
+  "imprécise": 0,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

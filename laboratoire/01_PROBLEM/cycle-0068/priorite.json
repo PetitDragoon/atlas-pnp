@@ -1,0 +1,9 @@
+{
+  "pertinence":"Localiser la condition unilatérale capable de contredire la marge stricte sur la queue d’un exposant.",
+  "nouveaute":"Comparer le coût du test et sa densité réelle à une propriété publiée, au même seuil exponentiel intérieur.",
+  "faisabilite":"Optimisation finie de copies, constructions de producteurs et contrôle indépendant de la littérature.",
+  "verifiabilite":"Exhiber le coût en portes, la couverture, la densité et l’ordre des quantificateurs.",
+  "progres_attendu":"Détecteur complet ou limite précise prouvée pour le candidat avec propriété ordinaire.",
+  "temoin_de_progres":"Une inégalité qui compare une densité prouvée au seuil nécessaire à la même dimension.",
+  "niveau_vise":3,"plafond_appels":8,"motif_plafond":"Trois explorations, rédaction, formalisation, contradiction et audit, avec une marge de correction."
+}

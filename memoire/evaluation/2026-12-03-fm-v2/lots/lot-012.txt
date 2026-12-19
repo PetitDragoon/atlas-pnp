@@ -1,0 +1,61 @@
+=== fiches/openai-math-020/README.md
+
+- **Fournit** — objet : ensemble des entiers $n\ge1$ pour lesquels $f(n)$ n’est divisible par aucune puissance première $p^k$ ; propriété : sa densité naturelle vaut $\prod_p(1-\rho_f(p^k)/p^k)>0$, où $\rho_f(p^k)$ compte les racines de $f$ modulo $p^k$ ; cadre : $f$ à coefficients entiers fixé, irréductible sur $\mathbb Q$, de degré $4\le d\le8$, avec $k=d-2$ et au moins une classe permise modulo $p^k$ pour chaque premier $p$ ; MSC : 11N — ancrage : « Le seul manuscrit de la famille donne une densité pour chaque polynôme admissible de degré quatre et étend le résultat aux puissances supérieures. »
+
+=== fiches/openai-math-021/README.md
+
+- **Fournit** — objet : longueur minimale $j(n)$ garantissant un entier premier avec $n$ dans tout intervalle de $j(n)$ entiers consécutifs ; propriété : le supremum de $j(n)$ est majoré par $Ck^2/(\log\log(3k))^2$, avec $C$ absolue ; cadre : $k\ge1$, supremum sur les entiers $n\ge1$ ayant au plus $k$ facteurs premiers distincts, quel que soit le début de l’intervalle ; MSC : 11N — ancrage : « Avec au plus k facteurs distincts, la longueur garantissant un entier premier avec n dans tout intervalle est majorée par Ck²/(log log(3k))², avec C absolue. »
+
+=== fiches/openai-math-022/README.md
+
+- **Fournit** — objet : ensemble des réels $x$ vérifiant $|qx-\gamma-a|<\psi(q)$ pour un entier $a$ et une infinité de dénominateurs $q$ ; propriété : son complément est de mesure nulle lorsque $\sum_{q\ge1}\varphi(q)\psi(q)/q$ diverge ; cadre : décalage réel $\gamma$ fixé, tolérances $\psi(q)$ finies et positives ou nulles, numérateur $a$ libre, $\varphi(q)$ nombre de classes inversibles modulo $q$ ; MSC : 11J — ancrage : « Si la série pondérée diverge, aucun ensemble de mesure positive ne peut éviter tous les blocs assez tardifs. »
+
+=== fiches/openai-math-023/README.md
+
+- **Fournit** — objet : moyenne des sommes exponentielles normalisées $G(q)$ formées avec le caractère des résidus cubiques modulo $q$ ; propriété : elle est équivalente à $\frac{2(2\pi)^{2/3}}{5\Gamma(2/3)}X^{-1/6}$ lorsque $X\to\infty$ ; cadre : éléments premiers $q\equiv1\bmod 3$ de $\mathbb Z[e^{2\pi i/3}]$ de norme au plus $X$, les deux premiers conjugués étant comptés séparément ; MSC : 11L — ancrage : « Comme $|P(X)|\sim X/\log X$, le biais moyen est équivalent à $(6/5)c_*X^{-1/6}$. »
+- **Manque** — objet : somme des $G(q)$ pondérée par le facteur angulaire $(q/|q|)^\ell$ ; propriété : obtenir une estimation $o(X^{5/6}/\log X)$ uniforme dans une plage de modes entiers non nuls qui s’élargit avec $X$ ; cadre : mêmes premiers $q$ de norme au plus $X$, avec un mode $\ell$ autorisé à varier avec cette borne ; MSC : 11L — ancrage : « La dépendance en $\ell$ exclut de déduire cette estimation pour un mode qui croît avec $X$. »
+
+=== fiches/openai-math-024/README.md
+
+- **Fournit** — objet : nombre $V(x)$ de valeurs distinctes de $\varphi(n)$ inférieures ou égales à $x$, où $\varphi(n)$ compte les entiers de $1$ à $n$ premiers avec $n$ ; propriété : $V$ varie régulièrement d’indice un, au sens où $V(cx)/V(x)\to c$ pour tout réel $c>0$ fixé ; cadre : $x\to\infty$, sans borne sur les antécédents $n\ge1$, chaque valeur étant comptée une seule fois ; MSC : 11N — ancrage : « Pour **tout réel $c>0$ fixé**, $V(cx)/V(x)\to c$ quand $x\to\infty$. »
+
+=== fiches/openai-math-025/README.md
+
+- **Fournit** — objet : nombre minimal $N(a,b)$ de fractions unitaires à dénominateurs distincts dont la somme vaut $a/b$ ; propriété : $\max_{1\le a<b}N(a,b)$ est compris entre $c_1\log\log b$ et $c_2\log\log b$ pour deux constantes absolues strictement positives ; cadre : dénominateur entier $b$ suffisamment grand, fraction éventuellement réductible, dénominateurs des fractions unitaires entiers au moins égaux à deux et de taille libre ; MSC : 11D — ancrage : « Le maximum en a du nombre minimal de termes à dénominateurs distincts pour a/b est d’ordre log log b. »
+
+=== fiches/openai-math-026/README.md
+
+- **Fournit** — objet : ensemble des indices $n$ tels que l’écart entre les premiers consécutifs $p_n$ et $p_{n+1}$ dépasse $C\log p_n$ ; propriété : sa densité inférieure est strictement positive, avec au moins $c(C)N$ tels indices parmi les $N$ premiers ; cadre : tout réel $C>0$ fixé et tout entier $N\ge N_0(C)$, avec $c(C)>0$ et un seuil dépendant de $C$ ; MSC : 11N — ancrage : « Pour tout multiplicateur C positif fixé, une proportion minorée par une constante positive dépendant de C présente un tel écart, à partir d’un seuil lui aussi dépendant de C. »
+
+=== fiches/openai-math-027/README.md
+
+- **Fournit** — objet : points entiers de la variété de caractères de rang $r$ satisfaisant les classes de conjugaison prescrites au bord ; propriété : une même extension finie $L/K$ fournit, dans chaque composante irréductible du lieu prescrit, des points entiers sur $\mathcal O_L$ qui rencontrent le complément de tout fermé algébrique propre de cette composante ; cadre : courbe algébrique complexe lisse et connexe, $r\ge1$, matrices de déterminant un, valeurs propres au bord racines de l’unité contenues dans le corps de nombres $K$ ; MSC : 14G — ancrage : « il existe une extension finie $L/K$ telle que $M_r(X)(\mathcal O_L)\cap Y(\mathbb C)$ soit dense »
+
+=== fiches/openai-math-028/README.md
+
+- **Fournit** — objet : composantes connexes du graphe des éléments irréductibles de $\mathbb Z[i]$ à pas de longueur bornée ; propriété : chaque composante contient au plus $B_D$ sommets pour une même borne finie $B_D$ dépendant seulement de $D$ ; cadre : $D$ réel fini fixé, deux irréductibles distincts $z,w$ étant reliés lorsque $|z-w|\le D$ ; MSC : 11R — ancrage : « Il existe un nombre fini $B_D$ tel que chaque composante de ce graphe contient au plus $B_D$ sommets. »
+
+=== fiches/openai-math-029/README.md
+
+- **Fournit** — objet : nombres premiers $x<p<2x$ pour lesquels chaque base prescrite a l’ordre multiplicatif $p-1$ modulo $p$ ; propriété : le minorant annoncé pour leur nombre est $cx/(\log x)^2$ pour tout $x$ assez grand, avec constante positive et seuil dépendant des bases ; cadre : une base entière fixée distincte de $-1$ et non carrée, ou une liste fixée de bases premières positives distinctes sous quatre hypothèses portant sur une région sans zéros, une estimation bilinéaire marquée, un crible par blocs et la densité des entiers sans petit facteur premier ; MSC : 11A — ancrage : « Sous ces hypothèses, il existe $c>0$ et $x_0>1$, dépendant de la liste, tels que, pour tout réel $x\geq x_0$, au moins $cx/(\log x)^2$ premiers $x<p<2x$ ne divisent aucune base et vérifient **toutes** les égalités $\operatorname{ord}_p(q_i)=p-1$. »
+
+=== fiches/openai-math-030/README.md
+
+- **Fournit** — objet : représentation automorphe isobare $\pi_E$ du groupe linéaire de rang deux sur les adèles de $K$ associée à une courbe elliptique $E$ ; propriété : elle réalise la première cohomologie étale de $E$ pour tout premier $\ell$, restitue les nombres de points aux places de bonne réduction et conserve l’inertie et la monodromie aux places de mauvaise réduction ; cadre : toute courbe elliptique sur un corps quadratique imaginaire $K$, représentation de poids zéro et de caractère central trivial, comparaison locale aux places de caractéristique résiduelle différente de $\ell$ ; MSC : 11G — ancrage : « La même représentation réalise la première cohomologie étale de la courbe pour tout premier $\ell$ et tout isomorphisme $\overline{\mathbf Q}_\ell\simeq\mathbf C$. »
+
+=== fiches/openai-math-031/README.md
+
+- **Fournit** — objet : plongement de corps $j:E_2\hookrightarrow E_1$ associé à un homomorphisme $\alpha:G_1\to G_2$ entre groupes d’automorphismes ; propriété : il existe un unique tel plongement vérifiant $g\circ j=j\circ\alpha(g)$ pour tout $g\in G_1$ ; cadre : extensions algébriques normales $E_i/F_i$ de corps de nombres, $G_i=\operatorname{Aut}(E_i/F_i)$, chaque $E_i$ sans extension algébrique abélienne non triviale, $\alpha$ continu d’image ouverte ; MSC : 11R — ancrage : « Pour tout homomorphisme continu $\alpha:G_1\to G_2$ dont l’image est ouverte, il existe un unique plongement $j:E_2\hookrightarrow E_1$ tel que $g\circ j=j\circ\alpha(g)$ pour tout $g\in G_1$. »
+
+=== fiches/openai-math-032/README.md
+
+- **Fournit** — objet : classes rationnelles de cohomologie de type $(p,p)$ sur une variété abélienne complexe à multiplication complexe ; propriété : chacune est la classe d’un cycle algébrique de codimension $p$ à coefficients rationnels ; cadre : toute dimension, tout entier $p\ge0$, y compris sur les produits finis et les puissances de telles variétés ; MSC : 14C — ancrage : « Sur toute variété abélienne complexe à multiplication complexe, y compris ses puissances, chaque classe rationnelle de type (p,p) provient d’un cycle de codimension p à coefficients rationnels. »
+- **Manque** — objet : cycle algébrique de codimension deux sur le produit d’une surface $S$ de type K3 et d’une variété abélienne $B$ ; propriété : établir l’existence d’un tel cycle induisant une application non nulle de la cohomologie primitive $V$ de $S$ dans $H^2(B,\mathbb Q)$ ; cadre : surface complexe à polarisation ample primitive, $B$ à choisir, l’action du cercle unité par $z^{a-b}$ sur les composantes $V^{a,b}$ engendrant sur $\mathbb Q$ le groupe spécial orthogonal de la forme d’intersection ; MSC : 14C — ancrage : « L’existence d’un cycle algébrique de codimension deux sur $S\times B$, pour une variété abélienne $B$, induisant une application **non nulle** de $V$ dans $H^2(B,\mathbb Q)$ »
+
+=== fiches/openai-math-033/README.md
+
+- **Fournit** — objet : dimension pluricanonique logarithmique $\kappa(X,K_X+E)$ de l’espace total d’une fibration ; propriété : elle est égale à $\kappa(Y,K_Y+D)+\kappa(F,K_F+E|_F)$ pour une fibre très générale $F$ ; cadre : surjection à fibres connexes entre variétés complexes projectives lisses et connexes, bords réduits $E,D$ à croisements normaux simples, $\operatorname{Supp}(f^*D)\subseteq\operatorname{Supp}(E)$, espace total et strates de $E$ lisses sur le complément de $D$ ; MSC : 14D — ancrage : « Pour les bords réduits compatibles, si la famille et toutes les strates du bord sont lisses au-dessus de la base ouverte, l’inégalité inverse donne l’égalité. »
+
+=== fiches/openai-math-034/README.md
+
+- **Fournit** — objet : diviseur adjoint $K_X+B$ d’une paire semi-log canonique dont l’adjoint est rationnellement linéairement trivial ; propriété : un entier $a(d,\Phi)>0$ rend $a(d,\Phi)(K_X+B)$ principal sur la paire entière, indépendamment du nombre de composantes ; cadre : paire projective connexe et équidimensionnelle de dimension $d\ge4$ sur un corps algébriquement clos de caractéristique zéro, coefficients non nuls du bord dans un ensemble fini fixé $\Phi\subseteq[0,1]\cap\mathbb Q$ ; MSC : 14E — ancrage : « la dimension et l’ensemble fini des coefficients suffisent à fixer le multiple. »

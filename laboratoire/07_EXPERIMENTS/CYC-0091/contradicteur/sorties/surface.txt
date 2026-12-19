@@ -1,0 +1,132 @@
+[surface]
+  k=1 r=1 V=7 E=12 F=6 chi=1 deux_faces=True liens=True coh=3/3 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=1 r=2 V=10 E=18 F=9 chi=1 deux_faces=True liens=True coh=9/9 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=1 r=3 V=13 E=24 F=12 chi=1 deux_faces=True liens=True coh=15/15 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=1 r=4 V=16 E=30 F=15 chi=1 deux_faces=True liens=True coh=21/21 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=1 r=5 V=19 E=36 F=18 chi=1 deux_faces=True liens=True coh=27/27 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=1 r=6 V=22 E=42 F=21 chi=1 deux_faces=True liens=True coh=33/33 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=1 r=7 V=25 E=48 F=24 chi=1 deux_faces=True liens=True coh=39/39 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=1 r=8 V=28 E=54 F=27 chi=1 deux_faces=True liens=True coh=45/45 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=1 r=9 V=31 E=60 F=30 chi=1 deux_faces=True liens=True coh=51/51 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=1 r=10 V=34 E=66 F=33 chi=1 deux_faces=True liens=True coh=57/57 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=2 r=1 V=11 E=20 F=10 chi=1 deux_faces=True liens=True coh=5/5 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=2 r=2 V=16 E=30 F=15 chi=1 deux_faces=True liens=True coh=15/15 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=2 r=3 V=21 E=40 F=20 chi=1 deux_faces=True liens=True coh=25/25 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=2 r=4 V=26 E=50 F=25 chi=1 deux_faces=True liens=True coh=35/35 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=2 r=5 V=31 E=60 F=30 chi=1 deux_faces=True liens=True coh=45/45 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=2 r=6 V=36 E=70 F=35 chi=1 deux_faces=True liens=True coh=55/55 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=2 r=7 V=41 E=80 F=40 chi=1 deux_faces=True liens=True coh=65/65 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=2 r=8 V=46 E=90 F=45 chi=1 deux_faces=True liens=True coh=75/75 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=2 r=9 V=51 E=100 F=50 chi=1 deux_faces=True liens=True coh=85/85 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=2 r=10 V=56 E=110 F=55 chi=1 deux_faces=True liens=True coh=95/95 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=3 r=1 V=15 E=28 F=14 chi=1 deux_faces=True liens=True coh=7/7 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=3 r=2 V=22 E=42 F=21 chi=1 deux_faces=True liens=True coh=21/21 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=3 r=3 V=29 E=56 F=28 chi=1 deux_faces=True liens=True coh=35/35 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=3 r=4 V=36 E=70 F=35 chi=1 deux_faces=True liens=True coh=49/49 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=3 r=5 V=43 E=84 F=42 chi=1 deux_faces=True liens=True coh=63/63 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=3 r=6 V=50 E=98 F=49 chi=1 deux_faces=True liens=True coh=77/77 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=3 r=7 V=57 E=112 F=56 chi=1 deux_faces=True liens=True coh=91/91 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=3 r=8 V=64 E=126 F=63 chi=1 deux_faces=True liens=True coh=105/105 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=3 r=9 V=71 E=140 F=70 chi=1 deux_faces=True liens=True coh=119/119 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=3 r=10 V=78 E=154 F=77 chi=1 deux_faces=True liens=True coh=133/133 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=4 r=1 V=19 E=36 F=18 chi=1 deux_faces=True liens=True coh=9/9 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=4 r=2 V=28 E=54 F=27 chi=1 deux_faces=True liens=True coh=27/27 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=4 r=3 V=37 E=72 F=36 chi=1 deux_faces=True liens=True coh=45/45 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=4 r=4 V=46 E=90 F=45 chi=1 deux_faces=True liens=True coh=63/63 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=4 r=5 V=55 E=108 F=54 chi=1 deux_faces=True liens=True coh=81/81 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=4 r=6 V=64 E=126 F=63 chi=1 deux_faces=True liens=True coh=99/99 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=4 r=7 V=73 E=144 F=72 chi=1 deux_faces=True liens=True coh=117/117 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=4 r=8 V=82 E=162 F=81 chi=1 deux_faces=True liens=True coh=135/135 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=4 r=9 V=91 E=180 F=90 chi=1 deux_faces=True liens=True coh=153/153 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=4 r=10 V=100 E=198 F=99 chi=1 deux_faces=True liens=True coh=171/171 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=5 r=1 V=23 E=44 F=22 chi=1 deux_faces=True liens=True coh=11/11 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=5 r=2 V=34 E=66 F=33 chi=1 deux_faces=True liens=True coh=33/33 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=5 r=3 V=45 E=88 F=44 chi=1 deux_faces=True liens=True coh=55/55 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=5 r=4 V=56 E=110 F=55 chi=1 deux_faces=True liens=True coh=77/77 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=5 r=5 V=67 E=132 F=66 chi=1 deux_faces=True liens=True coh=99/99 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=5 r=6 V=78 E=154 F=77 chi=1 deux_faces=True liens=True coh=121/121 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=5 r=7 V=89 E=176 F=88 chi=1 deux_faces=True liens=True coh=143/143 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=5 r=8 V=100 E=198 F=99 chi=1 deux_faces=True liens=True coh=165/165 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=5 r=9 V=111 E=220 F=110 chi=1 deux_faces=True liens=True coh=187/187 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=5 r=10 V=122 E=242 F=121 chi=1 deux_faces=True liens=True coh=209/209 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=6 r=1 V=27 E=52 F=26 chi=1 deux_faces=True liens=True coh=13/13 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=6 r=2 V=40 E=78 F=39 chi=1 deux_faces=True liens=True coh=39/39 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=6 r=3 V=53 E=104 F=52 chi=1 deux_faces=True liens=True coh=65/65 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=6 r=4 V=66 E=130 F=65 chi=1 deux_faces=True liens=True coh=91/91 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=6 r=5 V=79 E=156 F=78 chi=1 deux_faces=True liens=True coh=117/117 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=6 r=6 V=92 E=182 F=91 chi=1 deux_faces=True liens=True coh=143/143 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=6 r=7 V=105 E=208 F=104 chi=1 deux_faces=True liens=True coh=169/169 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=6 r=8 V=118 E=234 F=117 chi=1 deux_faces=True liens=True coh=195/195 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=6 r=9 V=131 E=260 F=130 chi=1 deux_faces=True liens=True coh=221/221 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=6 r=10 V=144 E=286 F=143 chi=1 deux_faces=True liens=True coh=247/247 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=7 r=1 V=31 E=60 F=30 chi=1 deux_faces=True liens=True coh=15/15 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=7 r=2 V=46 E=90 F=45 chi=1 deux_faces=True liens=True coh=45/45 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=7 r=3 V=61 E=120 F=60 chi=1 deux_faces=True liens=True coh=75/75 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=7 r=4 V=76 E=150 F=75 chi=1 deux_faces=True liens=True coh=105/105 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=7 r=5 V=91 E=180 F=90 chi=1 deux_faces=True liens=True coh=135/135 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=7 r=6 V=106 E=210 F=105 chi=1 deux_faces=True liens=True coh=165/165 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=7 r=7 V=121 E=240 F=120 chi=1 deux_faces=True liens=True coh=195/195 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=7 r=8 V=136 E=270 F=135 chi=1 deux_faces=True liens=True coh=225/225 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=7 r=9 V=151 E=300 F=150 chi=1 deux_faces=True liens=True coh=255/255 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=7 r=10 V=166 E=330 F=165 chi=1 deux_faces=True liens=True coh=285/285 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=8 r=1 V=35 E=68 F=34 chi=1 deux_faces=True liens=True coh=17/17 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=8 r=2 V=52 E=102 F=51 chi=1 deux_faces=True liens=True coh=51/51 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=8 r=3 V=69 E=136 F=68 chi=1 deux_faces=True liens=True coh=85/85 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=8 r=4 V=86 E=170 F=85 chi=1 deux_faces=True liens=True coh=119/119 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=8 r=5 V=103 E=204 F=102 chi=1 deux_faces=True liens=True coh=153/153 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=8 r=6 V=120 E=238 F=119 chi=1 deux_faces=True liens=True coh=187/187 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=8 r=7 V=137 E=272 F=136 chi=1 deux_faces=True liens=True coh=221/221 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=8 r=8 V=154 E=306 F=153 chi=1 deux_faces=True liens=True coh=255/255 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=8 r=9 V=171 E=340 F=170 chi=1 deux_faces=True liens=True coh=289/289 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=8 r=10 V=188 E=374 F=187 chi=1 deux_faces=True liens=True coh=323/323 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=9 r=1 V=39 E=76 F=38 chi=1 deux_faces=True liens=True coh=19/19 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=9 r=2 V=58 E=114 F=57 chi=1 deux_faces=True liens=True coh=57/57 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=9 r=3 V=77 E=152 F=76 chi=1 deux_faces=True liens=True coh=95/95 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=9 r=4 V=96 E=190 F=95 chi=1 deux_faces=True liens=True coh=133/133 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=9 r=5 V=115 E=228 F=114 chi=1 deux_faces=True liens=True coh=171/171 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=9 r=6 V=134 E=266 F=133 chi=1 deux_faces=True liens=True coh=209/209 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=9 r=7 V=153 E=304 F=152 chi=1 deux_faces=True liens=True coh=247/247 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=9 r=8 V=172 E=342 F=171 chi=1 deux_faces=True liens=True coh=285/285 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=9 r=9 V=191 E=380 F=190 chi=1 deux_faces=True liens=True coh=323/323 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=9 r=10 V=210 E=418 F=209 chi=1 deux_faces=True liens=True coh=361/361 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=10 r=1 V=43 E=84 F=42 chi=1 deux_faces=True liens=True coh=21/21 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=10 r=2 V=64 E=126 F=63 chi=1 deux_faces=True liens=True coh=63/63 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=10 r=3 V=85 E=168 F=84 chi=1 deux_faces=True liens=True coh=105/105 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=10 r=4 V=106 E=210 F=105 chi=1 deux_faces=True liens=True coh=147/147 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=10 r=5 V=127 E=252 F=126 chi=1 deux_faces=True liens=True coh=189/189 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=10 r=6 V=148 E=294 F=147 chi=1 deux_faces=True liens=True coh=231/231 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=10 r=7 V=169 E=336 F=168 chi=1 deux_faces=True liens=True coh=273/273 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=10 r=8 V=190 E=378 F=189 chi=1 deux_faces=True liens=True coh=315/315 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=10 r=9 V=211 E=420 F=210 chi=1 deux_faces=True liens=True coh=357/357 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  k=10 r=10 V=232 E=462 F=231 chi=1 deux_faces=True liens=True coh=399/399 ker_d2(F2,F3,F5)=1,0,0 G*: simple4reg=True connexe=True motif=True Z=True diag=True -> OK
+  [0.3 s]
+[q1c]
+  Phi(a,c) + Phi(c,a) = 2 X_a X_c : True
+  G_{1,1} : sum f_Q - sum_coh E1 = n(2r-1) + 2(sum_incoh sigma - n(r+1)) : True ; constante = -9 ; mod 2 = 1 : True
+  G_{1,4} : sum f_Q - sum_coh E1 = n(2r-1) + 2(sum_incoh sigma - n(r+1)) : True ; constante = -9 ; mod 2 = 1 : True
+  G_{2,1} : sum f_Q - sum_coh E1 = n(2r-1) + 2(sum_incoh sigma - n(r+1)) : True ; constante = -15 ; mod 2 = 1 : True
+  G_{2,2} : sum f_Q - sum_coh E1 = n(2r-1) + 2(sum_incoh sigma - n(r+1)) : True ; constante = -15 ; mod 2 = 1 : True
+  G_{3,2} : sum f_Q - sum_coh E1 = n(2r-1) + 2(sum_incoh sigma - n(r+1)) : True ; constante = -21 ; mod 2 = 1 : True
+  G_{4,3} : sum f_Q - sum_coh E1 = n(2r-1) + 2(sum_incoh sigma - n(r+1)) : True ; constante = -27 ; mod 2 = 1 : True
+  G_{5,5} : sum f_Q - sum_coh E1 = n(2r-1) + 2(sum_incoh sigma - n(r+1)) : True ; constante = -33 ; mod 2 = 1 : True
+  G_{6,2} : sum f_Q - sum_coh E1 = n(2r-1) + 2(sum_incoh sigma - n(r+1)) : True ; constante = -39 ; mod 2 = 1 : True
+[q1d]
+  G_{1,1} : dim {(lambda, mu) : combinaison constante} sur F2, F3, F5 = 1, 0, 0
+  G_{2,1} : dim {(lambda, mu) : combinaison constante} sur F2, F3, F5 = 1, 0, 0
+  G_{2,2} : dim {(lambda, mu) : combinaison constante} sur F2, F3, F5 = 1, 0, 0
+  G_{3,3} : dim {(lambda, mu) : combinaison constante} sur F2, F3, F5 = 1, 0, 0
+  G_{4,3} : dim {(lambda, mu) : combinaison constante} sur F2, F3, F5 = 1, 0, 0
+[kprime]
+  k=1 : |U|=2 arêtes de G[U] = 1 ; valeurs = [-3, 3] ; = multiples impairs de 3, |.| <= 2k+1 : True
+  k=2 : |U|=3 arêtes de G[U] = 1 ; valeurs = [-3, 3] ; = multiples impairs de 3, |.| <= 2k+1 : True
+  k=3 : |U|=4 arêtes de G[U] = 1 ; valeurs = [-3, 3] ; = multiples impairs de 3, |.| <= 2k+1 : True
+  k=4 : |U|=5 arêtes de G[U] = 1 ; valeurs = [-9, -3, 3, 9] ; = multiples impairs de 3, |.| <= 2k+1 : True
+  k=5 : |U|=6 arêtes de G[U] = 1 ; valeurs = [-9, -3, 3, 9] ; = multiples impairs de 3, |.| <= 2k+1 : True
+  k=6 : |U|=7 arêtes de G[U] = 1 ; valeurs = [-9, -3, 3, 9] ; = multiples impairs de 3, |.| <= 2k+1 : True
+  k=7 : |U|=8 arêtes de G[U] = 1 ; valeurs = [-15, -9, -3, 3, 9, 15] ; = multiples impairs de 3, |.| <= 2k+1 : True
+  k=8 : |U|=9 arêtes de G[U] = 1 ; valeurs = [-15, -9, -3, 3, 9, 15] ; = multiples impairs de 3, |.| <= 2k+1 : True
+  k=9 : |U|=10 arêtes de G[U] = 1 ; valeurs = [-15, -9, -3, 3, 9, 15] ; = multiples impairs de 3, |.| <= 2k+1 : True
+[homs]
+  177 applications contrôlées arête par arête : toutes des homomorphismes
+[export] 22 duaux écrits dans /local/Desktop/PNP/laboratoire/07_EXPERIMENTS/CYC-0091/contradicteur/duaux
+tout vrai [0.6 s]

@@ -1,0 +1,10 @@
+{
+  "pertinence": "Décider si le premier échec du banc est aussi minimal parmi tous les masques signés de période deux.",
+  "nouveaute": "Classifier les erreurs de taille minimale et les relier à une seule coupe manquante.",
+  "faisabilite": "Seize sommets, trente-deux liaisons et un nombre fini de masques jusqu'à cinq lectures.",
+  "verifiabilite": "Oracle exact, inventaire complet et confrontation à la famille des cinq flèches de même sens sur une coupe.",
+  "progres_attendu": "Établir le minimum, la multiplicité et la portée exacte du filtre corrigé.",
+  "temoin_de_progres": "Mesures par cardinal, bijection vers Q4, égalité des familles et audit indépendant.",
+  "plafond_appels": 12,
+  "niveau_vise": 3
+}

@@ -1,0 +1,19 @@
+== Sans commutativité : matrices booléennes 2x2 ==
+axiomes (sans commutativité) : OK ; commutatif ? True
+{'nu': 3, 'beta': 4, 'maxD': 2, 'borne_nu': True, 'prefixes': True, 'H_recurrence': False, 'coherents': True, 'irredondance': True, 'localisation': True}
+P_F/Q_F factorisés différents des sommes : 36 sur 265 points ; identité 6.2 (insat => G_F = H) : True ; extraction 6.5 : True
+
+== Sans absorption par 0 : semi-anneaux commutatifs idempotents de taille 3 et 4 où 0 n est pas absorbant ==
+nombre de tables trouvées (taille 3 et 4, avec doublons par isomorphisme) : 38
+tables où L0.6 (D(w) = {w} aux points cohérents) échoue : 0 / 38
+tables où |D| > nu : 0 ; tables où F = (x0), satisfaisable, a G_F = H partout : 0
+
+== 0 = 1 (semi-anneau nul) ==
+n=1 : D = [] ; G_F = H pour toute F : aucune évaluation ne distingue rien ; nu : 0
+
+== Sans absorption par 0 : extinction (L0.8), extraction 6.5, L0.9 ==
+tables où L0.8 échoue (n = 2, une ou deux extinctions) : 0 / 38
+tables où l extraction en boîte noire 6.5 rend une non-solution : 0
+
+== Sans absorption par 0 : construction 1.6 (rails (1, 0)) et monotonie L0.9 ==
+tables où max|D| (n=2) < min(2, nu) : 0 ; tables où max|D| décroît de n=1 à n=2 : 0

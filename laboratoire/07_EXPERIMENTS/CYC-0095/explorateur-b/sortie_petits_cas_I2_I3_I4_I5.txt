@@ -1,0 +1,66 @@
+== I2 K4, r=2, Q=3, R=2
+   horaires des variables a_v = ['010', '101', '000', '111'] ; des clauses d_e = ['000', '101', '010', '111']
+   t = 1 : groupes [[0, 2], [1, 3]], clauses → groupes [0, 1, 0, 1]
+   t = 2 : groupes [[1, 2], [0, 3]], clauses → groupes [0, 0, 1, 1]
+   t = 3 : groupes [[0, 2], [1, 3]], clauses → groupes [0, 1, 0, 1]
+   familles toutes : 122 signatures ; minorant (L3' + L4) : max_t ρ_t ≥ 0 (configuration ((0, 0), (0, 0), (0, 0))), Σ_t ρ_t ≥ 0
+   majorant (espaces explicites, formes par L17, schéma vérifié : violations de (3) = 0+0, P(0)=e_v et deg ≤ R : True) : ρ_t = [0, 0, 0] (max 0), meilleure somme [0, 0, 0] (Σ 0)
+   espaces trouvés (max) : t=1: g0:dim 0, g1:dim 0 ; t=2: g0:dim 0, g1:dim 0 ; t=3: g0:dim 0, g1:dim 0
+   contrôle des familles sur le schéma trouvé : 255 familles, échecs L1 = 0, L3' = 0, L4 = 0, familles où L4 (forme L3') est une égalité : 6
+   horaires (R_s = 3, M0 = zero) : (3) violations = 0, P(0)/degré ≤ R : True, h = 1, c = 12, r·h·c = 24, ρ_t^C = [4, 4, 4] (max 4), ρ_t^min = [4, 4, 4] (max 4, Σ 12)
+   horaires (R_s = 3, M0 = identite) : (3) violations = 0, P(0)/degré ≤ R : True, h = 1, c = 0, r·h·c = 0, ρ_t^C = [0, 0, 0] (max 0), ρ_t^min = [0, 0, 0] (max 0, Σ 0)
+   horaires (R_s = 3, M0 = cliques) : (3) violations = 0, P(0)/degré ≤ R : True, h = 1, c = 0, r·h·c = 0, ρ_t^C = [0, 0, 0] (max 0), ρ_t^min = [0, 0, 0] (max 0, Σ 0)
+   récupération de Hermite aux points 1..3, ordre q = 8 : Λ exacte jusqu'au degré M·R = 24 : True
+   ρ*_max : égal ; horaires (meilleur M0) : max ρ^min = 0, max ρ^C = 0 ; ρ*_sum ∈ [0, 0], horaires Σ ρ^min = 0
+   durée 0.2 s
+== I3 chaîne n=5, r=2, Q=3, R=1
+   horaires des variables a_v = ['000', '101', '101', '010', '010'] ; des clauses d_e = ['101', '101', '010', '010']
+   t = 1 : groupes [[0, 3, 4], [1, 2]], clauses → groupes [1, 1, 0, 0]
+   t = 2 : groupes [[0, 1, 2], [3, 4]], clauses → groupes [0, 0, 1, 1]
+   t = 3 : groupes [[0, 3, 4], [1, 2]], clauses → groupes [1, 1, 0, 0]
+   familles toutes : 50 signatures ; minorant (L3' + L4) : max_t ρ_t ≥ 2 (configuration ((0, 2), (1, 1), (2, 0))), Σ_t ρ_t ≥ 5
+   majorant (espaces explicites, formes par L17, schéma vérifié : violations de (3) = 0+0, P(0)=e_v et deg ≤ R : True) : ρ_t = [2, 1, 2] (max 2), meilleure somme [2, 0, 3] (Σ 5)
+   espaces trouvés (max) : t=1: g0:dim 2, g1:dim 0 ; t=2: g0:dim 1, g1:dim 0 ; t=3: g0:dim 1, g1:dim 1
+   contrôle des familles sur le schéma trouvé : 431 familles, échecs L1 = 0, L3' = 0, L4 = 0, familles où L4 (forme L3') est une égalité : 4
+   horaires (R_s = 2, M0 = zero) : (3) violations = 0, P(0)/degré ≤ R : True, h = 4, c = 6, r·h·c = 48, ρ_t^C = [5, 5, 5] (max 5), ρ_t^min = [3, 3, 3] (max 3, Σ 9)
+   horaires (R_s = 2, M0 = identite) : (3) violations = 0, P(0)/degré ≤ R : True, h = 4, c = 3, r·h·c = 24, ρ_t^C = [3, 3, 3] (max 3), ρ_t^min = [3, 2, 3] (max 3, Σ 8)
+   horaires (R_s = 2, M0 = cliques) : (3) violations = 0, P(0)/degré ≤ R : True, h = 4, c = 2, r·h·c = 16, ρ_t^C = [3, 2, 3] (max 3), ρ_t^min = [3, 2, 3] (max 3, Σ 8)
+   récupération de Hermite aux points 1..3, ordre q = 4 : Λ exacte jusqu'au degré M·R = 12 : True
+   ρ*_max : égal ; horaires (meilleur M0) : max ρ^min = 3, max ρ^C = 3 ; ρ*_sum ∈ [5, 5], horaires Σ ρ^min = 8
+   durée 0.7 s
+== I4 clauses disjointes n=6, r=2, Q=3, R=1
+   horaires des variables a_v = ['110', '101', '100', '001', '010', '011'] ; des clauses d_e = ['100', '011']
+   t = 1 : groupes [[3, 4, 5], [0, 1, 2]], clauses → groupes [1, 0]
+   t = 2 : groupes [[1, 2, 3], [0, 4, 5]], clauses → groupes [0, 1]
+   t = 3 : groupes [[0, 2, 4], [1, 3, 5]], clauses → groupes [0, 1]
+   familles toutes : 53 signatures ; minorant (L3' + L4) : max_t ρ_t ≥ 0 (configuration ((0, 0), (0, 0), (0, 0))), Σ_t ρ_t ≥ 0
+   majorant (espaces explicites, formes par L17, schéma vérifié : violations de (3) = 0+0, P(0)=e_v et deg ≤ R : True) : ρ_t = [0, 0, 0] (max 0), meilleure somme [0, 0, 0] (Σ 0)
+   espaces trouvés (max) : t=1: g0:dim 0, g1:dim 0 ; t=2: g0:dim 0, g1:dim 0 ; t=3: g0:dim 0, g1:dim 0
+   contrôle des familles sur le schéma trouvé : 63 familles, échecs L1 = 0, L3' = 0, L4 = 0, familles où L4 (forme L3') est une égalité : 8
+   horaires (R_s = 2, M0 = zero) : (3) violations = 0, P(0)/degré ≤ R : True, h = 1, c = 6, r·h·c = 12, ρ_t^C = [6, 6, 6] (max 6), ρ_t^min = [0, 2, 2] (max 2, Σ 4)
+   horaires (R_s = 2, M0 = identite) : (3) violations = 0, P(0)/degré ≤ R : True, h = 1, c = 0, r·h·c = 0, ρ_t^C = [0, 0, 0] (max 0), ρ_t^min = [0, 0, 0] (max 0, Σ 0)
+   horaires (R_s = 2, M0 = cliques) : (3) violations = 0, P(0)/degré ≤ R : True, h = 1, c = 0, r·h·c = 0, ρ_t^C = [0, 0, 0] (max 0), ρ_t^min = [0, 0, 0] (max 0, Σ 0)
+   récupération de Hermite aux points 1..3, ordre q = 2 : Λ exacte jusqu'au degré M·R = 6 : True
+   ρ*_max : égal ; horaires (meilleur M0) : max ρ^min = 0, max ρ^C = 0 ; ρ*_sum ∈ [0, 0], horaires Σ ρ^min = 0
+   durée 0.1 s
+== I5 Fano, r=2, Q=3, R=1
+   horaires des variables a_v = ['001', '100', '100', '011', '101', '010', '010'] ; des clauses d_e = ['001', '100', '010', '011', '001', '010', '000']
+   t = 1 : groupes [[0, 3, 5, 6], [1, 2, 4]], clauses → groupes [0, 1, 0, 0, 0, 0, 0]
+   t = 2 : groupes [[0, 1, 2, 4], [3, 5, 6]], clauses → groupes [0, 0, 1, 1, 0, 1, 0]
+   t = 3 : groupes [[1, 2, 5, 6], [0, 3, 4]], clauses → groupes [1, 0, 0, 1, 1, 0, 0]
+   familles toutes : 1831 signatures ; minorant (L3' + L4) : max_t ρ_t ≥ 2 (configuration ((0, 2), (1, 1), (0, 2))), Σ_t ρ_t ≥ 4
+   majorant (espaces explicites, formes par L17, schéma vérifié : violations de (3) = 0+0, P(0)=e_v et deg ≤ R : True) : ρ_t = [1, 2, 1] (max 2), meilleure somme [2, 2, 0] (Σ 4)
+   espaces trouvés (max) : t=1: g0:dim 0, g1:dim 1 ; t=2: g0:dim 2, g1:dim 0 ; t=3: g0:dim 1, g1:dim 0
+   contrôle des familles sur le schéma trouvé : 3540 familles, échecs L1 = 0, L3' = 0, L4 = 0, familles où L4 (forme L3') est une égalité : 11
+   horaires (R_s = 2, M0 = zero) : (3) violations = 0, P(0)/degré ≤ R : True, h = 3, c = 16, r·h·c = 96, ρ_t^C = [7, 7, 7] (max 7), ρ_t^min = [3, 6, 6] (max 6, Σ 15)
+   horaires (R_s = 2, M0 = identite) : (3) violations = 0, P(0)/degré ≤ R : True, h = 3, c = 4, r·h·c = 24, ρ_t^C = [4, 4, 4] (max 4), ρ_t^min = [3, 4, 2] (max 4, Σ 9)
+   horaires (R_s = 2, M0 = cliques) : (3) violations = 0, P(0)/degré ≤ R : True, h = 3, c = 3, r·h·c = 18, ρ_t^C = [4, 4, 4] (max 4), ρ_t^min = [3, 4, 2] (max 4, Σ 9)
+   récupération de Hermite aux points 1..3, ordre q = 7 : Λ exacte jusqu'au degré M·R = 21 : True
+   ρ*_max : égal ; horaires (meilleur M0) : max ρ^min = 4, max ρ^C = 4 ; ρ*_sum ∈ [4, 4], horaires Σ ρ^min = 9
+   durée 3.3 s
+
+Tableau : instance | ρ*_max min. | ρ*_max maj. | ρ*_Σ min. | ρ*_Σ maj. | horaires max ρ^min | horaires max ρ^C | horaires Σ ρ^min
+I2 K4, r=2, Q=3, R=2 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+I3 chaîne n=5, r=2, Q=3, R=1 | 2 | 2 | 5 | 5 | 3 | 3 | 8
+I4 clauses disjointes n=6, r=2, Q=3, R=1 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+I5 Fano, r=2, Q=3, R=1 | 2 | 2 | 4 | 4 | 4 | 4 | 9

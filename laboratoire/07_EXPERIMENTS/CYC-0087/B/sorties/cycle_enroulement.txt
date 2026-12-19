@@ -1,0 +1,4 @@
+L=3 : D_cyc = 4
+L=5 : D_cyc = 4
+L=7 : D_cyc = 5
+L=9 : D_cyc = > 6

@@ -1,0 +1,1450 @@
+[
+  {
+    "n": 3,
+    "k": 19,
+    "graine": null,
+    "bord": [
+      1,
+      2,
+      3
+    ],
+    "sha256": "33aa1ffa1c0243368279e256b6c84c9b2a4f97965cdb0a66cc3db23c42773f1a",
+    "clauses": 69,
+    "mots": 8,
+    "voies": {
+      "directe": {
+        "clauses_restantes": 69,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 63,
+              "sommets": 82,
+              "arcs_construits": 126,
+              "visites_aller": 126,
+              "visites_retour": 126
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 63,
+              "sommets": 82,
+              "arcs_construits": 126,
+              "visites_aller": 126,
+              "visites_retour": 126
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 44,
+              "sommets": 82,
+              "arcs_construits": 88,
+              "visites_aller": 88,
+              "visites_retour": 88
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 44,
+              "sommets": 82,
+              "arcs_construits": 88,
+              "visites_aller": 88,
+              "visites_retour": 88
+            }
+          }
+        }
+      },
+      "comptage": {
+        "clauses_restantes": 69,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 63,
+              "sommets": 82,
+              "arcs_construits": 126,
+              "visites_aller": 126,
+              "visites_retour": 126
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 63,
+              "sommets": 82,
+              "arcs_construits": 126,
+              "visites_aller": 126,
+              "visites_retour": 126
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 44,
+              "sommets": 82,
+              "arcs_construits": 88,
+              "visites_aller": 88,
+              "visites_retour": 88
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 44,
+              "sommets": 82,
+              "arcs_construits": 88,
+              "visites_aller": 88,
+              "visites_retour": 88
+            }
+          }
+        }
+      },
+      "structure": {
+        "clauses_restantes": 12,
+        "retraits": 57,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 12,
+              "clauses_residuelles": 6,
+              "sommets": 6,
+              "arcs_construits": 12,
+              "visites_aller": 12,
+              "visites_retour": 12
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 12,
+              "clauses_residuelles": 6,
+              "sommets": 6,
+              "arcs_construits": 12,
+              "visites_aller": 12,
+              "visites_retour": 12
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 12,
+              "clauses_residuelles": 6,
+              "sommets": 6,
+              "arcs_construits": 12,
+              "visites_aller": 12,
+              "visites_retour": 12
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 12,
+              "clauses_residuelles": 6,
+              "sommets": 6,
+              "arcs_construits": 12,
+              "visites_aller": 12,
+              "visites_retour": 12
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "n": 3,
+    "k": 19,
+    "graine": 3307,
+    "bord": [
+      29,
+      23,
+      6
+    ],
+    "sha256": "76575ee4180358ea0edb92af93992f43863a73d38f1918c50eaac2c618f11b84",
+    "clauses": 69,
+    "mots": 8,
+    "voies": {
+      "directe": {
+        "clauses_restantes": 69,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 63,
+              "sommets": 82,
+              "arcs_construits": 126,
+              "visites_aller": 126,
+              "visites_retour": 126
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 63,
+              "sommets": 82,
+              "arcs_construits": 126,
+              "visites_aller": 126,
+              "visites_retour": 126
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 44,
+              "sommets": 82,
+              "arcs_construits": 88,
+              "visites_aller": 88,
+              "visites_retour": 88
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 44,
+              "sommets": 82,
+              "arcs_construits": 88,
+              "visites_aller": 88,
+              "visites_retour": 88
+            }
+          }
+        }
+      },
+      "comptage": {
+        "clauses_restantes": 69,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 63,
+              "sommets": 82,
+              "arcs_construits": 126,
+              "visites_aller": 126,
+              "visites_retour": 126
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 63,
+              "sommets": 82,
+              "arcs_construits": 126,
+              "visites_aller": 126,
+              "visites_retour": 126
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 44,
+              "sommets": 82,
+              "arcs_construits": 88,
+              "visites_aller": 88,
+              "visites_retour": 88
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 69,
+              "clauses_residuelles": 44,
+              "sommets": 82,
+              "arcs_construits": 88,
+              "visites_aller": 88,
+              "visites_retour": 88
+            }
+          }
+        }
+      },
+      "structure": {
+        "clauses_restantes": 12,
+        "retraits": 57,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 12,
+              "clauses_residuelles": 6,
+              "sommets": 6,
+              "arcs_construits": 12,
+              "visites_aller": 12,
+              "visites_retour": 12
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 12,
+              "clauses_residuelles": 6,
+              "sommets": 6,
+              "arcs_construits": 12,
+              "visites_aller": 12,
+              "visites_retour": 12
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 12,
+              "clauses_residuelles": 6,
+              "sommets": 6,
+              "arcs_construits": 12,
+              "visites_aller": 12,
+              "visites_retour": 12
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 2,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 12,
+              "clauses_residuelles": 6,
+              "sommets": 6,
+              "arcs_construits": 12,
+              "visites_aller": 12,
+              "visites_retour": 12
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "n": 5,
+    "k": 51,
+    "graine": null,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "sha256": "29c9b6e8c6e0982ad80008998f664d6bed7a18bd7fab7a0eacc5d9a09ba4e117",
+    "clauses": 173,
+    "mots": 32,
+    "voies": {
+      "directe": {
+        "clauses_restantes": 173,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 163,
+              "sommets": 214,
+              "arcs_construits": 326,
+              "visites_aller": 326,
+              "visites_retour": 326
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 163,
+              "sommets": 214,
+              "arcs_construits": 326,
+              "visites_aller": 326,
+              "visites_retour": 326
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 112,
+              "sommets": 214,
+              "arcs_construits": 224,
+              "visites_aller": 224,
+              "visites_retour": 224
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 112,
+              "sommets": 214,
+              "arcs_construits": 224,
+              "visites_aller": 224,
+              "visites_retour": 224
+            }
+          }
+        }
+      },
+      "comptage": {
+        "clauses_restantes": 173,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 163,
+              "sommets": 214,
+              "arcs_construits": 326,
+              "visites_aller": 326,
+              "visites_retour": 326
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 163,
+              "sommets": 214,
+              "arcs_construits": 326,
+              "visites_aller": 326,
+              "visites_retour": 326
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 112,
+              "sommets": 214,
+              "arcs_construits": 224,
+              "visites_aller": 224,
+              "visites_retour": 224
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 112,
+              "sommets": 214,
+              "arcs_construits": 224,
+              "visites_aller": 224,
+              "visites_retour": 224
+            }
+          }
+        }
+      },
+      "structure": {
+        "clauses_restantes": 20,
+        "retraits": 153,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 20,
+              "clauses_residuelles": 10,
+              "sommets": 10,
+              "arcs_construits": 20,
+              "visites_aller": 20,
+              "visites_retour": 20
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 20,
+              "clauses_residuelles": 10,
+              "sommets": 10,
+              "arcs_construits": 20,
+              "visites_aller": 20,
+              "visites_retour": 20
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 20,
+              "clauses_residuelles": 10,
+              "sommets": 10,
+              "arcs_construits": 20,
+              "visites_aller": 20,
+              "visites_retour": 20
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 20,
+              "clauses_residuelles": 10,
+              "sommets": 10,
+              "arcs_construits": 20,
+              "visites_aller": 20,
+              "visites_retour": 20
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "n": 5,
+    "k": 51,
+    "graine": 3307,
+    "bord": [
+      69,
+      -17,
+      -1,
+      -88,
+      62
+    ],
+    "sha256": "98d4f1b8baf9b42d37e83ad0bbaa4194a8f96c057379229833576a3ebfff1d7c",
+    "clauses": 173,
+    "mots": 32,
+    "voies": {
+      "directe": {
+        "clauses_restantes": 173,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 163,
+              "sommets": 214,
+              "arcs_construits": 326,
+              "visites_aller": 326,
+              "visites_retour": 326
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 163,
+              "sommets": 214,
+              "arcs_construits": 326,
+              "visites_aller": 326,
+              "visites_retour": 326
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 112,
+              "sommets": 214,
+              "arcs_construits": 224,
+              "visites_aller": 224,
+              "visites_retour": 224
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 112,
+              "sommets": 214,
+              "arcs_construits": 224,
+              "visites_aller": 224,
+              "visites_retour": 224
+            }
+          }
+        }
+      },
+      "comptage": {
+        "clauses_restantes": 173,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 163,
+              "sommets": 214,
+              "arcs_construits": 326,
+              "visites_aller": 326,
+              "visites_retour": 326
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 163,
+              "sommets": 214,
+              "arcs_construits": 326,
+              "visites_aller": 326,
+              "visites_retour": 326
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 112,
+              "sommets": 214,
+              "arcs_construits": 224,
+              "visites_aller": 224,
+              "visites_retour": 224
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 173,
+              "clauses_residuelles": 112,
+              "sommets": 214,
+              "arcs_construits": 224,
+              "visites_aller": 224,
+              "visites_retour": 224
+            }
+          }
+        }
+      },
+      "structure": {
+        "clauses_restantes": 20,
+        "retraits": 153,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 20,
+              "clauses_residuelles": 10,
+              "sommets": 10,
+              "arcs_construits": 20,
+              "visites_aller": 20,
+              "visites_retour": 20
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 20,
+              "clauses_residuelles": 10,
+              "sommets": 10,
+              "arcs_construits": 20,
+              "visites_aller": 20,
+              "visites_retour": 20
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 20,
+              "clauses_residuelles": 10,
+              "sommets": 10,
+              "arcs_construits": 20,
+              "visites_aller": 20,
+              "visites_retour": 20
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 8,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 20,
+              "clauses_residuelles": 10,
+              "sommets": 10,
+              "arcs_construits": 20,
+              "visites_aller": 20,
+              "visites_retour": 20
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "n": 8,
+    "k": 129,
+    "graine": null,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "sha256": "c30accf29fd8bfe603e442042efda279b87de2738ece3d25c3ed8488086dccb6",
+    "clauses": 419,
+    "mots": 256,
+    "voies": {
+      "directe": {
+        "clauses_restantes": 419,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 403,
+              "sommets": 532,
+              "arcs_construits": 806,
+              "visites_aller": 806,
+              "visites_retour": 806
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 403,
+              "sommets": 532,
+              "arcs_construits": 806,
+              "visites_aller": 806,
+              "visites_retour": 806
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 274,
+              "sommets": 532,
+              "arcs_construits": 548,
+              "visites_aller": 548,
+              "visites_retour": 548
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 274,
+              "sommets": 532,
+              "arcs_construits": 548,
+              "visites_aller": 548,
+              "visites_retour": 548
+            }
+          }
+        }
+      },
+      "comptage": {
+        "clauses_restantes": 419,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 403,
+              "sommets": 532,
+              "arcs_construits": 806,
+              "visites_aller": 806,
+              "visites_retour": 806
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 403,
+              "sommets": 532,
+              "arcs_construits": 806,
+              "visites_aller": 806,
+              "visites_retour": 806
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 274,
+              "sommets": 532,
+              "arcs_construits": 548,
+              "visites_aller": 548,
+              "visites_retour": 548
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 274,
+              "sommets": 532,
+              "arcs_construits": 548,
+              "visites_aller": 548,
+              "visites_retour": 548
+            }
+          }
+        }
+      },
+      "structure": {
+        "clauses_restantes": 32,
+        "retraits": 387,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 32,
+              "clauses_residuelles": 16,
+              "sommets": 16,
+              "arcs_construits": 32,
+              "visites_aller": 32,
+              "visites_retour": 32
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 32,
+              "clauses_residuelles": 16,
+              "sommets": 16,
+              "arcs_construits": 32,
+              "visites_aller": 32,
+              "visites_retour": 32
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 32,
+              "clauses_residuelles": 16,
+              "sommets": 16,
+              "arcs_construits": 32,
+              "visites_aller": 32,
+              "visites_retour": 32
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 32,
+              "clauses_residuelles": 16,
+              "sommets": 16,
+              "arcs_construits": 32,
+              "visites_aller": 32,
+              "visites_retour": 32
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "n": 8,
+    "k": 129,
+    "graine": 3307,
+    "bord": [
+      143,
+      -105,
+      -218,
+      -8,
+      -47,
+      166,
+      89,
+      247
+    ],
+    "sha256": "1d9766a6803549b341656563b12881d55708f1702d7eb70f2c0c65fd46b1a533",
+    "clauses": 419,
+    "mots": 256,
+    "voies": {
+      "directe": {
+        "clauses_restantes": 419,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 403,
+              "sommets": 532,
+              "arcs_construits": 806,
+              "visites_aller": 806,
+              "visites_retour": 806
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 403,
+              "sommets": 532,
+              "arcs_construits": 806,
+              "visites_aller": 806,
+              "visites_retour": 806
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 274,
+              "sommets": 532,
+              "arcs_construits": 548,
+              "visites_aller": 548,
+              "visites_retour": 548
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 274,
+              "sommets": 532,
+              "arcs_construits": 548,
+              "visites_aller": 548,
+              "visites_retour": 548
+            }
+          }
+        }
+      },
+      "comptage": {
+        "clauses_restantes": 419,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 403,
+              "sommets": 532,
+              "arcs_construits": 806,
+              "visites_aller": 806,
+              "visites_retour": 806
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 403,
+              "sommets": 532,
+              "arcs_construits": 806,
+              "visites_aller": 806,
+              "visites_retour": 806
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 274,
+              "sommets": 532,
+              "arcs_construits": 548,
+              "visites_aller": 548,
+              "visites_retour": 548
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 419,
+              "clauses_residuelles": 274,
+              "sommets": 532,
+              "arcs_construits": 548,
+              "visites_aller": 548,
+              "visites_retour": 548
+            }
+          }
+        }
+      },
+      "structure": {
+        "clauses_restantes": 32,
+        "retraits": 387,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 32,
+              "clauses_residuelles": 16,
+              "sommets": 16,
+              "arcs_construits": 32,
+              "visites_aller": 32,
+              "visites_retour": 32
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 32,
+              "clauses_residuelles": 16,
+              "sommets": 16,
+              "arcs_construits": 32,
+              "visites_aller": 32,
+              "visites_retour": 32
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 32,
+              "clauses_residuelles": 16,
+              "sommets": 16,
+              "arcs_construits": 32,
+              "visites_aller": 32,
+              "visites_retour": 32
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 64,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 32,
+              "clauses_residuelles": 16,
+              "sommets": 16,
+              "arcs_construits": 32,
+              "visites_aller": 32,
+              "visites_retour": 32
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "n": 12,
+    "k": 289,
+    "graine": null,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "sha256": "d26b72b6830951630ed809d10aa7a01503dd2ca21c8a5b803a65f1e445f2ef96",
+    "clauses": 915,
+    "mots": 4,
+    "voies": {
+      "directe": {
+        "clauses_restantes": 915,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 891,
+              "sommets": 1180,
+              "arcs_construits": 1782,
+              "visites_aller": 1782,
+              "visites_retour": 1782
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 891,
+              "sommets": 1180,
+              "arcs_construits": 1782,
+              "visites_aller": 1782,
+              "visites_retour": 1782
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 602,
+              "sommets": 1180,
+              "arcs_construits": 1204,
+              "visites_aller": 1204,
+              "visites_retour": 1204
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 602,
+              "sommets": 1180,
+              "arcs_construits": 1204,
+              "visites_aller": 1204,
+              "visites_retour": 1204
+            }
+          }
+        }
+      },
+      "comptage": {
+        "clauses_restantes": 915,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 891,
+              "sommets": 1180,
+              "arcs_construits": 1782,
+              "visites_aller": 1782,
+              "visites_retour": 1782
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 891,
+              "sommets": 1180,
+              "arcs_construits": 1782,
+              "visites_aller": 1782,
+              "visites_retour": 1782
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 602,
+              "sommets": 1180,
+              "arcs_construits": 1204,
+              "visites_aller": 1204,
+              "visites_retour": 1204
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 602,
+              "sommets": 1180,
+              "arcs_construits": 1204,
+              "visites_aller": 1204,
+              "visites_retour": 1204
+            }
+          }
+        }
+      },
+      "structure": {
+        "clauses_restantes": 48,
+        "retraits": 867,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 48,
+              "clauses_residuelles": 24,
+              "sommets": 24,
+              "arcs_construits": 48,
+              "visites_aller": 48,
+              "visites_retour": 48
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 48,
+              "clauses_residuelles": 24,
+              "sommets": 24,
+              "arcs_construits": 48,
+              "visites_aller": 48,
+              "visites_retour": 48
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 48,
+              "clauses_residuelles": 24,
+              "sommets": 24,
+              "arcs_construits": 48,
+              "visites_aller": 48,
+              "visites_retour": 48
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 48,
+              "clauses_residuelles": 24,
+              "sommets": 24,
+              "arcs_construits": 48,
+              "visites_aller": 48,
+              "visites_retour": 48
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "n": 12,
+    "k": 289,
+    "graine": 3307,
+    "bord": [
+      -118,
+      131,
+      -50,
+      492,
+      115,
+      -190,
+      437,
+      -345,
+      346,
+      388,
+      56,
+      242
+    ],
+    "sha256": "de71ff9b0cedee2ae843d77287b5de7d903f3ed5bb7ca0d79e7de9c0a201b7eb",
+    "clauses": 915,
+    "mots": 4,
+    "voies": {
+      "directe": {
+        "clauses_restantes": 915,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 891,
+              "sommets": 1180,
+              "arcs_construits": 1782,
+              "visites_aller": 1782,
+              "visites_retour": 1782
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 891,
+              "sommets": 1180,
+              "arcs_construits": 1782,
+              "visites_aller": 1782,
+              "visites_retour": 1782
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 602,
+              "sommets": 1180,
+              "arcs_construits": 1204,
+              "visites_aller": 1204,
+              "visites_retour": 1204
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 602,
+              "sommets": 1180,
+              "arcs_construits": 1204,
+              "visites_aller": 1204,
+              "visites_retour": 1204
+            }
+          }
+        }
+      },
+      "comptage": {
+        "clauses_restantes": 915,
+        "retraits": 0,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 891,
+              "sommets": 1180,
+              "arcs_construits": 1782,
+              "visites_aller": 1782,
+              "visites_retour": 1782
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 891,
+              "sommets": 1180,
+              "arcs_construits": 1782,
+              "visites_aller": 1782,
+              "visites_retour": 1782
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 602,
+              "sommets": 1180,
+              "arcs_construits": 1204,
+              "visites_aller": 1204,
+              "visites_retour": 1204
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 915,
+              "clauses_residuelles": 602,
+              "sommets": 1180,
+              "arcs_construits": 1204,
+              "visites_aller": 1204,
+              "visites_retour": 1204
+            }
+          }
+        }
+      },
+      "structure": {
+        "clauses_restantes": 48,
+        "retraits": 867,
+        "groupes": {
+          "x1=0, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 48,
+              "clauses_residuelles": 24,
+              "sommets": 24,
+              "arcs_construits": 48,
+              "visites_aller": 48,
+              "visites_retour": 48
+            }
+          },
+          "x1=0, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 48,
+              "clauses_residuelles": 24,
+              "sommets": 24,
+              "arcs_construits": 48,
+              "visites_aller": 48,
+              "visites_retour": 48
+            }
+          },
+          "x1=1, NON": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": false,
+              "occurrences_lues": 48,
+              "clauses_residuelles": 24,
+              "sommets": 24,
+              "arcs_construits": 48,
+              "visites_aller": 48,
+              "visites_retour": 48
+            }
+          },
+          "x1=1, OUI": {
+            "effectif": 1,
+            "travail_par_mot": {
+              "oui": true,
+              "occurrences_lues": 48,
+              "clauses_residuelles": 24,
+              "sommets": 24,
+              "arcs_construits": 48,
+              "visites_aller": 48,
+              "visites_retour": 48
+            }
+          }
+        }
+      }
+    }
+  }
+]

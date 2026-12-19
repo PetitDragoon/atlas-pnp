@@ -1,0 +1,10 @@
+(
+let C : Fin 6 → Fin 5 → Bool := fun c r => ([7, 11, 12, 13, 17, 18].getD c.val 0).testBit (4 - r.val)
+∀ (n : Nat) (hn : 9 ≤ n), n % 2 = 1 → ∀ f : (Fin n → Bool) → Bool,
+  (∀ M : Fin n → Fin 6, ∃ r : Fin 5, f (fun i => C (M i) r) = true) →
+  (∀ x : Fin n → Bool, f (fun i => !x i) = !f x) →
+  f (fun _ => false) = false →
+  f (fun _ => true) = true →
+  (∀ x : Fin n → Bool, f (fun i => x ⟨(i.val + 1) % n, Nat.mod_lt _ (by omega)⟩) = f x) →
+  False
+)

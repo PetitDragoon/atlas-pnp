@@ -1,0 +1,11 @@
+{
+  "pertinence": "Comparer le prix du carré à la compensation signée sur le passage entier.",
+  "nouveaute": "Second moment et masse unilatérale après toutes les arrivées.",
+  "faisabilite": "Mesure exacte à quatre, caractérisation structurelle et bornes sur toute la couche.",
+  "verifiabilite": "Comparer une borne sur J ou la masse pure au seuil exact τ²/U.",
+  "progres_attendu": "Atteindre le critère complet, établir son échec, ou identifier puis clore une méthode insuffisante.",
+  "temoin_de_progres": "Prix de tout le complément et impact sur le solde réellement signé.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations indépendantes puis rédaction, expérience, contradiction, formalisation et audit."
+}

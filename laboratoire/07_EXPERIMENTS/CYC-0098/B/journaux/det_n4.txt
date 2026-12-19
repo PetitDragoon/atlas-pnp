@@ -1,0 +1,5 @@
+det n=4 p=0 D=10 : 3537 termes -> sorties/I5_det_D10.cert.json (0.1 s)
+python3 -I certificats.py det 4  0.08s user 0.01s system 92% cpu 0.098 total
+sorties/I5_det_D10.cert.json : n=4 corps=Q termes=3537 deg max g*f=10 (borne 10) somme==1 : True
+VÉRIFIÉ
+python3 -I verifier.py sorties/I5_det_D10.cert.json  0.06s user 0.01s system 92% cpu 0.079 total

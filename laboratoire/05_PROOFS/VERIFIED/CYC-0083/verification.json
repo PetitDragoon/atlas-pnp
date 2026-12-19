@@ -1,0 +1,14 @@
+{
+  "version": "Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "declaration": "Cyc83.absence",
+  "axiomes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sha256": "1901bf4744860ecec4d8a7ea1a035cb50ae6835f2d7e5d19749529201e481e19",
+  "sha256_binaire": "9544be237d91099efe1db8cb97d0c359fa13aa94f565e9972bfb8b63abbcb437",
+  "sortie": "'Cyc83.absence' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "sha256_cible": "c1715df80df46ee03e4994b872aeafeaaac78bdb3779c243c95170c9ec2c9713",
+  "correspondance": "'PnpCorrespondance' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

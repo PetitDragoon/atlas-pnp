@@ -1,0 +1,4 @@
+tenseurs de rang <= 2 sur la clôture (rationnels) : 120897
+q=3 d=4 : tenseurs 43046721 ; aplatissements tous <= 2 : 157761 ; dont rang <= 2 : 120897 ; dont contraction de rang 3 : 36864 ; les deux : 0 ; ni l'un ni l'autre : 0
+VERDICT : lemme confirmé exhaustivement
+./lemme_cas_B 3 4  22.13s user 0.19s system 99% cpu 22.372 total

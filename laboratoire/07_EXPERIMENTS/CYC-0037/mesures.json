@@ -1,0 +1,259 @@
+{
+  "decision": {
+    "aleatoires": 2000,
+    "exhaustifs_par_n": {
+      "5": 81,
+      "6": 801,
+      "7": 4761,
+      "8": 18369
+    },
+    "graine": 3702,
+    "reaffectations_au_dela_du_premier_choix": 130
+  },
+  "grands": {
+    "bandes": {
+      "compte": 19361203285980559020899103295718945751401698613544305731845796251812682401287,
+      "mesures": {
+        "additions_de_transfert": 2554872,
+        "arcs_admis_du_premier_motif_vers_lui_meme": 758,
+        "etats_colonne_bruts": 64,
+        "motifs": 1,
+        "origines_admises": 56,
+        "phase_lampes": 0,
+        "pic_etats_vivants_par_origine": 56,
+        "termes_de_fermeture": 751
+      },
+      "n": 384,
+      "t": 64
+    },
+    "grille_q4": {
+      "compte": null,
+      "coupe_physique": {
+        "clauses_actives": 16,
+        "profils_distincts_construits": 65536
+      },
+      "coupe_trois_bandes": {
+        "clauses_actives": 8,
+        "profils_distincts_construits": 256
+      },
+      "decision": "SAT",
+      "mesures_decision": {
+        "affectations_de_bloc": 16,
+        "aretes_examinees": 16,
+        "blocs": 48,
+        "clauses_appariees": 16
+      },
+      "modele": "101010101010101010101010101010100101010101010101010101010101010101010101010101010101010101010101",
+      "n": 96,
+      "statut_compte": "INCONNU",
+      "t": 16
+    },
+    "local": {
+      "bits": 16515,
+      "decision": {
+        "affectations_de_bloc": 4096,
+        "aretes_examinees": 4096,
+        "blocs": 12288,
+        "clauses_appariees": 4096
+      },
+      "mesures": {
+        "bits_max_matrice_finale": 16513,
+        "entrees_non_nulles_finales": 16,
+        "etats_bord": 4,
+        "matrices_locales": 1,
+        "mots_locaux_examines_par_matrice": 64,
+        "multiplications_scalaires_produits": 768,
+        "phase_lampes": 0,
+        "produits_4x4": 12
+      },
+      "methode": "blocs",
+      "modulo_1000000007": 998686732,
+      "n": 24576,
+      "recurrence_scalaire_concordante": true,
+      "sha256_entier_big_endian": "ccf2f0be471b10e7c4ec3100342b1c21cedd8ec54ae5dac3435394a04e7d55c7",
+      "t": 4096
+    },
+    "profils_naturels_bandes_t8": {
+      "clauses_actives": 8,
+      "profils_distincts_construits": 256
+    }
+  },
+  "petits": {
+    "cas_signes_dephases_par_methode": [
+      24,
+      24,
+      24
+    ],
+    "emboitement_avec_clause_a_la_couture": 271,
+    "impairs_n5": [
+      {
+        "clauses": [],
+        "compte_rapide": 10,
+        "modele": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "oracle": 10
+      },
+      {
+        "clauses": [
+          [
+            1,
+            -2,
+            3
+          ]
+        ],
+        "compte_rapide": 7,
+        "modele": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "oracle": 7
+      },
+      {
+        "clauses": [
+          [
+            -1,
+            3,
+            -5
+          ]
+        ],
+        "compte_rapide": 10,
+        "modele": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "oracle": 10
+      }
+    ],
+    "mediane_traversee": {
+      "motif": "clauses entrecroisées",
+      "produits_4x4": 0,
+      "profondeur_max": 2
+    },
+    "multiplicites_ports_n6": {
+      "000": 1,
+      "001": 3,
+      "010": 3,
+      "011": 3,
+      "100": 3,
+      "101": 3,
+      "110": 3,
+      "111": 1
+    },
+    "sens_de_la_couture_trois_bandes": 238
+  },
+  "temoins_n48": {
+    "bandes": {
+      "compte": 3438121159,
+      "decision": {
+        "affectations_de_bloc": 8,
+        "aretes_examinees": 8,
+        "blocs": 24,
+        "clauses_appariees": 8
+      },
+      "mesures": {
+        "additions_de_transfert": 220232,
+        "arcs_admis_du_premier_motif_vers_lui_meme": 758,
+        "etats_colonne_bruts": 64,
+        "motifs": 1,
+        "origines_admises": 56,
+        "phase_lampes": 0,
+        "pic_etats_vivants_par_origine": 56,
+        "termes_de_fermeture": 751
+      },
+      "methode": "bandes",
+      "modele": "010101010101010101010101010101011010101010101010",
+      "n": 48,
+      "reference35_appels": 256,
+      "reference35_cles_reelles": 256,
+      "reference35_modeles": 3438121159,
+      "reference35_transitions": 255,
+      "t": 8
+    },
+    "bandes_signees": {
+      "compte": 3714407768,
+      "decision": {
+        "affectations_de_bloc": 8,
+        "aretes_examinees": 8,
+        "blocs": 24,
+        "clauses_appariees": 8
+      },
+      "mesures": {
+        "additions_de_transfert": 229601,
+        "arcs_admis_du_premier_motif_vers_lui_meme": 758,
+        "etats_colonne_bruts": 64,
+        "motifs": 2,
+        "origines_admises": 56,
+        "phase_lampes": 0,
+        "pic_etats_vivants_par_origine": 56,
+        "termes_de_fermeture": 762
+      },
+      "methode": "bandes",
+      "modele": "010101010101010101010101010101011001100110011001",
+      "n": 48,
+      "reference35_appels": 256,
+      "reference35_cles_reelles": 256,
+      "reference35_modeles": 3714407768,
+      "reference35_transitions": 255,
+      "t": 8
+    },
+    "emboite": {
+      "compte": 4224873501,
+      "decision": {
+        "affectations_de_bloc": 8,
+        "aretes_examinees": 8,
+        "blocs": 24,
+        "clauses_appariees": 8
+      },
+      "mesures": {
+        "produits_4x4": 96,
+        "profondeur_max": 8
+      },
+      "methode": "emboites",
+      "modele": "010101010101010101100110011001100110011001100110",
+      "n": 48,
+      "reference35_appels": 256,
+      "reference35_cles_reelles": 256,
+      "reference35_modeles": 4224873501,
+      "reference35_transitions": 255,
+      "t": 8
+    },
+    "local": {
+      "compte": 5123696419,
+      "decision": {
+        "affectations_de_bloc": 8,
+        "aretes_examinees": 8,
+        "blocs": 24,
+        "clauses_appariees": 8
+      },
+      "mesures": {
+        "bits_max_matrice_finale": 31,
+        "entrees_non_nulles_finales": 16,
+        "etats_bord": 4,
+        "matrices_locales": 1,
+        "mots_locaux_examines_par_matrice": 64,
+        "multiplications_scalaires_produits": 192,
+        "phase_lampes": 0,
+        "produits_4x4": 3
+      },
+      "methode": "blocs",
+      "modele": "010110010110010110010110010110010110010110010110",
+      "n": 48,
+      "reference35_appels": 256,
+      "reference35_cles_reelles": 256,
+      "reference35_modeles": 5123696419,
+      "reference35_transitions": 255,
+      "t": 8
+    }
+  }
+}

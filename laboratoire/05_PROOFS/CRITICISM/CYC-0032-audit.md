@@ -1,0 +1,34 @@
+# Audit de CYC-0032
+
+**Avis d’Astra32E. Niveau 3 recommandé.** Sur un cercle d’ordre fourni, le score d’un arbre peut certifier l’existence d’un modèle et un résidu rationnel peut certifier la couverture. Les deux formules à six lampes du cycle donnent la même matrice étiquetée de tailles simples et doubles, mais ont respectivement zéro et un modèle. Sur ces formules, compter une seule intersection triple suffit pour trancher.
+
+## Ce que les certificats établissent
+
+L’univers est formé de mots orientés sur les n≥5 positions données, origine fixée. Les clauses ont trois variables distinctes. L’événement d’une clause correspond à sa falsification. L’algorithme peut fixer un préfixe et plusieurs événements, rejeter des fixations contradictoires, compter successivement les extensions admissibles puis vérifier les deux fenêtres qui traversent la coupure. Chaque mot possède une unique initialisation et un unique chemin. Le coût d’un comptage est O(n) additions de compteurs d’au plus n+1 bits. Le caractère explicite de l’ordre est nécessaire à l’interprétation polynomiale en taille d’entrée.
+
+Pour Hunter, un mot qui active k événements, avec k≥1, induit une forêt sur ces k sommets de l’arbre. Son score vaut un moins le nombre de composantes de cette forêt et peut être négatif. Un survivant contribue un. Le total D minore donc le nombre de modèles M. Garder le même arbre rend les scores de préfixes enfants additifs. À longueur n, un score positif désigne le modèle complet. Pour les quatre clauses du § 5, je retrouve un score de 11, onze modèles et le mot 010101. Le banc construit le mot en évaluant un enfant à la fois.
+
+Pour Gallot–Kounias, chaque survivant contribue un au carré du résidu, quelle que soit la valeur des coefficients. Le nombre entier M est donc majoré par le résidu minimal R. Le test de couverture exige R<1. J’ai retrouvé par orthogonalisation rationnelle des colonnes d’incidence le seuil R=1 sur sept orientations du support 124 à cinq lampes, avec le seul modèle 00101. Sur les huit orientations du même support, le résidu vaut zéro. Sur l’instance U enrichie de 124/011, le résidu vaut 58/93 et les vingt mots sont couverts. L’équation normale reste compatible pour des événements vides ou répétés, car le noyau de la matrice de Gram est celui de la matrice d’incidence. L’élimination rationnelle et les bornes de Hadamard donnent un coût polynomial en bits. Les deux inégalités sont prouvées sur l’univers fini, et leur origine est classique. [Hunter, 1976](https://doi.org/10.2307/3212481) · [Kounias, 1968](https://doi.org/10.1214/aoms/1177698049)
+
+## Contrôle des deux formules et du troisième ordre
+
+J’ai reconstruit les événements directement depuis les configurations du tableau du § 4. Un premier oracle filtre les entiers de n bits, leurs rotations révélant les trois bits consécutifs égaux. Un second additionne les marches fermées sur les quatre paires de bits, sous les valeurs imposées. Ces deux méthodes s’accordent sur les 64 entrées des matrices des deux formules et, dans une vérification séparée, sur 800 coefficients pour n de 5 à 12.
+
+Dans les deux formules, N=20, les tailles individuelles totalisent 29 et les intersections doubles totalisent 10 au-dessus de la diagonale. Le poids maximal d’un arbre vaut 9, également obtenu en sommant les rangs des graphes de seuil des poids entiers. D vaut zéro et l’orthogonalisation donne R=34/21 dans les deux cas. Les huit masques dans l’ordre lexicographique des vingt mots reproduisent les valeurs du dépôt. Les sept premières clauses laissent le seul mot 001001.
+
+| Formule | Unique triangle du graphe | Intersection des trois événements | Ensemble des modèles |
+|---|---|---|---|
+| U | 6, 7, 8 | {001101} | ∅ |
+| S | 6, 7, 8 | ∅ | {001001} |
+
+Un mot qui viole d événements fournit une clique de d indices dans le graphe des recouvrements strictement positifs. L’absence de clique à quatre impose d≤3 et donne une identité d’inclusion-exclusion point par point. Seuls les triangles peuvent avoir un poids triple non nul. Dans l’exemple, les 37 comptages de base suivis d’un unique comptage triple suffisent. Les classes de mots et la récurrence justifient l’égalité à toute taille sous l’hypothèse annoncée. La vérification du graphe, les comptages et les additions des poids ont un coût polynomial. Fixer un préfixe préserve la vacuité des intersections. Cela justifie l’extraction conditionnelle d’un modèle à partir du compte exact positif. Le module livré calcule le compte triangulaire et implémente la construction du modèle par l’arbre.
+
+J’ai contrôlé avec D le sens de l’implication sur les cliques. Ses quatre événements 124/010, 146/001, 125/010 et 136/001 donnent toutes les arêtes, les quatre poids triples 1,1,0,0, une intersection quadruple vide et douze modèles. Le critère du graphe s’abstient, alors que l’arbre certifie D=11 sur la même instance. Le second témoin de D à six clauses a également été revérifié. Sa matrice étiquetée de 36 coefficients est identique dans les deux variantes, avec des unions de 20 et 19 mots et le seul survivant 011010 dans la seconde.
+
+## Rejeu et portée
+
+Le banc relancé avec ses assertions a produit un JSON identique octet par octet à mesures.json, SHA-256 308ae923ec8d16757ccc713c45a969a0bf4b6fb9718cb19766179f0082e0d4a7. Le programme et le banc ont les empreintes annoncées. Pour le contrôle à dix lampes, je retrouve 122 états, deux événements de taille 21, une intersection de taille un et 81 modèles. Les 66 entrées pseudoaléatoires du banc sont SAT. Les essais ciblés portent aussi sur des refus. Les 1 419 appels et 22 508 additions de cette campagne excluent la construction des modèles. Ces nombres mesurent des opérations de l’expérience.
+
+L’obstruction s’applique à toute décision qui exploite exclusivement n, N et les tailles simples et doubles étiquetées par indices. Une procédure qui reçoit aussi les supports et signes dispose d’informations supplémentaires. La réduction de CYC-0029 reste applicable au cercle d’ordre fourni avec nombre libre de clauses, car tout mot de ports s’étend par les paires opposées (xᵢ,1−xᵢ), y compris à la fermeture, et les modèles se projettent sur les clauses source. Un critère polynomial toujours décisif sur les données complètes déciderait alors 3-SAT en temps polynomial. Le présent cycle établit des certificats partiels et une sous-classe de comptage exact. Il laisse ouverte la question générale.
+
+La comparaison avec Stepanov porte sur le choix d’une fonction auxiliaire assortie d’un comptage global. Aucune proposition sur les courbes n’intervient dans les certificats. L’avis repose sur la démonstration, la critique scellée de D, les échanges directs avec A et D, le rejeu et les vérifications indépendantes. La formalisation disponible est mathématique. Le théorème n’a pas été vérifié dans Lean. [Exposé de Bombieri d’après Stepanov](https://www.numdam.org/article/SB_1972-1973__15__234_0.pdf)

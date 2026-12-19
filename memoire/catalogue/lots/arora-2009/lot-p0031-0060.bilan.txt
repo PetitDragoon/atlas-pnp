@@ -1,0 +1,19 @@
+53 lignes ; énoncés numérotés couverts 9/9
+ligne 2 (k-tape Turing machine) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 3 (Definition 1.4 (Computing a function and running time)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 5 (Example 1.6) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 7 (Claim 1.8) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 8 ([regroupement de registres finis]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 9 (Claim 1.9) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 10 ([distance accessible à une tête de lecture]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 11 (Remark 1.10) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 12 (Claim 1.11) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 14 (Example 1.12) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 17 ([simulation universelle en temps quadratique]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 18 (Theorem 1.13 (Efficient Universal Turing machine)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 19 (Remark 1.15) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 30 (strong form of the CT thesis) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 31 (speed-up theorem) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 32 ([codage de plusieurs rubans en pistes parallèles]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 33 (buffer zones) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 34 ([coût cumulé des décalages par niveau]) : code MSC 68Q05 inexistant, remplacé par ?

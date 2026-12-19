@@ -1,0 +1,241 @@
+{
+ "source": "Krajíček 2019",
+ "fichier": "bibliotheque/03-complexite-des-preuves/Proof complexity (Jan Krajíček.pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "Definition 3.1.1",
+   "Page": "82",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Règles de la définition 3.1.1 conformes (séquents initiaux p→p, 0→, →1 ; affaiblissement, échange, contraction ; ¬, ∧, ∨ ; coupure). Le langage de De Morgan est indiqué à la page voisine 81."
+  },
+  {
+   "Outil": "P",
+   "Page": "41",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "P défini comme réunion des Time(n^c) pour c ≥ 1 ; l'hypothèse paraphrase l'exposant fixe."
+  },
+  {
+   "Outil": "branching program",
+   "Page": "114",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition conforme : racine et nœuds internes étiquetés par des variables, deux arcs p et ¬p, feuilles étiquetées par des clauses de C, condition de résolution de Search(C). MSC laissé à « ? »."
+  },
+  {
+   "Outil": "[réduction du problème relativisé des tiroirs]",
+   "Page": "184",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Énoncé de réduction de Paris et Wilkie fidèle : absence de d, c ≥ 2 donnant pour tout n des preuves Frege de profondeur d et taille n^c de PHP_n entraîne que IΔ0(R) ne prouve pas PHP(R)."
+  },
+  {
+   "Outil": "Σ⁰₁-formula",
+   "Page": "165",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Une Σ⁰₁-formule a la forme ∃z B(x,z) avec B dans Δ0 ; conforme."
+  },
+  {
+   "Outil": "Δ₀-PHP principle",
+   "Page": "184",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Le problème Δ0-PHP substitue une formule bornée A(x,y) à R et demande qu'aucune ne définisse une injection de [z+1] dans [z] ; restitution fidèle."
+  },
+  {
+   "Outil": "complete propositional language",
+   "Page": "56",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Langage fini et complet : nombre fini de connecteurs (constantes possibles) interprétés par des fonctions booléennes, toute fonction booléenne définissable ; conforme."
+  },
+  {
+   "Outil": "Claim 1",
+   "Page": "319",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Claim 1 du lemme 14.4.1 : réfutation LK_{d-1/2} de taille z de A∪B donne une réfutation LK_{d+1/2} de A de taille O(z·s_e), par substitution de C à q_C ; conforme."
+  },
+  {
+   "Outil": "[traduction de la compréhension et de l’induction par les bits]",
+   "Page": "211",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Preuve du théorème 9.4.1 : test bit, formule sans quantificateur d'ensemble devenant strictement bornée, Σ^{1,b}_1 traduit en Σ^b_1, IND jusqu'à a traduit en LIND jusqu'à |a*| ; conforme."
+  },
+  {
+   "Outil": "Corollary 3.2.2",
+   "Page": "85",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Corollaire 3.2.2 : séquent valide de taille s, preuve LK⁻ arborescente de taille O(s·2^s) ; conforme."
+  },
+  {
+   "Outil": "Theorem 2.5.6(ii)",
+   "Page": "491",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": true,
+   "motif": "À la page 491 le théorème n'est qu'évoqué dans un bilan (bornes très fortes pour AC⁰-Frege comme voie vers Frege) ; l'énoncé réel (s_{F_d}(A) ≤ 2^{s_F(A)^ε} pour un d' assez grand) est à la page 78, que la ligne ne restitue pas."
+  },
+  {
+   "Outil": "Claim 2",
+   "Page": "60",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Claim 2 du théorème 2.2.1 : D_{i+1} dérivé en arbre de D_i en O(c log i) pas et taille O(c|D_{i+1}| log i), c arité maximale des règles ; conforme."
+  },
+  {
+   "Outil": "[obstacle à l’interpolation systématique par formules]",
+   "Page": "374",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conséquence du lemme : chaque bit du calcul, sortie comprise, est un interpolant, donc exiger un interpolant formule rendrait tout circuit équivalent à une formule de taille polynomialement liée ; conforme."
+  },
+  {
+   "Outil": "[codage du principe faible surjectif par des couples]",
+   "Page": "314",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Les quatre familles de clauses de ¬ontoWPHP^{n²}_n sur les couples (i1,i2) et les indices j sont restituées fidèlement."
+  },
+  {
+   "Outil": "Lemma 11.7.4",
+   "Page": "246",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 11.7.4 : inégalités représentant les clauses au sens de (6.0.2), réfutation CP en k pas et taille s, réfutation TC⁰-Frege de taille s^{O(1)} ; conforme."
+  },
+  {
+   "Outil": "Herbrand function",
+   "Page": "256",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fonction de Herbrand h(x,y) remplaçant z dans ∀x∃y∀z D ; équivalence de validité et de démontrabilité, argument du contre-exemple ; conforme."
+  },
+  {
+   "Outil": "Corollary 18.3.3",
+   "Page": "408",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Corollaire 18.3.3 (degré d ≥ 1 fixé, corps fini ou Q, NS et PC admettent l'interpolation faisable) et remarque sur la taille binaire des coefficients sur Q ; conforme."
+  },
+  {
+   "Outil": "clause substitution",
+   "Page": "441",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Substitution de clauses et largeur définies comme sur la page (X et Y disjoints, constantes ou disjonctions de X-littéraux)."
+  },
+  {
+   "Outil": "real game",
+   "Page": "404",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Jeu réel conforme : réels envoyés à un arbitre, bit 1 si r_U > r_V, coup suivant selon l'entrée et la position."
+  },
+  {
+   "Outil": "Definition 4.1.2",
+   "Page": "99",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition 4.1.2 : règles ∀ et ∃, condition de substitution sans capture, atome propre pour ∀ à droite et ∃ à gauche, fragments G_i et versions arborescentes ; conforme."
+  }
+ ],
+ "compte": {
+  "juste": 19,
+  "imprécise": 1,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 1,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 1
+ }
+}

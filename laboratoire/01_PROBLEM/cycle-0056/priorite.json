@@ -1,0 +1,10 @@
+{
+  "pertinence": "Trancher l’obligation globale de la fibre laissée ouverte par CYC-0053.",
+  "nouveaute": "Autoriser tous les cycles courts dans tout état intermédiaire du graphe étiqueté.",
+  "faisabilite": "Encoder les états sans mouvement, chercher une composante fermée et éprouver une réduction universelle.",
+  "verifiabilite": "Rejouer le certificat fini sur le générateur historique par un calcul indépendant.",
+  "progres_attendu": "Verdict vérifiable pour la fibre entière ou obstacle précisément isolé.",
+  "temoin_de_progres": "Deux états séparés avec certificat, ou procédure qui rejoint une référence pour chaque état.",
+  "plafond_appels": 10,
+  "niveau_vise": 3
+}

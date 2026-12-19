@@ -1,0 +1,65 @@
+2026-12-11 18:33:23
+== Certificats recopiés dans la démonstration
+  bloc W sur Z : 28 termes, somme = 1 : True, degré des produits = 9 (annoncé 9), coefficients entiers : True, multiplicateurs équilibrés : True ; réduit modulo 2 : True
+  bloc I3 sur F2 : 13 termes, somme = 1 : True, degré des produits = 4 (annoncé 4), coefficients entiers : True, multiplicateurs équilibrés : True
+  bloc W sur F2 : 13 termes, somme = 1 : True, degré des produits = 6 (annoncé 6), coefficients entiers : True, multiplicateurs équilibrés : True
+  3 blocs lus ; verdict : OK
+== 1 000 003 est premier (divisions d'essai jusqu'à 1000) : True
+== Certificats de base démontrés à la main
+  I₃, det(I + F) = 0 : somme = 1 sur ℤ : True, degré = 6 (attendu 6)
+  I3, quadrique : q nulle sur le rang un : True, B(T,·) pair : True, q(T) = 3, identité sur ℤ q(T) − B(U,T) = B(U,F) − q(F) − B(T,F) : True, certificat modulo 2 : True, degré 4 (attendu 4)
+  W, quadrique : q nulle sur le rang un : True, B(T,·) pair : True, q(T) = 3, identité sur ℤ q(T) − B(U,T) = B(U,F) − q(F) − B(T,F) : True, certificat modulo 2 : True, degré 6 (attendu 6)
+  verdict : OK
+== Lemme de transport sur les témoins
+  S depuis I₃, aplatissement (12|3) : Φ(T) = I3 exact ; sur ℤ somme = 1 : True, degré 9 (borne 3·3 = 9)
+  S depuis I₃, aplatissement (12|3) : Φ(T) = I3 exact ; sur 𝔽₂ somme = 1 : True, degré 6 (borne 2·3 = 6)
+  ⟨3⟩ depuis I₃, aplatissement (1|23) : Φ(T) = I3 exact ; sur ℤ somme = 1 : True, degré 9 (borne 3·3 = 9)
+  ⟨3⟩ depuis I₃, aplatissement (1|23) : Φ(T) = I3 exact ; sur 𝔽₂ somme = 1 : True, degré 6 (borne 2·3 = 6)
+  W complété depuis W, projection : Φ(T) = W exact ; sur ℤ somme = 1 : True, degré 9 (borne 3·3 = 9)
+  W complété depuis W, projection : Φ(T) = W exact ; sur 𝔽₂ somme = 1 : True, degré 6 (borne 2·3 = 6)
+  W4 depuis W, formes e₁* sur les modes 4..4 : Φ(T) = W exact ; sur ℤ somme = 1 : True, degré 12 (borne 3·4 = 12)
+  W4 depuis W, formes e₁* sur les modes 4..4 : Φ(T) = W exact ; sur 𝔽₂ somme = 1 : True, degré 8 (borne 2·4 = 8)
+  W5 depuis W, formes e₁* sur les modes 4..5 : Φ(T) = W exact ; sur ℤ somme = 1 : True, degré 15 (borne 3·5 = 15)
+  W5 depuis W, formes e₁* sur les modes 4..5 : Φ(T) = W exact ; sur 𝔽₂ somme = 1 : True, degré 10 (borne 2·5 = 10)
+  verdict : OK
+== Témoin moitié-moitié (force brute)
+  I3 sur ℚ : 4095 couples (m, J), deg m ≤ 3, violations : 0 ; au degré 4 une violation trouvée : True
+  I3 sur 𝔽₃ : 4095 couples (m, J), deg m ≤ 3, violations : 0 ; au degré 4 une violation trouvée : True
+  W sur ℚ : 49504 couples (m, J), deg m ≤ 5, violations : 0 ; au degré 6 une violation trouvée : True
+  W sur 𝔽₃ : 49504 couples (m, J), deg m ≤ 5, violations : 0 ; au degré 6 une violation trouvée : True
+  verdict : OK
+== Construction du lemme de contraction
+  p = 2, d = 3 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 2, d = 4 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 2, d = 5 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 2, d = 6 : Φ(T) = W vérifié pour 20/20 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 3, d = 3 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 3, d = 4 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 3, d = 5 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 3, d = 6 : Φ(T) = W vérifié pour 20/20 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 5, d = 3 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 5, d = 4 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 5, d = 5 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 5, d = 6 : Φ(T) = W vérifié pour 20/20 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 7, d = 3 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 7, d = 4 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 7, d = 5 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 7, d = 6 : Φ(T) = W vérifié pour 20/20 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 1000003, d = 3 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 1000003, d = 4 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 1000003, d = 5 : Φ(T) = W vérifié pour 60/60 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+  p = 1000003, d = 6 : Φ(T) = W vérifié pour 20/20 tangents (≥ 3 modes actifs, formats 1..3) ; rang ≤ 2 reconnu pour 10/10 tenseurs de rang ≤ 2
+== Transport du certificat de W par la contraction construite
+  p = 3, d = 4, format [2, 2, 1, 2], modes retenus (1, 2, 4) : certificat transporté, somme = 1 mod p : True, degré 12 (borne 12)
+  p = 5, d = 4, format [2, 2, 2, 2], modes retenus (2, 3, 4) : certificat transporté, somme = 1 mod p : True, degré 12 (borne 12)
+  p = 7, d = 5, format [2, 2, 2, 2, 2], modes retenus (1, 2, 4) : certificat transporté, somme = 1 mod p : True, degré 15 (borne 15)
+  p = 1000003, d = 4, format [2, 2, 2, 2], modes retenus (1, 2, 4) : certificat transporté, somme = 1 mod p : True, degré 12 (borne 12)
+  p = 2, d = 4, format [2, 2, 2, 2], modes retenus (1, 2, 4) : certificat transporté, somme = 1 mod p : True, degré 8 (borne 8)
+  p = 2, d = 5, format [2, 2, 1, 2, 2], modes retenus (1, 2, 5) : certificat transporté, somme = 1 mod p : True, degré 10 (borne 10)
+  p = 3, d = 5, format [2, 2, 2, 2, 2], modes retenus (1, 2, 5) : certificat transporté, somme = 1 mod p : True, degré 15 (borne 15)
+== Parcours exhaustif 2⁴ sur 𝔽₂
+  2⁴ sur 𝔽₂ : 3328 tenseurs à aplatissements ≤ 2 ; construction aboutie à W (Φ(T) = W vérifié) : 810 ; conclusion « rang ≤ 2 » : 2518 (A et B : 3 328, 810, 2 518)
+VERDICT GLOBAL : OK
+real 7.01
+user 6.90
+sys 0.04

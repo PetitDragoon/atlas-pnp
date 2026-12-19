@@ -1,0 +1,1 @@
+{'sans masque': True, 'sans carrés Zmax': True, 'sans carrés Lambda': True, 'N puissances': True, 'F2 parité': True}

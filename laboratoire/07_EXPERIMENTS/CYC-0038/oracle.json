@@ -1,0 +1,1353 @@
+{
+  "essais": [
+    {
+      "cas": "etat",
+      "n": 4,
+      "graine": null,
+      "bord_inverse": false,
+      "ports": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "occurrences": 31,
+      "dimacs_sha256": "138a6446fcefce165a297790d4393bd3ffc009a291822cfab8746d614930364a",
+      "blocs": [
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            1,
+            2,
+            3
+          ],
+          "indices_sha256": "3cee4aba88bca27338845f550112ff4631e7fe61d9f1dc43b91399cd96ec1bb3",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "etat",
+      "n": 4,
+      "graine": 38019,
+      "bord_inverse": true,
+      "ports": [
+        -14,
+        -5,
+        -7,
+        -6
+      ],
+      "occurrences": 31,
+      "dimacs_sha256": "852d4992fdb7d8f8ea1a7dcdd4eebf499f8fcbf6315ff11fec2e826faa0fdacb",
+      "blocs": [
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            -5,
+            -7,
+            -6
+          ],
+          "indices_sha256": "ad8d10ae59b4137f1e936bb7c8fb93e115a33ebcc5473ab6e19b3fc002d027a8",
+          "support": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "port_attache",
+      "n": 4,
+      "graine": null,
+      "bord_inverse": false,
+      "ports": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "occurrences": 31,
+      "dimacs_sha256": "66d79fc9893e1c5dfb05a82741a2b5352ff2f8aa0a85aa9828e0c44ccf08d82d",
+      "blocs": [
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            1,
+            2,
+            3
+          ],
+          "indices_sha256": "3cee4aba88bca27338845f550112ff4631e7fe61d9f1dc43b91399cd96ec1bb3",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "port_attache",
+      "n": 4,
+      "graine": 38019,
+      "bord_inverse": true,
+      "ports": [
+        -14,
+        -5,
+        -7,
+        -6
+      ],
+      "occurrences": 31,
+      "dimacs_sha256": "c993abef927eb6118b2789246b8ca7c24a57cbaa3a7946abc42bce188ecadc9b",
+      "blocs": [
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            -5,
+            -7,
+            -6
+          ],
+          "indices_sha256": "ad8d10ae59b4137f1e936bb7c8fb93e115a33ebcc5473ab6e19b3fc002d027a8",
+          "support": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "port_exterieur",
+      "n": 4,
+      "graine": null,
+      "bord_inverse": false,
+      "ports": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "occurrences": 31,
+      "dimacs_sha256": "b5d4dfddb6fd4330ebf2cb10acda64d6805719ec23d5167728de397e1c607600",
+      "blocs": [
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            1,
+            2,
+            3
+          ],
+          "indices_sha256": "3cee4aba88bca27338845f550112ff4631e7fe61d9f1dc43b91399cd96ec1bb3",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "port_exterieur",
+      "n": 4,
+      "graine": 38019,
+      "bord_inverse": true,
+      "ports": [
+        -14,
+        -5,
+        -7,
+        -6
+      ],
+      "occurrences": 31,
+      "dimacs_sha256": "9ed3f1e3d47aee1ac7700a5b9d9139de124cb35e511987db108709da7c202a20",
+      "blocs": [
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            -5,
+            -7,
+            -6
+          ],
+          "indices_sha256": "ad8d10ae59b4137f1e936bb7c8fb93e115a33ebcc5473ab6e19b3fc002d027a8",
+          "support": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "contexte_insatisfaisable",
+      "n": 4,
+      "graine": null,
+      "bord_inverse": false,
+      "ports": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "occurrences": 33,
+      "dimacs_sha256": "f0d85739a569ac0320cbc9f50ef014d1da361d3418ed241cef559cac3efff4d4",
+      "blocs": [
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            1,
+            2,
+            3
+          ],
+          "indices_sha256": "3cee4aba88bca27338845f550112ff4631e7fe61d9f1dc43b91399cd96ec1bb3",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 0,
+      "non": 16,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "contexte_insatisfaisable",
+      "n": 4,
+      "graine": 38019,
+      "bord_inverse": true,
+      "ports": [
+        -15,
+        -16,
+        -10,
+        -7
+      ],
+      "occurrences": 33,
+      "dimacs_sha256": "603f25e73390481d8f3805e4058d432bf8a4ed7e19542f02ed3bda38acc977b1",
+      "blocs": [
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            -16,
+            -10,
+            -7
+          ],
+          "indices_sha256": "8c05e5b58a897cc2fb2d8998693ff652288eab61ba1d3a5e1374020b28d3807a",
+          "support": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 0,
+      "non": 16,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "jumeau",
+      "n": 3,
+      "graine": null,
+      "bord_inverse": false,
+      "ports": [
+        1,
+        2,
+        3
+      ],
+      "occurrences": 38,
+      "dimacs_sha256": "3d84f9539f59fd066713efe196ccbab1752d11a26672309b9e7be95be71435ce",
+      "blocs": [
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            1,
+            2,
+            3
+          ],
+          "indices_sha256": "0980794de12b2cb21f9edcbee52556a8e04dfd3679a5ccdafc22cb4d688945e4",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        },
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            1,
+            2,
+            3
+          ],
+          "indices_sha256": "b8be8eac001bec1360d470b11fc0adb2af250451eeb4147fabf532a3e3926799",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 4,
+      "non": 4,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "jumeau",
+      "n": 3,
+      "graine": 38019,
+      "bord_inverse": true,
+      "ports": [
+        -11,
+        -18,
+        -12
+      ],
+      "occurrences": 38,
+      "dimacs_sha256": "8c94d54d992f4beaa9c1094f64e28bb571115b7a8174d460a8247b9c79e358ff",
+      "blocs": [
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            -11,
+            -18,
+            -12
+          ],
+          "indices_sha256": "1730d3275c41a1f9d263a67d8af6ac6f77a00a65e8721fdea7cb0f50fb527933",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        },
+        {
+          "indices": 13,
+          "prives": 6,
+          "bord": [
+            -11,
+            -18,
+            -12
+          ],
+          "indices_sha256": "c3bbc5c6afdb3e57c560536b34a02ff5d40d2ce3da0b3d2b83332dc442c3ba9a",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 4,
+      "non": 4,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "pont",
+      "n": 4,
+      "graine": null,
+      "bord_inverse": false,
+      "ports": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "occurrences": 31,
+      "dimacs_sha256": "4cb56acd7aea9eedbda54fa4f4b32c0f6b6c565a828f629e57a306b53d3d5b12",
+      "blocs": [],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "pont",
+      "n": 4,
+      "graine": 38019,
+      "bord_inverse": true,
+      "ports": [
+        -13,
+        -5,
+        -7,
+        -6
+      ],
+      "occurrences": 31,
+      "dimacs_sha256": "7c0e953b0a2a529ee61758fbf8e9f0e3a1d4c332880a2515c8a9544adb573f7d",
+      "blocs": [],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "maillon_retire",
+      "n": 4,
+      "graine": null,
+      "bord_inverse": false,
+      "ports": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "occurrences": 28,
+      "dimacs_sha256": "1491007d1f548da6520d08db856c06d55cb6c226ac1a3a84deb2d3633a7b23a0",
+      "blocs": [
+        {
+          "indices": 12,
+          "prives": 6,
+          "bord": [
+            1,
+            2,
+            3
+          ],
+          "indices_sha256": "9927e77a092b41662c96f00cac59b9e50f720e048998eb12cbd4a2cf5adc5e10",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": false
+        }
+      ],
+      "oui": 7,
+      "non": 9,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "maillon_retire",
+      "n": 4,
+      "graine": 38019,
+      "bord_inverse": true,
+      "ports": [
+        -13,
+        -5,
+        -7,
+        -6
+      ],
+      "occurrences": 28,
+      "dimacs_sha256": "b7fc117461b22b4647f89249bb79c9d5532f80b7c8a979a65b9a426ec8e4abd3",
+      "blocs": [
+        {
+          "indices": 12,
+          "prives": 6,
+          "bord": [
+            -5,
+            -7,
+            -6
+          ],
+          "indices_sha256": "6521f671e08c40f1ed397c375015c19d5ab80cf07b9f8388f2837dfa5cdae400",
+          "support": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": false
+        }
+      ],
+      "oui": 7,
+      "non": 9,
+      "appels_cadical": 0
+    },
+    {
+      "cas": "etat",
+      "n": 12,
+      "graine": null,
+      "bord_inverse": false,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "occurrences": 921,
+      "dimacs_sha256": "2da2ca7b4f437b1001f0e587599dd8bb212334cb14008ddc62a436733a225949",
+      "blocs": [
+        {
+          "indices": 871,
+          "prives": 578,
+          "bord": [
+            1,
+            2,
+            3
+          ],
+          "indices_sha256": "17d2b46ad8d1587369c5b77b0b095f6610cadb6a55b96f4b119156bfe8709cc3",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 40
+    },
+    {
+      "cas": "etat",
+      "n": 12,
+      "graine": null,
+      "bord_inverse": true,
+      "ports": [
+        -12,
+        -11,
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1
+      ],
+      "occurrences": 921,
+      "dimacs_sha256": "2da2ca7b4f437b1001f0e587599dd8bb212334cb14008ddc62a436733a225949",
+      "blocs": [
+        {
+          "indices": 871,
+          "prives": 578,
+          "bord": [
+            -3,
+            -2,
+            -1
+          ],
+          "indices_sha256": "17d2b46ad8d1587369c5b77b0b095f6610cadb6a55b96f4b119156bfe8709cc3",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 40
+    },
+    {
+      "cas": "etat",
+      "n": 12,
+      "graine": 38019,
+      "bord_inverse": false,
+      "ports": [
+        -112,
+        -385,
+        6,
+        -535,
+        172,
+        -378,
+        -254,
+        516,
+        -556,
+        442,
+        -561,
+        213
+      ],
+      "occurrences": 921,
+      "dimacs_sha256": "971036fa131f684452e89cfa480fa4ef16ef640bd48adc25b14898174b97845b",
+      "blocs": [
+        {
+          "indices": 871,
+          "prives": 578,
+          "bord": [
+            -112,
+            -385,
+            6
+          ],
+          "indices_sha256": "0108c8ab15746236a0a13509b75e20f5eb7a3fbf1d34ac8d399105bdf52620d6",
+          "support": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 40
+    },
+    {
+      "cas": "etat",
+      "n": 12,
+      "graine": 38019,
+      "bord_inverse": true,
+      "ports": [
+        -213,
+        -561,
+        -442,
+        -556,
+        -516,
+        -254,
+        -378,
+        -172,
+        -535,
+        -6,
+        -385,
+        -112
+      ],
+      "occurrences": 921,
+      "dimacs_sha256": "971036fa131f684452e89cfa480fa4ef16ef640bd48adc25b14898174b97845b",
+      "blocs": [
+        {
+          "indices": 871,
+          "prives": 578,
+          "bord": [
+            -6,
+            -385,
+            -112
+          ],
+          "indices_sha256": "0108c8ab15746236a0a13509b75e20f5eb7a3fbf1d34ac8d399105bdf52620d6",
+          "support": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "tomographie": true
+        }
+      ],
+      "oui": 6,
+      "non": 10,
+      "appels_cadical": 40
+    }
+  ],
+  "stress_n3_k3": [
+    {
+      "graine": 38000,
+      "ajouts": 9,
+      "oui": 3,
+      "non": 5
+    },
+    {
+      "graine": 38001,
+      "ajouts": 6,
+      "oui": 2,
+      "non": 6
+    },
+    {
+      "graine": 38002,
+      "ajouts": 8,
+      "oui": 3,
+      "non": 5
+    },
+    {
+      "graine": 38003,
+      "ajouts": 5,
+      "oui": 2,
+      "non": 6
+    },
+    {
+      "graine": 38004,
+      "ajouts": 12,
+      "oui": 1,
+      "non": 7
+    },
+    {
+      "graine": 38005,
+      "ajouts": 10,
+      "oui": 0,
+      "non": 8
+    },
+    {
+      "graine": 38006,
+      "ajouts": 13,
+      "oui": 1,
+      "non": 7
+    },
+    {
+      "graine": 38007,
+      "ajouts": 10,
+      "oui": 1,
+      "non": 7
+    },
+    {
+      "graine": 38008,
+      "ajouts": 14,
+      "oui": 1,
+      "non": 7
+    },
+    {
+      "graine": 38009,
+      "ajouts": 8,
+      "oui": 2,
+      "non": 6
+    },
+    {
+      "graine": 38010,
+      "ajouts": 14,
+      "oui": 0,
+      "non": 8
+    },
+    {
+      "graine": 38011,
+      "ajouts": 8,
+      "oui": 2,
+      "non": 6
+    },
+    {
+      "graine": 38012,
+      "ajouts": 6,
+      "oui": 4,
+      "non": 4
+    },
+    {
+      "graine": 38013,
+      "ajouts": 9,
+      "oui": 1,
+      "non": 7
+    },
+    {
+      "graine": 38014,
+      "ajouts": 12,
+      "oui": 1,
+      "non": 7
+    },
+    {
+      "graine": 38015,
+      "ajouts": 10,
+      "oui": 0,
+      "non": 8
+    },
+    {
+      "graine": 38016,
+      "ajouts": 8,
+      "oui": 1,
+      "non": 7
+    },
+    {
+      "graine": 38017,
+      "ajouts": 15,
+      "oui": 0,
+      "non": 8
+    },
+    {
+      "graine": 38018,
+      "ajouts": 6,
+      "oui": 4,
+      "non": 4
+    },
+    {
+      "graine": 38019,
+      "ajouts": 6,
+      "oui": 2,
+      "non": 6
+    },
+    {
+      "graine": 38020,
+      "ajouts": 6,
+      "oui": 2,
+      "non": 6
+    },
+    {
+      "graine": 38021,
+      "ajouts": 5,
+      "oui": 2,
+      "non": 6
+    },
+    {
+      "graine": 38022,
+      "ajouts": 12,
+      "oui": 1,
+      "non": 7
+    },
+    {
+      "graine": 38023,
+      "ajouts": 4,
+      "oui": 2,
+      "non": 6
+    },
+    {
+      "graine": 38024,
+      "ajouts": 14,
+      "oui": 0,
+      "non": 8
+    },
+    {
+      "graine": 38025,
+      "ajouts": 7,
+      "oui": 3,
+      "non": 5
+    },
+    {
+      "graine": 38026,
+      "ajouts": 6,
+      "oui": 2,
+      "non": 6
+    },
+    {
+      "graine": 38027,
+      "ajouts": 11,
+      "oui": 1,
+      "non": 7
+    },
+    {
+      "graine": 38028,
+      "ajouts": 8,
+      "oui": 2,
+      "non": 6
+    },
+    {
+      "graine": 38029,
+      "ajouts": 8,
+      "oui": 0,
+      "non": 8
+    },
+    {
+      "graine": 38030,
+      "ajouts": 10,
+      "oui": 0,
+      "non": 8
+    },
+    {
+      "graine": 38031,
+      "ajouts": 10,
+      "oui": 1,
+      "non": 7
+    }
+  ],
+  "appels_cadical": 160
+}

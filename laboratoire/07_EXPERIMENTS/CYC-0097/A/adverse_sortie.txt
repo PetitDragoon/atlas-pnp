@@ -1,0 +1,17 @@
+(A) énumération des semi-anneaux commutatifs idempotents
+  |S|=3: 3 semi-anneaux ; |D| ≤ β₂ ≤ β partout ; décision = (N-C)/(2N-C) partout ; max|D| (n=2) < min(4, β₂) : 0 cas [] ; (S, q) avec M_q < C_q (n=2) : 0
+        répartition (β, β₂, max|D| à n=2) : {(1, 1, 1): 3}
+  |S|=4: 16 semi-anneaux ; |D| ≤ β₂ ≤ β partout ; décision = (N-C)/(2N-C) partout ; max|D| (n=2) < min(4, β₂) : 0 cas [] ; (S, q) avec M_q < C_q (n=2) : 4
+        répartition (β, β₂, max|D| à n=2) : {(1, 1, 1): 11, (2, 1, 1): 2, (2, 2, 2): 3}
+  |S|=5: 100 semi-anneaux ; |D| ≤ β₂ ≤ β partout ; décision = (N-C)/(2N-C) partout ; max|D| (n=2) < min(4, β₂) : 0 cas [] ; (S, q) avec M_q < C_q (n=2) : 42
+        répartition (β, β₂, max|D| à n=2) : {(1, 1, 1): 46, (2, 1, 1): 27, (2, 2, 2): 27}
+(B) 𝒵 non symétriques : minoration contre tous les arbres adaptatifs
+  4 semi-anneaux × 25 ensembles 𝒵 × q = 1, 2, 3 : erreur bayésienne = (1-κ)/(2-κ) partout
+(C) contre-exemples, n = 2, N = 4
+  3 points cohérents: C_1 = 1, κ_1 = 0, erreur = 1/2
+  4 points cohérents: C_1 = 1, κ_1 = 1/4, erreur = 3/7
+  𝔹², z1 = (((1, 1), (0, 0)), ((1, 0), (0, 1))) : D(z1) = [(0, 0), (0, 1)]
+  familles {00,01},{10},{11}: C_1 = 2, κ_1 = 1/3, erreur = 2/5
+  familles {00,01},{10,11}: C_1 = 2, κ_1 = 1/2, erreur = 1/3
+(D) 𝔹³ (β₂ = 3), n = 2 : la borne min(N, β₂) est-elle atteinte ?
+  β = 3, β₂ = 3, max|D| n=1 : 2, n=2 : 3 ; n=2, q=1 : (C, M, M', erreur restitution) = (3, 3, 4, Fraction(1, 5))

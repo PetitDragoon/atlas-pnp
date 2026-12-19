@@ -1,0 +1,5 @@
+262 lignes ; énoncés numérotés couverts 0/0
+ligne 143 ([classification des surfaces compactes et reconnaissance de la sphère]) : code MSC 57N05 inexistant, remplacé par ?
+ligne 146 ([densité locale conjecturée des nombres premiers]) : type « approximation » hors liste
+ligne 206 (Mordell conjecture) : code MSC Géométrisation inexistant, remplacé par ?
+ligne 250 (Hamiltonian form (2)) : type « transformation » hors liste

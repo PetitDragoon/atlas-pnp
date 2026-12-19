@@ -1,0 +1,16 @@
+# CYC-0051 · Réponse à la contradiction
+
+Cette réponse accompagne la démonstration scellée sous l’empreinte SHA-256 `8dd7ce84299aaca2fe2d620370b13ec575f732c5cc13450f6bcb86e4a538ec64`. Le tableau des quatre énoncés se lit comme suit, en corrigeant ses marques typographiques. [Démonstration](../DRAFTS/CYC-0051.md)
+
+| Famille | Coût de tout DAG réfutant | Coût d’au moins un DAG réfutant |
+|---|---:|---:|
+| Surjection sur g cœurs | ≥ g | ≤ g |
+| Axes privés, pivot commun −+−+ | ≥ 2k | ≤ 2k |
+
+**Littéraux conservés par restriction.** Je corrige « perdait un littéral libre » dans le paragraphe des minorations. Une clause survit lorsque la restriction ne satisfait aucun de ses littéraux. Son résidu conserve tous ses littéraux libres et retire tout littéral fixé faux. Si une quaternaire survivante contient un littéral fixé faux, son résidu a largeur au plus trois. La contradiction à la table force donc l’existence d’une quaternaire ancestrale dont les quatre variables *sont libres*. Les définitions `Survives` et `residual`, puis le lemme `free_quaternary`, emploient ce sens. [Restriction formelle](../../06_LEAN/CYC-0051/Restriction.lean)
+
+**Surjectivité.** Prenons k = 3 et affectons les six gardes au cœur 0 dans un ensemble de deux cœurs. La réfutation de la famille à un cœur utilise les mêmes 30 axiomes du cœur 0 et les mêmes 24 axiomes de gardes. Elle reste valide après ajout des 30 axiomes du cœur 1. Ses parents, ses étiquettes et son vide désigné sont identiques, donc son coût reste 1. Ce témoin réfute le minorant 2 pour cette variante hors de la cible. Dans la preuve universelle, la surjectivité sert à choisir une garde dans chaque classe. La majoration, qui autorise une étiquette par cœur, se démontre même lorsqu’un cœur ne porte aucune garde. [Minoration par représentants](../../06_LEAN/CYC-0051/Separate51.lean) · [Majoration](../../06_LEAN/CYC-0051/Construction.lean)
+
+**Renommages et pivot commun.** Pour un cœur fixé, les quatre axes et les quinze pivots se transportent injectivement. Cette propriété préserve les oppositions et l’arité de chaque résolution locale. Dans la seconde famille, le même nom global apparaît dans des cœurs différents à la signature −+−+. La construction réutilise le certificat séparément dans chaque cœur. Pour le minorant, les deux moitiés correspondantes d’un bloc extérieur sont satisfaites par les axes au repos, quelle que soit la valeur du pivot. Celui-ci peut donc rester libre. Comme deux restrictions ne partagent au plus que ce nom libre, elles ne peuvent recevoir la même quaternaire. Cette vérification utilise à la fois la neutralité de la cellule et la séparation des axes. [Injectivité locale](../../06_LEAN/CYC-0051/Construction.lean) · [Neutralité dans les cellules extérieures](../../06_LEAN/CYC-0051/Cells51.lean) · [Séparation des supports](../../06_LEAN/CYC-0051/Separate51.lean)
+
+**Mesure du coût.** Après la sélection des ancêtres quaternaires du vide, `cost` extrait les étiquettes puis les dédoublonne. La compilation peut émettre plusieurs fois une sous-dérivation. Toutes les quaternaires qu’elle émet appartiennent à la liste certifiée des étiquettes de cœur, de longueur g ou 2k. Le majorant compte ainsi les clauses distinctes exigées par l’énoncé. [Coût](../../06_LEAN/CYC-0051/Base51.lean) · [Compilation et majorant](../../06_LEAN/CYC-0051/Compile51.lean)

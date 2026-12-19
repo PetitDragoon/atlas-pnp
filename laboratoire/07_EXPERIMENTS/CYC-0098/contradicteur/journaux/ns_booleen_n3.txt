@@ -1,0 +1,12 @@
+p=3 n=3 N=4 booleen A=[[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+  D=2: aucun certificat (generateurs 16, pivots 16, 0.0 s)
+  D=3: aucun certificat (generateurs 400, pivots 400, 0.0 s)
+  D=4: aucun certificat (generateurs 4816, pivots 4696, 0.0 s)
+  D=5: aucun certificat (generateurs 37200, pivots 33732, 0.2 s)
+  D=6: CERTIFICAT (generateurs 60473, pivots 54011, 0.3 s)
+p=5 n=3 N=4 booleen A=[[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+  D=2: aucun certificat (generateurs 16, pivots 16, 0.0 s)
+  D=3: aucun certificat (generateurs 400, pivots 400, 0.0 s)
+  D=4: aucun certificat (generateurs 4816, pivots 4696, 0.0 s)
+  D=5: aucun certificat (generateurs 37200, pivots 33732, 0.2 s)
+  D=6: CERTIFICAT (generateurs 60473, pivots 54011, 0.3 s)

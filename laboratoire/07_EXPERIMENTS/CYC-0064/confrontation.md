@@ -1,0 +1,7 @@
+# Confrontation des trois explorations
+
+Les trois rapports ont été gelés avant leur ouverture. A, C et la direction ont construit le même graphe auxiliaire. Le choix des quatorze colonnes communes conserve le profil, accepte des variations de poids et sépare les deux affectations possibles des colonnes 0 et 10. Ce recoupement porte sur la même routine historique de partition et de transfert. A relie deux témoins concrets aux masques égaux. C relie les classes à une orientation de poids extrême. La direction marque séparément la présence du poids 1 et du poids 15 dans les composantes, ce qui confirme que les deux destinations sont possibles dans chacune. Les deux conclusions reposent sur le relevage depuis tout représentant des classes visitées. [A](a.md) · [C](c.md) · [Calcul de la direction](profil.cpp)
+
+B compte indépendamment les mots complets à bords prescrits avec des matrices de ligne et retrouve les effectifs des deux affectations. Il contrôle le dénominateur sans utiliser de cycles ni de partitions. À la confrontation on distingue deux mécanismes, le quotient permettant le raccord avec deux choix de sorties, et le dénombrement direct. Les trois équipes utilisent la même famille de modèles. [B](b.md)
+
+La rédaction retient le verdict de couverture exhaustive. Le chemin à profil constant jusqu’à l’un des deux témoins, suivi du suffixe en quatre pas, et la minoration de CYC-0059 déterminent aussi le pic minimal de désaccord jusqu’au premier alignement. Cette conséquence ne fixe pas la longueur de la préparation.

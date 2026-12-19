@@ -1,0 +1,6 @@
+166 lignes ; énoncés numérotés couverts 0/0
+ligne 15 (Möbius band / Möbius strip) : code MSC 57N05 inexistant, remplacé par ?
+ligne 74 ([représentation algébrique des circuits de commutation]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 111 (Jordan curve theorem) : code MSC 57N05 inexistant, remplacé par ?
+ligne 112 (Jordan–Schönflies theorem) : code MSC 57N05 inexistant, remplacé par ?
+ligne 139 (higher-order predicate calculus) : code MSC 03B15 inexistant, remplacé par ?

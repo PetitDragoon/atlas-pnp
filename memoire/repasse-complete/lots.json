@@ -1,0 +1,904 @@
+[
+ {
+  "sorte": "resolution",
+  "fiches": [
+   "fiches/2026-11-29-methode-polynomiale.md",
+   "fiches/2026-11-29-resolution-cap-set-par-le-rang.md",
+   "fiches/2026-11-29-resolution-kakeya-sur-les-corps-finis.md",
+   "fiches/2026-11-29-resolution-sensibilite-par-le-spectre.md",
+   "fiches/2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique.md",
+   "fiches/2026-12-01-methode-geometrie-de-la-complexite.md",
+   "fiches/2026-12-01-methode-magnification.md",
+   "fiches/2026-12-01-methode-verification-locale.md"
+  ],
+  "lot": 1
+ },
+ {
+  "sorte": "resolution",
+  "fiches": [
+   "fiches/2026-12-01-resolution-ip-pspace-par-l-arithmetisation.md",
+   "fiches/2026-12-01-resolution-maexp-hors-de-ppoly.md",
+   "fiches/2026-12-01-resolution-navier-stokes-explosion-avec-force-lisse.md",
+   "fiches/2026-12-01-resolution-riemann-par-releves-theta-iteres.md"
+  ],
+  "lot": 2
+ },
+ {
+  "sorte": "blocage",
+  "fiches": [
+   "fiches/2026-11-29-blocage-borne-a-toute-longueur.md",
+   "fiches/2026-11-29-blocage-certificat-qui-paie-les-recouvrements.md",
+   "fiches/2026-11-29-blocage-indiscernables-seulement-sans-noms.md",
+   "fiches/2026-11-29-blocage-point-d-appui-qui-grandit.md"
+  ],
+  "lot": 3
+ },
+ {
+  "sorte": "fond",
+  "fiches": [
+   "fiches/01-probleme.md",
+   "fiches/02-relativisation.md",
+   "fiches/04-algebrisation.md",
+   "fiches/05-circuits.md",
+   "fiches/06-williams.md",
+   "fiches/07-magnification.md",
+   "fiches/08-comptage-bornes.md",
+   "fiches/09-complexite-preuves.md",
+   "fiches/10-parites.md",
+   "fiches/11-sat-sous-exponentiel.md",
+   "fiches/13-decouverte-ia.md",
+   "fiches/14-limites-compression.md",
+   "fiches/15-controles-representation.md",
+   "fiches/16-coupures-affines.md",
+   "fiches/17-clauses-mixtes.md"
+  ],
+  "lot": 4
+ },
+ {
+  "sorte": "fond",
+  "fiches": [
+   "fiches/18-audit-formel.md",
+   "fiches/19-comptage-structure.md",
+   "fiches/20-recette-laboratoire.md",
+   "fiches/22-fusion-clauses-parites.md",
+   "fiches/23-largeur-clique-privee.md",
+   "fiches/24-comptage-clique-privee.md",
+   "fiches/25-promesse-magnification.md",
+   "fiches/26-recurrence-tests-et-largeur.md",
+   "fiches/27-gap-mcsp-portes-non-affines.md",
+   "fiches/28-supports-sat-par-resolution.md",
+   "fiches/29-fusion-projection-diagrammes-sat.md",
+   "fiches/30-certificats-affines-gap-mcsp.md",
+   "fiches/31-partage-certificats-gap-mcsp.md",
+   "fiches/32-choisir-arbre-et-supports.md",
+   "fiches/33-partitions-affines-tables-oui.md"
+  ],
+  "lot": 5
+ },
+ {
+  "sorte": "fond",
+  "fiches": [
+   "fiches/34-gain-partage-simplexe-gap-mcsp.md",
+   "fiches/35-compression-non-constante-aux-fusions.md",
+   "fiches/36-distinction-tables-masquees-gap-mcsp.md",
+   "fiches/38-quotient-et-tests-tables-masquees.md",
+   "fiches/40-masque-quadratique-du-quotient-affine.md",
+   "fiches/41-substituer-les-copies-avant-parite.md",
+   "fiches/42-deux-avantages-au-meme-n.md",
+   "fiches/43-cristallographie-tomographie-et-sat.md",
+   "fiches/45-reperer-le-bloc-cache.md",
+   "fiches/46-recabler-le-compteur-de-parite.md",
+   "fiches/47-localiser-le-compteur-par-ses-quatre-fils.md",
+   "fiches/48-masses-des-profils-quadratiques-cubiques.md",
+   "fiches/49-parite-par-groupes-de-portes.md",
+   "fiches/50-effectifs-et-frequences-des-profils.md",
+   "fiches/52-collisions-du-profil-cubique.md"
+  ],
+  "lot": 6
+ },
+ {
+  "sorte": "fond",
+  "fiches": [
+   "fiches/53-autarcies-privees-et-parite.md",
+   "fiches/54-loi-du-poids-cubique-dans-la-boule.md",
+   "fiches/55-masquer-les-binaires-du-tore.md",
+   "fiches/56-autarcie-du-tore-sous-clauses-impliquees.md",
+   "fiches/58-tores-croissants-et-directions.md",
+   "fiches/59-cloture-tores-comptage-signe.md",
+   "fiches/60-decision-du-bord-et-cout-du-retrait.md",
+   "fiches/61-binaires-et-tomographie-du-cycle-attache.md",
+   "fiches/62-composantes-privees-et-projection-par-resolution.md",
+   "fiches/63-etats-partages-et-verdict-conditionnel.md",
+   "fiches/64-recollement-des-blocs-et-decision-par-parite.md",
+   "fiches/65-projection-des-arbres-de-clauses.md",
+   "fiches/66-precision-decision-compteur-de-zeros.md",
+   "fiches/67-selection-deterministe-des-controles.md",
+   "fiches/68-sparsification-partition-et-recouvrement.md"
+  ],
+  "lot": 7
+ },
+ {
+  "sorte": "fond",
+  "fiches": [
+   "fiches/69-existence-et-annulations-dans-la-contraction.md"
+  ],
+  "lot": 8
+ },
+ {
+  "sorte": "veille",
+  "fiches": [
+   "fiches/45ck-p-np-research/README.md",
+   "fiches/khanukov-p-np2/README.md",
+   "fiches/veille-cikp-2008/README.md",
+   "fiches/veille-hirahara-2018/README.md",
+   "fiches/veille-pequalnp-a167/README.md"
+  ],
+  "lot": 9
+ },
+ {
+  "sorte": "veille",
+  "fiches": [
+   "fiches/veille-pequalnp-a169/README.md"
+  ],
+  "lot": 10
+ },
+ {
+  "sorte": "laboratoire",
+  "fiches": [
+   "fiches/2026-11-28-autarcies-par-occurrences-binaires.md",
+   "fiches/2026-11-28-biais-cubique-et-paires.md",
+   "fiches/2026-11-28-cercle-cache-et-regles-transversales.md",
+   "fiches/2026-11-28-cercle-et-trio-de-regles.md",
+   "fiches/2026-11-28-couplage-par-masques-cubiques.md",
+   "fiches/2026-11-28-desequilibre-pondere-cibles-unilaterales.md",
+   "fiches/2026-11-28-deux-lampes-equilibrees.md",
+   "fiches/2026-11-28-deux-minima-sur-base-2cnf-minimale.md",
+   "fiches/2026-11-28-deux-voisins-apres-coupure.md",
+   "fiches/2026-11-28-ecarts-de-degres-du-reste-cubique.md",
+   "fiches/2026-11-28-gap-mcsp-restriction-entre-longueurs.md",
+   "fiches/2026-11-28-garantie-decoupage-et-quota.md",
+   "fiches/2026-11-28-glace-apres-propagation.md",
+   "fiches/2026-11-28-glace-barriere-du-desaccord.md",
+   "fiches/2026-11-28-glace-connexite-globale-au-plafond-huit.md"
+  ],
+  "lot": 11
+ },
+ {
+  "sorte": "laboratoire",
+  "fiches": [
+   "fiches/2026-11-28-glace-huit-lectures-toutes-periodes.md",
+   "fiches/2026-11-28-glace-minimum-huit-periode-quatre.md",
+   "fiches/2026-11-28-glace-ponderee-seuil-trois-etats.md",
+   "fiches/2026-11-28-glace-raccord-du-profil-0401.md",
+   "fiches/2026-11-28-glace-seuil-cycles-deux-orientations.md",
+   "fiches/2026-11-28-intervalle-collectif-par-restrictions.md",
+   "fiches/2026-11-28-lean-deux-minima-quaternaires.md",
+   "fiches/2026-11-28-marge-stricte-couverture-support-masque.md",
+   "fiches/2026-11-28-masse-des-sources-a-controles-multiples.md",
+   "fiches/2026-11-28-masse-et-compensation-des-classes-fortes.md",
+   "fiches/2026-11-28-masse-relative-et-somme-signee.md",
+   "fiches/2026-11-28-orientations-49-50.md",
+   "fiches/2026-11-28-panorama-p-contre-np.md",
+   "fiches/2026-11-28-parite-deux-clauses-impliquees.md",
+   "fiches/2026-11-28-partage-interne-et-deductions-quaternaires.md"
+  ],
+  "lot": 12
+ },
+ {
+  "sorte": "laboratoire",
+  "fiches": [
+   "fiches/2026-11-28-pequalnp-circuits-coupures-et-parites.md",
+   "fiches/2026-11-28-plusieurs-fils-du-compteur.md",
+   "fiches/2026-11-28-quigley-minimum-largeur-quatre.md",
+   "fiches/2026-11-28-regles-ternaires-dans-la-nature.md",
+   "fiches/2026-11-28-solde-du-complement-par-degre.md",
+   "fiches/2026-11-28-solde-du-passage-au-rayon-prescrit.md",
+   "fiches/2026-11-28-solde-signe-et-selecteurs-biaises.md",
+   "fiches/2026-11-28-solveur-quotas-et-branchements.md",
+   "fiches/2026-11-28-surcout-et-composantes-xor-des-pivots.md",
+   "fiches/2026-11-28-transferts-entre-cycles.md",
+   "fiches/2026-11-29-bibliotheque-transversale-des-methodes.md",
+   "fiches/2026-11-29-compter-sur-le-cercle-est-difficile.md",
+   "fiches/2026-11-29-contre-audit-du-contour-et-des-croisements.md",
+   "fiches/2026-11-29-detecteur-unilateral-boules-et-circuits.md",
+   "fiches/2026-11-29-deux-preuves-de-vp-vnp-par-la-methode.md"
+  ],
+  "lot": 13
+ },
+ {
+  "sorte": "laboratoire",
+  "fiches": [
+   "fiches/2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits.md",
+   "fiches/2026-11-29-formes-de-p-contre-np.md",
+   "fiches/2026-11-29-glace-connexite-periode-six.md",
+   "fiches/2026-11-29-glace-couverture-des-720-profils.md",
+   "fiches/2026-11-29-glace-decagones-et-connexite-de-la-fibre.md",
+   "fiches/2026-11-29-glace-mobilite-au-plafond-douze.md",
+   "fiches/2026-11-29-la-forme-logique-sur-les-cercles.md",
+   "fiches/2026-11-29-le-degre-du-certificat-croit-avec-le-cercle.md",
+   "fiches/2026-11-29-le-lemme-de-forcage-verifie-par-lean.md",
+   "fiches/2026-11-29-les-grilles-de-parites-et-la-forme-logique.md",
+   "fiches/2026-11-29-pequalnp-organisation-du-travail-et-memoire.md",
+   "fiches/2026-11-29-problemes-a-promesse-booleens-etat-de-l-art.md",
+   "fiches/2026-11-29-prouver-une-absence.md",
+   "fiches/2026-11-29-quatre-pistes-de-transformation-etat-de-l-art.md",
+   "fiches/2026-11-29-symetries-des-contraintes-du-carnet.md"
+  ],
+  "lot": 14
+ },
+ {
+  "sorte": "laboratoire",
+  "fiches": [
+   "fiches/2026-11-29-un-couple-a-promesse-classe-difficile.md",
+   "fiches/2026-12-02-influence-bornee-suffit-pour-le-cas-16.md"
+  ],
+  "lot": 15
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-001/README.md",
+   "fiches/openai-math-002/README.md",
+   "fiches/openai-math-003/README.md",
+   "fiches/openai-math-004/README.md",
+   "fiches/openai-math-006/README.md",
+   "fiches/openai-math-007/README.md",
+   "fiches/openai-math-008/README.md",
+   "fiches/openai-math-009/README.md",
+   "fiches/openai-math-010/README.md",
+   "fiches/openai-math-011/README.md"
+  ],
+  "lot": 16
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-012/README.md",
+   "fiches/openai-math-013/README.md",
+   "fiches/openai-math-014/README.md",
+   "fiches/openai-math-015/README.md",
+   "fiches/openai-math-016/README.md",
+   "fiches/openai-math-017/README.md",
+   "fiches/openai-math-018/README.md",
+   "fiches/openai-math-019/README.md",
+   "fiches/openai-math-020/README.md",
+   "fiches/openai-math-021/README.md"
+  ],
+  "lot": 17
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-022/README.md",
+   "fiches/openai-math-023/README.md",
+   "fiches/openai-math-024/README.md",
+   "fiches/openai-math-025/README.md",
+   "fiches/openai-math-026/README.md",
+   "fiches/openai-math-027/README.md",
+   "fiches/openai-math-029/README.md",
+   "fiches/openai-math-030/README.md",
+   "fiches/openai-math-031/README.md",
+   "fiches/openai-math-032/README.md"
+  ],
+  "lot": 18
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-033/README.md",
+   "fiches/openai-math-034/README.md",
+   "fiches/openai-math-035/README.md",
+   "fiches/openai-math-036/README.md",
+   "fiches/openai-math-037/README.md",
+   "fiches/openai-math-038/README.md",
+   "fiches/openai-math-039/README.md",
+   "fiches/openai-math-040/README.md",
+   "fiches/openai-math-042/README.md",
+   "fiches/openai-math-043/README.md"
+  ],
+  "lot": 19
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-044/README.md",
+   "fiches/openai-math-046/README.md",
+   "fiches/openai-math-047/README.md",
+   "fiches/openai-math-048/README.md",
+   "fiches/openai-math-049/README.md",
+   "fiches/openai-math-050/README.md",
+   "fiches/openai-math-051/README.md",
+   "fiches/openai-math-052/README.md",
+   "fiches/openai-math-053/README.md",
+   "fiches/openai-math-054/README.md"
+  ],
+  "lot": 20
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-055/README.md",
+   "fiches/openai-math-056/README.md",
+   "fiches/openai-math-057/README.md",
+   "fiches/openai-math-058/README.md",
+   "fiches/openai-math-059/README.md",
+   "fiches/openai-math-060/README.md",
+   "fiches/openai-math-062/README.md",
+   "fiches/openai-math-063/README.md",
+   "fiches/openai-math-064/README.md",
+   "fiches/openai-math-065/README.md"
+  ],
+  "lot": 21
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-066/README.md",
+   "fiches/openai-math-067/README.md",
+   "fiches/openai-math-068/README.md",
+   "fiches/openai-math-069/README.md",
+   "fiches/openai-math-071/README.md",
+   "fiches/openai-math-072/README.md",
+   "fiches/openai-math-073/README.md",
+   "fiches/openai-math-074/README.md",
+   "fiches/openai-math-075/README.md",
+   "fiches/openai-math-076/README.md"
+  ],
+  "lot": 22
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-077/README.md",
+   "fiches/openai-math-079/README.md",
+   "fiches/openai-math-080/README.md",
+   "fiches/openai-math-081/README.md",
+   "fiches/openai-math-082/README.md",
+   "fiches/openai-math-083/README.md",
+   "fiches/openai-math-084/README.md",
+   "fiches/openai-math-085/README.md",
+   "fiches/openai-math-086/README.md",
+   "fiches/openai-math-087/README.md"
+  ],
+  "lot": 23
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-088/README.md",
+   "fiches/openai-math-089/README.md",
+   "fiches/openai-math-090/README.md",
+   "fiches/openai-math-091/README.md",
+   "fiches/openai-math-092/README.md",
+   "fiches/openai-math-093/README.md",
+   "fiches/openai-math-094/README.md",
+   "fiches/openai-math-095/README.md",
+   "fiches/openai-math-096/README.md",
+   "fiches/openai-math-097/README.md"
+  ],
+  "lot": 24
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-098/README.md",
+   "fiches/openai-math-099/README.md",
+   "fiches/openai-math-100/README.md",
+   "fiches/openai-math-101/README.md",
+   "fiches/openai-math-102/README.md",
+   "fiches/openai-math-103/README.md",
+   "fiches/openai-math-104/README.md",
+   "fiches/openai-math-105/README.md",
+   "fiches/openai-math-106/README.md",
+   "fiches/openai-math-107/README.md"
+  ],
+  "lot": 25
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-108/README.md",
+   "fiches/openai-math-109/README.md",
+   "fiches/openai-math-110/README.md",
+   "fiches/openai-math-111/README.md",
+   "fiches/openai-math-112/README.md",
+   "fiches/openai-math-113/README.md",
+   "fiches/openai-math-114/README.md",
+   "fiches/openai-math-115/README.md",
+   "fiches/openai-math-116/README.md",
+   "fiches/openai-math-117/README.md"
+  ],
+  "lot": 26
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-118/README.md",
+   "fiches/openai-math-119/README.md",
+   "fiches/openai-math-120/README.md",
+   "fiches/openai-math-121/README.md",
+   "fiches/openai-math-122/README.md",
+   "fiches/openai-math-124/README.md",
+   "fiches/openai-math-125/README.md",
+   "fiches/openai-math-126/README.md",
+   "fiches/openai-math-128/README.md",
+   "fiches/openai-math-131/README.md"
+  ],
+  "lot": 27
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-132/README.md",
+   "fiches/openai-math-133/README.md",
+   "fiches/openai-math-134/README.md",
+   "fiches/openai-math-135/README.md",
+   "fiches/openai-math-136/README.md",
+   "fiches/openai-math-137/README.md",
+   "fiches/openai-math-138/README.md",
+   "fiches/openai-math-139/README.md",
+   "fiches/openai-math-140/README.md",
+   "fiches/openai-math-141/README.md"
+  ],
+  "lot": 28
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-142/README.md",
+   "fiches/openai-math-143/README.md",
+   "fiches/openai-math-144/README.md",
+   "fiches/openai-math-145/README.md",
+   "fiches/openai-math-146/README.md",
+   "fiches/openai-math-147/README.md",
+   "fiches/openai-math-148/README.md",
+   "fiches/openai-math-149/README.md",
+   "fiches/openai-math-150/README.md",
+   "fiches/openai-math-151/README.md"
+  ],
+  "lot": 29
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-152/README.md",
+   "fiches/openai-math-153/README.md",
+   "fiches/openai-math-154/README.md",
+   "fiches/openai-math-155/README.md",
+   "fiches/openai-math-156/README.md",
+   "fiches/openai-math-157/README.md",
+   "fiches/openai-math-158/README.md",
+   "fiches/openai-math-159/README.md",
+   "fiches/openai-math-160/README.md",
+   "fiches/openai-math-161/README.md"
+  ],
+  "lot": 30
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-162/README.md",
+   "fiches/openai-math-164/README.md",
+   "fiches/openai-math-165/README.md",
+   "fiches/openai-math-166/README.md",
+   "fiches/openai-math-167/README.md",
+   "fiches/openai-math-168/README.md",
+   "fiches/openai-math-169/README.md",
+   "fiches/openai-math-170/README.md",
+   "fiches/openai-math-171/README.md",
+   "fiches/openai-math-172/README.md"
+  ],
+  "lot": 31
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-173/README.md",
+   "fiches/openai-math-174/README.md",
+   "fiches/openai-math-175/README.md",
+   "fiches/openai-math-176/README.md",
+   "fiches/openai-math-177/README.md",
+   "fiches/openai-math-178/README.md",
+   "fiches/openai-math-179/README.md",
+   "fiches/openai-math-180/README.md",
+   "fiches/openai-math-181/README.md",
+   "fiches/openai-math-182/README.md"
+  ],
+  "lot": 32
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-183/README.md",
+   "fiches/openai-math-184/README.md",
+   "fiches/openai-math-185/README.md",
+   "fiches/openai-math-186/README.md",
+   "fiches/openai-math-187/README.md",
+   "fiches/openai-math-188/README.md",
+   "fiches/openai-math-189/README.md",
+   "fiches/openai-math-190/README.md",
+   "fiches/openai-math-191/README.md",
+   "fiches/openai-math-192/README.md"
+  ],
+  "lot": 33
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-193/README.md",
+   "fiches/openai-math-194/README.md",
+   "fiches/openai-math-195/README.md",
+   "fiches/openai-math-196/README.md",
+   "fiches/openai-math-197/README.md",
+   "fiches/openai-math-198/README.md",
+   "fiches/openai-math-200/README.md",
+   "fiches/openai-math-201/README.md",
+   "fiches/openai-math-202/README.md",
+   "fiches/openai-math-203/README.md"
+  ],
+  "lot": 34
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-204/README.md",
+   "fiches/openai-math-205/README.md",
+   "fiches/openai-math-206/README.md",
+   "fiches/openai-math-207/README.md",
+   "fiches/openai-math-208/README.md",
+   "fiches/openai-math-209/README.md",
+   "fiches/openai-math-210/README.md",
+   "fiches/openai-math-211/README.md",
+   "fiches/openai-math-212/README.md",
+   "fiches/openai-math-213/README.md"
+  ],
+  "lot": 35
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-214/README.md",
+   "fiches/openai-math-215/README.md",
+   "fiches/openai-math-216/README.md",
+   "fiches/openai-math-217/README.md",
+   "fiches/openai-math-218/README.md",
+   "fiches/openai-math-219/README.md",
+   "fiches/openai-math-220/README.md",
+   "fiches/openai-math-221/README.md",
+   "fiches/openai-math-222/README.md",
+   "fiches/openai-math-223/README.md"
+  ],
+  "lot": 36
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-224/README.md",
+   "fiches/openai-math-225/README.md",
+   "fiches/openai-math-226/README.md",
+   "fiches/openai-math-227/README.md",
+   "fiches/openai-math-228/README.md",
+   "fiches/openai-math-229/README.md",
+   "fiches/openai-math-230/README.md",
+   "fiches/openai-math-231/README.md",
+   "fiches/openai-math-232/README.md",
+   "fiches/openai-math-233/README.md"
+  ],
+  "lot": 37
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-234/README.md",
+   "fiches/openai-math-235/README.md",
+   "fiches/openai-math-236/README.md",
+   "fiches/openai-math-237/README.md",
+   "fiches/openai-math-238/README.md",
+   "fiches/openai-math-239/README.md",
+   "fiches/openai-math-240/README.md",
+   "fiches/openai-math-241/README.md",
+   "fiches/openai-math-242/README.md",
+   "fiches/openai-math-243/README.md"
+  ],
+  "lot": 38
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-244/README.md",
+   "fiches/openai-math-245/README.md",
+   "fiches/openai-math-246/README.md",
+   "fiches/openai-math-247/README.md",
+   "fiches/openai-math-248/README.md",
+   "fiches/openai-math-249/README.md",
+   "fiches/openai-math-250/README.md",
+   "fiches/openai-math-251/README.md",
+   "fiches/openai-math-252/README.md",
+   "fiches/openai-math-254/README.md"
+  ],
+  "lot": 39
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-255/README.md",
+   "fiches/openai-math-256/README.md",
+   "fiches/openai-math-257/README.md",
+   "fiches/openai-math-258/README.md",
+   "fiches/openai-math-259/README.md",
+   "fiches/openai-math-260/README.md",
+   "fiches/openai-math-261/README.md",
+   "fiches/openai-math-262/README.md",
+   "fiches/openai-math-263/README.md",
+   "fiches/openai-math-264/README.md"
+  ],
+  "lot": 40
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-265/README.md",
+   "fiches/openai-math-266/README.md",
+   "fiches/openai-math-267/README.md",
+   "fiches/openai-math-268/README.md",
+   "fiches/openai-math-270/README.md",
+   "fiches/openai-math-271/README.md",
+   "fiches/openai-math-273/README.md",
+   "fiches/openai-math-274/README.md",
+   "fiches/openai-math-275/README.md",
+   "fiches/openai-math-276/README.md"
+  ],
+  "lot": 41
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-278/README.md",
+   "fiches/openai-math-279/README.md",
+   "fiches/openai-math-280/README.md",
+   "fiches/openai-math-281/README.md",
+   "fiches/openai-math-282/README.md",
+   "fiches/openai-math-283/README.md",
+   "fiches/openai-math-284/README.md",
+   "fiches/openai-math-285/README.md",
+   "fiches/openai-math-286/README.md",
+   "fiches/openai-math-287/README.md"
+  ],
+  "lot": 42
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-288/README.md",
+   "fiches/openai-math-289/README.md",
+   "fiches/openai-math-290/README.md",
+   "fiches/openai-math-291/README.md",
+   "fiches/openai-math-292/README.md",
+   "fiches/openai-math-294/README.md",
+   "fiches/openai-math-295/README.md",
+   "fiches/openai-math-296/README.md",
+   "fiches/openai-math-297/README.md",
+   "fiches/openai-math-298/README.md"
+  ],
+  "lot": 43
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-299/README.md",
+   "fiches/openai-math-300/README.md",
+   "fiches/openai-math-301/README.md",
+   "fiches/openai-math-302/README.md",
+   "fiches/openai-math-303/README.md",
+   "fiches/openai-math-304/README.md",
+   "fiches/openai-math-305/README.md",
+   "fiches/openai-math-306/README.md",
+   "fiches/openai-math-307/README.md",
+   "fiches/openai-math-308/README.md"
+  ],
+  "lot": 44
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-309/README.md",
+   "fiches/openai-math-310/README.md",
+   "fiches/openai-math-311/README.md",
+   "fiches/openai-math-312/README.md",
+   "fiches/openai-math-313/README.md",
+   "fiches/openai-math-314/README.md",
+   "fiches/openai-math-315/README.md",
+   "fiches/openai-math-316/README.md",
+   "fiches/openai-math-317/README.md",
+   "fiches/openai-math-318/README.md"
+  ],
+  "lot": 45
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-319/README.md",
+   "fiches/openai-math-320/README.md",
+   "fiches/openai-math-321/README.md",
+   "fiches/openai-math-322/README.md",
+   "fiches/openai-math-323/README.md",
+   "fiches/openai-math-324/README.md",
+   "fiches/openai-math-325/README.md",
+   "fiches/openai-math-326/README.md",
+   "fiches/openai-math-327/README.md",
+   "fiches/openai-math-328/README.md"
+  ],
+  "lot": 46
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-329/README.md",
+   "fiches/openai-math-330/README.md",
+   "fiches/openai-math-331/README.md",
+   "fiches/openai-math-332/README.md",
+   "fiches/openai-math-333/README.md",
+   "fiches/openai-math-334/README.md",
+   "fiches/openai-math-335/README.md",
+   "fiches/openai-math-336/README.md",
+   "fiches/openai-math-337/README.md",
+   "fiches/openai-math-338/README.md"
+  ],
+  "lot": 47
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-339/README.md",
+   "fiches/openai-math-340/README.md",
+   "fiches/openai-math-341/README.md",
+   "fiches/openai-math-342/README.md",
+   "fiches/openai-math-343/README.md",
+   "fiches/openai-math-344/README.md",
+   "fiches/openai-math-345/README.md",
+   "fiches/openai-math-346/README.md",
+   "fiches/openai-math-347/README.md",
+   "fiches/openai-math-348/README.md"
+  ],
+  "lot": 48
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-349/README.md",
+   "fiches/openai-math-350/README.md",
+   "fiches/openai-math-351/README.md",
+   "fiches/openai-math-352/README.md",
+   "fiches/openai-math-353/README.md",
+   "fiches/openai-math-354/README.md",
+   "fiches/openai-math-355/README.md",
+   "fiches/openai-math-356/README.md",
+   "fiches/openai-math-357/README.md",
+   "fiches/openai-math-358/README.md"
+  ],
+  "lot": 49
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-359/README.md",
+   "fiches/openai-math-360/README.md",
+   "fiches/openai-math-361/README.md",
+   "fiches/openai-math-362/README.md",
+   "fiches/openai-math-363/README.md",
+   "fiches/openai-math-364/README.md",
+   "fiches/openai-math-365/README.md",
+   "fiches/openai-math-366/README.md",
+   "fiches/openai-math-367/README.md",
+   "fiches/openai-math-368/README.md"
+  ],
+  "lot": 50
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-369/README.md",
+   "fiches/openai-math-370/README.md",
+   "fiches/openai-math-371/README.md",
+   "fiches/openai-math-372/README.md",
+   "fiches/openai-math-373/README.md",
+   "fiches/openai-math-374/README.md",
+   "fiches/openai-math-375/README.md",
+   "fiches/openai-math-376/README.md",
+   "fiches/openai-math-377/README.md",
+   "fiches/openai-math-378/README.md"
+  ],
+  "lot": 51
+ },
+ {
+  "sorte": "famille",
+  "fiches": [
+   "fiches/openai-math-379/README.md",
+   "fiches/openai-math-380/README.md"
+  ],
+  "lot": 52
+ },
+ {
+  "sorte": "complement",
+  "fiches": [
+   "fiches/03-preuves-naturelles.md",
+   "fiches/12-vp-vnp.md",
+   "fiches/2026-11-28-annulation-commune-aux-cibles.md",
+   "fiches/2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee.md",
+   "fiches/2026-11-28-blocage-plafond-sous-le-seuil-de-magnification.md",
+   "fiches/2026-11-28-blocage-somme-signee-sans-annulation.md",
+   "fiches/2026-11-28-blocs-disjoints-trouver-et-compter.md",
+   "fiches/2026-11-28-cercle-cache-paire-signee.md",
+   "fiches/2026-11-28-contre-audit-du-budget-de-c238.md",
+   "fiches/2026-11-28-glace-borne-quadratique-sites-ternaires.md",
+   "fiches/2026-11-28-glace-fleche-forcee.md",
+   "fiches/2026-11-28-glace-quatrieme-coupe.md",
+   "fiches/2026-11-28-quatre-regles-et-deux-lampes-communes.md",
+   "fiches/2026-11-28-un-fil-du-compteur-sert-au-decor.md",
+   "fiches/2026-11-29-blocage-partie-multilineaire.md"
+  ],
+  "lot": 53
+ },
+ {
+  "sorte": "complement",
+  "fiches": [
+   "fiches/2026-11-29-blocage-temoin-choisi-par-oracle.md",
+   "fiches/2026-11-29-compter-sur-le-cercle-sans-croisement.md",
+   "fiches/2026-11-29-resolution-eth-par-deformation-et-interpolation.md",
+   "fiches/2026-12-01-resolution-williams-un-algorithme-donne-une-borne.md",
+   "fiches/21-benchmark-certificats.md",
+   "fiches/39-detection-parite-masquee.md",
+   "fiches/44-tomographie-parite-et-mot-manquant.md",
+   "fiches/57-sondes-binaires-et-gardes-fraiches.md",
+   "fiches/DominicBreuker-p_versus_np/README.md",
+   "fiches/openai-math-005/README.md",
+   "fiches/openai-math-028/README.md",
+   "fiches/openai-math-041/README.md",
+   "fiches/openai-math-078/README.md",
+   "fiches/openai-math-127/README.md",
+   "fiches/openai-math-129/README.md"
+  ],
+  "lot": 54
+ },
+ {
+  "sorte": "complement",
+  "fiches": [
+   "fiches/openai-math-130/README.md",
+   "fiches/openai-math-199/README.md",
+   "fiches/openai-math-253/README.md",
+   "fiches/openai-math-269/README.md",
+   "fiches/openai-math-272/README.md",
+   "fiches/openai-math-277/README.md",
+   "fiches/openai-math-293/README.md",
+   "fiches/veille-barriere-localite/README.md",
+   "fiches/veille-liu-pass-2020/README.md"
+  ],
+  "lot": 55
+ },
+ {
+  "sorte": "mise_a_niveau",
+  "fiches": [
+   "fiches/2026-11-28-blocs-disjoints-trouver-et-compter.md",
+   "fiches/2026-11-28-cercle-cache-paire-signee.md",
+   "fiches/2026-11-28-glace-fleche-forcee.md",
+   "fiches/2026-11-28-glace-quatrieme-coupe.md",
+   "fiches/2026-11-28-quatre-regles-et-deux-lampes-communes.md",
+   "fiches/2026-11-29-compter-sur-le-cercle-sans-croisement.md",
+   "fiches/2026-11-29-resolution-eth-par-deformation-et-interpolation.md",
+   "fiches/2026-12-01-resolution-williams-un-algorithme-donne-une-borne.md",
+   "fiches/21-benchmark-certificats.md",
+   "fiches/39-detection-parite-masquee.md",
+   "fiches/57-sondes-binaires-et-gardes-fraiches.md",
+   "fiches/openai-math-028/README.md",
+   "fiches/openai-math-041/README.md",
+   "fiches/openai-math-078/README.md",
+   "fiches/openai-math-127/README.md",
+   "fiches/openai-math-199/README.md",
+   "fiches/openai-math-253/README.md",
+   "fiches/openai-math-269/README.md",
+   "fiches/openai-math-277/README.md",
+   "fiches/veille-liu-pass-2020/README.md"
+  ],
+  "lot": 56
+ }
+]

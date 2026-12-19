@@ -1,0 +1,66 @@
+CYC-0094 · explorateur B · contrôles exacts · graine 94
+K1+K2 lemme B, pliage tronqué et forme close
+  p=2 : ok
+  p=3 : ok
+  p=5 : ok
+K3 témoins
+  p=2 n=2 : T2 corrigé par Q_1=True ; f(Z^2) motif nul=True, sommes de support justes=True, Q_n juste=True, Q_(n-1) cases fausses=2 (cases non nulles de c : 2)
+  p=2 n=3 : T2 corrigé par Q_1=True ; f(Z^2) motif nul=True, sommes de support justes=True, Q_n juste=True, Q_(n-1) cases fausses=5 (cases non nulles de c : 5)
+  p=2 n=4 : T2 corrigé par Q_1=True ; f(Z^2) motif nul=True, sommes de support justes=True, Q_n juste=True, Q_(n-1) cases fausses=9 (cases non nulles de c : 9)
+  p=3 n=2 : T2 corrigé par Q_1=True ; f(Z^2) motif nul=True, sommes de support justes=True, Q_n juste=True, Q_(n-1) cases fausses=1 (cases non nulles de c : 1)
+  p=3 n=3 : T2 corrigé par Q_1=True ; f(Z^2) motif nul=True, sommes de support justes=True, Q_n juste=True, Q_(n-1) cases fausses=6 (cases non nulles de c : 6)
+  p=3 n=4 : T2 corrigé par Q_1=True ; f(Z^2) motif nul=True, sommes de support justes=True, Q_n juste=True, Q_(n-1) cases fausses=8 (cases non nulles de c : 8)
+K5 au-delà de n+e : nombre de tirages où Q_e se trompe (attendu > 0)
+  p=2 n=3 e=0 deg=n+e+1 : 28/40 tirages faux
+  p=2 n=3 e=1 deg=n+e+1 : 12/40 tirages faux
+  p=2 n=4 e=0 deg=n+e+1 : 18/40 tirages faux
+  p=2 n=4 e=1 deg=n+e+1 : 7/40 tirages faux
+  p=3 n=3 e=0 deg=n+e+1 : 34/40 tirages faux
+  p=3 n=3 e=1 deg=n+e+1 : 14/40 tirages faux
+  p=3 n=4 e=0 deg=n+e+1 : 16/40 tirages faux
+  p=3 n=4 e=1 deg=n+e+1 : 8/40 tirages faux
+K4 format Y^Sigma (arbres d'analyse de support S_x)
+  p=2 n=2 D=4 : 8 circuits contrôlés, dont 1 de degré syntaxique > formel
+  p=2 n=2 D=4 (annulation forcée) : 4 circuits, dont 4 de degré syntaxique > formel
+  p=2 n=3 D=5 : 8 circuits contrôlés, dont 0 de degré syntaxique > formel
+  p=2 n=3 D=5 (annulation forcée) : 4 circuits, dont 4 de degré syntaxique > formel
+  p=2 n=3 D=6 : 8 circuits contrôlés, dont 1 de degré syntaxique > formel
+  p=2 n=3 D=6 (annulation forcée) : 4 circuits, dont 4 de degré syntaxique > formel
+  p=3 n=2 D=4 : 8 circuits contrôlés, dont 0 de degré syntaxique > formel
+  p=3 n=2 D=4 (annulation forcée) : 4 circuits, dont 4 de degré syntaxique > formel
+  p=3 n=3 D=5 : 8 circuits contrôlés, dont 0 de degré syntaxique > formel
+  p=3 n=3 D=5 (annulation forcée) : 4 circuits, dont 4 de degré syntaxique > formel
+  p=3 n=3 D=6 : 8 circuits contrôlés, dont 1 de degré syntaxique > formel
+  p=3 n=3 D=6 (annulation forcée) : 4 circuits, dont 4 de degré syntaxique > formel
+K2' majorant de taille du pliage tronqué : log2(taille/s) pour s = 2^20
+  n=64 e=1 : log2(taille) = 27, e*log2(3n) = 8
+  n=64 e=4 : log2(taille) = 45, e*log2(3n) = 32
+  n=64 e=16 : log2(taille) = 94, e*log2(3n) = 128
+  n=1024 e=1 : log2(taille) = 31, e*log2(3n) = 12
+  n=1024 e=4 : log2(taille) = 61, e*log2(3n) = 48
+  n=1024 e=16 : log2(taille) = 160, e*log2(3n) = 192
+  n=1048576 e=1 : log2(taille) = 41, e*log2(3n) = 22
+  n=1048576 e=4 : log2(taille) = 101, e*log2(3n) = 88
+  n=1048576 e=16 : log2(taille) = 321, e*log2(3n) = 352
+K6 table des budgets pour D = n^(1+eps)
+  tau=1e-07 xi=tau/3 eps=0.50tau : tient ; contrainte la plus serrée : l. 845, 1271 (ticks vivants, xi) (marge 1.67e-08)
+  tau=1e-07 xi=tau/3 eps=0.66tau : tient ; contrainte la plus serrée : l. 1075-1078 (o(X0), terme 2^-T rD) (marge 6.67e-10)
+  tau=1e-07 xi=tau/3 eps=0.70tau : CASSE ; contrainte la plus serrée : l. 1075-1078 (o(X0), terme 2^-T rD) (marge -3.33e-09)
+  tau=1e-07 xi=tau/3 eps=0.98tau : CASSE ; contrainte la plus serrée : l. 1075-1078 (o(X0), terme 2^-T rD) (marge -3.13e-08)
+  tau=1e-07 xi=tau/3 eps=1.02tau : CASSE ; contrainte la plus serrée : l. 1075-1078 (o(X0), terme 2^-T rD) (marge -3.53e-08)
+  tau=1e-07 xi=tau/100 eps=0.50tau : tient ; contrainte la plus serrée : l. 845, 1271 (ticks vivants, xi) (marge 5.00e-10)
+  tau=1e-07 xi=tau/100 eps=0.66tau : tient ; contrainte la plus serrée : l. 845, 1271 (ticks vivants, xi) (marge 5.00e-10)
+  tau=1e-07 xi=tau/100 eps=0.70tau : tient ; contrainte la plus serrée : l. 845, 1271 (ticks vivants, xi) (marge 5.00e-10)
+  tau=1e-07 xi=tau/100 eps=0.98tau : tient ; contrainte la plus serrée : l. 845, 1271 (ticks vivants, xi) (marge 5.00e-10)
+  tau=1e-07 xi=tau/100 eps=1.02tau : CASSE ; contrainte la plus serrée : l. 1075-1078 (o(X0), terme 2^-T rD) (marge -3.00e-09)
+  tau=3e-08 xi=tau/3 eps=0.50tau : tient ; contrainte la plus serrée : l. 845, 1271 (ticks vivants, xi) (marge 5.00e-09)
+  tau=3e-08 xi=tau/3 eps=0.66tau : tient ; contrainte la plus serrée : l. 1075-1078 (o(X0), terme 2^-T rD) (marge 2.00e-10)
+  tau=3e-08 xi=tau/3 eps=0.70tau : CASSE ; contrainte la plus serrée : l. 1075-1078 (o(X0), terme 2^-T rD) (marge -1.00e-09)
+  tau=3e-08 xi=tau/3 eps=0.98tau : CASSE ; contrainte la plus serrée : l. 1075-1078 (o(X0), terme 2^-T rD) (marge -9.40e-09)
+  tau=3e-08 xi=tau/3 eps=1.02tau : CASSE ; contrainte la plus serrée : l. 1075-1078 (o(X0), terme 2^-T rD) (marge -1.06e-08)
+  tau=3e-08 xi=tau/100 eps=0.50tau : tient ; contrainte la plus serrée : l. 845, 1271 (ticks vivants, xi) (marge 1.50e-10)
+  tau=3e-08 xi=tau/100 eps=0.66tau : tient ; contrainte la plus serrée : l. 845, 1271 (ticks vivants, xi) (marge 1.50e-10)
+  tau=3e-08 xi=tau/100 eps=0.70tau : tient ; contrainte la plus serrée : l. 845, 1271 (ticks vivants, xi) (marge 1.50e-10)
+  tau=3e-08 xi=tau/100 eps=0.98tau : tient ; contrainte la plus serrée : l. 845, 1271 (ticks vivants, xi) (marge 1.50e-10)
+  tau=3e-08 xi=tau/100 eps=1.02tau : CASSE ; contrainte la plus serrée : l. 1075-1078 (o(X0), terme 2^-T rD) (marge -9.00e-10)
+total des contrôles d'égalité : 4272

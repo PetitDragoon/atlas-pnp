@@ -1,0 +1,297 @@
+[
+  {
+    "id": 1,
+    "titre": "Le double comptage",
+    "question": "Si l’on compte séparément les éléments d’une liste qui vérifient deux conditions, comment retrouver le nombre de ceux qui vérifient au moins une condition ?",
+    "resultat": "On additionne les deux comptes, puis on retire les occurrences qui vérifient les deux conditions. Lean vérifie l’identité pour toute liste finie, doublons compris.",
+    "limite": "Cette première épreuve valide la chaîne de vérification sur une identité classique de comptage. Le coût de résolution de SAT reste ouvert.",
+    "parents": [],
+    "liens": {},
+    "direction": "transversal",
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0001.md"
+  },
+  {
+    "id": 2,
+    "titre": "Compter par morceaux",
+    "question": "Si l’on sait dans quel ordre réunir les groupes de clauses, peut-on compter exactement les solutions, même en présence de contraintes de parité ?",
+    "resultat": "Chaque groupe garde les comptes compatibles avec sa frontière. En réunissant les groupes de l’arbre fourni, on obtient le total en temps 4 puissance w fois un polynôme, où w mesure la plus grande dimension commune de part et d’autre d’une coupure.",
+    "limite": "Une large frontière peut faire exploser les tables. La méthode suppose aussi que l’arbre est fourni.",
+    "parents": [1],
+    "liens": {
+      "1": {
+        "type": "methode",
+        "libelle": "L’inclusion-exclusion fournit un contrôle indépendant de 202 cases des tables de comptage."
+      }
+    },
+    "direction": "egalite",
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0002.md"
+  },
+  {
+    "id": 3,
+    "titre": "La clique à témoins privés",
+    "question": "Un meilleur ordre de fusion suffit-il à réduire les tables lorsqu’une clause relie chaque paire de variables et possède aussi sa propre variable privée ?",
+    "resultat": "Quel que soit l’arbre, une fusion doit écrire une liste de longueur exponentielle si elle note chaque réglage possible séparément. Pourtant, on peut compter toutes les solutions de cette famille en temps polynomial.",
+    "limite": "La borne concerne l’écriture d’un enregistrement par réglage. Une formule compacte ou un autre algorithme peut éviter cette liste.",
+    "parents": [2],
+    "liens": {
+      "2": {
+        "type": "suite",
+        "libelle": "La clique à variables privées met à l’épreuve les tables du compteur sur tous les arbres."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0003.md"
+  },
+  {
+    "id": 4,
+    "titre": "Comprimer une frontière",
+    "question": "Peut-on garder une description courte de tous les réglages d’un groupe de clauses qui pourront encore servir à la fusion suivante ?",
+    "resultat": "Avec au plus deux littéraux par clause, les descriptions et leurs fusions restent de taille et de coût polynomiaux sur tout arbre. Pour un même exemple à trois littéraux, changer l’ordre des fusions permet aussi d’éviter un diagramme de décision immense.",
+    "limite": "Même si les deux diagrammes de départ sont petits, oublier les variables devenues internes peut produire un diagramme de taille supérieure à tout polynôme.",
+    "parents": [2],
+    "liens": {
+      "2": {
+        "type": "suite",
+        "libelle": "Les tables de comptage deviennent des descriptions des seuls réglages qui peuvent être prolongés."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0004.md"
+  },
+  {
+    "id": 5,
+    "titre": "Le coût des portes",
+    "question": "Combien de portes faut-il pour distinguer les tables qu’un petit circuit peut calculer de celles qui exigent un grand circuit ?",
+    "resultat": "Sur les seuils étudiés, tout circuit correct doit employer presque autant de portes non affines que la table a de bits. Ces portes permettent des opérations comme ET, au-delà des parités et de leurs compléments.",
+    "limite": "Le résultat approche une porte par bit. La piste qui relie cette borne à P contre NP exige de dépasser le seuil linéaire selon une puissance fixe.",
+    "parents": [],
+    "liens": {},
+    "direction": "separation",
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0005.md"
+  },
+  {
+    "id": 6,
+    "titre": "Choisir les fusions",
+    "question": "Peut-on lire les clauses et choisir automatiquement l’ordre des fusions ainsi que la façon de représenter leurs résultats ?",
+    "resultat": "Le sélecteur construit son plan en temps polynomial. Sur les deux familles de référence, la clique binaire et le compteur qui sélectionne un bit, le calcul entier reste polynomial.",
+    "limite": "Sur une autre famille bâtie avec des parités, tout arbre produit une frontière dont les réglages possibles sont trop nombreux pour être listés en temps polynomial.",
+    "parents": [4],
+    "liens": {
+      "4": {
+        "type": "suite",
+        "libelle": "Le sélecteur choisit l’arbre et la représentation que le compteur du cycle 4 recevait séparément."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0006.md"
+  },
+  {
+    "id": 7,
+    "titre": "Des portes mises en commun",
+    "question": "Observer plusieurs tables faciles à la fois permet-il de mieux compter les portes qu’un circuit utilise pour les reconnaître ?",
+    "resultat": "Une famille explicite de tables acceptées relève la borne du cycle 5 d’une quantité de l’ordre du logarithme du nombre de bits de la table. Le calcul tient compte des portes qui peuvent servir à plusieurs tables.",
+    "limite": "Le gain s’ajoute à la borne précédente. Le seuil superlinéaire nécessaire à la piste de magnification reste hors d’atteinte.",
+    "parents": [5],
+    "liens": {
+      "5": {
+        "type": "suite",
+        "libelle": "Comparer plusieurs tables acceptées relève la borne sur le nombre de portes non affines."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0007.md"
+  },
+  {
+    "id": 8,
+    "titre": "Un intervalle de triplets",
+    "question": "Comment résumer les réglages possibles d’une frontière lorsque certains sont autorisés et d’autres interdits ?",
+    "resultat": "Sur la famille contenant tous les triplets positifs, le programme fusionne les groupes sans énumérer leurs réglages. Sur l’arbre qui bloquait le cycle 6, un seul intervalle de triplets suffit à chaque frontière non constante.",
+    "limite": "Une famille de clauses avec négations impose un nombre exponentiel de clauses si l’on veut décrire directement les variables visibles de la frontière.",
+    "parents": [6],
+    "liens": {
+      "6": {
+        "type": "suite",
+        "libelle": "Un intervalle décrit les réglages qui étaient trop nombreux pour être listés sur l’arbre choisi."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0008.md"
+  },
+  {
+    "id": 9,
+    "titre": "Sous un masque affine",
+    "question": "Si l’on brouille la sortie d’un petit circuit en lui ajoutant une parité aléatoire et éventuellement une constante, sa table ressemble-t-elle à une table tirée au hasard ?",
+    "resultat": "À 44 variables, un test qui utilise sept portes de parité distingue les deux distributions. L’écart entre ses probabilités d’acceptation est de un demi.",
+    "limite": "Cet exemple tranche une taille précise. Il reste possible que le masque soit efficace à des tailles arbitrairement grandes.",
+    "parents": [7],
+    "liens": {
+      "7": {
+        "type": "suite",
+        "libelle": "Le plafond du comptage de portes motive un nouveau test sur des tables masquées."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0009.md"
+  },
+  {
+    "id": 10,
+    "titre": "Détecter la parité",
+    "question": "Peut-on repérer qu’un interrupteur active une règle de parité avant que la fusion des clauses ne devienne trop coûteuse ?",
+    "resultat": "En lisant les clauses avant de fusionner, le programme résume le bloc qui bloquait le cycle 8 en deux possibilités. Selon l’interrupteur, les autres bits sont libres ou doivent avoir une parité paire.",
+    "limite": "Deux autres façons d’écrire la même contrainte font échouer le détecteur. La présence d’une règle courte ne garantit donc pas qu’il saura la retrouver.",
+    "parents": [8, 6],
+    "liens": {
+      "8": {
+        "type": "suite",
+        "libelle": "Le détecteur attaque la parité gardée qui exigeait une longue liste de clauses."
+      },
+      "6": {
+        "type": "methode",
+        "libelle": "Le sélecteur fournit l’arbre sur lequel le détecteur cherche les parités."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0010.md"
+  },
+  {
+    "id": 11,
+    "titre": "Un deuxième masque",
+    "question": "Après avoir retiré la partie affine d’une table, que cache un second masque aléatoire qui combine les variables par paires ?",
+    "resultat": "À 49 variables et pour des circuits d’au plus 49 portes produisant les tables, deux tests distinguent presque parfaitement les étapes successives du masquage. L’un compare les tables avant et après le second masque, l’autre les tables masquées au hasard uniforme.",
+    "limite": "Cette quasi-certitude est établie à une taille donnée. La répartition des profils aux grandes tailles reste inconnue.",
+    "parents": [9],
+    "liens": {
+      "9": {
+        "type": "suite",
+        "libelle": "Après le masque affine, un deuxième masque modifie les termes à deux variables."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0011.md"
+  },
+  {
+    "id": 12,
+    "titre": "Retrouver les fils copiés",
+    "question": "Si un montage cache une parité derrière des fils copiés, peut-on reconnaître les copies et retrouver la règle ?",
+    "resultat": "En certifiant que certains fils sont égaux ou opposés, puis en les remplaçant, le détecteur retrouve la parité sur toute la famille à fils copiés du cycle 10.",
+    "limite": "Un autre montage de 74 clauses encode la même règle avec des portes OU et ET. Il échappe au détecteur car aucune paire de fils distincts n’y est toujours égale ou opposée.",
+    "parents": [10, 6],
+    "liens": {
+      "10": {
+        "type": "suite",
+        "libelle": "Le détecteur retrouve la parité masquée par les fils copiés du cycle 10."
+      },
+      "6": {
+        "type": "methode",
+        "libelle": "L’arbre de clauses fixe la frontière à préserver lors du remplacement des copies."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0012.md"
+  },
+  {
+    "id": 13,
+    "titre": "Le réglage disparu",
+    "question": "Quand une parité dépend d’un interrupteur inconnu, peut-on retrouver cet interrupteur et repérer le seul réglage qui manque ?",
+    "resultat": "À partir du bloc et des fils visibles fournis, les comptes repèrent l’interrupteur, puis une comparaison exacte retrouve le réglage manquant. Les 42 essais vont jusqu’à 129 fils visibles.",
+    "limite": "Il faut pouvoir construire le diagramme des réglages visibles. Sur d’autres familles, les étapes de construction peuvent demander une place exponentielle.",
+    "parents": [12],
+    "liens": {
+      "12": {
+        "type": "suite",
+        "libelle": "Le bloc dont les portes échappaient au détecteur sert à retrouver la garde à partir des réglages visibles."
+      }
+    },
+    "source": "fiches/44-tomographie-parite-et-mot-manquant.md"
+  },
+  {
+    "id": 14,
+    "titre": "Plusieurs portes, une parité",
+    "question": "Peut-on reconnaître une parité quand plusieurs portes OU et ET la calculent ensemble ?",
+    "resultat": "En isolant un petit groupe de fils internes et en testant les huit réglages de ses trois fils extérieurs, le programme reconnaît la parité. Il traite ainsi les 74 clauses qui lui résistaient au cycle 12.",
+    "limite": "Deux variables privées supplémentaires suffisent à empêcher cette recherche sur un montage de 117 clauses. La relation visible reste la même.",
+    "parents": [12, 13, 6],
+    "liens": {
+      "12": {
+        "type": "suite",
+        "libelle": "Le détecteur regroupe les portes OU et ET du témoin à 74 clauses."
+      },
+      "13": {
+        "type": "methode",
+        "libelle": "Le montage recâblé sert à tester la reconnaissance d’une parité quand l’entrée et la sortie changent de rôle."
+      },
+      "6": {
+        "type": "methode",
+        "libelle": "L’arbre du sélecteur fixe le bord où tester la relation calculée par plusieurs portes."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0014.md"
+  },
+  {
+    "id": 15,
+    "titre": "Dénombrer les profils",
+    "question": "Combien de fonctions de petit circuit présentent une combinaison donnée de coefficients à deux ou trois variables ?",
+    "resultat": "Pour chaque profil étudié, le nombre de fonctions distinctes qui le réalisent est encadré à grande taille. Si m est le budget de portes, le logarithme de ce nombre est de l’ordre de m log m, avec des bornes valables pour tous les profils.",
+    "limite": "Ces encadrements laissent une grande marge sur les proportions. La fréquence relative de chaque profil, nécessaire pour juger l’effet du masque, reste ouverte.",
+    "parents": [11],
+    "liens": {
+      "11": {
+        "type": "suite",
+        "libelle": "Le comptage des fonctions par profil examine les fréquences dont dépend l’effet du masque."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0015.md"
+  },
+  {
+    "id": 16,
+    "titre": "La flèche forcée",
+    "question": "Dans un réseau de glace où chaque oxygène doit recevoir deux flèches, une observation supplémentaire peut-elle rendre tous les états impossibles ?",
+    "resultat": "Un calcul de flot décide si les flèches déjà lues peuvent être complétées. Dans un réseau de 3 456 sites, il montre avant la 263ᵉ lecture qu’une liaison n’a plus qu’un sens possible.",
+    "limite": "Les tests locaux à un seul passage manquent certaines impossibilités. Les mesures portent sur cinq tailles d’un réseau idéal dont la géométrie est connue.",
+    "parents": [],
+    "liens": {},
+    "direction": "transversal",
+    "source": "laboratoire/05_PROOFS/CRITICISM/CYC-0016-audit.md"
+  },
+  {
+    "id": 17,
+    "titre": "Comparer deux empreintes",
+    "question": "À quelle fréquence deux fonctions de petit circuit, tirées indépendamment, ont-elles la même empreinte sur les coefficients qui combinent trois variables ?",
+    "resultat": "À 52 variables et avec au plus 104 portes, chaque mot complet de 50 coefficients cubiques apparaît pour plus de deux puissance 293 fonctions distinctes. Le calcul donne aussi des bornes pour les groupes classés par nombre de coefficients égaux à un.",
+    "limite": "Une empreinte peut être très fréquente en nombre absolu et rester rare en proportion. La probabilité que deux tirages aient la même empreinte demeure ouverte.",
+    "parents": [15],
+    "liens": {
+      "15": {
+        "type": "suite",
+        "libelle": "Les effectifs de chaque profil servent à étudier la fréquence des rencontres entre deux tirages."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0017.md"
+  },
+  {
+    "id": 18,
+    "titre": "Deux lampes équilibrées",
+    "question": "Si deux lampes sont chacune allumées dans la moitié des états possibles d’un montage, peut-on décider efficacement si elles s’allument parfois ensemble ?",
+    "resultat": "Toute formule à trois littéraux par clause peut être transformée en un tel montage. Le nombre d’états où les deux lampes s’allument ensemble est exactement le nombre de solutions de la formule.",
+    "limite": "Un algorithme polynomial qui lirait les clauses et déciderait cette coïncidence dans tous les montages promis résoudrait P contre NP dans le sens P = NP. Son existence reste ouverte.",
+    "parents": [10],
+    "liens": {
+      "10": {
+        "type": "suite",
+        "libelle": "Le test sur deux fils devient une question de décision sur deux sorties toujours équilibrées."
+      }
+    },
+    "direction": "egalite",
+    "source": "fiches/2026-11-28-deux-lampes-equilibrees.md"
+  },
+  {
+    "id": 19,
+    "titre": "Écarter les clauses privées",
+    "question": "Peut-on simplifier le montage en repérant des fils internes dont un seul réglage suffit à satisfaire toutes les clauses qu’ils touchent ?",
+    "resultat": "Sur les 117 clauses du cycle 14, fixer deux fils internes permet d’en retirer vingt en conservant exactement les réglages visibles. Le détecteur retrouve alors la parité.",
+    "limite": "Dans certaines familles, il faut régler ensemble un nombre de fils qui grandit avec le montage. Une recherche limitée aux petits groupes finit par les manquer.",
+    "parents": [14, 6],
+    "liens": {
+      "14": {
+        "type": "suite",
+        "libelle": "Retirer les clauses satisfaites par deux fils privés répare le témoin à 117 clauses."
+      },
+      "6": {
+        "type": "methode",
+        "libelle": "Le retrait garde les réglages possibles à la frontière fournie par l’arbre de clauses."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0019.md"
+  }
+]

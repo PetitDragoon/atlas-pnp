@@ -1,0 +1,14 @@
+  n=9 d=1: colonnes=2 -> refutation : non
+  n=9 d=2: colonnes=13 -> refutation : non
+  n=9 d=3: colonnes=79 -> refutation : non
+  n=9 d=4: colonnes=294 -> refutation : non
+  n=9 d=5: colonnes=724 -> refutation : non
+  n=9 d=6: colonnes=1240 -> refutation : non
+  n=9 d=7: colonnes=1592 -> refutation : OUI
+RESULTAT systeme reduit C_9 F_1000003: d' = 7
+  n=11 d=1: colonnes=2 -> refutation : non
+  n=11 d=2: colonnes=16 -> refutation : non
+  n=11 d=3: colonnes=125 -> refutation : non
+  n=11 d=4: colonnes=646 -> refutation : non
+  n=11 d=5: colonnes=2243 -> refutation : non
+  n=11 d=6: colonnes=5437 -> refutation : non

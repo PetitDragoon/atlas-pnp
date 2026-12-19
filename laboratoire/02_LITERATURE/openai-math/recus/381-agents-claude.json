@@ -1,0 +1,15 @@
+{
+  "famille": "381",
+  "revision": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+  "date": "2026-12-11",
+  "complement_du_recu": "381.json (import local, sans modèle ni session)",
+  "agents": [
+    {"role": "préparation de l'outillage et des paquets", "modele": "claude-opus-5-5", "identifiant": "a50b76f5e565c6df7"},
+    {"role": "lecteur public (PUBLICABLE.md)", "modele": "claude-opus-5-5", "identifiant": "a9de556776d541db1", "empreinte_consigne_sha256": "a1b583ea4a165f9317af311ccd6cd9ff20261cc302a2d99e39a6d855ec68bc2f"},
+    {"role": "lecteur interne (README.md)", "modele": "claude-opus-5-5", "identifiant": "a2fdb7b954f08db67", "empreinte_consigne_sha256": "5551c624653796991151eaba38e470f578aba0208ed5c574d9008aa5803e94f6"},
+    {"role": "contre-lecteur des deux textes, sans rédaction", "modele": "claude-opus-5-5", "identifiant": "ab25f5fcbf2dc0455"}
+  ],
+  "contre_lecture": "20 repères tirés au hasard, tous à la bonne page ; 2 défauts à corriger dans la notice publique et 6 dans la fiche interne, tous corrigés par leurs auteurs avant import ; une relation jugée artificielle retirée.",
+  "retouche_direction": "notation PGL₂[[u]] écrite PGL₂⟦u⟧ dans la notice publique, le validateur lisant [[ comme un lien interne",
+  "lean": "formalization.yaml, lean/docs/381.md et SmoothPoincare.lean lus comme texte, sans recompilation"
+}

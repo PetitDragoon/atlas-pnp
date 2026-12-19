@@ -1,0 +1,5 @@
+# Combiner les relations locales
+
+A distingue la 2-CNF sur les états du cas affine où chaque arête fixe un décalage. B exige que toutes les occurrences et tous les états communs soient couverts. C propose de contrôler chaque cycle fondamental et fournit une disjonction ternaire dont les projections deux à deux sont pleines. La conjonction doit admettre une seule affectation commune. Retenir les trois comparaisons sur fichiers identiques et ajouter un contrôle direct qui compilerait les quartets bruts pour déterminer d’où vient le gain du lot. [A](../../03_EXPLORATION/TEAM_A/CYC-0044.md) · [B](../../03_EXPLORATION/TEAM_B/CYC-0044.md) · [C](../../03_EXPLORATION/TEAM_C/CYC-0044.md)
+
+Sur les cercles, le nombre de variables partagées et de blocs élémentaires augmente avec le nombre de chemins. Faire varier séparément la répétition des ports et le nombre de mots distincts. Garder le 2-SAT direct sur le chemin historique et sur chaque cercle. Payer chaque préparation à partir des mêmes octets. Éprouver séparément l’accord local, la présence de plusieurs cycles et le passage d’une relation binaire affine à une disjonction puis à une relation ternaire sur les états.

@@ -1,0 +1,160 @@
+=== A. Objets finis : construction, ensembles acycliques, cas exacts ===
+  M0 (r,Q,R)=(2,1,1) : D=4, admissible=True, rang(I-M0)=1, D*P[f(W)!=(-1)^W]=1, D*P[W hors I]=1
+  M0 (r,Q,R)=(2,2,1) : D=16, admissible=True, rang(I-M0)=6, D*P[f(W)!=(-1)^W]=6, D*P[W hors I]=7
+  M0 (r,Q,R)=(2,2,2) : D=16, admissible=True, rang(I-M0)=1, D*P[f(W)!=(-1)^W]=1, D*P[W hors I]=1
+  M0 (r,Q,R)=(3,1,1) : D=9, admissible=True, rang(I-M0)=3, D*P[f(W)!=(-1)^W]=3, D*P[W hors I]=3
+  M0 (r,Q,R)=(2,3,2) : D=64, admissible=True, rang(I-M0)=10, D*P[f(W)!=(-1)^W]=10, D*P[W hors I]=10
+  S_H (r,Q,R)=(2,2,1) : |S|=5, D*P[X-X'>=R]=5, dans B'=True, acyclique=True
+  S_H (r,Q,R)=(2,2,2) : |S|=1, D*P[X-X'>=R]=1, dans B'=True, acyclique=True
+  S_H (r,Q,R)=(2,3,2) : |S|=7, D*P[X-X'>=R]=7, dans B'=True, acyclique=True
+  S_H (r,Q,R)=(2,3,3) : |S|=1, D*P[X-X'>=R]=1, dans B'=True, acyclique=True
+  S_H (r,Q,R)=(3,2,1) : |S|=24, D*P[X-X'>=R]=24, dans B'=True, acyclique=True
+  S_H (r,Q,R)=(3,2,2) : |S|=4, D*P[X-X'>=R]=4, dans B'=True, acyclique=True
+  S_H (r,Q,R)=(4,2,1) : |S|=80, D*P[X-X'>=R]=80, dans B'=True, acyclique=True
+  S_H (r,Q,R)=(4,2,2) : |S|=16, D*P[X-X'>=R]=16, dans B'=True, acyclique=True
+  S_H (r,Q,R)=(2,4,2) : |S|=37, D*P[X-X'>=R]=37, dans B'=True, acyclique=True
+  S_H (r,Q,R)=(2,4,3) : |S|=9, D*P[X-X'>=R]=9, dans B'=True, acyclique=True
+  S_H (r,Q,R)=(3,3,2) : |S|=68, D*P[X-X'>=R]=68, dans B'=True, acyclique=True
+  S_H (r,Q,R)=(5,2,1) : |S|=192, D*P[X-X'>=R]=192, dans B'=True, acyclique=True
+  R=1 (r,Q)=(2,2) : |S|=6 acyclique=True, rang(I-V0)=6, N(N-1)/2=6
+  R=1 (r,Q)=(3,2) : |S|=36 acyclique=True, rang(I-V0)=36, N(N-1)/2=36
+  R=1 (r,Q)=(2,3) : |S|=28 acyclique=True, rang(I-V0)=28, N(N-1)/2=28
+  R=1 (r,Q)=(4,1) : |S|=6 acyclique=True, rang(I-V0)=6, N(N-1)/2=6
+  R=1 (r,Q)=(5,1) : |S|=10 acyclique=True, rang(I-V0)=10, N(N-1)/2=10
+  alpha(G_R[B']) (r,Q,R)=(2,2,1) = 4 ; max |A||D| = 4
+  alpha(G_R[B']) (r,Q,R)=(2,2,2) = 1 ; max |A||D| = 1
+  alpha(G_R[B']) (r,Q,R)=(3,1,1) = 2 ; max |A||D| = 2
+  alpha(G_R[B']) (r,Q,R)=(4,1,1) = 4 ; max |A||D| = 4
+  Recherche de certificats exacts (ensemble acyclique = borne de construction) :
+    (r,Q,R)=(2,3,2) D=64 |B'|=32 : S_H=7, acyclique trouvé=8 ; haut : intervalle=10, f constant=28, échange=16 -> c dans [8, 10]
+    (r,Q,R)=(3,2,2) D=81 |B'|=36 : S_H=4, acyclique trouvé=8 ; haut : intervalle=9, f constant=36, échange=18 -> c dans [8, 9]
+    (r,Q,R)=(2,4,3) D=256 |B'|=80 : S_H=9, acyclique trouvé=10 ; haut : intervalle=13, f constant=120, échange=40 -> c dans [10, 13]
+    (r,Q,R)=(3,2,1) D=81 |B'|=72 : S_H=24, acyclique trouvé=36 ; haut : intervalle=45, f constant=36, échange=36 -> c dans [36, 36]  EXACT
+    (r,Q,R)=(2,4,2) D=256 |B'|=176 : S_H=37, acyclique trouvé=45 ; haut : intervalle=67, f constant=120, échange=88 -> c dans [45, 67]
+
+=== B. Inégalités employées ===
+  B1 MacWilliams-Sloane, n<=300 : 0 violation(s)
+  B2 encadrement de KL par Taylor-Lagrange : 0 violation(s)
+  B3 point maximal de X-X' <= sqrt(pi)/(4 sqrt(sQ)) et atteint en 0 : 0 violation(s), rapport max 0.636
+  B4 minoration à un terme (r pair) : 0 violation(s)
+  B5 lemme G (30456 cas) : 0 violation(s)
+  B6 minoration pour R petit : 0 violation(s)
+  B7 queues de Chernoff de W : 0 violation(s)
+  B8 coefficient central : 0 violation(s)
+
+=== C. Question 1 : grille (probabilités exactes, flottants pour les log) ===
+  r   Q    R    x=R^2/Q   bas c/D        haut c/D       ln(D/c)/x : [haut->, <-bas]
+  2   16   1       0.062  4.300e-01      5.000e-01      [11.091, 13.503]
+  2   16   2       0.250  2.983e-01      4.999e-01      [ 2.774,  4.839]
+  2   16   4       1.000  1.077e-01      2.531e-01      [ 1.374,  2.229]
+  2   16   8       4.000  3.500e-03      1.749e-02      [ 1.011,  1.414]
+  2   16   12      9.000  9.651e-06      3.811e-05      [ 1.131,  1.283]
+  2   64   1       0.016  4.648e-01      5.000e-01      [44.361, 49.033]
+  2   64   2       0.062  3.955e-01      5.000e-01      [11.090, 14.842]
+  2   64   4       0.250  2.681e-01      5.000e-01      [ 2.773,  5.265]
+  2   64   8       1.000  9.234e-02      2.495e-01      [ 1.388,  2.382]
+  2   64   16      4.000  2.963e-03      2.023e-02      [ 0.975,  1.455]
+  2   64   24      9.000  1.331e-05      4.244e-04      [ 0.863,  1.247]
+  2   256  1       0.004  4.824e-01      5.000e-01      [177.446, 186.631]
+  2   256  2       0.016  4.473e-01      5.000e-01      [44.361, 51.494]
+  2   256  8       0.250  2.537e-01      5.000e-01      [ 2.773,  5.486]
+  2   256  16      1.000  8.531e-02      2.486e-01      [ 1.392,  2.461]
+  2   256  32      4.000  2.657e-03      2.076e-02      [ 0.969,  1.483]
+  2   256  48      9.000  1.277e-05      5.035e-04      [ 0.844,  1.252]
+  2   256  64     16.000  8.445e-09      3.159e-06      [ 0.792,  1.162]
+  3   16   1       0.062  4.256e-01      5.000e-01      [11.090, 13.667]
+  3   16   2       0.250  2.868e-01      5.000e-01      [ 2.773,  4.996]
+  3   16   4       1.000  9.394e-02      2.924e-01      [ 1.229,  2.365]
+  3   16   8       4.000  2.124e-03      2.965e-02      [ 0.880,  1.539]
+  3   16   12      9.000  3.249e-06      7.925e-04      [ 0.793,  1.404]
+  3   64   1       0.016  4.627e-01      5.000e-01      [44.361, 49.330]
+  3   64   2       0.062  3.893e-01      5.000e-01      [11.090, 15.096]
+  3   64   4       0.250  2.558e-01      5.000e-01      [ 2.773,  5.454]
+  3   64   8       1.000  7.962e-02      2.897e-01      [ 1.239,  2.530]
+  3   64   16      4.000  1.759e-03      3.290e-02      [ 0.854,  1.586]
+  3   64   24      9.000  4.290e-06      1.278e-03      [ 0.740,  1.373]
+  3   256  1       0.004  4.813e-01      5.000e-01      [177.446, 187.200]
+  3   256  2       0.016  4.441e-01      5.000e-01      [44.361, 51.952]
+  3   256  8       0.250  2.410e-01      5.000e-01      [ 2.773,  5.692]
+  3   256  16      1.000  7.304e-02      2.890e-01      [ 1.241,  2.617]
+  3   256  32      4.000  1.557e-03      3.365e-02      [ 0.848,  1.616]
+  3   256  48      9.000  4.021e-06      1.416e-03      [ 0.729,  1.380]
+  3   256  64     16.000  1.119e-09      1.991e-05      [ 0.677,  1.288]
+  4   16   1       0.062  4.300e-01      5.000e-01      [11.090, 13.503]
+  4   16   2       0.250  2.983e-01      5.000e-01      [ 2.773,  4.839]
+  4   16   4       1.000  1.077e-01      3.119e-01      [ 1.165,  2.229]
+  4   16   8       4.000  3.500e-03      4.036e-02      [ 0.803,  1.414]
+  4   16   12      9.000  9.651e-06      9.938e-04      [ 0.768,  1.283]
+  4   64   1       0.016  4.648e-01      5.000e-01      [44.361, 49.033]
+  4   64   2       0.062  3.955e-01      5.000e-01      [11.090, 14.842]
+  4   64   4       0.250  2.681e-01      5.000e-01      [ 2.773,  5.265]
+  4   64   8       1.000  9.234e-02      3.043e-01      [ 1.190,  2.382]
+  4   64   16      4.000  2.963e-03      3.922e-02      [ 0.810,  1.455]
+  4   64   24      9.000  1.331e-05      1.728e-03      [ 0.707,  1.247]
+  4   256  1       0.004  4.824e-01      5.000e-01      [177.446, 186.631]
+  4   256  2       0.016  4.473e-01      5.000e-01      [44.361, 51.494]
+  4   256  8       0.250  2.537e-01      5.000e-01      [ 2.773,  5.486]
+  4   256  16      1.000  8.531e-02      3.023e-01      [ 1.196,  2.461]
+  4   256  32      4.000  2.657e-03      3.896e-02      [ 0.811,  1.483]
+  4   256  48      9.000  1.277e-05      1.892e-03      [ 0.697,  1.252]
+  4   256  64     16.000  8.445e-09      3.261e-05      [ 0.646,  1.162]
+  8   16   1       0.062  4.300e-01      5.000e-01      [11.090, 13.503]
+  8   16   2       0.250  2.983e-01      5.000e-01      [ 2.773,  4.839]
+  8   16   4       1.000  1.077e-01      3.260e-01      [ 1.121,  2.229]
+  8   16   8       4.000  3.500e-03      4.661e-02      [ 0.766,  1.414]
+  8   16   12      9.000  9.651e-06      1.747e-03      [ 0.706,  1.283]
+  8   64   1       0.016  4.648e-01      5.000e-01      [44.361, 49.033]
+  8   64   2       0.062  3.955e-01      5.000e-01      [11.090, 14.842]
+  8   64   4       0.250  2.681e-01      5.000e-01      [ 2.773,  5.265]
+  8   64   8       1.000  9.234e-02      3.167e-01      [ 1.150,  2.382]
+  8   64   16      4.000  2.963e-03      4.449e-02      [ 0.778,  1.455]
+  8   64   24      9.000  1.331e-05      2.331e-03      [ 0.674,  1.247]
+  8   256  1       0.004  4.824e-01      5.000e-01      [177.446, 186.631]
+  8   256  2       0.016  4.473e-01      5.000e-01      [44.361, 51.494]
+  8   256  8       0.250  2.537e-01      5.000e-01      [ 2.773,  5.486]
+  8   256  16      1.000  8.531e-02      3.143e-01      [ 1.157,  2.461]
+  8   256  32      4.000  2.657e-03      4.398e-02      [ 0.781,  1.483]
+  8   256  48      9.000  1.277e-05      2.457e-03      [ 0.668,  1.252]
+  8   256  64     16.000  8.445e-09      5.103e-05      [ 0.618,  1.162]
+  Exposants asymptotiques (R=o(Q^(2/3)), x->inf) : construction r^2/(2(r^2-1)) ; S_H : 1 (r pair), r^2/(r^2-1) (r impair)
+    r=2    kappa_construction=0.6667  kappa_S_H=1.0000
+    r=3    kappa_construction=0.5625  kappa_S_H=1.1250
+    r=4    kappa_construction=0.5333  kappa_S_H=1.0000
+    r=5    kappa_construction=0.5208  kappa_S_H=1.0417
+    r=8    kappa_construction=0.5079  kappa_S_H=1.0000
+    r=100  kappa_construction=0.5001  kappa_S_H=1.0000
+
+=== D. Question 2 ===
+  l=log2 n      eps0(l)        lambda^2/sqrt(l)   rapport   (asymptote 2.5 ln2/4 = 0.4332)
+  1e+02        1.2500e-01     4.4141e+00        0.0283
+  1e+03        1.2500e-01     3.1407e+00        0.0398
+  1e+04        1.2500e-01     1.7656e+00        0.0708
+  1e+05        1.1680e-01     8.7241e-01        0.1339
+  1e+06        5.7924e-02     3.9727e-01        0.1458
+  1e+08        1.1970e-02     7.0625e-02        0.1695
+  1e+10        2.1054e-03     1.1035e-02        0.1908
+  1e+15        1.8241e-05     7.8517e-05        0.2323
+  1e+20        1.1542e-07     4.4141e-07        0.2615
+  1e+30        2.9712e-12     9.9317e-12        0.2992
+  Bornes numériques directes de E*/n (flottants, indicatif ; bas = toutes M0, haut = construction acquise)
+    l=256    bas=1.0000  haut=7.4627  haut/bas=7.46  bas/ref=0.250  haut/ref=1.866
+    l=1024   bas=1.0000  haut=3.1501  haut/bas=3.15  bas/ref=0.320  haut/ref=1.008
+    l=4096   bas=0.8087  haut=2.5012  haut/bas=3.09  bas/ref=0.359  haut/ref=1.112
+
+=== E. Question 3 : étiquettes partielles K x K ===
+  tranche r=3, Q=3 : |K|=3, équilibré=True, diamètre=2=2Q/3 ; pour R=3 : |X∩B'|=0 donc c_X=0, alors que c(3,3,3) >= 8
+  tranche r=3, Q=6 : |K|=15, équilibré=True, diamètre=4=2Q/3 ; pour R=5 : |X∩B'|=0 donc c_X=0, alors que c(3,6,5) >= 1024
+  tranche r=3, Q=9 : |K|=84, équilibré=True, diamètre=6=2Q/3 ; pour R=7 : |X∩B'|=0 donc c_X=0, alors que c(3,9,7) >= 131840
+  boule r=2, Q=4, R=3 : |K|=5 (équilibre vide pour r=2), |X∩B'|=0 -> c_X=0 ; c(2,4,3) >= 9
+  boule r=2, Q=6, R=3 : |K|=7 (équilibre vide pour r=2), |X∩B'|=0 -> c_X=0 ; c(2,6,3) >= 299
+  boule r=2, Q=6, R=5 : |K|=22 (équilibre vide pour r=2), |X∩B'|=0 -> c_X=0 ; c(2,6,5) >= 13
+  code constant r=3,Q=3,R=1 : acyclique 3 (ok=True) = échange |X∩B'|/2 = 3
+  code constant r=3,Q=3,R=3 : acyclique 3 (ok=True) = échange |X∩B'|/2 = 3
+  code constant r=4,Q=2,R=1 : acyclique 6 (ok=True) = échange |X∩B'|/2 = 6
+  code constant r=4,Q=2,R=2 : acyclique 6 (ok=True) = échange |X∩B'|/2 = 6
+  code constant r=5,Q=3,R=1 : acyclique 10 (ok=True) = échange |X∩B'|/2 = 10
+  code constant r=5,Q=3,R=3 : acyclique 10 (ok=True) = échange |X∩B'|/2 = 10
+  K aléatoire r=3,Q=4,R=2, Phi=dist(.,a0) : |S|=105, acyclique=True
+  K aléatoire r=3,Q=4,R=3, Phi=dist(.,a0) : |S|=35, acyclique=True
+
+BILAN : tous les contrôles passent

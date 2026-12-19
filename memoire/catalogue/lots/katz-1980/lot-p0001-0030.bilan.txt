@@ -1,0 +1,2 @@
+60 lignes ; énoncés numérotés couverts 8/9
+ligne 14 (transformée de Fourier (1.1.3)) : type « transformation » hors liste

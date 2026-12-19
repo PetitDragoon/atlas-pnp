@@ -1,0 +1,241 @@
+{
+ "source": "Kubota 1969",
+ "fichier": "bibliotheque/07-formes-automorphes-et-theta/Kubota - On automorphic functions and the reciprocity law in a number field (1969).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "lignes": [
+  {
+   "Outil": "[expression d’un opérateur de Hecke par les translations unitaires]",
+   "Page": "16",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (13) : l'opérateur est P appliqué à l'intégrale de ψ(y)U_y^{-1} ; noyau continu à support compact posé au début du § 2."
+  },
+  {
+   "Outil": "[action fractionnaire sur le demi-espace supérieur]",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (3) et à la suite : action (au+b)(cu+d)^{-1}, prolongement à R^3 ∪ {∞}, C invariant."
+  },
+  {
+   "Outil": "[transformation du facteur local par conjugaison diagonale]",
+   "Page": "21",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (20) : a(σ,τ) = a(σ^y,τ^y) v(y,σ) v(y,τ) v(y,στ)^{-1}, σ, τ dans SL(2,F_p), y non nul."
+  },
+  {
+   "Outil": "[action explicite de l’opérateur à une place]",
+   "Page": "42",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (29)-(30) : dénominateur q^{nt}+q^{nt-1}, poids (c/ω)^k, interprétation par doubles classes pour Γ_1 noyau de χ p. 43. La page 41 écrit 0 ≤ t, mais la formule suppose t ≥ 1."
+  },
+  {
+   "Outil": "[réduction locale aux diviseurs élémentaires]",
+   "Page": "34",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Étape de la preuve de la proposition 7 : ε1 a_p ε2 diagonal avec e1, e2 puissances de ω, e1 divisant e2."
+  },
+  {
+   "Outil": "[bord à l’infini d’un domaine fondamental]",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Énoncé presque mot pour mot en fin de page (point du bord hors de H^r ⇒ pointe de Γ')."
+  },
+  {
+   "Outil": "matrix of complete conjugates",
+   "Page": "65",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : matrice A des conjugués complets d'une Z-base de l'idéal ; tA I(u) A est un point de l'espace de Siegel."
+  },
+  {
+   "Outil": "[terme constant à une pointe essentielle]",
+   "Page": "50",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (39)-(40) : δ_ij v^s + φ_ij v^{2-s}, φ_ij contenant la série de Dirichlet en c et la somme de χ̄_ij(c,d) pour d mod c𝔪 ; constantes omises sans dommage."
+  },
+  {
+   "Outil": "[projection de l’espace engendré par les translatées]",
+   "Page": "16",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : P𝔥_M = M établi p. 17 pour M de dimension finie stable par les opérateurs de Hecke."
+  },
+  {
+   "Outil": "convolution",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la définition de f1*f2 ; G localement compact unimodulaire posé p. 13 (section)."
+  },
+  {
+   "Outil": "[scindage sur le groupe adélique du corps de base]",
+   "Page": "64",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au point 2 des remarques : b_A se scinde sur GL(2,F) adélique, d'où une copie de GL_A(2) et une représentation induite par le théorème 9."
+  },
+  {
+   "Outil": "[comportement des facteurs L au paramètre résiduel]",
+   "Page": "56",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : à s=(n+1)/n, L(ns-(n-1),Λ) holomorphe non nul, L(ns-n,·) pôle simple seulement pour Λ trivial, d'où le pôle simple de φ(s,χ)."
+  },
+  {
+   "Outil": "[puissance de hauteur adélique]",
+   "Page": "57",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page définit v_A^s(g) = v(g_∞)^s ζ^{-1} sur K_0 G_∞·ζ (translatés centraux compris) ; la ligne omet le facteur ζ^{-1} et dit nulle ailleurs, ce qui est faux sur ces translatés."
+  },
+  {
+   "Outil": "[passage d’une fonction adélique à une fonction sur les demi-espaces]",
+   "Page": "18",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (15)-(16) : f(γu) = χ(pr_0(γ^{-1})) f(u), correspondance donnée p. 19."
+  },
+  {
+   "Outil": "[opérateur de Hecke à une place première]",
+   "Page": "41",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Construction juste, mais la page écrit (0 ≤ t) et non t strictement positif : hypothèse resserrée."
+  },
+  {
+   "Outil": "[identification de la série de Dirichlet en degré deux]",
+   "Page": "65",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : pour n=2 la série (42) devient essentiellement une série L de Hecke à caractère de classes quadratique (fin de phrase p. 66)."
+  },
+  {
+   "Outil": "Proposition 7",
+   "Page": "34",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la proposition 7 ; l'hypothèse N divisible par n² est posée p. 33 pour tout le paragraphe."
+  },
+  {
+   "Outil": "[description de l’espace du § 6 par des fonctions thêta]",
+   "Page": "66",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle, mais c'est une remarque finale non démontrée (« one can show », méthode de [13] ou [20])."
+  },
+  {
+   "Outil": "[identification de la fonction sphérique à la valeur propre]",
+   "Page": "63",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : si l'intégrale tordue par χ agit par ρ_g, alors (θ,U_gθ) = ρ_g (à la normalisation ||θ||² près), et (49) donne la valeur."
+  },
+  {
+   "Outil": "[espace des limites de carré intégrable]",
+   "Page": "53",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : Θ_χ = limites en s=(n+1)/n de combinaisons de séries d'Eisenstein, de carré intégrable, de dimension finie, propres pour les laplaciens, loi (44)."
+  }
+ ],
+ "compte": {
+  "juste": 18,
+  "imprécise": 2,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 1,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

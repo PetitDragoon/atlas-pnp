@@ -1,0 +1,2 @@
+# Antécédents
+Une autarcie est une affectation partielle qui satisfait chaque clause qu’elle touche. Kullmann étudie notamment les systèmes d’autarcies et les réductions polynomiales pour certaines classes. L’obligation supplémentaire ici est de préserver chaque fibre d’un bord fixé à l’avance et de rendre une parité exploitable par le compilateur. [Kullmann, Investigations on autark assignments](https://www.sciencedirect.com/science/article/pii/S0166218X00002626) · [Réduction du témoin antérieur](../../07_EXPERIMENTS/CYC-0014/adversaire.md)

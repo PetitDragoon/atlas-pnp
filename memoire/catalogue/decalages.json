@@ -1,0 +1,207 @@
+{
+ "Arora 2009": {
+  "decalage": 16,
+  "appui": 0.906,
+  "retenu": true
+ },
+ "Blum 2017": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Bombieri 1974": {
+  "decalage": 0,
+  "appui": 0.444,
+  "retenu": true
+ },
+ "Bombieri 2000": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Borger 2009": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Bost 1996": {
+  "decalage": 15,
+  "appui": 0.062,
+  "retenu": false
+ },
+ "Buss et Nordström 2021": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Chevalley 1952": {
+  "decalage": -51,
+  "appui": 0.4,
+  "retenu": true
+ },
+ "Deligne 1974": {
+  "decalage": 3,
+  "appui": 0.111,
+  "retenu": false
+ },
+ "Fleming 2019": {
+  "decalage": 2,
+  "appui": 0.988,
+  "retenu": true
+ },
+ "Friedlander 2010": {
+  "decalage": 21,
+  "appui": 0.959,
+  "retenu": true
+ },
+ "Gan 2012": {
+  "decalage": 1,
+  "appui": 0.982,
+  "retenu": true
+ },
+ "Gowers 2008": {
+  "decalage": 23,
+  "appui": 0.967,
+  "retenu": true
+ },
+ "Heath-Brown 2002": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Iwaniec 2004": {
+  "decalage": 13,
+  "appui": 0.852,
+  "retenu": true
+ },
+ "Jacquet 1985": {
+  "decalage": 54,
+  "appui": 0.058,
+  "retenu": false
+ },
+ "Jukna 2012": {
+  "decalage": 12,
+  "appui": 0.974,
+  "retenu": true
+ },
+ "Jukna 2017": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Katz 1980": {
+  "decalage": 1,
+  "appui": 0.995,
+  "retenu": true
+ },
+ "Kazhdan 1984": {
+  "decalage": -33,
+  "appui": 0.927,
+  "retenu": true
+ },
+ "Kedlaya 2019": {
+  "decalage": 1,
+  "appui": 0.6,
+  "retenu": true
+ },
+ "Kopparty 2013": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Kowalski 2013": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Krajíček 2019": {
+  "decalage": 17,
+  "appui": 0.918,
+  "retenu": true
+ },
+ "Krokhin 2022": {
+  "decalage": 0,
+  "appui": 0.963,
+  "retenu": true
+ },
+ "Kubota 1969": {
+  "decalage": 4,
+  "appui": 0.929,
+  "retenu": true
+ },
+ "Kudla 1996": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Mok 2015": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Morgan 2007": {
+  "decalage": 43,
+  "appui": 0.917,
+  "retenu": true
+ },
+ "Nordström 2008": {
+  "decalage": -34,
+  "appui": 0.667,
+  "retenu": true
+ },
+ "Nordström 2016": {
+  "decalage": 4,
+  "appui": 0.273,
+  "retenu": false
+ },
+ "Poonen 2004": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Rallis 1984": {
+  "decalage": 44,
+  "appui": 0.059,
+  "retenu": false
+ },
+ "Saptharishi 2014": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "Saptharishi 2021": {
+  "decalage": 1,
+  "appui": 0.997,
+  "retenu": true
+ },
+ "Schmidt 1976": {
+  "decalage": 12,
+  "appui": 0.905,
+  "retenu": true
+ },
+ "Shpilka 2010": {
+  "decalage": 5,
+  "appui": 0.959,
+  "retenu": true
+ },
+ "Stepanov 1969": {
+  "decalage": 0,
+  "appui": 0.364,
+  "retenu": true
+ },
+ "Wigderson 2019": {
+  "decalage": 17,
+  "appui": 0.974,
+  "retenu": true
+ },
+ "Zhu 2025": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ },
+ "van Frankenhuijsen 2008": {
+  "decalage": 0,
+  "appui": 1.0,
+  "retenu": true
+ }
+}

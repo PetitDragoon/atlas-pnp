@@ -1,0 +1,7 @@
+225 lignes ; énoncés numérotés couverts 0/0
+ligne 2 (decision problem) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 4 (algorithm) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 52 ([évaluation d’un graphe de dépendances]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 53 (Boolean circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 54 (complete basis) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 140 (randomized Turing machine) : code MSC 68Q05 inexistant, remplacé par ?

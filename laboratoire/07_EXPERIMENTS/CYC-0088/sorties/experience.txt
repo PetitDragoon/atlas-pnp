@@ -1,0 +1,158 @@
+CYC-0088 · expérience R5 du rédacteur · graine 88 (mode « uns » : graine + 1) · essais 300
+
+=== coefficients c_x : tirés au hasard dans 1..8 (graine fixe)
+--- n=2  c={'00': 7, '01': 4, '10': 6, '11': 3}  max e(nu)=54  GF(2^8) de module 0b100011011
+Z  n=2 C_syn (syntaxique, [C] = f_n               ) taille=  11 deg= 2 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=2 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  12 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 2/4  delta non nul= 2  B1 B2 B4=oui  Kronecker: a=15 change=True
+Z  n=2 C0    (entrées du groupe 1 au carré        ) taille=  13 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 4/4  delta non nul= 4  B1 B2 B4=oui  Kronecker: a=15 change=True
+Z  n=2 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  15 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/4  delta non nul= 1  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=2 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  14 deg= 2 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=2 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  16 deg= 6 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=2 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 265/300 avec case fausse
+Z  n=2 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F2 n=2 C_syn (syntaxique, [C] = f_n               ) taille=  11 deg= 2 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=True) ; GF(2^8) change=False
+F2 n=2 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  12 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/4  delta non nul= 1  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=True) ; GF(2^8) change=True
+F2 n=2 C0    (entrées du groupe 1 au carré        ) taille=  13 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 2/4  delta non nul= 2  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=True) ; GF(2^8) change=True
+F2 n=2 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  15 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/4  delta non nul= 1  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=True) ; GF(2^8) change=True
+F2 n=2 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  14 deg= 2 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=True) ; GF(2^8) change=True
+F2 n=2 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  16 deg= 6 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=True) ; GF(2^8) change=False
+F2 n=2 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 216/300 avec case fausse
+F2 n=2 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F3 n=2 C_syn (syntaxique, [C] = f_n               ) taille=  11 deg= 2 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  12 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 2/4  delta non nul= 2  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 C0    (entrées du groupe 1 au carré        ) taille=  13 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 2/4  delta non nul= 2  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  15 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/4  delta non nul= 1  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  14 deg= 2 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  16 deg= 6 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 233/300 avec case fausse
+F3 n=2 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+--- n=3  c={'000': 1, '001': 4, '010': 7, '011': 4, '100': 3, '101': 4, '110': 2, '111': 5}  max e(nu)=3072  GF(2^13) de module 0b10000000011011
+Z  n=3 C_syn (syntaxique, [C] = f_n               ) taille=  31 deg= 3 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=3 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  32 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 4/8  delta non nul= 4  B1 B2 B4=oui  Kronecker: a=15 change=True
+Z  n=3 C0    (entrées du groupe 1 au carré        ) taille=  33 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 8/8  delta non nul= 8  B1 B2 B4=oui  Kronecker: a=15 change=True
+Z  n=3 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  36 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/8  delta non nul= 1  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=3 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  35 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=3 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  37 deg= 8 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=3 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 157/300 avec case fausse
+Z  n=3 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F2 n=3 C_syn (syntaxique, [C] = f_n               ) taille=  31 deg= 3 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=False) ; GF(2^13) change=False
+F2 n=3 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  32 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 2/8  delta non nul= 2  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^13) change=True
+F2 n=3 C0    (entrées du groupe 1 au carré        ) taille=  33 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 4/8  delta non nul= 4  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^13) change=True
+F2 n=3 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  36 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/8  delta non nul= 1  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^13) change=True
+F2 n=3 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  35 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^13) change=True
+F2 n=3 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  37 deg= 8 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=False) ; GF(2^13) change=False
+F2 n=3 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 131/300 avec case fausse
+F2 n=3 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F3 n=3 C_syn (syntaxique, [C] = f_n               ) taille=  31 deg= 3 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  32 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 4/8  delta non nul= 4  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 C0    (entrées du groupe 1 au carré        ) taille=  33 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 7/8  delta non nul= 7  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  36 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/8  delta non nul= 1  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  35 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  37 deg= 8 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 142/300 avec case fausse
+F3 n=3 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+--- n=4  c={'0000': 8, '0001': 2, '0010': 5, '0011': 7, '0100': 5, '0101': 1, '0110': 7, '0111': 4, '1000': 3, '1001': 3, '1010': 6, '1011': 8, '1100': 8, '1101': 3, '1110': 5, '1111': 6}  max e(nu)=312500  GF(2^20) de module 0b100000000000000001001
+Z  n=4 C_syn (syntaxique, [C] = f_n               ) taille=  79 deg= 4 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=4 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  80 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 8/16  delta non nul= 8  B1 B2 B4=oui  Kronecker: a=17 change=True
+Z  n=4 C0    (entrées du groupe 1 au carré        ) taille=  81 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses=16/16  delta non nul=16  B1 B2 B4=oui  Kronecker: a=17 change=True
+Z  n=4 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  85 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/16  delta non nul= 1  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=4 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  84 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=4 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  86 deg=10 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=4 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 71/300 avec case fausse
+Z  n=4 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F2 n=4 C_syn (syntaxique, [C] = f_n               ) taille=  79 deg= 4 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=False) ; GF(2^20) change=False
+F2 n=4 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  80 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 5/16  delta non nul= 5  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^20) change=True
+F2 n=4 C0    (entrées du groupe 1 au carré        ) taille=  81 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 9/16  delta non nul= 9  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^20) change=True
+F2 n=4 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  85 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/16  delta non nul= 1  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^20) change=True
+F2 n=4 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  84 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^20) change=True
+F2 n=4 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  86 deg=10 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=False) ; GF(2^20) change=False
+F2 n=4 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 68/300 avec case fausse
+F2 n=4 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F3 n=4 C_syn (syntaxique, [C] = f_n               ) taille=  79 deg= 4 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  80 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 8/16  delta non nul= 8  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 C0    (entrées du groupe 1 au carré        ) taille=  81 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses=11/16  delta non nul=11  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  85 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/16  delta non nul= 1  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  84 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  86 deg=10 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 76/300 avec case fausse
+F3 n=4 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+
+=== coefficients c_x : tous égaux à 1
+--- n=2  c={'00': 1, '01': 1, '10': 1, '11': 1}  max e(nu)=54  GF(2^8) de module 0b100011011
+Z  n=2 C_syn (syntaxique, [C] = f_n               ) taille=  11 deg= 2 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=2 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  12 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 2/4  delta non nul= 2  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=2 C0    (entrées du groupe 1 au carré        ) taille=  13 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 4/4  delta non nul= 4  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=2 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  15 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/4  delta non nul= 1  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=2 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  14 deg= 2 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=2 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  16 deg= 6 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=2 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 257/300 avec case fausse
+Z  n=2 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F2 n=2 C_syn (syntaxique, [C] = f_n               ) taille=  11 deg= 2 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=True) ; GF(2^8) change=False
+F2 n=2 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  12 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 2/4  delta non nul= 2  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=True) ; GF(2^8) change=True
+F2 n=2 C0    (entrées du groupe 1 au carré        ) taille=  13 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 4/4  delta non nul= 4  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=True) ; GF(2^8) change=True
+F2 n=2 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  15 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/4  delta non nul= 1  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=True) ; GF(2^8) change=True
+F2 n=2 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  14 deg= 2 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=True) ; GF(2^8) change=True
+F2 n=2 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  16 deg= 6 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=True) ; GF(2^8) change=False
+F2 n=2 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 222/300 avec case fausse
+F2 n=2 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F3 n=2 C_syn (syntaxique, [C] = f_n               ) taille=  11 deg= 2 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  12 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 2/4  delta non nul= 2  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 C0    (entrées du groupe 1 au carré        ) taille=  13 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 4/4  delta non nul= 4  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  15 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/4  delta non nul= 1  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  14 deg= 2 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  16 deg= 6 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/4  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=2 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 236/300 avec case fausse
+F3 n=2 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+--- n=3  c={'000': 1, '001': 1, '010': 1, '011': 1, '100': 1, '101': 1, '110': 1, '111': 1}  max e(nu)=3072  GF(2^13) de module 0b10000000011011
+Z  n=3 C_syn (syntaxique, [C] = f_n               ) taille=  31 deg= 3 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=3 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  32 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 4/8  delta non nul= 4  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=3 C0    (entrées du groupe 1 au carré        ) taille=  33 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 8/8  delta non nul= 8  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=3 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  36 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/8  delta non nul= 1  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=3 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  35 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=3 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  37 deg= 8 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=3 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 161/300 avec case fausse
+Z  n=3 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F2 n=3 C_syn (syntaxique, [C] = f_n               ) taille=  31 deg= 3 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=False) ; GF(2^13) change=False
+F2 n=3 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  32 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 4/8  delta non nul= 4  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^13) change=True
+F2 n=3 C0    (entrées du groupe 1 au carré        ) taille=  33 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 8/8  delta non nul= 8  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^13) change=True
+F2 n=3 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  36 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/8  delta non nul= 1  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^13) change=True
+F2 n=3 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  35 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^13) change=True
+F2 n=3 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  37 deg= 8 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=False) ; GF(2^13) change=False
+F2 n=3 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 158/300 avec case fausse
+F2 n=3 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F3 n=3 C_syn (syntaxique, [C] = f_n               ) taille=  31 deg= 3 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  32 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 4/8  delta non nul= 4  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 C0    (entrées du groupe 1 au carré        ) taille=  33 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 8/8  delta non nul= 8  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  36 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/8  delta non nul= 1  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  35 deg= 3 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  37 deg= 8 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/8  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=3 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 144/300 avec case fausse
+F3 n=3 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+--- n=4  c={'0000': 1, '0001': 1, '0010': 1, '0011': 1, '0100': 1, '0101': 1, '0110': 1, '0111': 1, '1000': 1, '1001': 1, '1010': 1, '1011': 1, '1100': 1, '1101': 1, '1110': 1, '1111': 1}  max e(nu)=312500  GF(2^20) de module 0b100000000000000001001
+Z  n=4 C_syn (syntaxique, [C] = f_n               ) taille=  79 deg= 4 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=4 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  80 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 8/16  delta non nul= 8  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=4 C0    (entrées du groupe 1 au carré        ) taille=  81 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses=16/16  delta non nul=16  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=4 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  85 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/16  delta non nul= 1  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=4 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  84 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=True
+Z  n=4 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  86 deg=10 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: a=3 change=False
+Z  n=4 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 75/300 avec case fausse
+Z  n=4 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F2 n=4 C_syn (syntaxique, [C] = f_n               ) taille=  79 deg= 4 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=False) ; GF(2^20) change=False
+F2 n=4 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  80 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 8/16  delta non nul= 8  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^20) change=True
+F2 n=4 C0    (entrées du groupe 1 au carré        ) taille=  81 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses=16/16  delta non nul=16  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^20) change=True
+F2 n=4 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  85 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/16  delta non nul= 1  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^20) change=True
+F2 n=4 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  84 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=True (fidèle=False) ; GF(2^20) change=True
+F2 n=4 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  86 deg=10 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: GF(2^8) change=False (fidèle=False) ; GF(2^20) change=False
+F2 n=4 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 69/300 avec case fausse
+F2 n=4 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+F3 n=4 C_syn (syntaxique, [C] = f_n               ) taille=  79 deg= 4 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 T1    (entrée Z_(1,0) remplacée par Z_(1,0)^2) taille=  80 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 8/16  delta non nul= 8  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 C0    (entrées du groupe 1 au carré        ) taille=  81 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses=16/16  delta non nul=16  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 T2    (C_syn + (Z10^2-Z10) Z20...Zn0       ) taille=  85 deg= 5 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 1/16  delta non nul= 1  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 T3    (C_syn + (Z10^2-Z10) Z20...Z(n-1)0   ) taille=  84 deg= 4 juste sur le cube=oui  hom_n=f_n:non  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 C_ord (C_syn + (Z10^2-Z10)^(n+1)           ) taille=  86 deg=10 juste sur le cube=oui  hom_n=f_n:oui  cases fausses= 0/16  delta non nul= 0  B1 B2 B4=oui  Kronecker: n/a
+F3 n=4 seuil : perturbations de degré <= n : 0/300 avec case fausse ; de degré n+1 : 65/300 avec case fausse
+F3 n=4 lemme A (I, I^m, I^(n+1), motif) : 25 tirages conformes ; cases de prod l_j = per(M_x) : 4 tirages conformes
+
+Contrôles passés : 52316. Temps mesuré : 3.27 s.
+Verdict : sur tout le cube les témoins sont justes ; l'étape d'identification lit des cases fausses pour T1, C0 et T2 ; justes pour T3 et C_ord ; aucune case fausse en degré formel <= n.

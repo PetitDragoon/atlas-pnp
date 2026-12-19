@@ -1,0 +1,241 @@
+{
+ "source": "Buss et Nordström 2021",
+ "fichier": "bibliotheque/03-complexite-des-preuves/Buss-Nordström - Proof Complexity and SAT Solving (2021).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "lignes": [
+  {
+   "Outil": "[correction du verdict d’insatisfiabilité de CDCL]",
+   "Page": "16",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 16 : si CDCL répond « insatisfiable », la base courante l'est, et comme les clauses apprises sont des conséquences, la formule d'entrée aussi."
+  },
+  {
+   "Outil": "refutation systems",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme aux pages 5–6 : système de réfutation = algorithme polynomial vérifiant l'insatisfiabilité de F à l'aide d'une preuve π ; le renvoi à la page 6 reste dans la voisine."
+  },
+  {
+   "Outil": "[borne de Haken pour les formules PHP]",
+   "Page": "24",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 24 : exp(Ω(n)) pour m = n+1 (Haken), étendu aux formules onto FPHP, et taille N = Θ(n³) donnant exp(Ω(N^{1/3}))."
+  },
+  {
+   "Outil": "VSIDS variable decisions",
+   "Page": "38",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 38 (facteur de décroissance parfois crucial, VSIDS peut échouer sur des formules faciles mais retorses) ; constat empirique que la page dit non rigoureux, pas un outil. Hypothèses creuses."
+  },
+  {
+   "Outil": "[espace presque maximal à largeur imposée]",
+   "Page": "34",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 34 (résultat de [BN20] : espace presque n^w pour une réfutation de largeur w). Hypothèses creuses (« familles et largeur visées par le résultat »)."
+  },
+  {
+   "Outil": "unit resolution",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 9 : chaque inférence a au moins une clause unitaire comme prémisse ; correcte mais non complète."
+  },
+  {
+   "Outil": "reduceDiv (Figure 7.18)",
+   "Page": "62",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la Figure 7.18 : division par c = coeff(C_reason, ℓ), boucle tant que le résolvant a une marge ≥ 0, affaiblissement sur ℓ' non falsifié avec c ne divisant pas son coefficient. Défaut hors grille : MSC « ? »."
+  },
+  {
+   "Outil": "polynomial calculus (with) resolution (PCR) (7.20d)",
+   "Page": "42",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 42 : variables jumelles x'_j, axiome de négation x_j + x'_j − 1, axiomes et règles du calcul polynomial conservés, clause rendue par un seul monôme ; renvoi à la page 43 dans la voisine."
+  },
+  {
+   "Outil": "Figure 7.8",
+   "Page": "16",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": true,
+   "page_ecart": true,
+   "motif": "Contenu fidèle (trois conflits, conflit au niveau 0, réfutation, trace u∨x, x, ⊥), mais la figure 7.8 est page 18 et la trace page 19, au-delà de la voisine de 16 ; l'énoncé décrit le document (« détaillé page 17 », « la figure de la page 18 ») et c'est un exemple, pas un outil."
+  },
+  {
+   "Outil": "clause learning",
+   "Page": "9",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page 9 ne donne que l'idée (apprendre des clauses en cas de conflit pour élaguer) ; « dériver une ou plusieurs clauses et les ajouter à F » et la remarque sur la résolution triviale viennent de la page 11, au-delà de la voisine. Défaut hors grille : MSC « ? »."
+  },
+  {
+   "Outil": "[compromis taille-espace pour les contradictions de placement de galets relevées]",
+   "Page": "74",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 74 : [HN12] montre que les réfutations courtes par plans coupants des pebbling relevés exigent un grand espace, réductions à la complexité de communication, réfutations en petit espace à coefficients exponentiels via [GPT15]."
+  },
+  {
+   "Outil": "[complétude implicationnelle des plans coupants généraux]",
+   "Page": "61",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Complétude implicationnelle des plans coupants généraux conforme à la page 61 ; la seconde phrase importe une remarque de la page 78 (réécriture des contraintes CNF), détail vrai mais absent de la page et de sa voisine."
+  },
+  {
+   "Outil": "[espace monomial des 4-CNF aléatoires]",
+   "Page": "47",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 47 : bornes inférieures linéaires et optimales d'espace monomial pour les 4-CNF aléatoires [BG15]. Hypothèses creuses."
+  },
+  {
+   "Outil": "Open Problem 7.11",
+   "Page": "48",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à l'Open Problem 7.11 : espace monomial des pebbling XOR-substitués minoré par l'espace de pebbling du DAG, ce qui donnerait une séparation espace-degré indépendante de la caractéristique."
+  },
+  {
+   "Outil": "pure literal rule",
+   "Page": "81",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme aux pages 81–82 : un littéral pur peut être posé vrai par une clause unitaire, inférence RAT triviale car aucune clause ne contient le littéral opposé."
+  },
+  {
+   "Outil": "[borne exponentielle pour Res(k) sur le principe faible des tiroirs]",
+   "Page": "87",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 87 : bornes exponentielles de Razborov pour Res(k) sur le principe faible des tiroirs avec k = ε log n / log log n."
+  },
+  {
+   "Outil": "extended resolution (ER)",
+   "Page": "81",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 81 : résolution plus règle d'extension (7.70) ; correcte et complète car l'affectation satisfaisante s'étend à la nouvelle variable par l'unique valeur qui convient."
+  },
+  {
+   "Outil": "[simulation par absorptions successives]",
+   "Page": "20",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme aux pages 20–21 : CDCL tente de falsifier D_i, les clauses résolues étant absorbées la propagation produit un conflit, apprentissage et redémarrage, au plus un nombre polynomial de fois avant absorption."
+  },
+  {
+   "Outil": "[bornes pour les principes de comptage modulo p]",
+   "Page": "88",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 88 : généralisation aux principes de comptage modulo p pour p > 2 [BIK+97] ; la note de la page 87 (voisine) précise que p ne divise pas n."
+  },
+  {
+   "Outil": "[borne d’espace monomial pour le principe des tiroirs en largeur quatre]",
+   "Page": "47",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page 47 dit seulement que des bornes inférieures d'espace monomial ont été prouvées pour une version 4-CNF obscurcie du PHP [FLN+15] ; le qualificatif « grand espace » n'y figure pas."
+  }
+ ],
+ "compte": {
+  "juste": 17,
+  "imprécise": 3,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 2,
+  "ajout_memoire": 0,
+  "meta": 1,
+  "page_ecart": 1
+ }
+}

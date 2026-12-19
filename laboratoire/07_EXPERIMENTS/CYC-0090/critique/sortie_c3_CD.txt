@@ -1,0 +1,20 @@
+== C. contractions à trois bits (variables d'origine) et rang de la contraction
+contractions distinctes (à une unité près) : 200
+S1op (a v b v c)(~c v d v e) : meilleure minoration par contraction : 3 ; témoin [0j, (-1-1j), (-1-1j), (-1-1j), -1j, -1j, -1j, -1j]
+S1 (a v b v c)(c v d v e) : meilleure minoration par contraction : >= 4 ; témoin [(-1+0j), (-2+0j), (-2+2j), (-2+2j), (-1+1j), (-2+2j), (-2+2j), (-2+2j)]
+S2op (a v b v c)(~c v d) : meilleure minoration par contraction : 3 ; témoin [0j, (-1-1j), (-1-1j), (-1-1j), -1j, -1j, -1j, -1j]
+S2 (a v b v c)(c v d) : meilleure minoration par contraction : 3 ; témoin [0j, (-1+0j), (-1+0j), (-1+0j), (-2+0j), (-2+0j), (-2+0j), (-2+0j)]
+S3 (a v b v c)(b v c v d) : meilleure minoration par contraction : 3 ; témoin [0j, (-1+0j), (-2+0j), (-2+0j), (-2+0j), (-2+0j), (-2+0j), (-2+0j)]
+== D. (a - d) (x) (a - d) en largeur 3 : contraction (a - d)|V2 (x) (4a - 1, 4a) et son rang
+a = 2 : contraction (à un facteur près) [(7+0j), (14+0j), (14+0j), (14+0j), (8+0j), (16+0j), (16+0j), (16+0j)] ; rang >=4
+a = 3 : contraction (à un facteur près) [(22+0j), (33+0j), (33+0j), (33+0j), (24+0j), (36+0j), (36+0j), (36+0j)] ; rang >=4
+a = -1 : contraction (à un facteur près) [(10+0j), (5+0j), (5+0j), (5+0j), (8+0j), (4+0j), (4+0j), (4+0j)] ; rang >=4
+a = 1/2 : contraction (à un facteur près) [(-2+0j), (2+0j), (2+0j), (2+0j), (-4+0j), (4+0j), (4+0j), (4+0j)] ; rang 2
+a = 1/3 : contraction (à un facteur près) [(-2+0j), (1+0j), (1+0j), (1+0j), (-8+0j), (4+0j), (4+0j), (4+0j)] ; rang >=4
+a = 1/4 : contraction (à un facteur près) [0j, 0j, 0j, 0j, (-12+0j), (4+0j), (4+0j), (4+0j)] ; rang 2
+a = 3/4 : contraction (à un facteur près) [(-8+0j), (24+0j), (24+0j), (24+0j), (-12+0j), (36+0j), (36+0j), (36+0j)] ; rang 3
+a = -1/2 : contraction (à un facteur près) [(18+0j), (6+0j), (6+0j), (6+0j), (12+0j), (4+0j), (4+0j), (4+0j)] ; rang >=4
+a = i : contraction (à un facteur près) [(-3-5j), (-4-1j), (-4-1j), (-4-1j), (-4-4j), (-4+0j), (-4+0j), (-4+0j)] ; rang >=4
+a = 1+i : contraction (à un facteur près) [(-4+3j), (-1+7j), (-1+7j), (-1+7j), (-4+4j), 8j, 8j, 8j] ; rang >=4
+durée totale 303 s
+python3 -B c3_cas_exterieurs.py CD 5  1424.52s user 8.03s system 472% cpu 5:03.49 total

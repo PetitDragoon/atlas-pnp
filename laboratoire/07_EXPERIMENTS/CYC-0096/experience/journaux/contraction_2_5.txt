@@ -1,0 +1,2 @@
+2x2x2 sur F2 : |R| = 202, rang 3 sur la cloture = 54, orbite de W = 54, desaccords orbite/R = 0, desaccords discriminant/R = 0
+ordre 5 sur F2 : aplatissement (01|reste) <= 2 : 2270776 tenseurs ; tous aplatissements <= 2 : 34456 ; rang <= 2 sur la cloture : 26680 ; contraction vers W sur F2 : 7776 ; les deux : 0 ; aucune : 0 ; |R| = 26680

@@ -1,0 +1,241 @@
+{
+ "source": "Saptharishi 2014",
+ "fichier": "bibliotheque/04-circuits-arithmetiques/Saptharishi - Recent Progress on Arithmetic Circuit Lower Bounds (BEATCS).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée une fois (après le premier audit)",
+ "lignes": [
+  {
+   "Outil": "[critère de séparation par les sommes de puissances]",
+   "Page": "43",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Reprise p. 43 du problème ouvert 1 (conclusion) ; contenu fidèle, mais « dans VNP » est ajouté (la page dit seulement « explicite ») et la page présente la borne comme ce qu'il faut prouver pour séparer. Doublon de la ligne « Open Problem 1 » (p. 6)."
+  },
+  {
+   "Outil": "permanent",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition p. 9 : somme sur les permutations des produits x_{1,σ(1)}…x_{n,σ(n)}, coefficient un."
+  },
+  {
+   "Outil": "depth reduction",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 5 : simulation d'un circuit par un circuit peu profond de taille comparable ; c'est la définition donnée."
+  },
+  {
+   "Outil": "Key Observation",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 12 : pour chaque i, au moins deux facteurs de degré ≥ deg(g)/8, dans la décomposition en cinq facteurs de degré ≤ deg(g)/2."
+  },
+  {
+   "Outil": "[indépendance par monômes dominants distincts]",
+   "Page": "20",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 20 : des monômes dominants distincts prouvent l'indépendance linéaire ; l'ordre monomial commun est implicite."
+  },
+  {
+   "Outil": "low-support depth 4 circuits",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 17 nomme les circuits à faible support ; la preuve du lemme 8 (p. 18, voisine) fixe le sens : nombre de variables distinctes divisant les monômes de la couche basse. MSC absent (« ? »)."
+  },
+  {
+   "Outil": "Theorem 4",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 4 p. 6 : polynôme explicite homogène, profondeur 4 homogène de taille polynomiale, mais tout ΣΠ[O(√d)]ΣΠ[√d] exige un éventail de sortie n^Ω(√d)."
+  },
+  {
+   "Outil": "Theorem 25",
+   "Page": "32",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 25 p. 32 : support τ = √d/1000 donne s = d^Ω(√d) ; support τ quelconque donne d^Ω(d/τ), sur tout corps, pour NW."
+  },
+  {
+   "Outil": "Claim 12",
+   "Page": "23",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Claim 12 p. 23 : étiquettes β1=β3 et β2=β4 (égalité par colonne) ou β1=β2 et β3=β4 (par ligne), pour NW_{d,d³,d/3} et k = o(d)."
+  },
+  {
+   "Outil": "Theorem 40",
+   "Page": "42",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 40 p. 42 : formule homogène de taille s → ΣΠ[O(√d log d)]ΣΠ[√d] homogène d'éventail s^O(√d)."
+  },
+  {
+   "Outil": "Open Problem 1",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Problème ouvert 1 p. 6 : f = Σ Q_i^√d, deg Q_i ≤ √d, doit exiger s = n^ω(√d)."
+  },
+  {
+   "Outil": "[réduction aux sommes de produits de degré borné]",
+   "Page": "33",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 33 et début de p. 34 (voisine) : par le théorème 3, il suffit d'une borne n^ω(√d) pour Σ Q_i1…Q_ir avec deg ≤ √d et r = O(√d)."
+  },
+  {
+   "Outil": "Lemma 24",
+   "Page": "31",
+   "verdict": "fausse",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conclusion conforme au lemme 24 p. 31, mais l'hypothèse sur ε est déformée : la page pose ε = log d/(c√d) avec c grande constante (c au dénominateur), la ligne écrit « une constante assez grande fois » log d/√d."
+  },
+  {
+   "Outil": "Lemma 17 (Stronger Inclusion-Exclusion)",
+   "Page": "25",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 17 p. 25-26 (voisine) : Σ_{i≠j}|A_i∩A_j| ≤ λΣ|A_i| avec λ > 1 donne |∪A_i| ≥ Σ|A_i|/(4λ)."
+  },
+  {
+   "Outil": "[ensembles de décalages disjoints]",
+   "Page": "27",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 27 : S(α,β) = monômes multilinéaires de degré ℓ premiers à β, de cardinal C(n−d+k, ℓ), indépendant de l'ordre monomial."
+  },
+  {
+   "Outil": "Lemma 31 (Newton Identities)",
+   "Page": "35",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 31 p. 35 : Esym_k = det/k!, Pow1 en diagonale, Pow2… en sous-diagonales, 1…k−1 en surdiagonale, zéros au-dessus."
+  },
+  {
+   "Outil": "Lemma 33",
+   "Page": "36",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 33 p. 36 : profondeur 3 de taille s sur Q → Σ∧Σ∧Σ homogène de taille d^O(√d)·poly(s), et réciproque sur les bornes n^ω(√d)."
+  },
+  {
+   "Outil": "power symmetric polynomials",
+   "Page": "35",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 35 : Pow_k(x) = Σ x_i^k."
+  },
+  {
+   "Outil": "[borne sur les accords de deux polynômes univariés]",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Preuve du lemme 6 p. 10 : deux polynômes distincts de degré ≤ d coïncident en au plus d points."
+  },
+  {
+   "Outil": "Lemma 34 (The Duality Trick)",
+   "Page": "37",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 34 p. 37 : (z1+…+zs)^b = somme de sb+1 produits de polynômes univariés de degré ≤ b."
+  }
+ ],
+ "compte": {
+  "juste": 18,
+  "imprécise": 1,
+  "fausse": 1,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "source": "Deligne 1974",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Deligne - La conjecture de Weil I (1974).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée une fois (après le premier audit)",
+ "lignes": [
+  {
+   "Outil": "Frobenius géométrique (1.15.1–1.15.2)",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (1.15) : Frobenius géométrique défini comme l'inverse de la substitution de Frobenius, égalité F* = F en cohomologie et (1.15.2) pour l'action sur la fibre."
+  },
+  {
+   "Outil": "[finitude de Frobenius et multiplicité de ses points fixes] (1.5)",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (1.5) : F fini donc propre, applications induites sur la cohomologie à support propre, dF = 0 entraînant des points fixes de multiplicité un."
+  },
+  {
+   "Outil": "[caractéristique d’Euler et parité] (2.6)",
+   "Page": "10",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page dit seulement que la forme est alternée en dimension impaire et que n·χ est donc toujours pair ; l'étape intermédiaire « χ est pair » est une déduction vraie mais non écrite."
+  },
+  {
+   "Outil": "[géométrie d’un pinceau complexe général] (5.1 A–C)",
+   "Page": "19",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (5.1) A–C : axe général transverse, espace total éclaté donc non singulier, ensemble fini S de valeurs critiques, un point critique non dégénéré par fibre singulière."
+  },
+  {
+   "Outil": "transformations de monodromie (4.1)",
+   "Page": "16",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition de T fidèle à (4.1 β), mais l'hypothèse est réduite à « propre et lisse sur le disque épointé » alors que la page pose le cadre a)–d) (espace total non singulier, point quadratique non dégénéré)."
+  },
+  {
+   "Outil": "[stratification d’un faisceau constructible] (1.9 a)",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (1.9 a) : partition finie en parties localement fermées sur lesquelles le faisceau est constant tordu."
+  },
+  {
+   "Outil": "formule des traces (8.4.2)",
+   "Page": "32",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (8.4.2) : la somme de ψ(Q) est la somme alternée des traces de F* sur H^i_c(A, F_1), après normalisation (8.4.1) du caractère."
+  },
+  {
+   "Outil": "[monodromie étale à cycles évanescents non nuls] (5.8 a)",
+   "Page": "21",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (5.8 a) 1)–3) : constance hors du degré n, R^n f_* = j_* j^* R^n f_*, E stable, E⊥ = invariants, quotient absolument irréductible engendré par les transvections."
+  },
+  {
+   "Outil": "faisceau d’orientation (2.1 a)",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (2.1 a) : faisceau localement isomorphe à Z dont les sections inversibles correspondent aux orientations ; orientation = isomorphisme avec Z."
+  },
+  {
+   "Outil": "[description complexe des faisceaux constructibles] (1.9 c)",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (1.9 c) : faisceaux sur X^an, partition Zariski-localement fermée, système local de Z_ℓ-modules libres de type fini tensorisé par Q_ℓ."
+  },
+  {
+   "Outil": "[action de Frobenius sur une fibre]",
+   "Page": "32",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 32 : T^q = T + Tr(Q(x)), c'est l'action de l'élément Tr_{F_q/F_p}(Q(x)) du groupe de Galois Z/p."
+  },
+  {
+   "Outil": "[exposants de coïncidence de deux puissances]",
+   "Page": "26",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Le texte de (6.7) et (6.13) dit que l'ensemble des n avec égalité des puissances est un idéal (n_j), éventuellement nul, et que n_j ≠ 1 si les éléments diffèrent ; reformulation fidèle."
+  },
+  {
+   "Outil": "Lemme (6.12)",
+   "Page": "27",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au lemme (6.12) et à sa preuve : Z fermé de mesure nulle, Z_n sous-espace algébrique propre de CSp_n."
+  },
+  {
+   "Outil": "[modules de Tate ℓ-adiques] (2.2)",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (2.2) : système projectif des Z/ℓ^n(1), limite Z_ℓ(1), extension à Q_ℓ, puissances tensorielles et duaux pour r négatif ; caractéristique p ≠ ℓ."
+  },
+  {
+   "Outil": "pinceau d’axe A (5.1)",
+   "Page": "18",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (5.1) : hyperplans contenant A paramétrés par la droite duale D, et X̃ ⊂ X × D dont la fibre en t est X ∩ H_t."
+  },
+  {
+   "Outil": "[injection du facteur de caractère dans la cohomologie de la compactification]",
+   "Page": "33",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 33 : Tr(a∪b) = (1/p) Tr(j_!σ*a ∪ j_!σ*b), p étant le degré du revêtement, et l'injectivité découle de la dualité parfaite (8.5 ii)."
+  },
+  {
+   "Outil": "morphismes de spécialisation (4.1)",
+   "Page": "16",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (4.1 α) : X_0 rétracte par déformation de X, sp composé de l'inverse de l'isomorphisme et de la restriction à X_t ; hypothèses a)–d) bien reprises."
+  },
+  {
+   "Outil": "[compactification par normalisation] (8.6)",
+   "Page": "33",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (8.6) : P_0 obtenu en ajoutant l'hyperplan à l'infini, Y_0 normalisé de P_0 dans X_0, avec X_0 ↪ Y_0 au-dessus de A_0."
+  },
+  {
+   "Outil": "Théorème (8.4)",
+   "Page": "31",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au théorème (8.4) : hypothèses (i) d premier à p, (ii) H_0 lisse, conclusion |Σ ψ(Q)| ≤ (d−1)^n q^{n/2} lue page 32."
+  },
+  {
+   "Outil": "Remarque (5.12)",
+   "Page": "23",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la remarque (5.12) : H^{2i} engendré par les puissances de la classe hyperplane, facteur médian à coefficients entiers indépendants de ℓ, E = H^n dans un pinceau d'hypersurfaces dont l'existence sur F_q n'est pas claire."
+  }
+ ],
+ "compte": {
+  "juste": 18,
+  "imprécise": 2,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

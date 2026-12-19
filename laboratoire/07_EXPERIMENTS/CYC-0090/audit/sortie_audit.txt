@@ -1,0 +1,54 @@
+CYC-0090 · contrôles de l'auditeur · 3.14.8
+
+== 1. Énumération des termes d'après la définition ==
+n = 1 : sous-espaces affines 3, triplets (A, ℓ, q) 24, termes distincts 6, dont à valeurs réelles 4
+n = 2 : sous-espaces affines 11, triplets (A, ℓ, q) 704, termes distincts 60, dont à valeurs réelles 24
+n = 3 : sous-espaces affines 51, triplets (A, ℓ, q) 52224, termes distincts 1080, dont à valeurs réelles 240
+deux à deux non proportionnels : oui
+
+== 2. Lemme 1.6 à trois bits (version complexe) ==
+(-1)^δ0 = (-1, 1, 1, 1, 1, 1, 1, 1) ; termes proportionnels parmi 1 080 : 0
+
+== 3. Certificats sur les 1 080 termes (sans symétrie, exact) ==
+Ψ (depuis C2⊗C3) = (0, 3, 3, 3, 0, 4, 4, 4) ; depuis C3⊗C3 avec x3 = 0 : (0, 3, 3, 3, 0, 4, 4, 4) ; égaux : True
+φ^⊗3 = (1, 2, 2, 4, 2, 4, 4, 8)
+contraction de E1 (somme sur b, poids (1, i) sur e), sur (a, c, d) = (1i, 2i, 2+2i, 2+2i, 1+1i, 2+2i, 2+2i, 2+2i)
+  Ψ = C2 ⊗ (3, 4) : plus petite écriture trouvée à r <= 3 : None ; écritures : 0 ; compteurs {'r2': 0, 'candidats': 65520, 'relations': 65520, 'ecritures3': 0} ; 3.8 s
+  φ^⊗3 : plus petite écriture trouvée à r <= 3 : None ; écritures : 0 ; compteurs {'r2': 0, 'candidats': 65520, 'relations': 65520, 'ecritures3': 0} ; 3.8 s
+  contraction de E1 : plus petite écriture trouvée à r <= 3 : None ; écritures : 0 ; compteurs {'r2': 0, 'candidats': 65520, 'relations': 65520, 'ecritures3': 0} ; 3.8 s
+
+== 4. Paires à variables partagées : minorations R >= 3 par contraction ==
+  S1op (a∨b∨c)(¬c∨d∨e), d = 0, poids (1, i) sur e : (0, 1+1i, 1+1i, 1+1i, 1i, 1i, 1i, 1i) ; écriture à <= 2 termes : aucune
+  S2 (a∨b∨c)(c∨d), somme sur d : (0, 1, 1, 1, 2, 2, 2, 2) ; écriture à <= 2 termes : aucune
+  S2op (a∨b∨c)(¬c∨d), poids (1, i) sur d : (0, 1+1i, 1+1i, 1+1i, 1i, 1i, 1i, 1i) ; écriture à <= 2 termes : aucune
+  S3 (a∨b∨c)(b∨c∨d), somme sur d : (0, 1, 2, 2, 2, 2, 2, 2) ; écriture à <= 2 termes : aucune
+
+== 5. Témoins positifs (même code) ==
+  C2 ⊗ (1, 2) = (0, 1, 1, 1, 0, 2, 2, 2) : r = 3, 2 écriture(s), revérifiées en exact : True
+  C2 ⊗ (3, -1) = (0, 3, 3, 3, 0, -1, -1, -1) : r = 3, 2 écriture(s), revérifiées en exact : True
+  planté [64, 342, 1046], coefficients [(2, -3), (3, -1), (0, -1)] : triplet planté retrouvé : True (parmi 8 écriture(s) à 3 termes)
+  planté [240, 648, 917], coefficients [(-1, -3), (2, 1), (1, 3)] : triplet planté retrouvé : True (parmi 62 écriture(s) à 3 termes)
+  planté [541, 803, 896], coefficients [(0, -1), (-3, 1), (-3, 0)] : triplet planté retrouvé : True (parmi 1 écriture(s) à 3 termes)
+  planté [422, 978, 1060], coefficients [(-2, -2), (3, 1), (0, -3)] : triplet planté retrouvé : True (parmi 6 écriture(s) à 3 termes)
+  planté [143, 187, 914], coefficients [(-1, 3), (2, 0), (3, 1)] : triplet planté retrouvé : True (parmi 3 écriture(s) à 3 termes)
+  planté [114, 318, 356], coefficients [(-3, -2), (-2, 1), (0, -3)] : triplet planté retrouvé : True (parmi 1 écriture(s) à 3 termes)
+  bilan : 6 / 6 triplets plantés retrouvés au critère strict
+
+== 6. Identités des paires à variables partagées (O2) et de E1 ==
+  S1op : 32 points, identité : True ; 3 termes, tous indicatrices de sous-espaces affines : True ; tailles [32, 4, 4]
+  S2 : 16 points, identité : True ; 3 termes, tous indicatrices de sous-espaces affines : True ; tailles [16, 4, 1]
+  S2op : 16 points, identité : True ; 3 termes, tous indicatrices de sous-espaces affines : True ; tailles [16, 2, 4]
+  S3 : 16 points, identité : True ; 3 termes, tous indicatrices de sous-espaces affines : True ; tailles [16, 4, 1]
+  E1 (inclusion-exclusion) : 32 points, identité : True ; 4 termes, tous indicatrices de sous-espaces affines : True ; tailles [32, 4, 4, 1]
+
+== 7. 𝒦1, 𝒦2 et tableau des rôles (section 3.3) ==
+  𝒦1 somme à F sur les 16 points : True
+    -δ⊗δ : (0,0) -> -1 ; (x0,0) -> ['0', '0', '0'] ; intérieur -> ['0'] ; tranche x = 0 -> ['-1', '0', '0', '0']
+    ½·1⊗1 : (0,0) -> 1/2 ; (x0,0) -> ['1/2', '1/2', '1/2'] ; intérieur -> ['1/2'] ; tranche x = 0 -> ['1/2', '1/2', '1/2', '1/2']
+    ½·v⊗v : (0,0) -> 1/2 ; (x0,0) -> ['-1/2', '-1/2', '-1/2'] ; intérieur -> ['1/2'] ; tranche x = 0 -> ['1/2', '-1/2', '-1/2', '-1/2']
+  𝒦2 somme à F sur les 16 points : True
+    δ⊗δ : (0,0) -> 1 ; (x0,0) -> ['0', '0', '0'] ; intérieur -> ['0'] ; tranche x = 0 -> ['1', '0', '0', '0']
+    ½·v⊗1 : (0,0) -> -1/2 ; (x0,0) -> ['1/2', '1/2', '1/2'] ; intérieur -> ['1/2'] ; tranche x = 0 -> ['-1/2', '-1/2', '-1/2', '-1/2']
+    ½·1⊗v : (0,0) -> -1/2 ; (x0,0) -> ['-1/2', '-1/2', '-1/2'] ; intérieur -> ['1/2'] ; tranche x = 0 -> ['-1/2', '1/2', '1/2', '1/2']
+
+durée totale : 66.4 s

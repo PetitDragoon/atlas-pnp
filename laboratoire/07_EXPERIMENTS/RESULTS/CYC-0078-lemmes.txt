@@ -1,0 +1,9 @@
+arité 1 : 1 polymorphismes normalisés · H 1 · paires transversales forçantes 1 · jamais trois forçants disjoints 1 · choix non vide de taille ≤ 4 rencontrant tout forçant 1 · mineurs compatibles 1/1 · défauts 0
+arité 2 : 3 polymorphismes normalisés · H 3 · paires transversales forçantes 3 · jamais trois forçants disjoints 3 · choix non vide de taille ≤ 4 rencontrant tout forçant 3 · mineurs compatibles 9/9 · défauts 0
+arité 3 : 15 polymorphismes normalisés · H 15 · paires transversales forçantes 15 · jamais trois forçants disjoints 15 · choix non vide de taille ≤ 4 rencontrant tout forçant 15 · mineurs compatibles 195/195 · défauts 0
+arité 4 : 158 polymorphismes normalisés · H 158 · paires transversales forçantes 158 · jamais trois forçants disjoints 158 · choix non vide de taille ≤ 4 rencontrant tout forçant 158 · mineurs compatibles 11850/11850 · défauts 0
+arité 5 : 6891 polymorphismes normalisés · H 6891 · paires transversales forçantes 6891 · jamais trois forçants disjoints 6891 · choix non vide de taille ≤ 4 rencontrant tout forçant 6891 · mineurs compatibles 275640/275640 · défauts 0
+arité 5, aucun singleton vrai : 1 polymorphismes, dont 1 de la forme « au moins deux parmi cinq » (attendu : 1)
+arité 6, aucun singleton vrai : 6 polymorphismes, dont 6 de la forme « au moins deux parmi cinq » (attendu : 6)
+arité 7, aucun singleton vrai : 21 polymorphismes, dont 21 de la forme « au moins deux parmi cinq » (attendu : 21)
+instance à sept variables : NON pour NAE₄ True · marginales linéaires ×7 [2, 2, 2, 2] · marginales affines [0, 0, 0, 0], somme des poids 1

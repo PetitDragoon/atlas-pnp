@@ -1,0 +1,6 @@
+  naif n=5 j=1: |E_j|=112 etats=105 0.0s
+  naif n=5 j=2: |E_j|=1252 etats=8460 0.0s
+  naif n=5 j=3: |E_j|=12822 etats=657500 2.9s
+  naif n=5 j=4: |E_j|=122648 etats=0 169.0s
+{0: 7, 1: 112, 2: 1252, 3: 12822, 4: 122648}
+python3 -B naif.py 5 4  169.39s user 1.59s system 99% cpu 2:52.14 total

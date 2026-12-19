@@ -1,0 +1,21 @@
+{
+  "enonce": "Un dialogue déterministe polynomial sur les rangs et valeurs de H se reproduit par une feuille monotone commune dépendant du dialogue si les coupes sont économiques. Pour les bandes de poids cela vaut aussi sur un nombre polynomial d’intervalles de rang constant quand 2^Δ=O(log b). Une montée par bloc disjoint exigeant plus de b^D portes monotones, D>0 fixé, donne au plus O_D(b/log b) montées, insuffisantes pour Δ=o(log log v).",
+  "domaine": "Coût polynomial sans exposant prescrit pour l’interpolation. Pour le comptage, bits libres disjoints, spécialisation par fils et constantes, montées de rang compatibles. Les fibres entières et la réutilisation de bits restent hors portée.",
+  "cycle": "CYC-0100",
+  "hypothese": "HYP-0077",
+  "qualification": {
+    "statut": "candidat",
+    "auteur": "Astra2",
+    "justification": "Interpolation sur les points consultés et dénombrement des bits libres. La réponse précise le seuil à exposant fixé.",
+    "pieces": [
+      "depot:CYC-0100/demonstration",
+      "laboratoire/05_PROOFS/CRITICISM/CYC-0100-reponse.md",
+      "depot:CYC-0100/critique",
+      "depot:CYC-0100/audit",
+      "depot:CYC-0100/experience",
+      "laboratoire/07_EXPERIMENTS/CYC-0100/verifier.py",
+      "laboratoire/07_EXPERIMENTS/CYC-0100/contre_epreuve.py",
+      "depot:CYC-0100/litterature"
+    ]
+  }
+}

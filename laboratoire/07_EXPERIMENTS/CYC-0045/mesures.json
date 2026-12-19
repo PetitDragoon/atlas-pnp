@@ -1,0 +1,950 @@
+{
+  "cube": {
+    "selective": {
+      "decouverte_et_construction": {
+        "axiomes_lus": 32,
+        "blocs": 1,
+        "cases_signees_indexees": 16,
+        "chemins_1": 16,
+        "chemins_3": 0,
+        "occurrences_lues": 96,
+        "resolutions_stockees": 42,
+        "resolutions_tentees": 42,
+        "variables_de_degre_deux": 16,
+        "variables_indexees": 20
+      },
+      "verification": {
+        "axiomes_cone": 32,
+        "clauses_distinctes_cone": 74,
+        "clauses_distinctes_generees": 42,
+        "etapes_cone": 42,
+        "etapes_generees": 42,
+        "largeur_max": 4,
+        "quartiques_cone": 1,
+        "quartiques_generees": 1
+      }
+    },
+    "systematique": {
+      "decouverte_et_construction": {
+        "axiomes_lus": 32,
+        "blocs": 1,
+        "cases_signees_indexees": 16,
+        "chemins_1": 16,
+        "chemins_3": 0,
+        "occurrences_lues": 96,
+        "resolutions_stockees": 31,
+        "resolutions_tentees": 31,
+        "variables_de_degre_deux": 16,
+        "variables_indexees": 20
+      },
+      "verification": {
+        "axiomes_cone": 32,
+        "clauses_distinctes_cone": 63,
+        "clauses_distinctes_generees": 31,
+        "etapes_cone": 31,
+        "etapes_generees": 31,
+        "largeur_max": 4,
+        "quartiques_cone": 16,
+        "quartiques_generees": 16
+      }
+    }
+  },
+  "cycles": {
+    "16": [
+      {
+        "graine": 46600,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 120,
+            "aretes_cycle_validees": 16,
+            "axiomes_lus": 1088,
+            "blocs": 32,
+            "cases_signees_indexees": 480,
+            "chemins_1": 480,
+            "chemins_3": 32,
+            "occurrences_lues": 3264,
+            "resolutions_stockees": 1535,
+            "resolutions_tentees": 1535,
+            "variables_de_degre_deux": 576,
+            "variables_indexees": 720
+          },
+          "verification": {
+            "axiomes_cone": 1088,
+            "clauses_distinctes_cone": 2623,
+            "clauses_distinctes_generees": 1535,
+            "etapes_cone": 1535,
+            "etapes_generees": 1535,
+            "largeur_max": 4,
+            "quartiques_cone": 32,
+            "quartiques_generees": 32
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 120,
+            "aretes_cycle_validees": 16,
+            "axiomes_lus": 1088,
+            "blocs": 32,
+            "cases_signees_indexees": 480,
+            "chemins_1": 480,
+            "chemins_3": 32,
+            "occurrences_lues": 3264,
+            "resolutions_stockees": 1343,
+            "resolutions_tentees": 1343,
+            "variables_de_degre_deux": 576,
+            "variables_indexees": 720
+          },
+          "verification": {
+            "axiomes_cone": 1088,
+            "clauses_distinctes_cone": 2431,
+            "clauses_distinctes_generees": 1343,
+            "etapes_cone": 1343,
+            "etapes_generees": 1343,
+            "largeur_max": 4,
+            "quartiques_cone": 544,
+            "quartiques_generees": 544
+          }
+        }
+      },
+      {
+        "graine": 46601,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 120,
+            "aretes_cycle_validees": 16,
+            "axiomes_lus": 1088,
+            "blocs": 32,
+            "cases_signees_indexees": 480,
+            "chemins_1": 480,
+            "chemins_3": 32,
+            "occurrences_lues": 3264,
+            "resolutions_stockees": 1535,
+            "resolutions_tentees": 1535,
+            "variables_de_degre_deux": 576,
+            "variables_indexees": 720
+          },
+          "verification": {
+            "axiomes_cone": 1088,
+            "clauses_distinctes_cone": 2623,
+            "clauses_distinctes_generees": 1535,
+            "etapes_cone": 1535,
+            "etapes_generees": 1535,
+            "largeur_max": 4,
+            "quartiques_cone": 32,
+            "quartiques_generees": 32
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 120,
+            "aretes_cycle_validees": 16,
+            "axiomes_lus": 1088,
+            "blocs": 32,
+            "cases_signees_indexees": 480,
+            "chemins_1": 480,
+            "chemins_3": 32,
+            "occurrences_lues": 3264,
+            "resolutions_stockees": 1343,
+            "resolutions_tentees": 1343,
+            "variables_de_degre_deux": 576,
+            "variables_indexees": 720
+          },
+          "verification": {
+            "axiomes_cone": 1088,
+            "clauses_distinctes_cone": 2431,
+            "clauses_distinctes_generees": 1343,
+            "etapes_cone": 1343,
+            "etapes_generees": 1343,
+            "largeur_max": 4,
+            "quartiques_cone": 544,
+            "quartiques_generees": 544
+          }
+        }
+      },
+      {
+        "graine": 46602,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 120,
+            "aretes_cycle_validees": 16,
+            "axiomes_lus": 1088,
+            "blocs": 32,
+            "cases_signees_indexees": 480,
+            "chemins_1": 480,
+            "chemins_3": 32,
+            "occurrences_lues": 3264,
+            "resolutions_stockees": 1535,
+            "resolutions_tentees": 1535,
+            "variables_de_degre_deux": 576,
+            "variables_indexees": 720
+          },
+          "verification": {
+            "axiomes_cone": 1088,
+            "clauses_distinctes_cone": 2623,
+            "clauses_distinctes_generees": 1535,
+            "etapes_cone": 1535,
+            "etapes_generees": 1535,
+            "largeur_max": 4,
+            "quartiques_cone": 32,
+            "quartiques_generees": 32
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 120,
+            "aretes_cycle_validees": 16,
+            "axiomes_lus": 1088,
+            "blocs": 32,
+            "cases_signees_indexees": 480,
+            "chemins_1": 480,
+            "chemins_3": 32,
+            "occurrences_lues": 3264,
+            "resolutions_stockees": 1343,
+            "resolutions_tentees": 1343,
+            "variables_de_degre_deux": 576,
+            "variables_indexees": 720
+          },
+          "verification": {
+            "axiomes_cone": 1088,
+            "clauses_distinctes_cone": 2431,
+            "clauses_distinctes_generees": 1343,
+            "etapes_cone": 1343,
+            "etapes_generees": 1343,
+            "largeur_max": 4,
+            "quartiques_cone": 544,
+            "quartiques_generees": 544
+          }
+        }
+      }
+    ],
+    "3": [
+      {
+        "graine": 45300,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 16,
+            "aretes_cycle_validees": 3,
+            "axiomes_lus": 204,
+            "blocs": 6,
+            "cases_signees_indexees": 90,
+            "chemins_1": 90,
+            "chemins_3": 6,
+            "occurrences_lues": 612,
+            "resolutions_stockees": 287,
+            "resolutions_tentees": 287,
+            "variables_de_degre_deux": 108,
+            "variables_indexees": 135
+          },
+          "verification": {
+            "axiomes_cone": 204,
+            "clauses_distinctes_cone": 491,
+            "clauses_distinctes_generees": 287,
+            "etapes_cone": 287,
+            "etapes_generees": 287,
+            "largeur_max": 4,
+            "quartiques_cone": 6,
+            "quartiques_generees": 6
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 16,
+            "aretes_cycle_validees": 3,
+            "axiomes_lus": 204,
+            "blocs": 6,
+            "cases_signees_indexees": 90,
+            "chemins_1": 90,
+            "chemins_3": 6,
+            "occurrences_lues": 612,
+            "resolutions_stockees": 251,
+            "resolutions_tentees": 251,
+            "variables_de_degre_deux": 108,
+            "variables_indexees": 135
+          },
+          "verification": {
+            "axiomes_cone": 204,
+            "clauses_distinctes_cone": 455,
+            "clauses_distinctes_generees": 251,
+            "etapes_cone": 251,
+            "etapes_generees": 251,
+            "largeur_max": 4,
+            "quartiques_cone": 102,
+            "quartiques_generees": 102
+          }
+        }
+      },
+      {
+        "graine": 45301,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 16,
+            "aretes_cycle_validees": 3,
+            "axiomes_lus": 204,
+            "blocs": 6,
+            "cases_signees_indexees": 90,
+            "chemins_1": 90,
+            "chemins_3": 6,
+            "occurrences_lues": 612,
+            "resolutions_stockees": 287,
+            "resolutions_tentees": 287,
+            "variables_de_degre_deux": 108,
+            "variables_indexees": 135
+          },
+          "verification": {
+            "axiomes_cone": 204,
+            "clauses_distinctes_cone": 491,
+            "clauses_distinctes_generees": 287,
+            "etapes_cone": 287,
+            "etapes_generees": 287,
+            "largeur_max": 4,
+            "quartiques_cone": 6,
+            "quartiques_generees": 6
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 16,
+            "aretes_cycle_validees": 3,
+            "axiomes_lus": 204,
+            "blocs": 6,
+            "cases_signees_indexees": 90,
+            "chemins_1": 90,
+            "chemins_3": 6,
+            "occurrences_lues": 612,
+            "resolutions_stockees": 251,
+            "resolutions_tentees": 251,
+            "variables_de_degre_deux": 108,
+            "variables_indexees": 135
+          },
+          "verification": {
+            "axiomes_cone": 204,
+            "clauses_distinctes_cone": 455,
+            "clauses_distinctes_generees": 251,
+            "etapes_cone": 251,
+            "etapes_generees": 251,
+            "largeur_max": 4,
+            "quartiques_cone": 102,
+            "quartiques_generees": 102
+          }
+        }
+      },
+      {
+        "graine": 45302,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 16,
+            "aretes_cycle_validees": 3,
+            "axiomes_lus": 204,
+            "blocs": 6,
+            "cases_signees_indexees": 90,
+            "chemins_1": 90,
+            "chemins_3": 6,
+            "occurrences_lues": 612,
+            "resolutions_stockees": 287,
+            "resolutions_tentees": 287,
+            "variables_de_degre_deux": 108,
+            "variables_indexees": 135
+          },
+          "verification": {
+            "axiomes_cone": 204,
+            "clauses_distinctes_cone": 491,
+            "clauses_distinctes_generees": 287,
+            "etapes_cone": 287,
+            "etapes_generees": 287,
+            "largeur_max": 4,
+            "quartiques_cone": 6,
+            "quartiques_generees": 6
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 16,
+            "aretes_cycle_validees": 3,
+            "axiomes_lus": 204,
+            "blocs": 6,
+            "cases_signees_indexees": 90,
+            "chemins_1": 90,
+            "chemins_3": 6,
+            "occurrences_lues": 612,
+            "resolutions_stockees": 251,
+            "resolutions_tentees": 251,
+            "variables_de_degre_deux": 108,
+            "variables_indexees": 135
+          },
+          "verification": {
+            "axiomes_cone": 204,
+            "clauses_distinctes_cone": 455,
+            "clauses_distinctes_generees": 251,
+            "etapes_cone": 251,
+            "etapes_generees": 251,
+            "largeur_max": 4,
+            "quartiques_cone": 102,
+            "quartiques_generees": 102
+          }
+        }
+      }
+    ],
+    "32": [
+      {
+        "graine": 48200,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 248,
+            "aretes_cycle_validees": 32,
+            "axiomes_lus": 2176,
+            "blocs": 64,
+            "cases_signees_indexees": 960,
+            "chemins_1": 960,
+            "chemins_3": 64,
+            "occurrences_lues": 6528,
+            "resolutions_stockees": 3071,
+            "resolutions_tentees": 3071,
+            "variables_de_degre_deux": 1152,
+            "variables_indexees": 1440
+          },
+          "verification": {
+            "axiomes_cone": 2176,
+            "clauses_distinctes_cone": 5247,
+            "clauses_distinctes_generees": 3071,
+            "etapes_cone": 3071,
+            "etapes_generees": 3071,
+            "largeur_max": 4,
+            "quartiques_cone": 64,
+            "quartiques_generees": 64
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 248,
+            "aretes_cycle_validees": 32,
+            "axiomes_lus": 2176,
+            "blocs": 64,
+            "cases_signees_indexees": 960,
+            "chemins_1": 960,
+            "chemins_3": 64,
+            "occurrences_lues": 6528,
+            "resolutions_stockees": 2687,
+            "resolutions_tentees": 2687,
+            "variables_de_degre_deux": 1152,
+            "variables_indexees": 1440
+          },
+          "verification": {
+            "axiomes_cone": 2176,
+            "clauses_distinctes_cone": 4863,
+            "clauses_distinctes_generees": 2687,
+            "etapes_cone": 2687,
+            "etapes_generees": 2687,
+            "largeur_max": 4,
+            "quartiques_cone": 1088,
+            "quartiques_generees": 1088
+          }
+        }
+      },
+      {
+        "graine": 48201,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 248,
+            "aretes_cycle_validees": 32,
+            "axiomes_lus": 2176,
+            "blocs": 64,
+            "cases_signees_indexees": 960,
+            "chemins_1": 960,
+            "chemins_3": 64,
+            "occurrences_lues": 6528,
+            "resolutions_stockees": 3071,
+            "resolutions_tentees": 3071,
+            "variables_de_degre_deux": 1152,
+            "variables_indexees": 1440
+          },
+          "verification": {
+            "axiomes_cone": 2176,
+            "clauses_distinctes_cone": 5247,
+            "clauses_distinctes_generees": 3071,
+            "etapes_cone": 3071,
+            "etapes_generees": 3071,
+            "largeur_max": 4,
+            "quartiques_cone": 64,
+            "quartiques_generees": 64
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 248,
+            "aretes_cycle_validees": 32,
+            "axiomes_lus": 2176,
+            "blocs": 64,
+            "cases_signees_indexees": 960,
+            "chemins_1": 960,
+            "chemins_3": 64,
+            "occurrences_lues": 6528,
+            "resolutions_stockees": 2687,
+            "resolutions_tentees": 2687,
+            "variables_de_degre_deux": 1152,
+            "variables_indexees": 1440
+          },
+          "verification": {
+            "axiomes_cone": 2176,
+            "clauses_distinctes_cone": 4863,
+            "clauses_distinctes_generees": 2687,
+            "etapes_cone": 2687,
+            "etapes_generees": 2687,
+            "largeur_max": 4,
+            "quartiques_cone": 1088,
+            "quartiques_generees": 1088
+          }
+        }
+      },
+      {
+        "graine": 48202,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 248,
+            "aretes_cycle_validees": 32,
+            "axiomes_lus": 2176,
+            "blocs": 64,
+            "cases_signees_indexees": 960,
+            "chemins_1": 960,
+            "chemins_3": 64,
+            "occurrences_lues": 6528,
+            "resolutions_stockees": 3071,
+            "resolutions_tentees": 3071,
+            "variables_de_degre_deux": 1152,
+            "variables_indexees": 1440
+          },
+          "verification": {
+            "axiomes_cone": 2176,
+            "clauses_distinctes_cone": 5247,
+            "clauses_distinctes_generees": 3071,
+            "etapes_cone": 3071,
+            "etapes_generees": 3071,
+            "largeur_max": 4,
+            "quartiques_cone": 64,
+            "quartiques_generees": 64
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 248,
+            "aretes_cycle_validees": 32,
+            "axiomes_lus": 2176,
+            "blocs": 64,
+            "cases_signees_indexees": 960,
+            "chemins_1": 960,
+            "chemins_3": 64,
+            "occurrences_lues": 6528,
+            "resolutions_stockees": 2687,
+            "resolutions_tentees": 2687,
+            "variables_de_degre_deux": 1152,
+            "variables_indexees": 1440
+          },
+          "verification": {
+            "axiomes_cone": 2176,
+            "clauses_distinctes_cone": 4863,
+            "clauses_distinctes_generees": 2687,
+            "etapes_cone": 2687,
+            "etapes_generees": 2687,
+            "largeur_max": 4,
+            "quartiques_cone": 1088,
+            "quartiques_generees": 1088
+          }
+        }
+      }
+    ],
+    "4": [
+      {
+        "graine": 45400,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 24,
+            "aretes_cycle_validees": 4,
+            "axiomes_lus": 272,
+            "blocs": 8,
+            "cases_signees_indexees": 120,
+            "chemins_1": 120,
+            "chemins_3": 8,
+            "occurrences_lues": 816,
+            "resolutions_stockees": 383,
+            "resolutions_tentees": 383,
+            "variables_de_degre_deux": 144,
+            "variables_indexees": 180
+          },
+          "verification": {
+            "axiomes_cone": 272,
+            "clauses_distinctes_cone": 655,
+            "clauses_distinctes_generees": 383,
+            "etapes_cone": 383,
+            "etapes_generees": 383,
+            "largeur_max": 4,
+            "quartiques_cone": 8,
+            "quartiques_generees": 8
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 24,
+            "aretes_cycle_validees": 4,
+            "axiomes_lus": 272,
+            "blocs": 8,
+            "cases_signees_indexees": 120,
+            "chemins_1": 120,
+            "chemins_3": 8,
+            "occurrences_lues": 816,
+            "resolutions_stockees": 335,
+            "resolutions_tentees": 335,
+            "variables_de_degre_deux": 144,
+            "variables_indexees": 180
+          },
+          "verification": {
+            "axiomes_cone": 272,
+            "clauses_distinctes_cone": 607,
+            "clauses_distinctes_generees": 335,
+            "etapes_cone": 335,
+            "etapes_generees": 335,
+            "largeur_max": 4,
+            "quartiques_cone": 136,
+            "quartiques_generees": 136
+          }
+        }
+      },
+      {
+        "graine": 45401,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 24,
+            "aretes_cycle_validees": 4,
+            "axiomes_lus": 272,
+            "blocs": 8,
+            "cases_signees_indexees": 120,
+            "chemins_1": 120,
+            "chemins_3": 8,
+            "occurrences_lues": 816,
+            "resolutions_stockees": 383,
+            "resolutions_tentees": 383,
+            "variables_de_degre_deux": 144,
+            "variables_indexees": 180
+          },
+          "verification": {
+            "axiomes_cone": 272,
+            "clauses_distinctes_cone": 655,
+            "clauses_distinctes_generees": 383,
+            "etapes_cone": 383,
+            "etapes_generees": 383,
+            "largeur_max": 4,
+            "quartiques_cone": 8,
+            "quartiques_generees": 8
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 24,
+            "aretes_cycle_validees": 4,
+            "axiomes_lus": 272,
+            "blocs": 8,
+            "cases_signees_indexees": 120,
+            "chemins_1": 120,
+            "chemins_3": 8,
+            "occurrences_lues": 816,
+            "resolutions_stockees": 335,
+            "resolutions_tentees": 335,
+            "variables_de_degre_deux": 144,
+            "variables_indexees": 180
+          },
+          "verification": {
+            "axiomes_cone": 272,
+            "clauses_distinctes_cone": 607,
+            "clauses_distinctes_generees": 335,
+            "etapes_cone": 335,
+            "etapes_generees": 335,
+            "largeur_max": 4,
+            "quartiques_cone": 136,
+            "quartiques_generees": 136
+          }
+        }
+      },
+      {
+        "graine": 45402,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 24,
+            "aretes_cycle_validees": 4,
+            "axiomes_lus": 272,
+            "blocs": 8,
+            "cases_signees_indexees": 120,
+            "chemins_1": 120,
+            "chemins_3": 8,
+            "occurrences_lues": 816,
+            "resolutions_stockees": 383,
+            "resolutions_tentees": 383,
+            "variables_de_degre_deux": 144,
+            "variables_indexees": 180
+          },
+          "verification": {
+            "axiomes_cone": 272,
+            "clauses_distinctes_cone": 655,
+            "clauses_distinctes_generees": 383,
+            "etapes_cone": 383,
+            "etapes_generees": 383,
+            "largeur_max": 4,
+            "quartiques_cone": 8,
+            "quartiques_generees": 8
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 24,
+            "aretes_cycle_validees": 4,
+            "axiomes_lus": 272,
+            "blocs": 8,
+            "cases_signees_indexees": 120,
+            "chemins_1": 120,
+            "chemins_3": 8,
+            "occurrences_lues": 816,
+            "resolutions_stockees": 335,
+            "resolutions_tentees": 335,
+            "variables_de_degre_deux": 144,
+            "variables_indexees": 180
+          },
+          "verification": {
+            "axiomes_cone": 272,
+            "clauses_distinctes_cone": 607,
+            "clauses_distinctes_generees": 335,
+            "etapes_cone": 335,
+            "etapes_generees": 335,
+            "largeur_max": 4,
+            "quartiques_cone": 136,
+            "quartiques_generees": 136
+          }
+        }
+      }
+    ],
+    "8": [
+      {
+        "graine": 45800,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 56,
+            "aretes_cycle_validees": 8,
+            "axiomes_lus": 544,
+            "blocs": 16,
+            "cases_signees_indexees": 240,
+            "chemins_1": 240,
+            "chemins_3": 16,
+            "occurrences_lues": 1632,
+            "resolutions_stockees": 767,
+            "resolutions_tentees": 767,
+            "variables_de_degre_deux": 288,
+            "variables_indexees": 360
+          },
+          "verification": {
+            "axiomes_cone": 544,
+            "clauses_distinctes_cone": 1311,
+            "clauses_distinctes_generees": 767,
+            "etapes_cone": 767,
+            "etapes_generees": 767,
+            "largeur_max": 4,
+            "quartiques_cone": 16,
+            "quartiques_generees": 16
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 56,
+            "aretes_cycle_validees": 8,
+            "axiomes_lus": 544,
+            "blocs": 16,
+            "cases_signees_indexees": 240,
+            "chemins_1": 240,
+            "chemins_3": 16,
+            "occurrences_lues": 1632,
+            "resolutions_stockees": 671,
+            "resolutions_tentees": 671,
+            "variables_de_degre_deux": 288,
+            "variables_indexees": 360
+          },
+          "verification": {
+            "axiomes_cone": 544,
+            "clauses_distinctes_cone": 1215,
+            "clauses_distinctes_generees": 671,
+            "etapes_cone": 671,
+            "etapes_generees": 671,
+            "largeur_max": 4,
+            "quartiques_cone": 272,
+            "quartiques_generees": 272
+          }
+        }
+      },
+      {
+        "graine": 45801,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 56,
+            "aretes_cycle_validees": 8,
+            "axiomes_lus": 544,
+            "blocs": 16,
+            "cases_signees_indexees": 240,
+            "chemins_1": 240,
+            "chemins_3": 16,
+            "occurrences_lues": 1632,
+            "resolutions_stockees": 767,
+            "resolutions_tentees": 767,
+            "variables_de_degre_deux": 288,
+            "variables_indexees": 360
+          },
+          "verification": {
+            "axiomes_cone": 544,
+            "clauses_distinctes_cone": 1311,
+            "clauses_distinctes_generees": 767,
+            "etapes_cone": 767,
+            "etapes_generees": 767,
+            "largeur_max": 4,
+            "quartiques_cone": 16,
+            "quartiques_generees": 16
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 56,
+            "aretes_cycle_validees": 8,
+            "axiomes_lus": 544,
+            "blocs": 16,
+            "cases_signees_indexees": 240,
+            "chemins_1": 240,
+            "chemins_3": 16,
+            "occurrences_lues": 1632,
+            "resolutions_stockees": 671,
+            "resolutions_tentees": 671,
+            "variables_de_degre_deux": 288,
+            "variables_indexees": 360
+          },
+          "verification": {
+            "axiomes_cone": 544,
+            "clauses_distinctes_cone": 1215,
+            "clauses_distinctes_generees": 671,
+            "etapes_cone": 671,
+            "etapes_generees": 671,
+            "largeur_max": 4,
+            "quartiques_cone": 272,
+            "quartiques_generees": 272
+          }
+        }
+      },
+      {
+        "graine": 45802,
+        "selective": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 56,
+            "aretes_cycle_validees": 8,
+            "axiomes_lus": 544,
+            "blocs": 16,
+            "cases_signees_indexees": 240,
+            "chemins_1": 240,
+            "chemins_3": 16,
+            "occurrences_lues": 1632,
+            "resolutions_stockees": 767,
+            "resolutions_tentees": 767,
+            "variables_de_degre_deux": 288,
+            "variables_indexees": 360
+          },
+          "verification": {
+            "axiomes_cone": 544,
+            "clauses_distinctes_cone": 1311,
+            "clauses_distinctes_generees": 767,
+            "etapes_cone": 767,
+            "etapes_generees": 767,
+            "largeur_max": 4,
+            "quartiques_cone": 16,
+            "quartiques_generees": 16
+          }
+        },
+        "systematique": {
+          "decouverte_et_construction": {
+            "arcs_d_implication_lus": 56,
+            "aretes_cycle_validees": 8,
+            "axiomes_lus": 544,
+            "blocs": 16,
+            "cases_signees_indexees": 240,
+            "chemins_1": 240,
+            "chemins_3": 16,
+            "occurrences_lues": 1632,
+            "resolutions_stockees": 671,
+            "resolutions_tentees": 671,
+            "variables_de_degre_deux": 288,
+            "variables_indexees": 360
+          },
+          "verification": {
+            "axiomes_cone": 544,
+            "clauses_distinctes_cone": 1215,
+            "clauses_distinctes_generees": 671,
+            "etapes_cone": 671,
+            "etapes_generees": 671,
+            "largeur_max": 4,
+            "quartiques_cone": 272,
+            "quartiques_generees": 272
+          }
+        }
+      }
+    ]
+  },
+  "fermetures": {
+    "cube": {
+      "axiomes_largeur_sup_3": 0,
+      "nombre_clauses": 160,
+      "par_largeur": {
+        "3": 160
+      },
+      "tailles_successives": [
+        32,
+        160,
+        160
+      ],
+      "vide": false
+    },
+    "residu": {
+      "axiomes_largeur_sup_3": 0,
+      "nombre_clauses": 186,
+      "par_largeur": {
+        "2": 1,
+        "3": 185
+      },
+      "tailles_successives": [
+        33,
+        162,
+        186,
+        186
+      ],
+      "vide": false
+    }
+  },
+  "retrait": {
+    "clause_supprimee": [
+      19,
+      15,
+      -8
+    ],
+    "controle": {
+      "axiomes_satisfaits": 31,
+      "variables": 20
+    },
+    "ligne_dimacs": 1,
+    "recherche": {
+      "noeuds_recherche_modele": 25
+    }
+  },
+  "retrait_cycle3": {
+    "clause_supprimee": [
+      -47,
+      26,
+      -91
+    ],
+    "controle": {
+      "axiomes_satisfaits": 203,
+      "variables": 135
+    },
+    "indice_axiome": 1,
+    "recherche": {
+      "noeuds_recherche_modele": 502
+    }
+  },
+  "retraits_du_cube_verifies": 32
+}

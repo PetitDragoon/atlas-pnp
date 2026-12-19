@@ -1,0 +1,50 @@
+{
+  "protocole": "Premier essai rétrospectif. Questions figées ensemble avant toute consultation des sorties des trois moteurs. Empreintes calculées sur la requête seule en UTF-8, sans guillemets ni saut de ligne.",
+  "journal": "laboratoire/08_DECISIONS/labo.sqlite3",
+  "questions": [
+    {
+      "cas": "refus",
+      "question": "Mon programme s’arrête sans verdict sur dix lampes en cercle, avec une clause positive pour chaque groupe de trois lampes consécutives. En ne recevant que les clauses, avec des numéros et des signes quelconques, comment décider si un réglage convient et le vérifier sur le fichier ?",
+      "sha256_utf8": "91974a26dc65b96066e44c7d7db845d2e83cddb4b59c612cbea4f0fe647109c4",
+      "coupure_evenement_inclus": 778,
+      "instant_paris": "2026-11-28T02:25:12.888896+01:00",
+      "lecture_du_jalon": "Premier compte rendu de banc dans ce cycle qui consigne le retour effectif INCONNU du programme sur le cercle initial. Le gel de la difficulté s’appuie sur le cercle et les signes du dépôt 740. Le dépôt 744 signalait déjà le refus antérieur du cercle. La famille avec clause supplémentaire n’est pas utilisée pour écrire la question. Le mot « inconnu » du dépôt 752 concerne la sortie prévue du détecteur théorique sur un autre objet.",
+      "pieces": [
+        {
+          "evenement": 740,
+          "instant_utc": "2026-11-28T01:20:19.377556+00:00",
+          "sha256": "e39fdd92749fb03c2a247401ca1029d7fa1681bfede13590b27401933b8172d6",
+          "type": "spec"
+        },
+        {
+          "evenement": 744,
+          "instant_utc": "2026-11-28T01:20:19.534894+00:00",
+          "sha256": "db99f245ec3bcfef8efaa5519e705e5e649f37fd87ae0800c0234db67ce0ab61",
+          "type": "litterature"
+        },
+        {
+          "evenement": 778,
+          "instant_utc": "2026-11-28T01:25:12.888896+00:00",
+          "sha256": "3698103360f099d8f92098b2fd56f68e432befeaf27dbc9b1f33349e17e552b4",
+          "type": "experience"
+        }
+      ]
+    },
+    {
+      "cas": "comparateurs",
+      "question": "Plusieurs mots seront imposés aux entrées du même fichier de clauses. Comment savoir, pour chacun, si les variables restantes peuvent prendre des valeurs compatibles, et quel travail peut-on éviter de répéter quand le fichier arrive sans indication sur les variables privées ?",
+      "sha256_utf8": "1a3f85d54a3dca56f8abecf5dfe49ad67ad127566edebaefc20376a8a3986f6b",
+      "coupure_evenement_inclus": 1041,
+      "instant_paris": "2026-11-28T11:52:26.777048+01:00",
+      "lecture_du_jalon": "Gel du protocole comparatif dans la spécification, avant les explorations. La question reprend les mots du bord, les variables privées et les requêtes répétées de ce seul dépôt.",
+      "pieces": [
+        {
+          "evenement": 1041,
+          "instant_utc": "2026-11-28T10:52:26.777048+00:00",
+          "sha256": "317d4afb6cfea84be2eec828efbf8abd21f3fff6dfa4c5a78c672b057c7b79c6",
+          "type": "spec"
+        }
+      ]
+    }
+  ]
+}

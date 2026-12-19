@@ -1,0 +1,2 @@
+  dual D=6 : 59610 contraintes, 83726 inconnues (4.0 s)
+  témoin : support 6676 (6.1 s)

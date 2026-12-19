@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier du second cerveau</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="etiquettes" aria-hidden="true"></div>
+<div id="infobulle" role="tooltip"></div>
+
+<header id="entete">
+  <div class="marque">
+    <span class="sur"></span>
+    <h1>Atelier du second cerveau</h1>
+  </div>
+  <p id="chiffres" class="chiffres"></p>
+</header>
+
+<nav id="commandes" aria-label="Commandes">
+  <div class="segment" role="radiogroup" aria-label="Liens affichés">
+    <button data-vue="explicites" role="radio">Mes liens</button>
+    <button data-vue="semantiques" role="radio">Liens machine</button>
+    <button data-vue="tous" role="radio">Les deux</button>
+    <button data-vue="ponts" role="radio">Ponts cachés</button>
+  </div>
+
+  <div class="recherche">
+    <input id="recherche" type="search" placeholder="Chercher une note…  ( / )" autocomplete="off" spellcheck="false">
+    <ul id="resultats" class="liste-deroulante" role="listbox"></ul>
+    <button id="mode-sens" class="mode" aria-pressed="false" title="Recherche par le sens : pose une question, le modèle bge-m3 (en local) trouve les notes proches par le sens">par le sens</button>
+  </div>
+
+  <div class="boutons">
+    <button id="b-filtres" class="discret" aria-expanded="false">Familles</button>
+    <button id="b-chemin" class="discret" aria-expanded="false">Chemin</button>
+    <button id="b-top" class="discret" aria-expanded="false">Top 20 des ponts</button>
+  </div>
+
+  <section id="p-filtres" class="tiroir" hidden>
+    <div class="tiroir-tete"><h2>Familles et piliers</h2>
+      <span><button class="lien" id="f-tout">tout</button> · <button class="lien" id="f-rien">rien</button></span></div>
+    <div id="familles" class="puces"></div>
+    <label class="case"><input type="checkbox" id="f-hubs" checked> Afficher les notes de navigation (index, cartes, journaux)</label>
+  </section>
+
+  <section id="p-chemin" class="tiroir" hidden>
+    <div class="tiroir-tete"><h2>Chemin entre deux notes</h2></div>
+    <p class="aide">Plus court chemin dans le graphe combiné, sans passer par les notes de navigation. Un lien à toi compte 1, un lien machine 1,3 : à longueur égale, tes liens passent devant.</p>
+    <div class="recherche"><input id="ch-a" type="search" placeholder="De…" autocomplete="off"><ul class="liste-deroulante"></ul></div>
+    <div class="recherche"><input id="ch-b" type="search" placeholder="À…" autocomplete="off"><ul class="liste-deroulante"></ul></div>
+    <ol id="ch-etapes" class="etapes"></ol>
+  </section>
+</nav>
+
+<aside id="p-top" class="volet volet-gauche" hidden aria-label="Top 20 des ponts cachés">
+  <div class="volet-tete"><h2>Top 20 des ponts cachés</h2><button class="fermer" data-ferme="p-top" aria-label="Fermer">×</button></div>
+  <p class="aide">Deux notes proches par le sens, que tu n'as jamais reliées (ni lien direct, ni voisin commun), de sources différentes. Chaque phrase a été écrite après lecture des deux notes : c'est une hypothèse de lien.</p>
+  <ol id="top-liste" class="top"></ol>
+</aside>
+
+<aside id="p-note" class="volet" hidden aria-label="Note">
+  <div class="volet-tete"><span id="n-parent" class="parent"></span><button class="fermer" data-ferme="p-note" aria-label="Fermer">×</button></div>
+  <h2 id="n-titre"></h2>
+  <div id="n-puces" class="puces petites"></div>
+  <p id="n-extrait" class="extrait"></p>
+  <div class="actions">
+    <a id="n-obsidian" class="bouton-plein" href="#">Ouvrir dans Obsidian</a>
+    <button id="n-centrer" class="discret">Centrer</button>
+    <button id="n-chemin" class="discret">Chemin depuis ici</button>
+  </div>
+  <p id="n-chemin-fichier" class="chemin-fichier"></p>
+  <h3>Voisins par le sens</h3>
+  <ol id="n-voisins" class="voisins"></ol>
+  <h3>Tes liens <span id="n-nb-liens" class="compte"></span></h3>
+  <ul id="n-liens" class="liens"></ul>
+</aside>
+
+<footer id="legende" aria-label="Groupes">
+  <button id="b-legende" class="discret petit" aria-expanded="true">Groupes</button>
+  <ol id="groupes"></ol>
+</footer>
+
+<div id="aide-clavier">glisser : tourner · clic droit : déplacer · molette : zoom · clic : ouvrir une note · Échap : tout relâcher</div>
+
+<script src="data.js"></script>
+<script type="module" src="atelier.js"></script>
+</body>
+</html>

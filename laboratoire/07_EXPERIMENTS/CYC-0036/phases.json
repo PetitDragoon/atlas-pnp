@@ -1,0 +1,186 @@
+{
+  "passages": [
+    {
+      "huit": {
+        "lecture": 525000,
+        "localisation": 443000,
+        "projection": 10054000,
+        "compilation": 16000
+      },
+      "tomographie": {
+        "lecture": 560000,
+        "localisation": 424000,
+        "projection": 1727000,
+        "compilation": 13000
+      }
+    },
+    {
+      "tomographie": {
+        "lecture": 517000,
+        "localisation": 440000,
+        "projection": 1712000,
+        "compilation": 10000
+      },
+      "huit": {
+        "lecture": 481000,
+        "localisation": 415000,
+        "projection": 10036000,
+        "compilation": 12000
+      }
+    },
+    {
+      "huit": {
+        "lecture": 479000,
+        "localisation": 402000,
+        "projection": 10508000,
+        "compilation": 12000
+      },
+      "tomographie": {
+        "lecture": 508000,
+        "localisation": 408000,
+        "projection": 1740000,
+        "compilation": 15000
+      }
+    },
+    {
+      "tomographie": {
+        "lecture": 605000,
+        "localisation": 433000,
+        "projection": 1706000,
+        "compilation": 9000
+      },
+      "huit": {
+        "lecture": 456000,
+        "localisation": 394000,
+        "projection": 9712000,
+        "compilation": 13000
+      }
+    },
+    {
+      "huit": {
+        "lecture": 530000,
+        "localisation": 433000,
+        "projection": 9907000,
+        "compilation": 13000
+      },
+      "tomographie": {
+        "lecture": 491000,
+        "localisation": 501000,
+        "projection": 1845000,
+        "compilation": 17000
+      }
+    },
+    {
+      "tomographie": {
+        "lecture": 660000,
+        "localisation": 435000,
+        "projection": 1785000,
+        "compilation": 12000
+      },
+      "huit": {
+        "lecture": 514000,
+        "localisation": 421000,
+        "projection": 9836000,
+        "compilation": 14000
+      }
+    },
+    {
+      "huit": {
+        "lecture": 540000,
+        "localisation": 462000,
+        "projection": 9813000,
+        "compilation": 14000
+      },
+      "tomographie": {
+        "lecture": 518000,
+        "localisation": 412000,
+        "projection": 1720000,
+        "compilation": 11000
+      }
+    },
+    {
+      "tomographie": {
+        "lecture": 485000,
+        "localisation": 426000,
+        "projection": 1779000,
+        "compilation": 8000
+      },
+      "huit": {
+        "lecture": 503000,
+        "localisation": 432000,
+        "projection": 9922000,
+        "compilation": 10000
+      }
+    },
+    {
+      "huit": {
+        "lecture": 643000,
+        "localisation": 446000,
+        "projection": 9695000,
+        "compilation": 13000
+      },
+      "tomographie": {
+        "lecture": 563000,
+        "localisation": 418000,
+        "projection": 1759000,
+        "compilation": 10000
+      }
+    },
+    {
+      "tomographie": {
+        "lecture": 507000,
+        "localisation": 409000,
+        "projection": 1713000,
+        "compilation": 7000
+      },
+      "huit": {
+        "lecture": 514000,
+        "localisation": 433000,
+        "projection": 9802000,
+        "compilation": 16000
+      }
+    },
+    {
+      "huit": {
+        "lecture": 536000,
+        "localisation": 438000,
+        "projection": 9717000,
+        "compilation": 9000
+      },
+      "tomographie": {
+        "lecture": 514000,
+        "localisation": 436000,
+        "projection": 1741000,
+        "compilation": 8000
+      }
+    },
+    {
+      "tomographie": {
+        "lecture": 521000,
+        "localisation": 427000,
+        "projection": 1694000,
+        "compilation": 9000
+      },
+      "huit": {
+        "lecture": 485000,
+        "localisation": 408000,
+        "projection": 12363000,
+        "compilation": 16000
+      }
+    }
+  ],
+  "medianes_ns": {
+    "huit": {
+      "lecture": 514000.0,
+      "localisation": 432500.0,
+      "projection": 9871500.0,
+      "compilation": 13000.0
+    },
+    "tomographie": {
+      "lecture": 517500.0,
+      "localisation": 426500.0,
+      "projection": 1733500.0,
+      "compilation": 10000.0
+    }
+  }
+}

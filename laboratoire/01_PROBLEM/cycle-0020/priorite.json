@@ -1,0 +1,10 @@
+{
+  "pertinence": "Comparer le flot à la règle locale complète demandée sur la campagne publiée.",
+  "nouveaute": "Contrôler une extinction où les déductions locales sont épuisées.",
+  "faisabilite": "Rejeu des graines archivées et décompte exhaustif à période deux en Python standard.",
+  "verifiabilite": "Contrôler les rangs, les décomptes et la frontière d'une région donnée.",
+  "progres_attendu": "Identifier le premier exemple séparateur du bilan.",
+  "temoin_de_progres": "Quatre observations puis deux branches, mesures et audit indépendants.",
+  "plafond_appels": 12,
+  "niveau_vise": 2
+}

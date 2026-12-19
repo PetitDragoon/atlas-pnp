@@ -1,0 +1,138 @@
+{
+  "3/None": {
+    "directe": {
+      "preparation_ns": 875,
+      "cumul_decisions_ns": 717041,
+      "nombre_decisions": 8
+    },
+    "comptage": {
+      "preparation_ns": 690125,
+      "cumul_decisions_ns": 685709,
+      "nombre_decisions": 8
+    },
+    "structure": {
+      "preparation_ns": 11376875,
+      "cumul_decisions_ns": 123668,
+      "nombre_decisions": 8
+    }
+  },
+  "3/3307": {
+    "directe": {
+      "preparation_ns": 542,
+      "cumul_decisions_ns": 959209,
+      "nombre_decisions": 8
+    },
+    "comptage": {
+      "preparation_ns": 796000,
+      "cumul_decisions_ns": 863499,
+      "nombre_decisions": 8
+    },
+    "structure": {
+      "preparation_ns": 10231625,
+      "cumul_decisions_ns": 117795,
+      "nombre_decisions": 8
+    }
+  },
+  "5/None": {
+    "directe": {
+      "preparation_ns": 708,
+      "cumul_decisions_ns": 6519376,
+      "nombre_decisions": 32
+    },
+    "comptage": {
+      "preparation_ns": 2964916,
+      "cumul_decisions_ns": 6467296,
+      "nombre_decisions": 32
+    },
+    "structure": {
+      "preparation_ns": 54535500,
+      "cumul_decisions_ns": 618832,
+      "nombre_decisions": 32
+    }
+  },
+  "5/3307": {
+    "directe": {
+      "preparation_ns": 792,
+      "cumul_decisions_ns": 7825831,
+      "nombre_decisions": 32
+    },
+    "comptage": {
+      "preparation_ns": 3110834,
+      "cumul_decisions_ns": 7619455,
+      "nombre_decisions": 32
+    },
+    "structure": {
+      "preparation_ns": 58162209,
+      "cumul_decisions_ns": 677420,
+      "nombre_decisions": 32
+    }
+  },
+  "8/None": {
+    "directe": {
+      "preparation_ns": 708,
+      "cumul_decisions_ns": 136079666,
+      "nombre_decisions": 256
+    },
+    "comptage": {
+      "preparation_ns": 15445750,
+      "cumul_decisions_ns": 132106010,
+      "nombre_decisions": 256
+    },
+    "structure": {
+      "preparation_ns": 310702750,
+      "cumul_decisions_ns": 6632671,
+      "nombre_decisions": 256
+    }
+  },
+  "8/3307": {
+    "directe": {
+      "preparation_ns": 792,
+      "cumul_decisions_ns": 156927292,
+      "nombre_decisions": 256
+    },
+    "comptage": {
+      "preparation_ns": 17624542,
+      "cumul_decisions_ns": 155591119,
+      "nombre_decisions": 256
+    },
+    "structure": {
+      "preparation_ns": 344475875,
+      "cumul_decisions_ns": 7608382,
+      "nombre_decisions": 256
+    }
+  },
+  "12/None": {
+    "directe": {
+      "preparation_ns": 833,
+      "cumul_decisions_ns": 6054292,
+      "nombre_decisions": 4
+    },
+    "comptage": {
+      "preparation_ns": 69610625,
+      "cumul_decisions_ns": 4927292,
+      "nombre_decisions": 4
+    },
+    "structure": {
+      "preparation_ns": 1615276583,
+      "cumul_decisions_ns": 271959,
+      "nombre_decisions": 4
+    }
+  },
+  "12/3307": {
+    "directe": {
+      "preparation_ns": 709,
+      "cumul_decisions_ns": 6330124,
+      "nombre_decisions": 4
+    },
+    "comptage": {
+      "preparation_ns": 78386625,
+      "cumul_decisions_ns": 5804834,
+      "nombre_decisions": 4
+    },
+    "structure": {
+      "preparation_ns": 1773952042,
+      "cumul_decisions_ns": 217792,
+      "nombre_decisions": 4
+    }
+  }
+}

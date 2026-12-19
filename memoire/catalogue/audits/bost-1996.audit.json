@@ -1,0 +1,241 @@
+{
+ "source": "Bost 1996",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Bost - Periodes et isogenies des varietes abeliennes (Bourbaki 795).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "lignes": [
+  {
+   "Outil": "[minoration effective de la hauteur en dimension fixée]",
+   "Page": "42",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page donne bien la minoration effective via C.2, (C.6) et (2.3) pour les principalement polarisées ; mais l'extension au cas général passe par Z(A) = A⁴ × Â⁴, (2.7) et l'invariance de la hauteur par dualité, pas par le simple produit avec la duale."
+  },
+  {
+   "Outil": "théorème de Baker",
+   "Page": "7",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la mention du théorème de Baker dans la remarque 2.3.1 (indépendance sur Q̄ si indépendance sur Q)."
+  },
+  {
+   "Outil": "[covolume du réseau des périodes]",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page dit que le covolume du réseau des périodes pour la forme de Riemann vaut χ(A,L)."
+  },
+  {
+   "Outil": "Proposition D.1",
+   "Page": "42",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Structure fidèle (D.1 égalité, D.2 et D.3 pour une sous-variété propre, majorant effectif de −min C0(i) p. 44), mais les trois formules, lisibles sur la page, sont laissées [à compléter]."
+  },
+  {
+   "Outil": "Proposition 3.4 (Matrix Lemma)",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la proposition 3.4 : moyenne des ρ(Aσ,Lσ)⁻² majorée par C(g) max(1, h(A) + ½ log χ(A,L))."
+  },
+  {
+   "Outil": "[métrique intégrale sur l’image directe des sections]",
+   "Page": "16",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à (4.3) et à la phrase sur l'image directe de rang χ(A,L) ; les hypothèses (fibré ample symétrique, modèle abélien, métrique normalisée) sont sur la page voisine 15."
+  },
+  {
+   "Outil": "théorème de Serre",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à l'énoncé du théorème de Serre rappelé en 3.3 (sans multiplication complexe sur K̄, image égale à GL(Eℓ) pour ℓ assez grand)."
+  },
+  {
+   "Outil": "Théorème 2.1",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle aux assertions i) et ii) du théorème 2.1."
+  },
+  {
+   "Outil": "somme directe",
+   "Page": "33",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page dit seulement que la somme directe se définit « de façon évidente » ; mention en passant, pas un outil, et la métrique somme n'est pas explicitée."
+  },
+  {
+   "Outil": "[hauteur d’un sous-espace tangent]",
+   "Page": "19",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à 5.1.1 (pages 19-20) : intersection avec le module tangent du modèle semi-abélien, métriques des formes de Riemann, h(F) = −degré normalisé, indépendance des choix ; la condition g ≥ 2 n'est pas reprise."
+  },
+  {
+   "Outil": "réduction au sens de Siegel",
+   "Page": "41",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au choix de τ dans le domaine fondamental d'Igusa et à la constante calculable, mais l'estimation (C.7), ρ⁻² ≤ C1(g)‖Im τ‖, lisible sur la page, est laissée [à compléter]."
+  },
+  {
+   "Outil": "[variation de la hauteur par isogénie]",
+   "Page": "6",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": true,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page (2.6) donne seulement l'inégalité unilatérale h(B) ≤ h(A) + ½ log deg φ ; la version en valeur absolue est vraie (isogénie duale, invariance par dualité) mais absente de la page."
+  },
+  {
+   "Outil": "polygone canonique",
+   "Page": "34",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à A.3 : enveloppe convexe des points (rg F, deĝn F) égale au sous-graphe d'une fonction concave affine par morceaux ; le nom de polygone canonique est en page 35."
+  },
+  {
+   "Outil": "fibré vectoriel hermitien",
+   "Page": "33",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la définition A.1, y compris le rang un."
+  },
+  {
+   "Outil": "Lemme 5.4",
+   "Page": "23",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conclusion fidèle (la restriction (5.10) n'est pas injective) ; mais les conditions (5.9), qui font aussi intervenir r, h et deg_L A et sont lisibles, sont laissées [à compléter]."
+  },
+  {
+   "Outil": "[isogénie complémentaire à l’isogénie d’addition]",
+   "Page": "43",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle quant à ψ avec ψ∘φ et φ∘ψ égales à la multiplication par N ; l'exposant 2g−1, lisible, est laissé [à compléter] et la borne deg φ ≤ χ(B,L)² est omise."
+  },
+  {
+   "Outil": "Lemme 5.6",
+   "Page": "25",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Les deux conditions (5.12) et (5.13) n'emploient qu'une seule constante C10(g) ; C11(g) apparaît dans la conclusion (5.14) χ(B,L) ≤ C11(g) D deg_L A, que la ligne omet."
+  },
+  {
+   "Outil": "puissance symétrique",
+   "Page": "36",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la définition de S^k E avec la structure quotient de E^{⊗k}."
+  },
+  {
+   "Outil": "Proposition B.3",
+   "Page": "38",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la proposition B.3."
+  },
+  {
+   "Outil": "Proposition A.3",
+   "Page": "36",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la proposition A.3."
+  }
+ ],
+ "compte": {
+  "juste": 13,
+  "imprécise": 7,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 1,
+  "ajout_memoire": 1,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

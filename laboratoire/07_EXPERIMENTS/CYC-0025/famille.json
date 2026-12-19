@@ -1,0 +1,37 @@
+{
+  "supports_distincts": 75,
+  "nombre_de_sous_familles": "37778931862957161709568",
+  "unites": [
+    4,
+    7
+  ],
+  "paires_base": 759,
+  "paires_sommet": 760,
+  "paires_supplementaires": [
+    [
+      -8,
+      7
+    ]
+  ],
+  "lignes_ajoutees_deja_presentes": [
+    [
+      -8,
+      1
+    ],
+    [
+      7
+    ]
+  ],
+  "rang": 68,
+  "dimension": 3,
+  "tailles_candidates": [
+    25,
+    2,
+    2
+  ],
+  "tailles_certifiees": [
+    25
+  ],
+  "retrait_min": 250,
+  "retrait_max": 325
+}

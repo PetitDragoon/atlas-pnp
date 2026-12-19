@@ -1,0 +1,15 @@
+G_{4,3} : 37 sommets ; p=1000003 ; |G_V|=18 |G_C|=6 |H|=108 ; mode=dual ; p ne divise pas |H| : exact
+d=1 : colonnes=6 (niveau d : 5), lignes ajoutées=37, rang=5, réfutation=non  [0.0 s]
+d=2 : colonnes=101 (niveau d : 95), lignes ajoutées=180, rang=55, réfutation=non  [0.0 s]
+d=3 : colonnes=2126 (niveau d : 2025), lignes ajoutées=3325, rang=1739, réfutation=non  [0.0 s]
+d=4 : colonnes=43395 (niveau d : 41269), lignes ajoutées=68850, rang=35938, réfutation=non  [0.4 s]
+d=5 : colonnes=724771 (niveau d : 681376), lignes ajoutées=1361877, rang=675044, réfutation=non  [8.1 s]
+d=6 : 21804032 équations réparties par support [15.4 s]
+   ... 20000 groupes, rang global 683267, rang local 1007726 [28.1 s]
+   ... 40000 groupes, rang global 685587, rang local 2478153 [50.1 s]
+   ... 60000 groupes, rang global 689114, rang local 3943306 [93.4 s]
+   ... 80000 groupes, rang global 693597, rang local 5174424 [113.1 s]
+   ... 100000 groupes, rang global 697373, rang local 6649873 [141.8 s]
+   ... 120000 groupes, rang global 702201, rang local 8004949 [200.2 s]
+d=6 : colonnes de niveau d=8948341 (somme sur 130082 groupes), lignes=21804032, rang=9283143 (global 705070 + local 8578073), réfutation=non  [287.4 s]
+timeout 900 ./ns_groupes 4 3 1000003 6  187.01s user 1.81s system 65% cpu 4:47.40 total

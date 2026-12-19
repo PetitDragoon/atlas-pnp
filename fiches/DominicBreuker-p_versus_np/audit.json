@@ -1,0 +1,374 @@
+{
+  "revision": "72bc8ad402cba212515b1db7c1666595772f685b",
+  "date": "2026-11-27",
+  "graine": "DominicBreuker-72bc8ad4",
+  "population": 26,
+  "tirage": 20,
+  "unite": "Une proposition accompagnée des lignes du dépôt figé, numérotée dans son ordre d’inventaire.",
+  "auditeurs": [
+    {
+      "modele": "qwen3.5:9b",
+      "presentation": "Vingt extraits en une requête locale, température zéro.",
+      "jetons_entree": 3775,
+      "jetons_sortie": 1317
+    },
+    {
+      "modele": "gemma:latest",
+      "presentation": "Vingt requêtes locales isolées, température zéro, mêmes extraits et propositions, sans les avis de Qwen.",
+      "jetons_entree": 5975,
+      "jetons_sortie": 1676
+    }
+  ],
+  "releves": [
+    {
+      "numero": 1,
+      "affirmation": "Le tableau donne les priorités 90 à la piste principale et 0 à l’inclusion.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/README.md#L22-L25",
+      "rang_du_tirage": 1,
+      "qwen": {
+        "numero": 1,
+        "verdict": "juste",
+        "motif": "Les priorités affichées dans le tableau (90 pour la piste principale, 0 pour l'inclusion) correspondent exactement à celles énoncées dans la proposition."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La ligne 22 montre que le problème `[p_versus_np]` a une priorité de 90, et la ligne 23 montre que le problème `[p_subset_np]` a une priorité de 0."
+      },
+      "arbitrage": "Les deux lignes de données donnent 90 et 0."
+    },
+    {
+      "numero": 2,
+      "affirmation": "La présentation annonce une intervention du responsable toutes les huit heures et du chercheur toutes les trente minutes.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/README.md#L9-L14",
+      "rang_du_tirage": 3,
+      "qwen": {
+        "numero": 3,
+        "verdict": "grave",
+        "motif": "La proposition inverse la fréquence d'intervention : le responsable intervient toutes les 8 heures tandis que le chercheur intervient toutes les 30 minutes."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "Le passage indique clairement que le 'Project Leader' (responsable) intervient 'every 8 hours' et les 'Researchers' (chercheurs) interviennent 'every 30 minutes'."
+      },
+      "arbitrage": "Le README attribue bien huit heures au responsable et trente minutes au chercheur. Il décrit une cadence annoncée."
+    },
+    {
+      "numero": 3,
+      "affirmation": "Dans le workflow chercheur, le cron est commenté et le déclencheur manuel est actif.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/.github/workflows/researcher.yml#L1-L15",
+      "rang_du_tirage": 15,
+      "qwen": {
+        "numero": 15,
+        "verdict": "juste",
+        "motif": "Le workflow chercheur a bien le déclencheur cron commenté et le déclencheur manuel workflow_dispatch actif."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La ligne 4 montre que le cron est commenté (`# schedule:`) et la ligne 6 montre que `workflow_dispatch:` est présent et non commenté, indiquant que le déclencheur manuel est actif."
+      },
+      "arbitrage": "Les deux lignes du calendrier sont commentées. Le déclencheur à la demande est actif."
+    },
+    {
+      "numero": 4,
+      "affirmation": "Le workflow du responsable déclare le déclencheur workflow_dispatch.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/.github/workflows/project_leader.yml#L1-L12",
+      "rang_du_tirage": 19,
+      "qwen": {
+        "numero": 19,
+        "verdict": "juste",
+        "motif": "Le workflow du responsable déclare bien le déclencheur workflow_dispatch comme événement principal."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La section `on:` contient explicitement `workflow_dispatch:`, ce qui indique que le workflow peut être déclenché manuellement (par un responsable ou un utilisateur)."
+      },
+      "arbitrage": "Le bloc on déclare workflow_dispatch."
+    },
+    {
+      "numero": 5,
+      "affirmation": "Quand des cibles actives ont une priorité positive, le tirage est pondéré par ces priorités.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/.github/scripts/researcher.py#L466-L479"
+    },
+    {
+      "numero": 6,
+      "affirmation": "La cible Proofs déclare deux modules racines, pour la piste auxiliaire et la principale.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/lakefile.lean#L13-L24",
+      "rang_du_tirage": 2,
+      "qwen": {
+        "numero": 2,
+        "verdict": "juste",
+        "motif": "Le fichier lakefile définit bien deux cibles par défaut avec des racines distinctes pour les modules auxiliaire et principal."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "Le bloc `lean_lib Proofs` définit explicitement deux éléments dans son champ `roots` : `p_subset_np.circuit_lifting.Proof` et `p_versus_np.circuit_lower_bounds.Proof`."
+      },
+      "arbitrage": "La liste des racines de Proofs contient les deux modules. La cible de bibliothèque PVsNpLib est distincte."
+    },
+    {
+      "numero": 7,
+      "affirmation": "La validation du chercheur appelle lake build puis parcourt les fichiers *.lean sous proofs/.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/.github/workflows/researcher.yml#L185-L196"
+    },
+    {
+      "numero": 8,
+      "affirmation": "Le contrôle dédié parcourt les fichiers nommés Proof.lean à la profondeur indiquée.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/.github/workflows/lean_check.yml#L22-L33",
+      "rang_du_tirage": 11,
+      "qwen": {
+        "numero": 11,
+        "verdict": "grave",
+        "motif": "Le script parcourt les fichiers Proof.lean avec une profondeur minimale de 3 et maximale de 3, ce qui ne correspond pas nécessairement à la profondeur indiquée dans la proposition."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La commande `find proofs -mindepth 3 -maxdepth 3 -name 'Proof.lean' -print0` recherche spécifiquement les fichiers nommés 'Proof.lean' dans le répertoire 'proofs' avec une profondeur minimale de 3 et une profondeur maximale de 3."
+      },
+      "arbitrage": "Le script fixe les deux profondeurs à 3 et le nom de fichier à Proof.lean."
+    },
+    {
+      "numero": 9,
+      "affirmation": "IsPolynomial exige une majoration valable pour tout n par c fois n puissance k plus c.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/lib/PVsNpLib/Utils.lean#L8-L10",
+      "rang_du_tirage": 12,
+      "qwen": {
+        "numero": 12,
+        "verdict": "juste",
+        "motif": "La définition IsPolynomial exige bien une majoration valable pour tout n par c fois n puissance k plus c."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La définition `IsPolynomial` stipule explicitement l'existence de `k` et `c` tels que pour tout `n`, `p n ≤ c * n ^ k + c`, ce qui correspond exactement à l'affirmation."
+      },
+      "arbitrage": "Les deux constantes sont choisies avant la quantification sur n."
+    },
+    {
+      "numero": 10,
+      "affirmation": "La taille d’un circuit est le nombre de nœuds dans son tableau.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L80-L93",
+      "rang_du_tirage": 7,
+      "qwen": {
+        "numero": 7,
+        "verdict": "juste",
+        "motif": "La définition circuitSize calcule bien la taille du circuit comme étant la taille du tableau de ses nœuds."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La définition `circuitSize` stipule explicitement que la taille du circuit (`c.nodes.size`) est le nombre d'éléments dans le tableau `c.nodes`, qui représente les nœuds du circuit."
+      },
+      "arbitrage": "La définition renvoie la taille du tableau nodes."
+    },
+    {
+      "numero": 11,
+      "affirmation": "inP choisit un circuit pour chaque longueur n, après le choix d’une borne polynomiale commune.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L147-L153",
+      "rang_du_tirage": 20,
+      "qwen": {
+        "numero": 20,
+        "verdict": "grave",
+        "motif": "inP choisit un circuit pour chaque longueur n après le choix d'une borne polynomiale commune, mais la proposition suggère une restriction sur les circuits dans la borne axiomatisée qui n'est pas l'objet de cette définition spécifique."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La définition `inP` stipule qu'il existe une fonction polynomiale $p$ telle que pour tout $n$, il existe un circuit $c$ de taille $\text{circuitSize } c \text{ ≤ } p n$ (ce qui implique un choix de circuit pour chaque $n$), et ce choix est fait après l'existence de cette borne polynomiale commune $p$."
+      },
+      "arbitrage": "Une seule borne précède le choix d’un circuit pour chaque longueur, puis vient la correction sur chaque entrée."
+    },
+    {
+      "numero": 12,
+      "affirmation": "Dans inNP le témoin a exactement n bits et le vérificateur reçoit 2n bits.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L155-L161",
+      "rang_du_tirage": 16,
+      "qwen": {
+        "numero": 16,
+        "verdict": "grave",
+        "motif": "Dans inNP, le témoin a exactement n bits et le vérificateur reçoit 2n bits, mais la proposition suggère une restriction sur les circuits dans la borne axiomatisée qui n'est pas l'objet de cette définition spécifique."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "L'affirmation est fidèle car la définition `inNP` stipule que pour tout $n$ et tout $inp$, $L n inp$ est équivalent à l'existence d'un $w$ tel que $V$ est évalué sur $2*n$ bits, ce qui correspond à 2n bits reçus par le vérificateur."
+      },
+      "arbitrage": "Le type du témoin est Fin n → Bool et l’appel au vérificateur porte sur 2 * n."
+    },
+    {
+      "numero": 13,
+      "affirmation": "Le nettoyage remplace les variables hors limites par une porte constante fausse.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_subset_np/circuit_lifting/Proof.lean#L107-L114",
+      "rang_du_tirage": 8,
+      "qwen": {
+        "numero": 8,
+        "verdict": "grave",
+        "motif": "Le nettoyage remplace les variables hors limites par une porte constante fausse uniquement si l'indice est supérieur à n, ce qui ne correspond pas exactement à la description simplifiée de la proposition."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La définition `sanitizeGate` utilise une clause `| Gate.Var i => if i < n then Gate.Var i else Gate.Const false`, ce qui signifie que si l'indice `i` n'est pas inférieur à `n` (c'est-à-dire qu'il est hors limites), la variable est remplacée par `Gate.Const false` (une porte constante fausse)."
+      },
+      "arbitrage": "La branche fausse du test i < n remplace la variable par la constante fausse, y compris quand i = n."
+    },
+    {
+      "numero": 14,
+      "affirmation": "Le vérificateur de l’inclusion lit les premiers bits et ignore le témoin.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_subset_np/circuit_lifting/Proof.lean#L383-L396",
+      "rang_du_tirage": 5,
+      "qwen": {
+        "numero": 5,
+        "verdict": "grave",
+        "motif": "Le commentaire indique que le témoin est ignoré pour la direction du vérificateur, mais la proposition suggère une lecture des premiers bits qui n'est pas l'unique opération décrite."
+      },
+      "gemma": {
+        "verdict": "mineur",
+        "motif": "Le passage indique que 'The witness is ignored entirely' (Le témoin est ignoré entièrement), ce qui est une affirmation plus forte que 'lit les premiers bits et ignore le témoin'. Le passage confirme l'action d'ignorer le témoin, mais ne précise pas explicitement qu'il 'lit les premiers bits' du message d'entrée (inp) avant de l'ignorer, bien que la ligne 393 le suggère fortement en définissant V comme utilisant 'inp restricted to first m/2 bits'."
+      },
+      "arbitrage": "La ligne 394 applique le langage aux bits d’indices inférieurs à ⌊m/2⌋. À m = 2n, ce sont exactement les n bits de l’entrée."
+    },
+    {
+      "numero": 15,
+      "affirmation": "La première expression appelée circuit_count_upper_bound dépend de s seul, même si la fonction prend aussi n.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L163-L169",
+      "rang_du_tirage": 18,
+      "qwen": {
+        "numero": 18,
+        "verdict": "grave",
+        "motif": "La fonction circuit_count_upper_bound dépend de s seul dans son nom mais prend aussi n en argument, ce qui est une déformation de quantificateur."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La définition `circuit_count_upper_bound` est `def circuit_count_upper_bound (_n s : Nat) : Nat := (s + 1) ^ (s + 1) * 2 ^ s`, et l'expression dépend uniquement de `s` dans le calcul `(s + 1) ^ (s + 1) * 2 ^ s`, même si `_n` est un argument pris en compte."
+      },
+      "arbitrage": "L’argument de longueur est nommé _n et le corps de la fonction ne comporte que s."
+    },
+    {
+      "numero": 16,
+      "affirmation": "La normalisation complète les positions inutilisées avec des constantes fausses.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L226-L234",
+      "rang_du_tirage": 4,
+      "qwen": {
+        "numero": 4,
+        "verdict": "juste",
+        "motif": "La fonction normalizeCircuit complète effectivement les positions inutilisées avec des constantes fausses via la définition de suf."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La fonction `normalizeCircuit` définit explicitement `suf` comme une fonction qui retourne `.const false` pour tous les indices allant de `0` à `s - c.nodes.size - 1`, ce qui correspond à la complétion des positions inutilisées avec des constantes fausses."
+      },
+      "arbitrage": "Le suffixe de longueur s moins la taille du circuit contient uniquement des constantes fausses."
+    },
+    {
+      "numero": 17,
+      "affirmation": "Le majorant des codes normalisés est (s+1) multiplié par (2^(n+s+4))^s.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L589-L599"
+    },
+    {
+      "numero": 18,
+      "affirmation": "Pour chaque borne polynomiale et toute longueur suffisamment grande, l’énoncé de Shannon choisit une fonction difficile qui peut dépendre de la longueur.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L1264-L1271",
+      "rang_du_tirage": 13,
+      "qwen": {
+        "numero": 13,
+        "verdict": "grave",
+        "motif": "L'énoncé de Shannon choisit une fonction difficile qui dépend de la longueur, mais la proposition suggère que cela se fait pour chaque borne polynomiale et toute longueur suffisamment grande, ce qui est incorrect."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "Le quantificateur universel $\\forall (p : Nat \\to Nat) (hp : IsPolynomial p)$ couvre 'chaque borne polynomiale' ($p$), et le quantificateur $\\exists n_0 : Nat, \\forall n \\ge n_0$ couvre 'toute longueur suffisamment grande' ($n \to \text{longueur suffisamment grande}$). L'existence de $f$ ($\\exists (f : (Fin n \\to Bool) \\to Bool)$) est garantie pour ces $n$, et cette fonction $f$ est définie sur les entrées de longueur $n$, ce qui permet qu'elle 'dépendre de la longueur' ($n$)."
+      },
+      "arbitrage": "Les quantificateurs sont dans l’ordre p, seuil, n assez grand, fonction, circuit, entrée."
+    },
+    {
+      "numero": 19,
+      "affirmation": "La preuve écrite utilise une comparaison de cardinaux pour obtenir une fonction hors de l’image de l’évaluation.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L1391-L1406"
+    },
+    {
+      "numero": 20,
+      "affirmation": "Le langage global sat vaut False sur toute entrée.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L1429-L1445",
+      "rang_du_tirage": 9,
+      "qwen": {
+        "numero": 9,
+        "verdict": "grave",
+        "motif": "Le langage sat est défini comme retournant False pour toute entrée, mais la proposition suggère une restriction sur les circuits dans la borne axiomatisée qui n'est pas l'objet de cette définition spécifique."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La définition `def sat : Language := fun n input => False` indique explicitement que la fonction `sat` retourne `False` pour toute paire d'entrée `(n, input)`."
+      },
+      "arbitrage": "Le corps de sat est False sans condition sur n ou sur les bits."
+    },
+    {
+      "numero": 21,
+      "affirmation": "La cible du lemme de complétude est un langage quantifié existentiellement. La transformation copie un préfixe et utilise false au-delà de la longueur initiale.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L1465-L1471"
+    },
+    {
+      "numero": 22,
+      "affirmation": "La preuve de complétude se termine par sorry. L’axiome de taille qui suit quantifie sur tous les circuits.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L1490-L1503",
+      "rang_du_tirage": 14,
+      "qwen": {
+        "numero": 14,
+        "verdict": "grave",
+        "motif": "La preuve se termine par sorry, mais l'axiome de taille qui suit quantifie sur tous les circuits et non seulement sur ceux d'une certaine classe."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "Le passage montre que la preuve se termine par `sorry` (ligne 1490), et l'axiome suivant (`sat_has_superpoly_lower_bound`) utilise le quantificateur universel `∀ (circuit : BoolCircuit n)` pour quantifier sur tous les circuits de taille $n$."
+      },
+      "arbitrage": "Le sorry est à la ligne 1497. Le quantificateur suivant porte sur les circuits à n entrées, de taille quelconque."
+    },
+    {
+      "numero": 23,
+      "affirmation": "Aucune condition sur le langage calculé ne restreint les circuits dans la borne axiomatisée.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L1501-L1504",
+      "rang_du_tirage": 17,
+      "qwen": {
+        "numero": 17,
+        "verdict": "grave",
+        "motif": "L'axiome sat_has_superpoly_lower_bound impose une condition sur le langage calculé (SAT) et non aucune condition, ce qui contredit la proposition."
+      },
+      "gemma": {
+        "verdict": "mineur",
+        "motif": "L'affirmation dit qu'aucune condition sur le langage calculé ne restreint les circuits dans la borne axiomatisée, mais l'axiome spécifie que le langage SAT (qui est le langage calculé) nécessite une taille de circuit *superpolynômiale* (une restriction), ce qui est une condition sur le langage."
+      },
+      "arbitrage": "Le commentaire nomme SAT. Le type se termine par une comparaison entre circuitSize circuit et p n. Les certificats Lean en donnent deux réfutations."
+    },
+    {
+      "numero": 24,
+      "affirmation": "La dernière preuve conserve la composante inNP du lemme de complétude et écarte sa propriété de réduction.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/Proof.lean#L1525-L1528",
+      "rang_du_tirage": 10,
+      "qwen": {
+        "numero": 10,
+        "verdict": "grave",
+        "motif": "La preuve utilise un axiome pour conclure à l'existence d'un langage dans NP mais hors P, sans conserver explicitement la composante inNP du lemme de complétude comme décrit."
+      },
+      "gemma": {
+        "verdict": "mineur",
+        "motif": "L'affirmation dit que la dernière preuve conserve la composante inNP du lemme de complétude et écarte sa propriété de réduction. Le passage montre l'existence d'une langue $L$ dans NP ($\text{inNP } L$) qui n'est pas dans P ($\neg \text{inP } L$), mais il ne mentionne pas explicitement le 'lemme de complétude' ni la 'propriété de réduction' dans cette ligne de preuve, bien que ces concepts soient implicites dans l'utilisation de $\text{sat}$ (qui est NP-complet)."
+      },
+      "arbitrage": "Le motif de la ligne 1527 garde h_sat_np et abandonne le troisième champ. Le type du troisième champ se lit aux lignes 1467–1471."
+    },
+    {
+      "numero": 25,
+      "affirmation": "Le constructeur de la CNF assemble les clauses de départ, d’acceptation et d’unicité des symboles par case.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/cook-levin.lean#L242-L250",
+      "rang_du_tirage": 6,
+      "qwen": {
+        "numero": 6,
+        "verdict": "grave",
+        "motif": "La fonction assemble les clauses de départ, d'acceptation et d'unicité, mais la proposition omet de mentionner les clauses de transition (forbidden_window_clause) présentes dans le contexte."
+      },
+      "gemma": {
+        "verdict": "juste",
+        "motif": "La fonction `cook_levin_cnf` assemble explicitement `c_start` (clauses de départ), `c_accept` (clauses d'acceptation) et `c_exactly_one` (clauses d'unicité des symboles) en utilisant l'opérateur de concaténation `++`."
+      },
+      "arbitrage": "La dernière ligne du constructeur concatène trois listes. Les clauses de transition définies ailleurs n’y figurent pas."
+    },
+    {
+      "numero": 26,
+      "affirmation": "La conclusion de correction finale demande une trace à valeurs bornées avec une cellule finale acceptante.",
+      "source": "https://github.com/DominicBreuker/p_versus_np/blob/72bc8ad402cba212515b1db7c1666595772f685b/proofs/p_versus_np/circuit_lower_bounds/cook-levin.lean#L706-L712"
+    }
+  ]
+}

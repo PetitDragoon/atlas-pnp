@@ -1,0 +1,3 @@
+110 lignes ; énoncés numérotés couverts 0/0
+ligne 19 (logarithm of the Euler product (2)) : type « transformation » hors liste
+ligne 94 (Mellin transform) : type « transformation » hors liste

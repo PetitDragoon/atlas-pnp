@@ -1,0 +1,86 @@
+let Bits := List Bool
+let Lit := Nat × Bool
+let Leaf := Bits × List Lit
+let Row := Bits × Bool
+let Sym := Option Bool
+let Tape := List Sym × List Sym
+let unary := fun (n : Nat) => List.replicate n true ++ [false]
+let binary := fun (n v : Nat) => (List.range n).map (fun i => v.testBit i)
+let words := fun (n : Nat) => Nat.rec (motive := fun _ => List Bits) ([[]] : List Bits)
+  (fun _ xs => xs.map (false :: ·) ++ xs.map (true :: ·)) n
+let paths := fun (leaves : List Leaf) =>
+  (leaves.flatMap (fun l => (List.range (l.1.length + 1)).map (fun i => l.1.take i))).eraseDups
+let valid := fun (n : Nat) (rows : List Row) (leaves : List Leaf) =>
+  (∀ r ∈ rows, r.1.length = n) ∧
+  (∀ l ∈ leaves, l.2.length ≤ 3 ∧ ∀ t ∈ l.2, t.1 < n) ∧
+  (leaves.map Prod.fst).Nodup ∧
+  (∀ a ∈ leaves, ∀ b ∈ leaves, a.1.isPrefixOf b.1 = true → a.1 = b.1) ∧
+  (∀ p ∈ paths leaves, p ∈ leaves.map Prod.fst ∨
+    (p ++ [false] ∈ paths leaves ∧ p ++ [true] ∈ paths leaves))
+let encode := fun (n : Nat) (rows : List Row) (leaves : List Leaf) =>
+  unary n ++ unary rows.length ++ rows.flatMap (fun r => r.1 ++ [r.2]) ++
+  unary leaves.length ++ leaves.flatMap (fun l =>
+    unary l.1.length ++ l.1 ++ unary l.2.length ++
+    l.2.flatMap (fun t => unary t.1 ++ [t.2]))
+let parity := fun (a x : Bits) =>
+  (List.zipWith (fun u v => u && v) a x).foldl Bool.xor false
+let holds := fun (x : Bits) (l : Leaf) =>
+  l.2.any (fun t => x.getD t.1 false == t.2)
+let proj := fun (ls : List Leaf) (x : Bits) =>
+  ls.flatMap (fun l => l.2.map (fun t => x.getD t.1 false))
+let inside := fun (p : Bits) (ls : List Leaf) =>
+  ls.filter (fun l => p.isPrefixOf l.1)
+let outside := fun (p : Bits) (ls : List Leaf) =>
+  ls.filter (fun l => !(p.isPrefixOf l.1))
+let rank := fun (k : List Bits) (ls : List Leaf) =>
+  Nat.log2 ((k.map (proj ls)).eraseDups.length)
+let boundWidth := fun (k : List Bits) (ls : List Leaf) =>
+  ((paths ls).map (fun p =>
+    rank k (inside p ls) + rank k (outside p ls) - rank k ls)).foldl Nat.max 0
+let table := fun (n : Nat) (k : List Bits) (origin p : Bits) (ls : List Leaf) =>
+  let a := inside p ls
+  let b := outside p ls
+  let compat := fun (y z : Bits) =>
+    k.any (fun h => proj a h == proj a y && proj b h == proj b z)
+  let keys := (k.map (fun y => (k.find? (fun z => compat y z)).getD y)).eraseDups
+  keys.flatMap (fun z =>
+    let good := k.filter (fun y =>
+      compat y z && a.all (holds (List.zipWith Bool.xor origin y)))
+    z ++ binary (n + 1) ((good.map (proj a)).eraseDups.length))
+let expected := fun (n : Nat) (rows : List Row) (ls : List Leaf) =>
+  let kernel := (words n).filter (fun x => rows.all (fun r => !(parity r.1 x)))
+  let affine := (words n).filter (fun x => rows.all (fun r => parity r.1 x == r.2))
+  let w := if affine.isEmpty then 0 else boundWidth kernel ls
+  let count := (affine.filter (fun x => ls.all (holds x))).length
+  let output := binary (n + 1) count ++
+    (match affine.head? with
+    | none => []
+    | some origin => (paths ls).flatMap (fun p => table n kernel origin p ls))
+  (w, output)
+let readCell := fun (t : Tape) => t.2.head?.getD none
+let writeMove := fun (t : Tape) (v dir : Sym) =>
+  let tail := t.2.drop 1
+  match dir with
+  | none => (t.1, v :: tail)
+  | some false => (t.1.drop 1, (t.1.head?.getD none) :: v :: tail)
+  | some true => (v :: t.1, tail)
+∃ q k C e : Nat,
+  ∃ delta : Fin (q + 1) → (Fin (k + 1) → Sym) →
+      Option (Fin (q + 1) × (Fin (k + 1) → Sym × Sym)),
+    ∀ (n : Nat) (rows : List Row) (ls : List Leaf), valid n rows ls →
+      let input := encode n rows ls
+      let (w, output) := expected n rows ls
+      let Config := Fin (q + 1) × (Fin (k + 1) → Tape)
+      let start : Config := (0, fun i => ([], if i.val == 0 then input.map some else []))
+      let instruction := fun (c : Config) => delta c.1 (fun i => readCell (c.2 i))
+      let step := fun (c : Config) =>
+        match instruction c with
+        | none => c
+        | some (next, actions) =>
+          (next, fun i => writeMove (c.2 i) (actions i).1 (actions i).2)
+      ∃ time : Nat, time ≤ C * (4 ^ w) * (input.length + 1) ^ e ∧
+        let last := Nat.rec (motive := fun _ => Config) start (fun _ c => step c) time
+        (instruction last).isNone = true ∧
+        let tape := (last.2 0).2
+        (tape ++ List.replicate (output.length + 1) none).take (output.length + 1) =
+          output.map some ++ [none]

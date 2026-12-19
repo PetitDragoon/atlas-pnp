@@ -1,0 +1,3 @@
+47 lignes ; énoncés numérotés couverts 17/17
+ligne 8 (ΣΠΣ circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 20 (Σ∧ΣΠ[√d] circuits) : code MSC 68Q05 inexistant, remplacé par ?

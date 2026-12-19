@@ -1,0 +1,4112 @@
+[
+ {
+  "id": "Q01",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Équivalence d'un problème promis avec P = NP, aucune barrière de preuve."
+ },
+ {
+  "id": "Q01",
+  "fiche": "04-algebrisation",
+  "verdict": "pertinente",
+  "raison": "Expose la barrière d'algébrisation et ses contre-exemples pour les deux réponses."
+ },
+ {
+  "id": "Q01",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "pertinente",
+  "raison": "Expose la barrière des preuves naturelles de Razborov et Rudich."
+ },
+ {
+  "id": "Q01",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Analyse d'un dépôt sur les classes structurées de SAT, les barrières n'y sont que mentionnées."
+ },
+ {
+  "id": "Q01",
+  "fiche": "30-certificats-affines-gap-mcsp",
+  "verdict": "non",
+  "raison": "Limite d'un argument de rang propre au laboratoire, pas des techniques habituelles."
+ },
+ {
+  "id": "Q01",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Théorème conditionnel d'un dépôt Lean, ne traite pas des barrières."
+ },
+ {
+  "id": "Q01",
+  "fiche": "06-williams",
+  "verdict": "non",
+  "raison": "Décrit la méthode de Williams et ce qui reste à faire, pas pourquoi les techniques échouent."
+ },
+ {
+  "id": "Q01",
+  "fiche": "07-magnification",
+  "verdict": "pertinente",
+  "raison": "Décrit la barrière de localité qui bloque les techniques de borne en magnification."
+ },
+ {
+  "id": "Q01",
+  "fiche": "2026-11-28-glace-quatrieme-coupe",
+  "verdict": "non",
+  "raison": "Classification finie sur la glace, sans rapport avec les barrières."
+ },
+ {
+  "id": "Q01",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Équivalence de Cook-Reckhow, aucune barrière générale exposée."
+ },
+ {
+  "id": "Q01",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Énoncé du problème et voies possibles, sans les raisons d'échec."
+ },
+ {
+  "id": "Q01",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Diagnostic d'un axiome contradictoire dans un dépôt, pas les barrières."
+ },
+ {
+  "id": "Q01",
+  "fiche": "33-partitions-affines-tables-oui",
+  "verdict": "non",
+  "raison": "Lemme de partition Gap-MCSP, sans rapport avec les barrières."
+ },
+ {
+  "id": "Q01",
+  "fiche": "02-relativisation",
+  "verdict": "pertinente",
+  "raison": "Expose la barrière de relativisation (Baker, Gill, Solovay)."
+ },
+ {
+  "id": "Q01",
+  "fiche": "12-vp-vnp",
+  "verdict": "non",
+  "raison": "Séparation VP/VNP, note un passage au booléen à justifier sans traiter les barrières."
+ },
+ {
+  "id": "Q05",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Ne relie pas un algorithme SAT rapide à une borne de circuits."
+ },
+ {
+  "id": "Q05",
+  "fiche": "49-parite-par-groupes-de-portes",
+  "verdict": "non",
+  "raison": "Reconnaissance de parités dans des clauses, sans rapport avec ce lien."
+ },
+ {
+  "id": "Q05",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Classes structurées de SAT, aucun lien algorithme vers borne de circuits."
+ },
+ {
+  "id": "Q05",
+  "fiche": "2026-11-28-garantie-decoupage-et-quota",
+  "verdict": "non",
+  "raison": "Contre-exemple à un découpage, sans borne inférieure de circuits."
+ },
+ {
+  "id": "Q05",
+  "fiche": "27-gap-mcsp-portes-non-affines",
+  "verdict": "non",
+  "raison": "Minoration de portes non affines pour Gap-MCSP, sans algorithme de satisfaisabilité."
+ },
+ {
+  "id": "Q05",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Réduction depuis 3-SAT, aucun lien avec une borne de circuits."
+ },
+ {
+  "id": "Q05",
+  "fiche": "12-vp-vnp",
+  "verdict": "non",
+  "raison": "Circuits arithmétiques, pas le lien algorithme SAT et borne."
+ },
+ {
+  "id": "Q05",
+  "fiche": "29-fusion-projection-diagrammes-sat",
+  "verdict": "non",
+  "raison": "Taille de diagrammes OBDD, pas ce lien."
+ },
+ {
+  "id": "Q05",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "non",
+  "raison": "Barrière des preuves naturelles, pas le transfert algorithme vers borne."
+ },
+ {
+  "id": "Q05",
+  "fiche": "07-magnification",
+  "verdict": "non",
+  "raison": "Magnification de Gap-MCSP, sans algorithme de satisfaisabilité de circuits."
+ },
+ {
+  "id": "Q05",
+  "fiche": "31-partage-certificats-gap-mcsp",
+  "verdict": "non",
+  "raison": "Contre-exemples sur les certificats, pas ce lien."
+ },
+ {
+  "id": "Q05",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Énoncé général, ne traite pas ce lien."
+ },
+ {
+  "id": "Q05",
+  "fiche": "06-williams",
+  "verdict": "pertinente",
+  "raison": "Explique comment un algorithme SAT accéléré pour ACC0 donne une borne inférieure de circuits."
+ },
+ {
+  "id": "Q05",
+  "fiche": "46-recabler-le-compteur-de-parite",
+  "verdict": "non",
+  "raison": "Expérience de repérage de bloc, sans rapport."
+ },
+ {
+  "id": "Q05",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Limites de l'interpolation et des OBDD, pas de borne de circuits déduite d'un algorithme."
+ },
+ {
+  "id": "Q05",
+  "fiche": "34-gain-partage-simplexe-gap-mcsp",
+  "verdict": "non",
+  "raison": "Gain additif sur Gap-MCSP, pas ce lien."
+ },
+ {
+  "id": "Q09",
+  "fiche": "17-clauses-mixtes",
+  "verdict": "non",
+  "raison": "Traite les XOR par Gauss sans variables auxiliaires d'encodage."
+ },
+ {
+  "id": "Q09",
+  "fiche": "32-choisir-arbre-et-supports",
+  "verdict": "non",
+  "raison": "Encode des XOR à deux variables seulement, pas une contrainte XOR longue."
+ },
+ {
+  "id": "Q09",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Ne traite pas l'encodage d'un XOR long."
+ },
+ {
+  "id": "Q09",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Systèmes de parités et tomographie, sans encodage par auxiliaires."
+ },
+ {
+  "id": "Q09",
+  "fiche": "16-coupures-affines",
+  "verdict": "pertinente",
+  "raison": "Signale que la chaîne 3-CNF d'une parité ajoute des auxiliaires et modifie les coupures, ce qui fait perdre la borne de rang."
+ },
+ {
+  "id": "Q09",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Complexité des preuves, sans rapport."
+ },
+ {
+  "id": "Q09",
+  "fiche": "2026-11-28-plusieurs-fils-du-compteur",
+  "verdict": "non",
+  "raison": "Localisation de compteur, pas le coût d'encodage d'un XOR."
+ },
+ {
+  "id": "Q09",
+  "fiche": "2026-11-28-parite-deux-clauses-impliquees",
+  "verdict": "non",
+  "raison": "Robustesse de la reconnaissance, pas l'encodage."
+ },
+ {
+  "id": "Q09",
+  "fiche": "26-recurrence-tests-et-largeur",
+  "verdict": "non",
+  "raison": "Compteur CNF-XOR par fusion, pas l'encodage par auxiliaires."
+ },
+ {
+  "id": "Q09",
+  "fiche": "2026-11-28-un-fil-du-compteur-sert-au-decor",
+  "verdict": "non",
+  "raison": "Fil partagé avec le décor, pas l'encodage d'un XOR long."
+ },
+ {
+  "id": "Q09",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Dénombrement Gap-MCSP, sans rapport."
+ },
+ {
+  "id": "Q09",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Encodage générique de portes, sans XOR long ni son coût."
+ },
+ {
+  "id": "Q09",
+  "fiche": "2026-11-28-masse-des-sources-a-controles-multiples",
+  "verdict": "non",
+  "raison": "Gap-MCSP, sans rapport."
+ },
+ {
+  "id": "Q09",
+  "fiche": "28-supports-sat-par-resolution",
+  "verdict": "non",
+  "raison": "Résolution sur 2-CNF, sans encodage de XOR."
+ },
+ {
+  "id": "Q09",
+  "fiche": "2026-11-28-garantie-decoupage-et-quota",
+  "verdict": "non",
+  "raison": "Quotas et découpage, pas de XOR long."
+ },
+ {
+  "id": "Q09",
+  "fiche": "44-tomographie-parite-et-mot-manquant",
+  "verdict": "non",
+  "raison": "Détection de garde, pas le coût de l'encodage."
+ },
+ {
+  "id": "Q09",
+  "fiche": "41-substituer-les-copies-avant-parite",
+  "verdict": "non",
+  "raison": "Substitution de copies, ne décrit pas les auxiliaires d'encodage ni leur prix."
+ },
+ {
+  "id": "Q09",
+  "fiche": "53-autarcies-privees-et-parite",
+  "verdict": "non",
+  "raison": "Autarcies masquant une parité, pas l'encodage d'un XOR long."
+ },
+ {
+  "id": "Q09",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Résolution sur les parités, sans encodage CNF par auxiliaires."
+ },
+ {
+  "id": "Q09",
+  "fiche": "49-parite-par-groupes-de-portes",
+  "verdict": "non",
+  "raison": "Reconnaissance de XOR dans des portes OU/ET, sans le coût de l'encodage d'un XOR long."
+ },
+ {
+  "id": "Q09",
+  "fiche": "19-comptage-structure",
+  "verdict": "non",
+  "raison": "Comptage CNF-XOR natif, sans auxiliaires."
+ },
+ {
+  "id": "Q09",
+  "fiche": "15-controles-representation",
+  "verdict": "pertinente",
+  "raison": "Chaîne de m-1 auxiliaires, 4(m-1)+1 clauses de largeur 3, contre 2^(m-1) clauses sans auxiliaires."
+ },
+ {
+  "id": "Q09",
+  "fiche": "39-detection-parite-masquee",
+  "verdict": "non",
+  "raison": "Détection de parité, ne décrit pas les auxiliaires de l'encodage."
+ },
+ {
+  "id": "Q13",
+  "fiche": "40-masque-quadratique-du-quotient-affine",
+  "verdict": "non",
+  "raison": "Gap-MCSP, sans rapport avec la glace."
+ },
+ {
+  "id": "Q13",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Ne traite pas de la glace."
+ },
+ {
+  "id": "Q13",
+  "fiche": "46-recabler-le-compteur-de-parite",
+  "verdict": "non",
+  "raison": "Compteur de parité, sans rapport avec la glace."
+ },
+ {
+  "id": "Q13",
+  "fiche": "2026-11-28-un-fil-du-compteur-sert-au-decor",
+  "verdict": "non",
+  "raison": "Compteur de parité, sans rapport avec la glace."
+ },
+ {
+  "id": "Q13",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Gap-MCSP, sans rapport."
+ },
+ {
+  "id": "Q13",
+  "fiche": "2026-11-28-regles-ternaires-dans-la-nature",
+  "verdict": "non",
+  "raison": "Présente la règle de la glace et un prolongement de bord, sans traiter l'unicité de la reconstruction."
+ },
+ {
+  "id": "Q13",
+  "fiche": "41-substituer-les-copies-avant-parite",
+  "verdict": "non",
+  "raison": "Sans rapport avec la glace."
+ },
+ {
+  "id": "Q13",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Sans rapport avec la glace."
+ },
+ {
+  "id": "Q13",
+  "fiche": "2026-11-28-garantie-decoupage-et-quota",
+  "verdict": "non",
+  "raison": "Quotas par paires, pas la glace."
+ },
+ {
+  "id": "Q13",
+  "fiche": "22-fusion-clauses-parites",
+  "verdict": "non",
+  "raison": "Sans rapport avec la glace."
+ },
+ {
+  "id": "Q13",
+  "fiche": "2026-11-28-glace-huit-lectures-toutes-periodes",
+  "verdict": "non",
+  "raison": "Traite de lectures incompatibles non détectées, pas de l'unicité de la reconstruction."
+ },
+ {
+  "id": "Q13",
+  "fiche": "2026-11-28-glace-fleche-forcee",
+  "verdict": "pertinente",
+  "raison": "Une flèche cachée a deux sens possibles quand il existe un chemin de retour (cycle), sinon elle est forcée."
+ },
+ {
+  "id": "Q13",
+  "fiche": "2026-11-28-plusieurs-fils-du-compteur",
+  "verdict": "non",
+  "raison": "Compteur de parité, sans rapport avec la glace."
+ },
+ {
+  "id": "Q13",
+  "fiche": "2026-11-28-cercle-cache-et-regles-transversales",
+  "verdict": "non",
+  "raison": "Cercle de lampes, pas la glace."
+ },
+ {
+  "id": "Q13",
+  "fiche": "52-collisions-du-profil-cubique",
+  "verdict": "non",
+  "raison": "Gap-MCSP, sans rapport."
+ },
+ {
+  "id": "Q13",
+  "fiche": "2026-11-28-glace-quatrieme-coupe",
+  "verdict": "non",
+  "raison": "Classe les observations incompatibles non détectées, pas l'unicité de la reconstruction."
+ },
+ {
+  "id": "Q13",
+  "fiche": "2026-11-28-glace-apres-propagation",
+  "verdict": "pertinente",
+  "raison": "Témoin à 16 orientations où la règle locale au point fixe ne déduit pas la flèche 16, forcée par un bilan de région."
+ },
+ {
+  "id": "Q17",
+  "fiche": "08-comptage-bornes",
+  "verdict": "non",
+  "raison": "Transfert d'un algorithme de comptage vers une borne de circuits, sans comparer compter et décider."
+ },
+ {
+  "id": "Q17",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "pertinente",
+  "raison": "Signale que la signature d'existence suffit à décider mais pas à compter, et distingue compter et décider."
+ },
+ {
+  "id": "Q17",
+  "fiche": "15-controles-representation",
+  "verdict": "non",
+  "raison": "Contrôles de représentation, ne compare pas comptage et décision."
+ },
+ {
+  "id": "Q17",
+  "fiche": "11-sat-sous-exponentiel",
+  "verdict": "pertinente",
+  "raison": "Décider si le compte est positif suffit pour SAT : compter est au moins aussi dur que décider."
+ },
+ {
+  "id": "Q17",
+  "fiche": "12-vp-vnp",
+  "verdict": "pertinente",
+  "raison": "Exemple du permanent : compter les couplages contre décider leur existence en temps polynomial."
+ },
+ {
+  "id": "Q17",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "non",
+  "raison": "Barrière des preuves naturelles, sans rapport."
+ },
+ {
+  "id": "Q17",
+  "fiche": "24-comptage-clique-privee",
+  "verdict": "non",
+  "raison": "Compte une famille promise, sans comparer la difficulté de compter et de décider."
+ },
+ {
+  "id": "Q17",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Limites de l'interpolation pour compter, sans comparaison avec la décision."
+ },
+ {
+  "id": "Q17",
+  "fiche": "2026-11-28-deux-voisins-apres-coupure",
+  "verdict": "non",
+  "raison": "Solveur de décision, ne compare pas avec le comptage."
+ },
+ {
+  "id": "Q17",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Relie un compte de coïncidences au nombre de solutions, sans comparer compter et décider."
+ },
+ {
+  "id": "Q17",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Énoncé du problème, ne traite pas le comptage."
+ },
+ {
+  "id": "Q17",
+  "fiche": "17-clauses-mixtes",
+  "verdict": "non",
+  "raison": "Méthode de comptage mixte, sans comparaison avec la décision."
+ },
+ {
+  "id": "Q17",
+  "fiche": "2026-11-28-cercle-cache-et-regles-transversales",
+  "verdict": "non",
+  "raison": "Décision sur un cercle de lampes, pas de comparaison."
+ },
+ {
+  "id": "Q17",
+  "fiche": "22-fusion-clauses-parites",
+  "verdict": "non",
+  "raison": "Comptage par fusion, sans comparaison avec la décision."
+ },
+ {
+  "id": "Q17",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Complexité des preuves, sans rapport."
+ },
+ {
+  "id": "Q17",
+  "fiche": "28-supports-sat-par-resolution",
+  "verdict": "non",
+  "raison": "Décision par résolution, sans comptage."
+ },
+ {
+  "id": "Q17",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Sans rapport avec le comptage."
+ },
+ {
+  "id": "Q17",
+  "fiche": "2026-11-28-couplage-par-masques-cubiques",
+  "verdict": "non",
+  "raison": "Couplages de fonctions Gap-MCSP, sans rapport."
+ },
+ {
+  "id": "Q17",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Système affine résolu et compté par Gauss, ne compare pas les deux difficultés."
+ },
+ {
+  "id": "Q17",
+  "fiche": "26-recurrence-tests-et-largeur",
+  "verdict": "non",
+  "raison": "Compteur à largeur bornée, sans comparaison de difficulté."
+ },
+ {
+  "id": "Q21",
+  "fiche": "18-audit-formel",
+  "verdict": "non",
+  "raison": "Vérification de Riemann et méthode, pas une correction d'affirmation du laboratoire."
+ },
+ {
+  "id": "Q21",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Analyse d'un dépôt externe."
+ },
+ {
+  "id": "Q21",
+  "fiche": "20-recette-laboratoire",
+  "verdict": "non",
+  "raison": "Précision d'énoncé pendant un cycle, sans remplacer une affirmation antérieure."
+ },
+ {
+  "id": "Q21",
+  "fiche": "34-gain-partage-simplexe-gap-mcsp",
+  "verdict": "non",
+  "raison": "Améliore une borne et réfute des variantes, sans correction d'une affirmation antérieure."
+ },
+ {
+  "id": "Q21",
+  "fiche": "21-benchmark-certificats",
+  "verdict": "non",
+  "raison": "Benchmark et registre des réfutations, aucune version corrigée d'une affirmation."
+ },
+ {
+  "id": "Q21",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Veille exploratoire, pas de correction."
+ },
+ {
+  "id": "Q21",
+  "fiche": "41-substituer-les-copies-avant-parite",
+  "verdict": "non",
+  "raison": "Nouvelle règle de compilation, pas de correction d'une affirmation."
+ },
+ {
+  "id": "Q21",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Résultats externes sur les parités."
+ },
+ {
+  "id": "Q21",
+  "fiche": "46-recabler-le-compteur-de-parite",
+  "verdict": "non",
+  "raison": "Contre-exemple à un détecteur, sans version corrigée qui remplace une affirmation."
+ },
+ {
+  "id": "Q21",
+  "fiche": "45-reperer-le-bloc-cache",
+  "verdict": "non",
+  "raison": "Expérience de repérage, pas de correction."
+ },
+ {
+  "id": "Q21",
+  "fiche": "05-circuits",
+  "verdict": "non",
+  "raison": "Révision d'une prépublication externe, pas d'une affirmation du laboratoire."
+ },
+ {
+  "id": "Q21",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Renforce un test antérieur sans le corriger."
+ },
+ {
+  "id": "Q21",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "La correction v1/v2 concerne un dépôt externe."
+ },
+ {
+  "id": "Q21",
+  "fiche": "44-tomographie-parite-et-mot-manquant",
+  "verdict": "non",
+  "raison": "Nouveau détecteur prolongeant la fiche 43, sans correction."
+ },
+ {
+  "id": "Q21",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Analyse d'un dépôt externe."
+ },
+ {
+  "id": "Q21",
+  "fiche": "22-fusion-clauses-parites",
+  "verdict": "non",
+  "raison": "Confrontation de dérivations, sans remplacement d'une affirmation."
+ },
+ {
+  "id": "Q21",
+  "fiche": "13-decouverte-ia",
+  "verdict": "non",
+  "raison": "Résultats externes d'IA de recherche."
+ },
+ {
+  "id": "Q25",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Diagnostic d'un dépôt précis, pas les règles d'évaluation du laboratoire."
+ },
+ {
+  "id": "Q25",
+  "fiche": "2026-11-28-solveur-quotas-et-branchements",
+  "verdict": "non",
+  "raison": "Solveur, sans règle d'évaluation."
+ },
+ {
+  "id": "Q25",
+  "fiche": "15-controles-representation",
+  "verdict": "non",
+  "raison": "Contrôles techniques, sans critère de recevabilité."
+ },
+ {
+  "id": "Q25",
+  "fiche": "35-compression-non-constante-aux-fusions",
+  "verdict": "non",
+  "raison": "Règle de compression, sans rapport."
+ },
+ {
+  "id": "Q25",
+  "fiche": "18-audit-formel",
+  "verdict": "non",
+  "raison": "Propose une méthode d'énoncé figé, ne donne pas les règles de non-recevabilité."
+ },
+ {
+  "id": "Q25",
+  "fiche": "2026-11-28-cercle-cache-et-regles-transversales",
+  "verdict": "non",
+  "raison": "Sans rapport."
+ },
+ {
+  "id": "Q25",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Barrière d'algébrisation, pas les règles du laboratoire."
+ },
+ {
+  "id": "Q25",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Sans rapport."
+ },
+ {
+  "id": "Q25",
+  "fiche": "22-fusion-clauses-parites",
+  "verdict": "non",
+  "raison": "Sans rapport."
+ },
+ {
+  "id": "Q25",
+  "fiche": "25-promesse-magnification",
+  "verdict": "non",
+  "raison": "Convention de seuil, pas les règles d'évaluation."
+ },
+ {
+  "id": "Q25",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Sans rapport."
+ },
+ {
+  "id": "Q25",
+  "fiche": "30-certificats-affines-gap-mcsp",
+  "verdict": "non",
+  "raison": "Résultat audité, sans critère de non-recevabilité."
+ },
+ {
+  "id": "Q25",
+  "fiche": "2026-11-28-un-fil-du-compteur-sert-au-decor",
+  "verdict": "non",
+  "raison": "Sans rapport."
+ },
+ {
+  "id": "Q25",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Complexité des preuves, pas l'évaluation des annonces."
+ },
+ {
+  "id": "Q25",
+  "fiche": "21-benchmark-certificats",
+  "verdict": "non",
+  "raison": "Barème d'un benchmark, pas les règles de recevabilité d'une preuve."
+ },
+ {
+  "id": "Q25",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Statuts d'un dépôt externe."
+ },
+ {
+  "id": "Q25",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Ce qu'il manque à un dépôt précis, pas les règles d'évaluation du laboratoire."
+ },
+ {
+  "id": "Q25",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Sans rapport."
+ },
+ {
+  "id": "Q25",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Sans rapport."
+ },
+ {
+  "id": "Q29",
+  "fiche": "2026-11-28-solveur-quotas-et-branchements",
+  "verdict": "non",
+  "raison": "Échec de budget sur un cercle, sans lien avec des variables auxiliaires."
+ },
+ {
+  "id": "Q29",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Résolution sur les parités, aucune expérience de ce type."
+ },
+ {
+  "id": "Q29",
+  "fiche": "57-sondes-binaires-et-gardes-fraiches",
+  "verdict": "non",
+  "raison": "Échec attribué à une conséquence binaire non apprise, pas au nombre d'auxiliaires."
+ },
+ {
+  "id": "Q29",
+  "fiche": "54-loi-du-poids-cubique-dans-la-boule",
+  "verdict": "non",
+  "raison": "Gap-MCSP, sans rapport."
+ },
+ {
+  "id": "Q29",
+  "fiche": "53-autarcies-privees-et-parite",
+  "verdict": "pertinente",
+  "raison": "Des auxiliaires reliés en cycle ou en tore font refuser le détecteur borné, qui doit les fixer tous."
+ },
+ {
+  "id": "Q29",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Aucune expérience de ce type."
+ },
+ {
+  "id": "Q29",
+  "fiche": "56-autarcie-du-tore-sous-clauses-impliquees",
+  "verdict": "non",
+  "raison": "Échec dû à une clause impliquée manquée par la sonde, pas à l'ajout d'auxiliaires."
+ },
+ {
+  "id": "Q29",
+  "fiche": "2026-11-28-un-fil-du-compteur-sert-au-decor",
+  "verdict": "non",
+  "raison": "Fil partagé avec le décor, pas d'effet d'auxiliaires sur un solveur."
+ },
+ {
+  "id": "Q29",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Sans rapport."
+ },
+ {
+  "id": "Q29",
+  "fiche": "33-partitions-affines-tables-oui",
+  "verdict": "non",
+  "raison": "Sans rapport."
+ },
+ {
+  "id": "Q29",
+  "fiche": "55-masquer-les-binaires-du-tore",
+  "verdict": "non",
+  "raison": "Le masque par noms frais n'empêche pas la détection, l'échec vient d'une clause impliquée."
+ },
+ {
+  "id": "Q29",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Sans rapport."
+ },
+ {
+  "id": "Q29",
+  "fiche": "15-controles-representation",
+  "verdict": "non",
+  "raison": "Montre que des auxiliaires réduisent la taille, ne contredit pas l'intuition."
+ },
+ {
+  "id": "Q29",
+  "fiche": "2026-11-28-deux-voisins-apres-coupure",
+  "verdict": "non",
+  "raison": "Solveur par coupure, sans variables auxiliaires."
+ },
+ {
+  "id": "Q29",
+  "fiche": "02-relativisation",
+  "verdict": "non",
+  "raison": "Sans rapport."
+ },
+ {
+  "id": "Q33",
+  "fiche": "30-certificats-affines-gap-mcsp",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "19-comptage-structure",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "18-audit-formel",
+  "verdict": "pertinente",
+  "raison": "Preuve formelle de l'hypothèse de Riemann avec Claude, certifiée par la Lean FRO et Mathlib."
+ },
+ {
+  "id": "Q33",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "05-circuits",
+  "verdict": "non",
+  "raison": "Bornes de circuits assistées par IA, pas Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "2026-11-28-glace-fleche-forcee",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "02-relativisation",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "2026-11-28-deux-voisins-apres-coupure",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "13-decouverte-ia",
+  "verdict": "non",
+  "raison": "Résultats de recherche assistés par IA, mais rien sur Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "21-benchmark-certificats",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Formalisation Lean d'un autre résultat, pas Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q33",
+  "fiche": "2026-11-28-regles-ternaires-dans-la-nature",
+  "verdict": "non",
+  "raison": "Sans rapport avec Riemann."
+ },
+ {
+  "id": "Q02",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Équivalence de Cook-Reckhow, sans oracle ni relativisation."
+ },
+ {
+  "id": "Q02",
+  "fiche": "25-promesse-magnification",
+  "verdict": "non",
+  "raison": "Seuil de Gap-MCSP et magnification, rien sur la relativisation."
+ },
+ {
+  "id": "Q02",
+  "fiche": "15-controles-representation",
+  "verdict": "non",
+  "raison": "Rang de coupe et parité selon la représentation."
+ },
+ {
+  "id": "Q02",
+  "fiche": "33-partitions-affines-tables-oui",
+  "verdict": "non",
+  "raison": "Partitions affines de tables OUI de Gap-MCSP."
+ },
+ {
+  "id": "Q02",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Définit l'algébrisation ; mentionne la relativisation sans la définir ni citer Baker-Gill-Solovay."
+ },
+ {
+  "id": "Q02",
+  "fiche": "02-relativisation",
+  "verdict": "pertinente",
+  "raison": "Définit l'oracle et la barrière ; théorème de Baker, Gill et Solovay (1975) avec A et B."
+ },
+ {
+  "id": "Q02",
+  "fiche": "30-certificats-affines-gap-mcsp",
+  "verdict": "non",
+  "raison": "Borne sur les portes non affines de Gap-MCSP."
+ },
+ {
+  "id": "Q02",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Résolution sur les parités et Frege, sans oracle."
+ },
+ {
+  "id": "Q02",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Orientations entre tailles 49 et 50 de Gap-MCSP."
+ },
+ {
+  "id": "Q02",
+  "fiche": "41-substituer-les-copies-avant-parite",
+  "verdict": "non",
+  "raison": "Compilation SAT avec copies et parité."
+ },
+ {
+  "id": "Q02",
+  "fiche": "45-reperer-le-bloc-cache",
+  "verdict": "non",
+  "raison": "Repérage expérimental d'un bloc de clauses."
+ },
+ {
+  "id": "Q02",
+  "fiche": "2026-11-28-parite-deux-clauses-impliquees",
+  "verdict": "non",
+  "raison": "Robustesse du compilateur de parité."
+ },
+ {
+  "id": "Q02",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Analyse d'un dépôt Lean conditionnel, sans relativisation."
+ },
+ {
+  "id": "Q02",
+  "fiche": "44-tomographie-parite-et-mot-manquant",
+  "verdict": "non",
+  "raison": "Détection de garde de parité et de mot manquant."
+ },
+ {
+  "id": "Q02",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Transferts depuis la cristallographie vers SAT."
+ },
+ {
+  "id": "Q02",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "non",
+  "raison": "Barrière des preuves naturelles, pas de la relativisation."
+ },
+ {
+  "id": "Q02",
+  "fiche": "21-benchmark-certificats",
+  "verdict": "non",
+  "raison": "Méthodologie de benchmark de certificats."
+ },
+ {
+  "id": "Q02",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Rang des coupures de systèmes affines."
+ },
+ {
+  "id": "Q02",
+  "fiche": "49-parite-par-groupes-de-portes",
+  "verdict": "non",
+  "raison": "Reconnaissance de parité par groupes de portes."
+ },
+ {
+  "id": "Q02",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Limites de l'interpolation et des OBDD."
+ },
+ {
+  "id": "Q02",
+  "fiche": "39-detection-parite-masquee",
+  "verdict": "non",
+  "raison": "Détection de parité avant fusion."
+ },
+ {
+  "id": "Q02",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Analyse d'un dépôt sur classes restreintes de SAT."
+ },
+ {
+  "id": "Q02",
+  "fiche": "07-magnification",
+  "verdict": "non",
+  "raison": "Magnification et barrière de localité, pas la relativisation."
+ },
+ {
+  "id": "Q06",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Complexité des preuves, sans magnification."
+ },
+ {
+  "id": "Q06",
+  "fiche": "2026-11-28-couplage-par-masques-cubiques",
+  "verdict": "non",
+  "raison": "Couplages sur le biais cubique, sans lien explicite à la conclusion de magnification."
+ },
+ {
+  "id": "Q06",
+  "fiche": "30-certificats-affines-gap-mcsp",
+  "verdict": "pertinente",
+  "raison": "Borne démontrée N−o(N) plafonnée à N−1, insuffisante face au seuil N^(1+ε) à ε commun."
+ },
+ {
+  "id": "Q06",
+  "fiche": "2026-11-28-glace-fleche-forcee",
+  "verdict": "non",
+  "raison": "Expérience sur la glace Ih."
+ },
+ {
+  "id": "Q06",
+  "fiche": "13-decouverte-ia",
+  "verdict": "non",
+  "raison": "IA de recherche, Ramsey, tournesols."
+ },
+ {
+  "id": "Q06",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Équivalence de Cook-Reckhow."
+ },
+ {
+  "id": "Q06",
+  "fiche": "34-gain-partage-simplexe-gap-mcsp",
+  "verdict": "pertinente",
+  "raison": "Gain démontré d'ordre log N mais B(κ) ≤ N−1 ; la prémisse superlinéaire reste ouverte."
+ },
+ {
+  "id": "Q06",
+  "fiche": "07-magnification",
+  "verdict": "pertinente",
+  "raison": "Énonce la condition N^(1+ε) à ε commun et la barrière de localité qui fait échouer certaines techniques."
+ },
+ {
+  "id": "Q06",
+  "fiche": "25-promesse-magnification",
+  "verdict": "pertinente",
+  "raison": "Exige N^(1+ε) commun ; l'obligation de CYC-0003 ne s'applique pas aux DAG généraux."
+ },
+ {
+  "id": "Q06",
+  "fiche": "2026-11-28-solde-du-passage-au-rayon-prescrit",
+  "verdict": "non",
+  "raison": "Solde signé au rayon prescrit, sans discussion de la conclusion de magnification."
+ },
+ {
+  "id": "Q06",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Dépôt sur structures de SAT."
+ },
+ {
+  "id": "Q06",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Algébrisation."
+ },
+ {
+  "id": "Q06",
+  "fiche": "2026-11-28-cercle-cache-et-regles-transversales",
+  "verdict": "non",
+  "raison": "Cercle de lampes et 3-SAT."
+ },
+ {
+  "id": "Q06",
+  "fiche": "2026-11-28-biais-cubique-et-paires",
+  "verdict": "non",
+  "raison": "Biais cubique et appariement, sans lien à la conclusion de magnification."
+ },
+ {
+  "id": "Q06",
+  "fiche": "52-collisions-du-profil-cubique",
+  "verdict": "non",
+  "raison": "Collisions cubiques ; simple rappel qu'il resterait N^(1+ε), sans borne faible démontrée."
+ },
+ {
+  "id": "Q06",
+  "fiche": "56-autarcie-du-tore-sous-clauses-impliquees",
+  "verdict": "non",
+  "raison": "Autarcies du tore."
+ },
+ {
+  "id": "Q06",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Dépôt avec axiome contradictoire, sans magnification."
+ },
+ {
+  "id": "Q06",
+  "fiche": "2026-11-28-masse-des-sources-a-controles-multiples",
+  "verdict": "non",
+  "raison": "Masse des sources canalisantes."
+ },
+ {
+  "id": "Q06",
+  "fiche": "2026-11-28-masse-relative-et-somme-signee",
+  "verdict": "non",
+  "raison": "Volumes et somme signée du biais cubique."
+ },
+ {
+  "id": "Q06",
+  "fiche": "06-williams",
+  "verdict": "non",
+  "raison": "Voie de Williams, pas de magnification."
+ },
+ {
+  "id": "Q06",
+  "fiche": "27-gap-mcsp-portes-non-affines",
+  "verdict": "pertinente",
+  "raison": "Gain visé N−o(N) confronté à la prémisse exigeant un exposant 1+ε commun."
+ },
+ {
+  "id": "Q06",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Dénombrement des orientations aux tailles adjacentes."
+ },
+ {
+  "id": "Q06",
+  "fiche": "48-masses-des-profils-quadratiques-cubiques",
+  "verdict": "pertinente",
+  "raison": "Même un minorant N log₂ N laisserait ouvert le seuil N^(1+ε)."
+ },
+ {
+  "id": "Q10",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "pertinente",
+  "raison": "Sous hypothèse de PRG, aucune propriété fréquente testable efficacement n'exclut les petits circuits."
+ },
+ {
+  "id": "Q10",
+  "fiche": "38-quotient-et-tests-tables-masquees",
+  "verdict": "pertinente",
+  "raison": "Tests à avantage nul (adresses affinement indépendantes) face à des tests de parité qui distinguent."
+ },
+ {
+  "id": "Q10",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Structures de SAT, sans tests statistiques sur les tables."
+ },
+ {
+  "id": "Q10",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Simple proposition de comparaison de distributions, sans résultat."
+ },
+ {
+  "id": "Q10",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Algébrisation."
+ },
+ {
+  "id": "Q10",
+  "fiche": "36-distinction-tables-masquees-gap-mcsp",
+  "verdict": "pertinente",
+  "raison": "Avantages exacts de tests de parité sur tables masquées ; seuil 1/4 tenu ou non selon m."
+ },
+ {
+  "id": "Q10",
+  "fiche": "27-gap-mcsp-portes-non-affines",
+  "verdict": "non",
+  "raison": "Portes non affines d'un séparateur, pas de test statistique."
+ },
+ {
+  "id": "Q10",
+  "fiche": "2026-11-28-couplage-par-masques-cubiques",
+  "verdict": "non",
+  "raison": "Couplages de fonctions, pas de test contre l'aléatoire."
+ },
+ {
+  "id": "Q10",
+  "fiche": "2026-11-28-regles-ternaires-dans-la-nature",
+  "verdict": "non",
+  "raison": "Clauses ternaires dans la nature."
+ },
+ {
+  "id": "Q10",
+  "fiche": "07-magnification",
+  "verdict": "non",
+  "raison": "Implication de magnification, sans test statistique."
+ },
+ {
+  "id": "Q10",
+  "fiche": "34-gain-partage-simplexe-gap-mcsp",
+  "verdict": "non",
+  "raison": "Borne de portes par plusieurs ancres OUI."
+ },
+ {
+  "id": "Q10",
+  "fiche": "52-collisions-du-profil-cubique",
+  "verdict": "non",
+  "raison": "Collisions de profils et limites d'un certificat, pas de test séparant tables faciles et aléatoires."
+ },
+ {
+  "id": "Q10",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Rang de coupures de systèmes affines."
+ },
+ {
+  "id": "Q10",
+  "fiche": "21-benchmark-certificats",
+  "verdict": "non",
+  "raison": "Benchmark de certificats."
+ },
+ {
+  "id": "Q10",
+  "fiche": "33-partitions-affines-tables-oui",
+  "verdict": "non",
+  "raison": "Partitions affines."
+ },
+ {
+  "id": "Q10",
+  "fiche": "25-promesse-magnification",
+  "verdict": "non",
+  "raison": "Convention de seuil de Gap-MCSP."
+ },
+ {
+  "id": "Q14",
+  "fiche": "2026-11-28-solveur-quotas-et-branchements",
+  "verdict": "pertinente",
+  "raison": "Quotas « au plus une éteinte » et « deux sur quatre » ; budget k ≤ C⌊log₂N⌋ et échec INCONNU."
+ },
+ {
+  "id": "Q14",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Dépôt externe, pas le solveur à quotas."
+ },
+ {
+  "id": "Q14",
+  "fiche": "42-deux-avantages-au-meme-n",
+  "verdict": "non",
+  "raison": "Gap-MCSP."
+ },
+ {
+  "id": "Q14",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Réduction des deux lampes, pas le solveur."
+ },
+ {
+  "id": "Q14",
+  "fiche": "28-supports-sat-par-resolution",
+  "verdict": "non",
+  "raison": "Supports 2-CNF par résolution."
+ },
+ {
+  "id": "Q14",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Interpolation et OBDD."
+ },
+ {
+  "id": "Q14",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Veille interdisciplinaire."
+ },
+ {
+  "id": "Q14",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Rang de coupures."
+ },
+ {
+  "id": "Q14",
+  "fiche": "38-quotient-et-tests-tables-masquees",
+  "verdict": "non",
+  "raison": "Gap-MCSP masqué."
+ },
+ {
+  "id": "Q14",
+  "fiche": "2026-11-28-solde-du-passage-au-rayon-prescrit",
+  "verdict": "non",
+  "raison": "Gap-MCSP."
+ },
+ {
+  "id": "Q14",
+  "fiche": "2026-11-28-garantie-decoupage-et-quota",
+  "verdict": "pertinente",
+  "raison": "Réécriture des paires en capacité un et limite du découpage à budget logarithmique."
+ },
+ {
+  "id": "Q14",
+  "fiche": "20-recette-laboratoire",
+  "verdict": "non",
+  "raison": "Inclusion-exclusion vérifiée en Lean."
+ },
+ {
+  "id": "Q14",
+  "fiche": "2026-11-28-deux-voisins-apres-coupure",
+  "verdict": "pertinente",
+  "raison": "Nouvelle version du solveur, garantie limitée à la largeur ≤ 2 après deux retraits, INCONNU sinon."
+ },
+ {
+  "id": "Q14",
+  "fiche": "26-recurrence-tests-et-largeur",
+  "verdict": "non",
+  "raison": "Fusion CNF-XOR et largeur."
+ },
+ {
+  "id": "Q14",
+  "fiche": "2026-11-28-masse-des-sources-a-controles-multiples",
+  "verdict": "non",
+  "raison": "Gap-MCSP."
+ },
+ {
+  "id": "Q14",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Dépôt Lean conditionnel."
+ },
+ {
+  "id": "Q14",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Dépôt Lean avec axiome contradictoire."
+ },
+ {
+  "id": "Q18",
+  "fiche": "46-recabler-le-compteur-de-parite",
+  "verdict": "non",
+  "raison": "Expérience interne de recâblage."
+ },
+ {
+  "id": "Q18",
+  "fiche": "19-comptage-structure",
+  "verdict": "non",
+  "raison": "Littérature sur le comptage CNF-XOR."
+ },
+ {
+  "id": "Q18",
+  "fiche": "20-recette-laboratoire",
+  "verdict": "non",
+  "raison": "Recette interne du laboratoire."
+ },
+ {
+  "id": "Q18",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "pertinente",
+  "raison": "Dépôt public prétendant séparer P et NP ; axiome contradictoire, sorry dans Cook-Levin."
+ },
+ {
+  "id": "Q18",
+  "fiche": "41-substituer-les-copies-avant-parite",
+  "verdict": "non",
+  "raison": "Compilation interne."
+ },
+ {
+  "id": "Q18",
+  "fiche": "2026-11-28-masse-des-sources-a-controles-multiples",
+  "verdict": "non",
+  "raison": "Gap-MCSP."
+ },
+ {
+  "id": "Q18",
+  "fiche": "2026-11-28-solveur-quotas-et-branchements",
+  "verdict": "non",
+  "raison": "Solveur interne."
+ },
+ {
+  "id": "Q18",
+  "fiche": "57-sondes-binaires-et-gardes-fraiches",
+  "verdict": "non",
+  "raison": "Autarcies du tore."
+ },
+ {
+  "id": "Q18",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Algébrisation."
+ },
+ {
+  "id": "Q18",
+  "fiche": "32-choisir-arbre-et-supports",
+  "verdict": "non",
+  "raison": "Règle interne de choix d'arbre."
+ },
+ {
+  "id": "Q18",
+  "fiche": "08-comptage-bornes",
+  "verdict": "non",
+  "raison": "Corollaire d'OpenAI sur les circuits, sans prétention de résoudre P contre NP."
+ },
+ {
+  "id": "Q18",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Réduction interne."
+ },
+ {
+  "id": "Q18",
+  "fiche": "39-detection-parite-masquee",
+  "verdict": "non",
+  "raison": "Détection interne de parité."
+ },
+ {
+  "id": "Q18",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "pertinente",
+  "raison": "Dépôt public sur P contre NP ; constat d'un théorème seulement conditionnel à l'hypothèse ouverte R."
+ },
+ {
+  "id": "Q18",
+  "fiche": "35-compression-non-constante-aux-fusions",
+  "verdict": "non",
+  "raison": "Compression interne."
+ },
+ {
+  "id": "Q18",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Énoncé du problème."
+ },
+ {
+  "id": "Q18",
+  "fiche": "2026-11-28-plusieurs-fils-du-compteur",
+  "verdict": "non",
+  "raison": "Expérience interne."
+ },
+ {
+  "id": "Q18",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "pertinente",
+  "raison": "Dépôt public de recherche sur P contre NP examiné ; résultats sur classes restreintes, problème ouvert."
+ },
+ {
+  "id": "Q18",
+  "fiche": "11-sat-sous-exponentiel",
+  "verdict": "non",
+  "raison": "Dépôts sur ETH réfutée, sans prétention sur P contre NP."
+ },
+ {
+  "id": "Q18",
+  "fiche": "2026-11-28-deux-voisins-apres-coupure",
+  "verdict": "non",
+  "raison": "Solveur interne."
+ },
+ {
+  "id": "Q22",
+  "fiche": "34-gain-partage-simplexe-gap-mcsp",
+  "verdict": "non",
+  "raison": "Borne sur circuits généraux, pas sur une classe restreinte."
+ },
+ {
+  "id": "Q22",
+  "fiche": "27-gap-mcsp-portes-non-affines",
+  "verdict": "non",
+  "raison": "Énoncé de cycle sur les portes non affines."
+ },
+ {
+  "id": "Q22",
+  "fiche": "07-magnification",
+  "verdict": "non",
+  "raison": "Barrière de localité, pas de transfert depuis une classe restreinte."
+ },
+ {
+  "id": "Q22",
+  "fiche": "08-comptage-bornes",
+  "verdict": "non",
+  "raison": "Borne superlinéaire sur circuits généraux."
+ },
+ {
+  "id": "Q22",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Affirme une portée distincte des circuits restreints sans l'expliquer."
+ },
+ {
+  "id": "Q22",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Réduction des deux lampes."
+ },
+ {
+  "id": "Q22",
+  "fiche": "12-vp-vnp",
+  "verdict": "pertinente",
+  "raison": "Le passage de l'arithmétique au booléen exige un argument : les circuits exploitent x²=x."
+ },
+ {
+  "id": "Q22",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Énoncé général."
+ },
+ {
+  "id": "Q22",
+  "fiche": "14-limites-compression",
+  "verdict": "pertinente",
+  "raison": "Borne OBDD propre à une représentation ; un coût élevé dans l'une coexiste avec un algorithme court dans une autre."
+ },
+ {
+  "id": "Q22",
+  "fiche": "13-decouverte-ia",
+  "verdict": "non",
+  "raison": "Résultats d'IA de recherche."
+ },
+ {
+  "id": "Q22",
+  "fiche": "25-promesse-magnification",
+  "verdict": "pertinente",
+  "raison": "L'obligation obtenue sur des tables explicites ne s'impose pas à un DAG général."
+ },
+ {
+  "id": "Q22",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Concerne les systèmes de preuve, pas les classes de circuits."
+ },
+ {
+  "id": "Q22",
+  "fiche": "36-distinction-tables-masquees-gap-mcsp",
+  "verdict": "non",
+  "raison": "Distinction de tables masquées."
+ },
+ {
+  "id": "Q22",
+  "fiche": "50-effectifs-et-frequences-des-profils",
+  "verdict": "non",
+  "raison": "Fréquences des profils."
+ },
+ {
+  "id": "Q22",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Classes restreintes de SAT, pas de circuits."
+ },
+ {
+  "id": "Q22",
+  "fiche": "05-circuits",
+  "verdict": "non",
+  "raison": "Bornes linéaires sur circuits B₂ généraux."
+ },
+ {
+  "id": "Q22",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "non",
+  "raison": "Preuves naturelles contre circuits généraux."
+ },
+ {
+  "id": "Q22",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Axiome contradictoire, sans classe restreinte."
+ },
+ {
+  "id": "Q22",
+  "fiche": "06-williams",
+  "verdict": "pertinente",
+  "raison": "Séparation contre ACC⁰ ; il reste à l'obtenir contre les circuits généraux pour un langage de NP."
+ },
+ {
+  "id": "Q22",
+  "fiche": "2026-11-28-masse-relative-et-somme-signee",
+  "verdict": "non",
+  "raison": "Biais cubique."
+ },
+ {
+  "id": "Q22",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Profondeur dans les systèmes de preuve, pas les circuits."
+ },
+ {
+  "id": "Q22",
+  "fiche": "26-recurrence-tests-et-largeur",
+  "verdict": "non",
+  "raison": "Obstacle de largeur des tables de comptage."
+ },
+ {
+  "id": "Q22",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Orientations de Gap-MCSP."
+ },
+ {
+  "id": "Q22",
+  "fiche": "24-comptage-clique-privee",
+  "verdict": "non",
+  "raison": "Formule de comptage et énoncé d'une séparation, sans classe restreinte."
+ },
+ {
+  "id": "Q26",
+  "fiche": "18-audit-formel",
+  "verdict": "non",
+  "raison": "Audit de la preuve formelle de Riemann."
+ },
+ {
+  "id": "Q26",
+  "fiche": "53-autarcies-privees-et-parite",
+  "verdict": "non",
+  "raison": "Autarcies privées."
+ },
+ {
+  "id": "Q26",
+  "fiche": "07-magnification",
+  "verdict": "pertinente",
+  "raison": "Situe la magnification face à la barrière de localité de Chen et al."
+ },
+ {
+  "id": "Q26",
+  "fiche": "19-comptage-structure",
+  "verdict": "non",
+  "raison": "Comptage CNF-XOR."
+ },
+ {
+  "id": "Q26",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Complexité des preuves."
+ },
+ {
+  "id": "Q26",
+  "fiche": "27-gap-mcsp-portes-non-affines",
+  "verdict": "non",
+  "raison": "Énoncé d'un cycle Gap-MCSP, sans barrières."
+ },
+ {
+  "id": "Q26",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Dénombrement d'orientations."
+ },
+ {
+  "id": "Q26",
+  "fiche": "34-gain-partage-simplexe-gap-mcsp",
+  "verdict": "non",
+  "raison": "Gain de borne, sans barrières."
+ },
+ {
+  "id": "Q26",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Dépôt sur structures SAT."
+ },
+ {
+  "id": "Q26",
+  "fiche": "40-masque-quadratique-du-quotient-affine",
+  "verdict": "non",
+  "raison": "Masque quadratique, sans barrières."
+ },
+ {
+  "id": "Q26",
+  "fiche": "2026-11-28-couplage-par-masques-cubiques",
+  "verdict": "non",
+  "raison": "Couplages cubiques."
+ },
+ {
+  "id": "Q26",
+  "fiche": "42-deux-avantages-au-meme-n",
+  "verdict": "non",
+  "raison": "Tests de distinction, sans barrières."
+ },
+ {
+  "id": "Q26",
+  "fiche": "15-controles-representation",
+  "verdict": "non",
+  "raison": "Contrôles de représentation."
+ },
+ {
+  "id": "Q26",
+  "fiche": "02-relativisation",
+  "verdict": "non",
+  "raison": "Relativisation seule, sans lien à la magnification."
+ },
+ {
+  "id": "Q26",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Rang de coupures."
+ },
+ {
+  "id": "Q26",
+  "fiche": "30-certificats-affines-gap-mcsp",
+  "verdict": "non",
+  "raison": "Borne sur Gap-MCSP, sans barrières."
+ },
+ {
+  "id": "Q26",
+  "fiche": "2026-11-28-deux-voisins-apres-coupure",
+  "verdict": "non",
+  "raison": "Solveur interne."
+ },
+ {
+  "id": "Q26",
+  "fiche": "52-collisions-du-profil-cubique",
+  "verdict": "non",
+  "raison": "Collisions cubiques."
+ },
+ {
+  "id": "Q26",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Algébrisation seule, sans lien à la magnification."
+ },
+ {
+  "id": "Q26",
+  "fiche": "2026-11-28-regles-ternaires-dans-la-nature",
+  "verdict": "non",
+  "raison": "Veille sur la nature."
+ },
+ {
+  "id": "Q26",
+  "fiche": "2026-11-28-biais-cubique-et-paires",
+  "verdict": "non",
+  "raison": "Biais cubique."
+ },
+ {
+  "id": "Q26",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "non",
+  "raison": "Preuves naturelles seules, sans lien à la magnification."
+ },
+ {
+  "id": "Q26",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Interpolation et OBDD."
+ },
+ {
+  "id": "Q26",
+  "fiche": "2026-11-28-masse-des-sources-a-controles-multiples",
+  "verdict": "non",
+  "raison": "Gap-MCSP."
+ },
+ {
+  "id": "Q30",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "pertinente",
+  "raison": "Distingue les résultats sur classes restreintes de SAT du problème qui reste ouvert ; scores non probabilistes."
+ },
+ {
+  "id": "Q30",
+  "fiche": "22-fusion-clauses-parites",
+  "verdict": "non",
+  "raison": "Confrontation d'un cycle de comptage, sans mise en regard du problème du millénaire."
+ },
+ {
+  "id": "Q30",
+  "fiche": "21-benchmark-certificats",
+  "verdict": "non",
+  "raison": "Portée d'une mesure de benchmark, pas du millénaire."
+ },
+ {
+  "id": "Q30",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "pertinente",
+  "raison": "Théorème conditionnel à R ; la question du millénaire reste ouverte ; critères de réexamen."
+ },
+ {
+  "id": "Q30",
+  "fiche": "06-williams",
+  "verdict": "pertinente",
+  "raison": "Distingue la séparation ACC⁰/NQP de ce qu'il faudrait pour P contre NP."
+ },
+ {
+  "id": "Q30",
+  "fiche": "26-recurrence-tests-et-largeur",
+  "verdict": "non",
+  "raison": "Obstacle local de largeur, sans distinction explicite avec le problème du millénaire."
+ },
+ {
+  "id": "Q30",
+  "fiche": "2026-11-28-masse-relative-et-somme-signee",
+  "verdict": "non",
+  "raison": "Biais cubique."
+ },
+ {
+  "id": "Q30",
+  "fiche": "32-choisir-arbre-et-supports",
+  "verdict": "non",
+  "raison": "Règle de choix d'arbre."
+ },
+ {
+  "id": "Q30",
+  "fiche": "2026-11-28-solveur-quotas-et-branchements",
+  "verdict": "non",
+  "raison": "Solveur interne."
+ },
+ {
+  "id": "Q30",
+  "fiche": "2026-11-28-glace-apres-propagation",
+  "verdict": "non",
+  "raison": "Expérience sur la glace."
+ },
+ {
+  "id": "Q30",
+  "fiche": "47-localiser-le-compteur-par-ses-quatre-fils",
+  "verdict": "non",
+  "raison": "Portée locale vs 3-CNF arbitraire, sans lien au millénaire."
+ },
+ {
+  "id": "Q30",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Énonce ce qui déciderait, sans distinguer un sous-problème."
+ },
+ {
+  "id": "Q30",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Rang des coupures."
+ },
+ {
+  "id": "Q30",
+  "fiche": "19-comptage-structure",
+  "verdict": "non",
+  "raison": "Critère d'évaluation d'une piste de comptage."
+ },
+ {
+  "id": "Q30",
+  "fiche": "2026-11-28-garantie-decoupage-et-quota",
+  "verdict": "non",
+  "raison": "Garantie sur une famille vs toute entrée, sans lien au millénaire."
+ },
+ {
+  "id": "Q30",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Réfutation d'un axiome, sans méthode de distinction du sous-problème."
+ },
+ {
+  "id": "Q34",
+  "fiche": "47-localiser-le-compteur-par-ses-quatre-fils",
+  "verdict": "non",
+  "raison": "Hors sujet : SAT, pas de réseau de neurones."
+ },
+ {
+  "id": "Q34",
+  "fiche": "22-fusion-clauses-parites",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "2026-11-28-glace-fleche-forcee",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "58-tores-croissants-et-directions",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "28-supports-sat-par-resolution",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "52-collisions-du-profil-cubique",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "2026-11-28-deux-voisins-apres-coupure",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "19-comptage-structure",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "29-fusion-projection-diagrammes-sat",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "2026-11-28-garantie-decoupage-et-quota",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "57-sondes-binaires-et-gardes-fraiches",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "18-audit-formel",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "48-masses-des-profils-quadratiques-cubiques",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "07-magnification",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "2026-11-28-glace-apres-propagation",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "06-williams",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "32-choisir-arbre-et-supports",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q34",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q03",
+  "fiche": "45-reperer-le-bloc-cache",
+  "verdict": "non",
+  "raison": "Repérage d'un bloc de parité dans un décor, sans ordre d'élimination rendant la formule plus facile."
+ },
+ {
+  "id": "Q03",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Réduction de 3-SAT à une coïncidence de deux lampes, sans parité mixte ni ordre d'élimination."
+ },
+ {
+  "id": "Q03",
+  "fiche": "53-autarcies-privees-et-parite",
+  "verdict": "non",
+  "raison": "Autarcies qui masquent une parité, pas d'effet d'un ordre d'élimination."
+ },
+ {
+  "id": "Q03",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Borne de Braun en résolution sur les parités, sans expérience d'ordre d'élimination."
+ },
+ {
+  "id": "Q03",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Montre au contraire les limites du choix d'un ordre (OBDD), sans formule clauses+parités."
+ },
+ {
+  "id": "Q03",
+  "fiche": "32-choisir-arbre-et-supports",
+  "verdict": "non",
+  "raison": "Règle d'ordre par degré minimum sur des clauses ; la famille à parités privées y est une obstruction, pas un gain par l'ordre."
+ },
+ {
+  "id": "Q03",
+  "fiche": "19-comptage-structure",
+  "verdict": "non",
+  "raison": "Rappel bibliographique sur CNF-XOR et décompositions, aucune expérience du laboratoire décrite."
+ },
+ {
+  "id": "Q03",
+  "fiche": "39-detection-parite-masquee",
+  "verdict": "non",
+  "raison": "Détection de parité avant fusion par Gauss, sans rôle de l'ordre d'élimination."
+ },
+ {
+  "id": "Q03",
+  "fiche": "2026-11-28-parite-deux-clauses-impliquees",
+  "verdict": "non",
+  "raison": "Robustesse de la reconnaissance de parité à une clause impliquée, pas d'ordre d'élimination."
+ },
+ {
+  "id": "Q03",
+  "fiche": "41-substituer-les-copies-avant-parite",
+  "verdict": "non",
+  "raison": "Substitution de copies privées avant parité, sans résultat sur l'ordre d'élimination."
+ },
+ {
+  "id": "Q03",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Homométrie et tomographie sur des parités ; l'ordre n'est qu'une proposition de transfert non testée."
+ },
+ {
+  "id": "Q03",
+  "fiche": "2026-11-28-un-fil-du-compteur-sert-au-decor",
+  "verdict": "non",
+  "raison": "Localisation d'un compteur avec un fil partagé, sans gain par l'ordre d'élimination."
+ },
+ {
+  "id": "Q03",
+  "fiche": "15-controles-representation",
+  "verdict": "non",
+  "raison": "Ordre de lecture sur des égalités seules et coût CNF de la parité, sans formule mixte clauses+parités."
+ },
+ {
+  "id": "Q03",
+  "fiche": "2026-11-28-regles-ternaires-dans-la-nature",
+  "verdict": "non",
+  "raison": "Veille sur des clauses ternaires dans la nature, hors sujet."
+ },
+ {
+  "id": "Q03",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Analyse d'un dépôt externe (Krom, GSH, H471), sans expérience clauses+parités."
+ },
+ {
+  "id": "Q03",
+  "fiche": "2026-11-28-deux-voisins-apres-coupure",
+  "verdict": "non",
+  "raison": "Élimination de variables sur des quotas de lampes, sans contraintes de parité."
+ },
+ {
+  "id": "Q03",
+  "fiche": "44-tomographie-parite-et-mot-manquant",
+  "verdict": "non",
+  "raison": "Reconnaissance d'une garde et d'un mot manquant, sans ordre d'élimination."
+ },
+ {
+  "id": "Q03",
+  "fiche": "21-benchmark-certificats",
+  "verdict": "non",
+  "raison": "Banc de certificats, sans ordre d'élimination."
+ },
+ {
+  "id": "Q03",
+  "fiche": "17-clauses-mixtes",
+  "verdict": "non",
+  "raison": "Inclusion-exclusion après Gauss sur une formule mixte, sans effet d'un ordre d'élimination."
+ },
+ {
+  "id": "Q03",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Rang des coupures d'un système affine, sans clauses ni ordre d'élimination favorable."
+ },
+ {
+  "id": "Q03",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Présentation générale de P contre NP."
+ },
+ {
+  "id": "Q07",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Aucune définition de largeur."
+ },
+ {
+  "id": "Q07",
+  "fiche": "15-controles-representation",
+  "verdict": "non",
+  "raison": "Rang de coupe, pas la largeur d'élimination."
+ },
+ {
+  "id": "Q07",
+  "fiche": "25-promesse-magnification",
+  "verdict": "non",
+  "raison": "Seuils de Gap-MCSP, sans rapport avec la largeur."
+ },
+ {
+  "id": "Q07",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Rang et connectivité de matroïde, pas la largeur d'élimination."
+ },
+ {
+  "id": "Q07",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Axiome Lean sur les circuits, sans notion de largeur."
+ },
+ {
+  "id": "Q07",
+  "fiche": "34-gain-partage-simplexe-gap-mcsp",
+  "verdict": "non",
+  "raison": "Gap-MCSP et portes non affines, sans largeur."
+ },
+ {
+  "id": "Q07",
+  "fiche": "2026-11-28-deux-voisins-apres-coupure",
+  "verdict": "pertinente",
+  "raison": "Relie la largeur arborescente au plus deux à l'élimination des sommets de degré au plus deux du graphe des variables."
+ },
+ {
+  "id": "Q07",
+  "fiche": "08-comptage-bornes",
+  "verdict": "non",
+  "raison": "Borne de circuits par comptage, sans largeur d'élimination."
+ },
+ {
+  "id": "Q07",
+  "fiche": "28-supports-sat-par-resolution",
+  "verdict": "non",
+  "raison": "Évoque la largeur des clauses et des frontières sans définir la largeur d'élimination."
+ },
+ {
+  "id": "Q07",
+  "fiche": "26-recurrence-tests-et-largeur",
+  "verdict": "non",
+  "raison": "Utilise la largeur w d'un arbre fourni comme obstacle, sans la définir ni la comparer aux circuits."
+ },
+ {
+  "id": "Q07",
+  "fiche": "07-magnification",
+  "verdict": "non",
+  "raison": "Magnification, sans largeur."
+ },
+ {
+  "id": "Q07",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "pertinente",
+  "raison": "Définit la largeur arborescente (plus grand sac d'une décomposition, moins un) et le graphe primal ou d'incidence d'une formule."
+ },
+ {
+  "id": "Q07",
+  "fiche": "29-fusion-projection-diagrammes-sat",
+  "verdict": "non",
+  "raison": "Largeurs de frontière mesurées, sans définition de la largeur d'élimination."
+ },
+ {
+  "id": "Q07",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "MCSP et R en Lean, sans largeur."
+ },
+ {
+  "id": "Q07",
+  "fiche": "2026-11-28-plusieurs-fils-du-compteur",
+  "verdict": "non",
+  "raison": "Localisation d'un compteur, sans définition de largeur."
+ },
+ {
+  "id": "Q07",
+  "fiche": "27-gap-mcsp-portes-non-affines",
+  "verdict": "non",
+  "raison": "Gap-MCSP, sans largeur."
+ },
+ {
+  "id": "Q07",
+  "fiche": "19-comptage-structure",
+  "verdict": "pertinente",
+  "raison": "Explique la décomposition en arbre de largeur k du graphe d'incidence (sacs de variables et contraintes) et son coût 2^k."
+ },
+ {
+  "id": "Q07",
+  "fiche": "32-choisir-arbre-et-supports",
+  "verdict": "pertinente",
+  "raison": "Relie l'ordre d'élimination par degré minimum à la largeur arborescente du graphe des variables, dont un ordre calculé donne un certificat."
+ },
+ {
+  "id": "Q11",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Aucune reconstruction par sommes de lignes et colonnes."
+ },
+ {
+  "id": "Q11",
+  "fiche": "53-autarcies-privees-et-parite",
+  "verdict": "non",
+  "raison": "Grille 5x5 d'auxiliaires, sans reconstruction par projections."
+ },
+ {
+  "id": "Q11",
+  "fiche": "47-localiser-le-compteur-par-ses-quatre-fils",
+  "verdict": "non",
+  "raison": "Localisation d'un compteur de parité, hors sujet."
+ },
+ {
+  "id": "Q11",
+  "fiche": "58-tores-croissants-et-directions",
+  "verdict": "non",
+  "raison": "Tore de variables et directions, sans tomographie."
+ },
+ {
+  "id": "Q11",
+  "fiche": "2026-11-28-plusieurs-fils-du-compteur",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q11",
+  "fiche": "24-comptage-clique-privee",
+  "verdict": "non",
+  "raison": "Comptage de solutions, hors sujet."
+ },
+ {
+  "id": "Q11",
+  "fiche": "15-controles-representation",
+  "verdict": "non",
+  "raison": "Matrices de coupure, pas de sommes de lignes et colonnes d'une image."
+ },
+ {
+  "id": "Q11",
+  "fiche": "2026-11-28-masse-relative-et-somme-signee",
+  "verdict": "non",
+  "raison": "Biais cubique Gap-MCSP, hors sujet."
+ },
+ {
+  "id": "Q11",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q11",
+  "fiche": "42-deux-avantages-au-meme-n",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q11",
+  "fiche": "40-masque-quadratique-du-quotient-affine",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q11",
+  "fiche": "22-fusion-clauses-parites",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q11",
+  "fiche": "2026-11-28-cercle-cache-et-regles-transversales",
+  "verdict": "non",
+  "raison": "Cercle de lampes, pas de reconstruction par projections."
+ },
+ {
+  "id": "Q11",
+  "fiche": "2026-11-28-un-fil-du-compteur-sert-au-decor",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q11",
+  "fiche": "17-clauses-mixtes",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q11",
+  "fiche": "44-tomographie-parite-et-mot-manquant",
+  "verdict": "non",
+  "raison": "Emprunte le mot tomographie pour une garde de parité, sans traiter la reconstruction d'une grille par ses sommes."
+ },
+ {
+  "id": "Q11",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "pertinente",
+  "raison": "Partiel : rappelle qu'en tomographie discrète des images distinctes peuvent avoir les mêmes sommes le long des lignes observées (Hajdu et Tijdeman)."
+ },
+ {
+  "id": "Q11",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q11",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q15",
+  "fiche": "57-sondes-binaires-et-gardes-fraiches",
+  "verdict": "non",
+  "raison": "Lemmes Lean cités, sans expliquer le sens de preuve en complexité des preuves."
+ },
+ {
+  "id": "Q15",
+  "fiche": "05-circuits",
+  "verdict": "non",
+  "raison": "Bornes de circuits, hors sujet."
+ },
+ {
+  "id": "Q15",
+  "fiche": "55-masquer-les-binaires-du-tore",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q15",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Preuve Lean défaillante, sans notion de système de preuve propositionnel."
+ },
+ {
+  "id": "Q15",
+  "fiche": "56-autarcie-du-tore-sous-clauses-impliquees",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q15",
+  "fiche": "10-parites",
+  "verdict": "pertinente",
+  "raison": "Juxtapose les réfutations comptées en lignes dans la résolution sur les parités et les preuves Lean 4 vérifiant ce résultat."
+ },
+ {
+  "id": "Q15",
+  "fiche": "44-tomographie-parite-et-mot-manquant",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q15",
+  "fiche": "2026-11-28-garantie-decoupage-et-quota",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q15",
+  "fiche": "53-autarcies-privees-et-parite",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q15",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q15",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Formalisation Lean d'un théorème conditionnel, sans complexité des preuves."
+ },
+ {
+  "id": "Q15",
+  "fiche": "09-complexite-preuves",
+  "verdict": "pertinente",
+  "raison": "Définit un système de preuve au sens de Cook et Reckhow, un texte vérifiable efficacement qui prouve une tautologie, et sa longueur."
+ },
+ {
+  "id": "Q15",
+  "fiche": "20-recette-laboratoire",
+  "verdict": "non",
+  "raison": "Preuve Lean d'une identité, sans le sens propositionnel."
+ },
+ {
+  "id": "Q15",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q15",
+  "fiche": "18-audit-formel",
+  "verdict": "non",
+  "raison": "Traite seulement la preuve formelle Lean, pas la complexité des preuves."
+ },
+ {
+  "id": "Q15",
+  "fiche": "25-promesse-magnification",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q15",
+  "fiche": "12-vp-vnp",
+  "verdict": "non",
+  "raison": "Formalisations Lean mentionnées, sans le sens propositionnel."
+ },
+ {
+  "id": "Q19",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Vérification Lean d'un décompte du laboratoire, sans découverte attribuée à une IA."
+ },
+ {
+  "id": "Q19",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "non",
+  "raison": "Barrière des preuves naturelles, sans vérification formelle."
+ },
+ {
+  "id": "Q19",
+  "fiche": "25-promesse-magnification",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q19",
+  "fiche": "05-circuits",
+  "verdict": "non",
+  "raison": "Mentionne une assistance IA à la formalisation et à la rédaction sans vérification formelle décrite."
+ },
+ {
+  "id": "Q19",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "pertinente",
+  "raison": "Partiel : dépôt Lean conduit par des agents IA dont la séparation repose sur un axiome contradictoire révélé par le contrôle."
+ },
+ {
+  "id": "Q19",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q19",
+  "fiche": "57-sondes-binaires-et-gardes-fraiches",
+  "verdict": "non",
+  "raison": "Lemmes Lean du laboratoire, sans découverte IA citée en exemple."
+ },
+ {
+  "id": "Q19",
+  "fiche": "13-decouverte-ia",
+  "verdict": "pertinente",
+  "raison": "AlphaEvolve et AlphaProof Nexus, preuves Lean (répertoire Erdős, tournesols) et risque de lemmes inventés."
+ },
+ {
+  "id": "Q19",
+  "fiche": "56-autarcie-du-tore-sous-clauses-impliquees",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q19",
+  "fiche": "10-parites",
+  "verdict": "pertinente",
+  "raison": "Borne de Braun obtenue avec assistance substantielle des modèles, avec preuves Lean 4 des résultats principaux."
+ },
+ {
+  "id": "Q19",
+  "fiche": "22-fusion-clauses-parites",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q19",
+  "fiche": "12-vp-vnp",
+  "verdict": "pertinente",
+  "raison": "VP ≠ VNP découvert et rédigé par des modèles, avec formalisations Lean publiées."
+ },
+ {
+  "id": "Q19",
+  "fiche": "2026-11-28-biais-cubique-et-paires",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q19",
+  "fiche": "20-recette-laboratoire",
+  "verdict": "non",
+  "raison": "Preuve Lean d'un théorème classique, sans découverte IA."
+ },
+ {
+  "id": "Q19",
+  "fiche": "18-audit-formel",
+  "verdict": "pertinente",
+  "raison": "Preuve formelle de l'hypothèse de Riemann élaborée avec Claude et certifiée par la Lean FRO et Mathlib."
+ },
+ {
+  "id": "Q19",
+  "fiche": "21-benchmark-certificats",
+  "verdict": "non",
+  "raison": "Banc de certificats par énumération, sans vérification formelle."
+ },
+ {
+  "id": "Q19",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q23",
+  "fiche": "08-comptage-bornes",
+  "verdict": "non",
+  "raison": "Nombre minimal de portes pour un langage, sans lien avec MCSP."
+ },
+ {
+  "id": "Q23",
+  "fiche": "06-williams",
+  "verdict": "non",
+  "raison": "Hors MCSP."
+ },
+ {
+  "id": "Q23",
+  "fiche": "2026-11-28-couplage-par-masques-cubiques",
+  "verdict": "non",
+  "raison": "Appariement dans la boule, sans définir MCSP ni sa dureté."
+ },
+ {
+  "id": "Q23",
+  "fiche": "05-circuits",
+  "verdict": "non",
+  "raison": "Bornes sur fonctions explicites, hors MCSP."
+ },
+ {
+  "id": "Q23",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Hors MCSP."
+ },
+ {
+  "id": "Q23",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Tailles minimales adjacentes, sans expliquer MCSP ni sa dureté."
+ },
+ {
+  "id": "Q23",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q23",
+  "fiche": "54-loi-du-poids-cubique-dans-la-boule",
+  "verdict": "non",
+  "raison": "Loi du poids cubique, sans expliquer MCSP."
+ },
+ {
+  "id": "Q23",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q23",
+  "fiche": "2026-11-28-glace-quatrieme-coupe",
+  "verdict": "non",
+  "raison": "Erreurs minimales sur la glace, hors sujet."
+ },
+ {
+  "id": "Q23",
+  "fiche": "34-gain-partage-simplexe-gap-mcsp",
+  "verdict": "non",
+  "raison": "Résultat technique sur Gap-MCSP sans expliquer le sens de minimum."
+ },
+ {
+  "id": "Q23",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q23",
+  "fiche": "2026-11-28-glace-huit-lectures-toutes-periodes",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q23",
+  "fiche": "07-magnification",
+  "verdict": "pertinente",
+  "raison": "s = nombre de portes d'un plus petit circuit pour la table ; une borne contre Gap-MCSP impliquerait P ≠ NP."
+ },
+ {
+  "id": "Q23",
+  "fiche": "29-fusion-projection-diagrammes-sat",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q23",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Comptage de Shannon sur des circuits, sans MCSP."
+ },
+ {
+  "id": "Q23",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "pertinente",
+  "raison": "Tâche de type MCSP (reconstruire une formule d'au plus T nœuds) dont la dureté R suffirait à une séparation."
+ },
+ {
+  "id": "Q23",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q23",
+  "fiche": "13-decouverte-ia",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q23",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "non",
+  "raison": "Propriétés de tables de vérité, sans MCSP ni taille minimale."
+ },
+ {
+  "id": "Q23",
+  "fiche": "44-tomographie-parite-et-mot-manquant",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q23",
+  "fiche": "2026-11-28-solde-du-passage-au-rayon-prescrit",
+  "verdict": "non",
+  "raison": "Solde entre tailles minimales adjacentes, sans définir MCSP ni sa dureté."
+ },
+ {
+  "id": "Q23",
+  "fiche": "12-vp-vnp",
+  "verdict": "non",
+  "raison": "Hors MCSP."
+ },
+ {
+  "id": "Q23",
+  "fiche": "33-partitions-affines-tables-oui",
+  "verdict": "pertinente",
+  "raison": "Définit E_j (tables calculables en au plus j portes) dans Gap-MCSP et relie la minoration à la prémisse de magnification."
+ },
+ {
+  "id": "Q23",
+  "fiche": "27-gap-mcsp-portes-non-affines",
+  "verdict": "pertinente",
+  "raison": "Pose Gap-MCSP : tables de taille intérieure au plus a contre plus de b, et la minoration visée du circuit qui les distingue."
+ },
+ {
+  "id": "Q23",
+  "fiche": "2026-11-28-masse-relative-et-somme-signee",
+  "verdict": "non",
+  "raison": "Volumes de boules, sans expliquer MCSP."
+ },
+ {
+  "id": "Q27",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "pertinente",
+  "raison": "La table de vérité complète sert d'entrée et sa difficulté se mesure par la taille d'une formule : dureté d'une fonction, non d'un jeu de données."
+ },
+ {
+  "id": "Q27",
+  "fiche": "44-tomographie-parite-et-mot-manquant",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q27",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q27",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "pertinente",
+  "raison": "Mesures de difficulté définies sur les tables de vérité des fonctions booléennes (barrière de Razborov et Rudich)."
+ },
+ {
+  "id": "Q27",
+  "fiche": "35-compression-non-constante-aux-fusions",
+  "verdict": "non",
+  "raison": "Supports SAT, pas de tables de vérité comme mesure de dureté."
+ },
+ {
+  "id": "Q27",
+  "fiche": "2026-11-28-biais-cubique-et-paires",
+  "verdict": "non",
+  "raison": "Biais d'un coefficient, sans répondre à la question."
+ },
+ {
+  "id": "Q27",
+  "fiche": "07-magnification",
+  "verdict": "pertinente",
+  "raison": "Gap-MCSP reçoit la table de vérité et la classe selon la taille du plus petit circuit."
+ },
+ {
+  "id": "Q27",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Compte des tables pour Shannon sans mesurer la dureté d'une table donnée."
+ },
+ {
+  "id": "Q27",
+  "fiche": "32-choisir-arbre-et-supports",
+  "verdict": "non",
+  "raison": "Tables de supports SAT, sans rapport avec la question."
+ },
+ {
+  "id": "Q27",
+  "fiche": "30-certificats-affines-gap-mcsp",
+  "verdict": "pertinente",
+  "raison": "Séparateur lisant les N bits d'une table et la classant selon la taille intérieure (Gap-MCSP)."
+ },
+ {
+  "id": "Q27",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q27",
+  "fiche": "17-clauses-mixtes",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q27",
+  "fiche": "33-partitions-affines-tables-oui",
+  "verdict": "pertinente",
+  "raison": "Tables de N bits classées selon le nombre de portes d'un circuit qui les calcule (E_j, Gap-MCSP)."
+ },
+ {
+  "id": "Q27",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Indexe des tables de fonctions sans traiter la question posée."
+ },
+ {
+  "id": "Q27",
+  "fiche": "2026-11-28-masse-des-sources-a-controles-multiples",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q27",
+  "fiche": "27-gap-mcsp-portes-non-affines",
+  "verdict": "pertinente",
+  "raison": "Circuit extérieur lisant la table t et distinguant les tables selon leur taille intérieure."
+ },
+ {
+  "id": "Q27",
+  "fiche": "2026-11-28-masse-relative-et-somme-signee",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q27",
+  "fiche": "36-distinction-tables-masquees-gap-mcsp",
+  "verdict": "pertinente",
+  "raison": "Tables distinctes calculables en au plus j portes et test qui distingue les tables faciles (Gap-MCSP)."
+ },
+ {
+  "id": "Q27",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q27",
+  "fiche": "24-comptage-clique-privee",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q27",
+  "fiche": "2026-11-28-solveur-quotas-et-branchements",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q27",
+  "fiche": "25-promesse-magnification",
+  "verdict": "pertinente",
+  "raison": "Une table est OUI ou NON selon sa complexité en circuits (définition 2.4)."
+ },
+ {
+  "id": "Q27",
+  "fiche": "2026-11-28-solde-du-passage-au-rayon-prescrit",
+  "verdict": "non",
+  "raison": "Hors sujet."
+ },
+ {
+  "id": "Q27",
+  "fiche": "2026-11-28-couplage-par-masques-cubiques",
+  "verdict": "non",
+  "raison": "Octets de tables manipulés sans traiter la question."
+ },
+ {
+  "id": "Q31",
+  "fiche": "41-substituer-les-copies-avant-parite",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "18-audit-formel",
+  "verdict": "non",
+  "raison": "Riemann, pas Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "2026-11-28-masse-des-sources-a-controles-multiples",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "30-certificats-affines-gap-mcsp",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "2026-11-28-biais-cubique-et-paires",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "2026-11-28-glace-fleche-forcee",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "36-distinction-tables-masquees-gap-mcsp",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "2026-11-28-glace-apres-propagation",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "2026-11-28-regles-ternaires-dans-la-nature",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "49-parite-par-groupes-de-portes",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q31",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Aucune mention de Collatz."
+ },
+ {
+  "id": "Q35",
+  "fiche": "2026-11-28-glace-huit-lectures-toutes-periodes",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES ni la rotation des clés."
+ },
+ {
+  "id": "Q35",
+  "fiche": "2026-11-28-solde-du-passage-au-rayon-prescrit",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "2026-11-28-masse-relative-et-somme-signee",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "23-largeur-clique-privee",
+  "verdict": "non",
+  "raison": "Clés de tables de SAT, pas des clés cryptographiques."
+ },
+ {
+  "id": "Q35",
+  "fiche": "41-substituer-les-copies-avant-parite",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "27-gap-mcsp-portes-non-affines",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "2026-11-28-regles-ternaires-dans-la-nature",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "24-comptage-clique-privee",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "44-tomographie-parite-et-mot-manquant",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "58-tores-croissants-et-directions",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "36-distinction-tables-masquees-gap-mcsp",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "2026-11-28-deux-voisins-apres-coupure",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "06-williams",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "2026-11-28-couplage-par-masques-cubiques",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "53-autarcies-privees-et-parite",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "32-choisir-arbre-et-supports",
+  "verdict": "non",
+  "raison": "Aucun contenu sur AES."
+ },
+ {
+  "id": "Q35",
+  "fiche": "28-supports-sat-par-resolution",
+  "verdict": "non",
+  "raison": "Clés de bord SAT, pas des clés cryptographiques."
+ },
+ {
+  "id": "Q04",
+  "fiche": "06-williams",
+  "verdict": "pertinente",
+  "raison": "Bornes ACC0 pour NEXP puis NQP et ce qui manque pour un langage de NP contre circuits généraux."
+ },
+ {
+  "id": "Q04",
+  "fiche": "03-preuves-naturelles",
+  "verdict": "pertinente",
+  "raison": "Explique la barrière Razborov-Rudich qui limite les preuves de bornes de circuits contre P/poly."
+ },
+ {
+  "id": "Q04",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Porte sur la longueur des preuves (Cook-Reckhow), pas sur la taille des circuits."
+ },
+ {
+  "id": "Q04",
+  "fiche": "08-comptage-bornes",
+  "verdict": "pertinente",
+  "raison": "Borne c n sqrt(log n) pour E^NP et distance à une borne superpolynomiale pour NP."
+ },
+ {
+  "id": "Q04",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Théorème conditionnel d'un dépôt Lean, sans état des bornes de circuits connues."
+ },
+ {
+  "id": "Q04",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Mentionne la voie des circuits sans dire ce qui est démontré aujourd'hui."
+ },
+ {
+  "id": "Q04",
+  "fiche": "12-vp-vnp",
+  "verdict": "pertinente",
+  "raison": "Bornes superpolynomiales en circuits arithmétiques et écart avec le cas booléen."
+ },
+ {
+  "id": "Q04",
+  "fiche": "19-comptage-structure",
+  "verdict": "non",
+  "raison": "Comptage CNF-XOR par décomposition, sans rapport avec les bornes de circuits."
+ },
+ {
+  "id": "Q04",
+  "fiche": "07-magnification",
+  "verdict": "pertinente",
+  "raison": "Une borne N^(1+eps) pour Gap-MCSP donnerait NP hors de P/poly, hypothèse encore ouverte."
+ },
+ {
+  "id": "Q04",
+  "fiche": "25-promesse-magnification",
+  "verdict": "pertinente",
+  "raison": "Reprend l'implication vers NP hors de P/poly et précise que la borne requise reste ouverte."
+ },
+ {
+  "id": "Q04",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Classes structurelles de SAT, pas de bornes de circuits."
+ },
+ {
+  "id": "Q04",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "pertinente",
+  "raison": "Le comptage de Shannon donne des fonctions difficiles non explicites, rien n'atteint SAT."
+ },
+ {
+  "id": "Q04",
+  "fiche": "02-relativisation",
+  "verdict": "non",
+  "raison": "Barrière des oracles, sans contenu sur la taille des circuits."
+ },
+ {
+  "id": "Q04",
+  "fiche": "05-circuits",
+  "verdict": "pertinente",
+  "raison": "Meilleures bornes explicites actuelles : 4n portes et (17/7)n pour 3-SAT."
+ },
+ {
+  "id": "Q08",
+  "fiche": "44-tomographie-parite-et-mot-manquant",
+  "verdict": "pertinente",
+  "raison": "Un détecteur retrouve la garde et la parité depuis les clauses, avec un bord fourni."
+ },
+ {
+  "id": "Q08",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "pertinente",
+  "raison": "Retrouve par tomographie le port qui active une parité dans un bloc de clauses."
+ },
+ {
+  "id": "Q08",
+  "fiche": "39-detection-parite-masquee",
+  "verdict": "pertinente",
+  "raison": "Détection de parité dans les clauses, son masquage et un cas coNP-difficile."
+ },
+ {
+  "id": "Q08",
+  "fiche": "17-clauses-mixtes",
+  "verdict": "non",
+  "raison": "Les parités y sont données explicitement, sans reconnaissance."
+ },
+ {
+  "id": "Q08",
+  "fiche": "49-parite-par-groupes-de-portes",
+  "verdict": "pertinente",
+  "raison": "Règle qui reconnaît une parité réalisée par des portes OU/ET dans une 3-CNF, et ses échecs."
+ },
+ {
+  "id": "Q08",
+  "fiche": "36-distinction-tables-masquees-gap-mcsp",
+  "verdict": "non",
+  "raison": "Parités de tables de vérité pour Gap-MCSP, pas de formules CNF."
+ },
+ {
+  "id": "Q08",
+  "fiche": "45-reperer-le-bloc-cache",
+  "verdict": "pertinente",
+  "raison": "Repère à l'aveugle un bloc de parité gardée parmi 74 clauses mélangées."
+ },
+ {
+  "id": "Q08",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Équivalence de Cook-Reckhow, sans détection de parité."
+ },
+ {
+  "id": "Q08",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Énoncé général du problème."
+ },
+ {
+  "id": "Q08",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Analyse d'un dépôt Lean sur les circuits."
+ },
+ {
+  "id": "Q08",
+  "fiche": "56-autarcie-du-tore-sous-clauses-impliquees",
+  "verdict": "pertinente",
+  "raison": "Retrouve les auxiliaires qui masquent une parité gardée depuis le seul DIMACS."
+ },
+ {
+  "id": "Q08",
+  "fiche": "28-supports-sat-par-resolution",
+  "verdict": "non",
+  "raison": "Compression par résolution en 2-CNF, sans parité."
+ },
+ {
+  "id": "Q08",
+  "fiche": "2026-11-28-cercle-cache-et-regles-transversales",
+  "verdict": "non",
+  "raison": "Reconnaît un cercle de lampes, pas une structure de parité."
+ },
+ {
+  "id": "Q08",
+  "fiche": "15-controles-representation",
+  "verdict": "non",
+  "raison": "Taille d'encodage CNF de la parité, sans reconnaissance."
+ },
+ {
+  "id": "Q08",
+  "fiche": "2026-11-28-parite-deux-clauses-impliquees",
+  "verdict": "pertinente",
+  "raison": "Robustesse de la reconnaissance de parité quand on ajoute une clause impliquée."
+ },
+ {
+  "id": "Q08",
+  "fiche": "35-compression-non-constante-aux-fusions",
+  "verdict": "non",
+  "raison": "Coût de représentation d'une parité gardée au bord, pas sa détection."
+ },
+ {
+  "id": "Q08",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Classes Krom/Horn/GSH, pas de parité cachée."
+ },
+ {
+  "id": "Q08",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Dépôt Lean sur MCSP."
+ },
+ {
+  "id": "Q08",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Rang des systèmes affines explicites, sans détection dans une CNF."
+ },
+ {
+  "id": "Q08",
+  "fiche": "53-autarcies-privees-et-parite",
+  "verdict": "pertinente",
+  "raison": "Autarcies privées pour dévoiler les étages de parité cachés dans des 3-CNF."
+ },
+ {
+  "id": "Q08",
+  "fiche": "41-substituer-les-copies-avant-parite",
+  "verdict": "pertinente",
+  "raison": "Substitution des copies pour retrouver des XOR dans les clauses, et des contre-exemples."
+ },
+ {
+  "id": "Q08",
+  "fiche": "30-certificats-affines-gap-mcsp",
+  "verdict": "non",
+  "raison": "Certificats affines pour Gap-MCSP."
+ },
+ {
+  "id": "Q08",
+  "fiche": "27-gap-mcsp-portes-non-affines",
+  "verdict": "non",
+  "raison": "Gap-MCSP et portes non affines."
+ },
+ {
+  "id": "Q08",
+  "fiche": "19-comptage-structure",
+  "verdict": "non",
+  "raison": "Comptage CNF-XOR avec contraintes XOR données."
+ },
+ {
+  "id": "Q08",
+  "fiche": "10-parites",
+  "verdict": "non",
+  "raison": "Système de preuve sur les parités, pas de détection dans une CNF."
+ },
+ {
+  "id": "Q12",
+  "fiche": "46-recabler-le-compteur-de-parite",
+  "verdict": "non",
+  "raison": "Compteur de parité recâblé, sans glace."
+ },
+ {
+  "id": "Q12",
+  "fiche": "2026-11-28-garantie-decoupage-et-quota",
+  "verdict": "non",
+  "raison": "Quotas de lampes, sans la règle de la glace."
+ },
+ {
+  "id": "Q12",
+  "fiche": "2026-11-28-glace-quatrieme-coupe",
+  "verdict": "pertinente",
+  "raison": "Lectures partielles de la glace, quotas locaux et bilans de coupe qui détectent les incompatibilités."
+ },
+ {
+  "id": "Q12",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Sans rapport avec la glace."
+ },
+ {
+  "id": "Q12",
+  "fiche": "49-parite-par-groupes-de-portes",
+  "verdict": "non",
+  "raison": "Parité par portes, sans glace."
+ },
+ {
+  "id": "Q12",
+  "fiche": "2026-11-28-biais-cubique-et-paires",
+  "verdict": "non",
+  "raison": "Gap-MCSP et biais cubique."
+ },
+ {
+  "id": "Q12",
+  "fiche": "2026-11-28-solveur-quotas-et-branchements",
+  "verdict": "pertinente",
+  "raison": "Règle « deux vrais parmi quatre » reconnue dans le réseau de glace et complétée par flot après une flèche imposée."
+ },
+ {
+  "id": "Q12",
+  "fiche": "35-compression-non-constante-aux-fusions",
+  "verdict": "non",
+  "raison": "Compression de supports, sans glace."
+ },
+ {
+  "id": "Q12",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "pertinente",
+  "raison": "Décrit la règle locale du modèle à six sommets (quatre fils, six configurations), dans un contexte de tomographie."
+ },
+ {
+  "id": "Q12",
+  "fiche": "2026-11-28-glace-huit-lectures-toutes-periodes",
+  "verdict": "pertinente",
+  "raison": "Orientation équilibrée de la glace et lectures incompatibles détectées par bilan de région."
+ },
+ {
+  "id": "Q12",
+  "fiche": "2026-11-28-glace-apres-propagation",
+  "verdict": "pertinente",
+  "raison": "Énonce la règle (deux entrées, deux sorties) et sa propagation sur des observations partielles."
+ },
+ {
+  "id": "Q12",
+  "fiche": "32-choisir-arbre-et-supports",
+  "verdict": "non",
+  "raison": "Choix d'arbre de clauses, sans glace."
+ },
+ {
+  "id": "Q12",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Dépôt Lean sur MCSP."
+ },
+ {
+  "id": "Q12",
+  "fiche": "2026-11-28-regles-ternaires-dans-la-nature",
+  "verdict": "pertinente",
+  "raison": "Règle de la glace en huit clauses (deux sur quatre) et prolongement d'un bord avec une liaison cachée."
+ },
+ {
+  "id": "Q12",
+  "fiche": "2026-11-28-glace-fleche-forcee",
+  "verdict": "pertinente",
+  "raison": "Reconstruction d'états de glace à partir de liaisons observées sous la règle deux entrées, deux sorties."
+ },
+ {
+  "id": "Q16",
+  "fiche": "36-distinction-tables-masquees-gap-mcsp",
+  "verdict": "non",
+  "raison": "Gap-MCSP, pas de systèmes de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "39-detection-parite-masquee",
+  "verdict": "non",
+  "raison": "Compilateur de parité, pas de système de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Résolution en général, sans parités."
+ },
+ {
+  "id": "Q16",
+  "fiche": "30-certificats-affines-gap-mcsp",
+  "verdict": "non",
+  "raison": "Certificats affines pour circuits, pas de systèmes de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Mentionne Gauss sur des parités sans système de preuve ni comparaison avec la résolution."
+ },
+ {
+  "id": "Q16",
+  "fiche": "10-parites",
+  "verdict": "pertinente",
+  "raison": "Nomme la résolution sur les parités et Frege AC0[2], avec leurs bornes (sans expliquer l'échec de la résolution)."
+ },
+ {
+  "id": "Q16",
+  "fiche": "49-parite-par-groupes-de-portes",
+  "verdict": "non",
+  "raison": "Reconnaissance de XOR dans des clauses, pas de système de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Dépôt Lean sur MCSP."
+ },
+ {
+  "id": "Q16",
+  "fiche": "28-supports-sat-par-resolution",
+  "verdict": "non",
+  "raison": "Résolution en 2-CNF, sans parités."
+ },
+ {
+  "id": "Q16",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Pas de système de preuve sur les parités."
+ },
+ {
+  "id": "Q16",
+  "fiche": "44-tomographie-parite-et-mot-manquant",
+  "verdict": "non",
+  "raison": "Détecteur de parité, pas de système de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "2026-11-28-parite-deux-clauses-impliquees",
+  "verdict": "non",
+  "raison": "Robustesse d'un compilateur, pas de système de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "31-partage-certificats-gap-mcsp",
+  "verdict": "non",
+  "raison": "Certificats Gap-MCSP."
+ },
+ {
+  "id": "Q16",
+  "fiche": "57-sondes-binaires-et-gardes-fraiches",
+  "verdict": "non",
+  "raison": "Détection d'autarcie, pas de système de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "26-recurrence-tests-et-largeur",
+  "verdict": "non",
+  "raison": "Compteur par fusion, pas de système de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Rang de coupures et Gauss, sans système de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "21-benchmark-certificats",
+  "verdict": "non",
+  "raison": "Méthodologie de benchmark."
+ },
+ {
+  "id": "Q16",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Barrière d'algébrisation."
+ },
+ {
+  "id": "Q16",
+  "fiche": "19-comptage-structure",
+  "verdict": "non",
+  "raison": "Comptage CNF-XOR, pas de système de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "17-clauses-mixtes",
+  "verdict": "non",
+  "raison": "Comptage par inclusion-exclusion."
+ },
+ {
+  "id": "Q16",
+  "fiche": "41-substituer-les-copies-avant-parite",
+  "verdict": "non",
+  "raison": "Prétraitement de compilateur, pas de système de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "15-controles-representation",
+  "verdict": "non",
+  "raison": "Taille d'encodage CNF de la parité, pas de système de preuve."
+ },
+ {
+  "id": "Q16",
+  "fiche": "27-gap-mcsp-portes-non-affines",
+  "verdict": "non",
+  "raison": "Gap-MCSP."
+ },
+ {
+  "id": "Q20",
+  "fiche": "13-decouverte-ia",
+  "verdict": "non",
+  "raison": "Renvoie à la fiche 12 sans présenter le résultat algébrique ni la différence avec P contre NP."
+ },
+ {
+  "id": "Q20",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Pas de complexité algébrique."
+ },
+ {
+  "id": "Q20",
+  "fiche": "02-relativisation",
+  "verdict": "non",
+  "raison": "Barrière des oracles."
+ },
+ {
+  "id": "Q20",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Énoncé général sans résultat algébrique."
+ },
+ {
+  "id": "Q20",
+  "fiche": "08-comptage-bornes",
+  "verdict": "non",
+  "raison": "Bornes de circuits booléens."
+ },
+ {
+  "id": "Q20",
+  "fiche": "12-vp-vnp",
+  "verdict": "pertinente",
+  "raison": "VP différent de VNP et différence avec le booléen (x^2=x, décision contre comptage)."
+ },
+ {
+  "id": "Q20",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Complexité des preuves."
+ },
+ {
+  "id": "Q20",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Dépôt Lean sur MCSP."
+ },
+ {
+  "id": "Q20",
+  "fiche": "2026-11-28-un-fil-du-compteur-sert-au-decor",
+  "verdict": "non",
+  "raison": "Expérience sur un compteur de parité."
+ },
+ {
+  "id": "Q20",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Circuits booléens dans un dépôt Lean."
+ },
+ {
+  "id": "Q20",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Barrière par oracles algébriques, pas un résultat de complexité algébrique."
+ },
+ {
+  "id": "Q20",
+  "fiche": "2026-11-28-orientations-49-50",
+  "verdict": "non",
+  "raison": "Dénombrement sur Gap-MCSP."
+ },
+ {
+  "id": "Q20",
+  "fiche": "06-williams",
+  "verdict": "non",
+  "raison": "Bornes ACC0 booléennes."
+ },
+ {
+  "id": "Q24",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Définit SAT et CNF, pas NP par vérificateur."
+ },
+ {
+  "id": "Q24",
+  "fiche": "2026-11-28-couplage-par-masques-cubiques",
+  "verdict": "non",
+  "raison": "Couplages sur Gap-MCSP."
+ },
+ {
+  "id": "Q24",
+  "fiche": "18-audit-formel",
+  "verdict": "non",
+  "raison": "Méthode pour figer un énoncé sur 3-SAT, pas la définition de NP."
+ },
+ {
+  "id": "Q24",
+  "fiche": "13-decouverte-ia",
+  "verdict": "non",
+  "raison": "Résultats d'IA de recherche."
+ },
+ {
+  "id": "Q24",
+  "fiche": "01-probleme",
+  "verdict": "pertinente",
+  "raison": "Définit P et NP (témoin polynomial vérifié en temps polynomial) et l'énoncé du problème."
+ },
+ {
+  "id": "Q24",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Définitions non uniformes propres au dépôt, pas l'énoncé standard."
+ },
+ {
+  "id": "Q24",
+  "fiche": "12-vp-vnp",
+  "verdict": "non",
+  "raison": "Classes algébriques VP/VNP."
+ },
+ {
+  "id": "Q24",
+  "fiche": "25-promesse-magnification",
+  "verdict": "non",
+  "raison": "Convention de seuil de Gap-MCSP."
+ },
+ {
+  "id": "Q24",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Modèle de vérification propre au dépôt, sans énoncé standard."
+ },
+ {
+  "id": "Q24",
+  "fiche": "07-magnification",
+  "verdict": "non",
+  "raison": "Magnification."
+ },
+ {
+  "id": "Q24",
+  "fiche": "47-localiser-le-compteur-par-ses-quatre-fils",
+  "verdict": "non",
+  "raison": "Expérience de localisation."
+ },
+ {
+  "id": "Q24",
+  "fiche": "2026-11-28-solveur-quotas-et-branchements",
+  "verdict": "non",
+  "raison": "Solveur par quotas."
+ },
+ {
+  "id": "Q24",
+  "fiche": "04-algebrisation",
+  "verdict": "non",
+  "raison": "Barrière d'algébrisation."
+ },
+ {
+  "id": "Q24",
+  "fiche": "21-benchmark-certificats",
+  "verdict": "non",
+  "raison": "Benchmark."
+ },
+ {
+  "id": "Q24",
+  "fiche": "09-complexite-preuves",
+  "verdict": "non",
+  "raison": "Systèmes de preuve et NP=coNP, sans la définition de NP."
+ },
+ {
+  "id": "Q28",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Énoncé général."
+ },
+ {
+  "id": "Q28",
+  "fiche": "2026-11-28-cercle-cache-et-regles-transversales",
+  "verdict": "pertinente",
+  "raison": "Un cercle reconnu peut porter tout 3-SAT dans ses règles supplémentaires : la difficulté reste entière."
+ },
+ {
+  "id": "Q28",
+  "fiche": "05-circuits",
+  "verdict": "non",
+  "raison": "Bornes de circuits explicites."
+ },
+ {
+  "id": "Q28",
+  "fiche": "52-collisions-du-profil-cubique",
+  "verdict": "non",
+  "raison": "Gap-MCSP."
+ },
+ {
+  "id": "Q28",
+  "fiche": "07-magnification",
+  "verdict": "non",
+  "raison": "Magnification."
+ },
+ {
+  "id": "Q28",
+  "fiche": "2026-11-28-garantie-decoupage-et-quota",
+  "verdict": "pertinente",
+  "raison": "Un découpage structurel peut échouer ; trouver la structure efficacement sur toute entrée est une obligation de plus."
+ },
+ {
+  "id": "Q28",
+  "fiche": "2026-11-28-solveur-quotas-et-branchements",
+  "verdict": "non",
+  "raison": "Décrit un solveur et un échec du budget, sans traiter la question."
+ },
+ {
+  "id": "Q28",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "pertinente",
+  "raison": "Une régularité visible (lampes équilibrées) peut cacher tout 3-SAT."
+ },
+ {
+  "id": "Q28",
+  "fiche": "08-comptage-bornes",
+  "verdict": "non",
+  "raison": "Bornes de circuits."
+ },
+ {
+  "id": "Q28",
+  "fiche": "2026-11-28-glace-fleche-forcee",
+  "verdict": "non",
+  "raison": "Reconstruction de la glace."
+ },
+ {
+  "id": "Q28",
+  "fiche": "06-williams",
+  "verdict": "non",
+  "raison": "Bornes ACC0."
+ },
+ {
+  "id": "Q28",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Sens inverse : un rang élevé coexiste avec un algorithme facile."
+ },
+ {
+  "id": "Q28",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Limites d'interpolation et d'ordre, pas la question posée."
+ },
+ {
+  "id": "Q28",
+  "fiche": "11-sat-sous-exponentiel",
+  "verdict": "non",
+  "raison": "Algorithme de comptage sous-exponentiel."
+ },
+ {
+  "id": "Q28",
+  "fiche": "12-vp-vnp",
+  "verdict": "non",
+  "raison": "VP et VNP."
+ },
+ {
+  "id": "Q28",
+  "fiche": "49-parite-par-groupes-de-portes",
+  "verdict": "non",
+  "raison": "Reconnaissance locale de parité, sans réponse générale."
+ },
+ {
+  "id": "Q28",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "pertinente",
+  "raison": "Structure fournie qui rend SAT facile, mais la trouver efficacement sur toute entrée reste ouvert."
+ },
+ {
+  "id": "Q28",
+  "fiche": "36-distinction-tables-masquees-gap-mcsp",
+  "verdict": "non",
+  "raison": "Gap-MCSP."
+ },
+ {
+  "id": "Q32",
+  "fiche": "56-autarcie-du-tore-sous-clauses-impliquees",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "23-largeur-clique-privee",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "41-substituer-les-copies-avant-parite",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "16-coupures-affines",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "57-sondes-binaires-et-gardes-fraiches",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "49-parite-par-groupes-de-portes",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "06-williams",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "2026-11-28-cercle-cache-et-regles-transversales",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "08-comptage-bornes",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "05-circuits",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "47-localiser-le-compteur-par-ses-quatre-fils",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "45ck-p-np-research/README",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "36-distinction-tables-masquees-gap-mcsp",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "50-effectifs-et-frequences-des-profils",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "13-decouverte-ia",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Mentionne les stabilisateurs quantiques, rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "2026-11-28-garantie-decoupage-et-quota",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "29-fusion-projection-diagrammes-sat",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q32",
+  "fiche": "40-masque-quadratique-du-quotient-affine",
+  "verdict": "non",
+  "raison": "Rien sur Shor ni RSA."
+ },
+ {
+  "id": "Q36",
+  "fiche": "2026-11-28-deux-lampes-equilibrees",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "2026-11-28-garantie-decoupage-et-quota",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "14-limites-compression",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "13-decouverte-ia",
+  "verdict": "non",
+  "raison": "Reconstruction de graphes et Ramsey, pas l'isomorphisme ni Babai."
+ },
+ {
+  "id": "Q36",
+  "fiche": "11-sat-sous-exponentiel",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "01-probleme",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "06-williams",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "DominicBreuker-p_versus_np/README",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "08-comptage-bornes",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "khanukov-p-np2/README",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "43-cristallographie-tomographie-et-sat",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "52-collisions-du-profil-cubique",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "12-vp-vnp",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "19-comptage-structure",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ },
+ {
+  "id": "Q36",
+  "fiche": "49-parite-par-groupes-de-portes",
+  "verdict": "non",
+  "raison": "Rien sur l'isomorphisme de graphes."
+ }
+]

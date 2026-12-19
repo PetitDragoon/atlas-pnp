@@ -1,0 +1,4 @@
+∀ (W : Type) (A B : W → Prop),
+  (∃ w, A w) → (∃ w, B w) → (∀ w, ¬(A w ∧ B w)) →
+  ∀ p q : Bool,
+    (∃ w, (p = false → A w) ∧ (q = false → B w)) ↔ (p || q) = true

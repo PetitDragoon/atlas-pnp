@@ -1,0 +1,1695 @@
+{
+  "cycle": "CYC-0002",
+  "ecarts": 0,
+  "erreurs_injectees_detectees": {
+    "case_interne_sans_effet_sur_la_racine": "chaque case des feuilles [0, 1] : obtenu [0, 0], attendu [1, 0]",
+    "facteur_invisible_omis": "compte global sur les x originaux : obtenu 7, attendu 14"
+  },
+  "fusion_naive": {
+    "compte_exact": 0,
+    "produit_des_comptes_isoles_avec_facteur_invisible": 2,
+    "temoin": "dependance_collective"
+  },
+  "passages_par_famille": {
+    "echantillons": {
+      "cases": 13747,
+      "cases_nulles": 5785,
+      "fusions": 1731,
+      "incompatibles": 36,
+      "indices_theta": 10349,
+      "largeur_1": 57,
+      "largeur_2": 155,
+      "largeur_3": 80,
+      "largeur_4": 40,
+      "largeur_5": 13,
+      "passages": 381,
+      "tables": 3807,
+      "x_originaux_enumeres": 41280
+    },
+    "paires_exhaustives": {
+      "cases": 70048,
+      "cases_nulles": 12998,
+      "fusions": 11664,
+      "incompatibles": 729,
+      "indices_theta": 29192,
+      "largeur_0": 2264,
+      "largeur_1": 5592,
+      "largeur_2": 3680,
+      "largeur_3": 128,
+      "passages": 12393,
+      "tables": 34992,
+      "x_originaux_enumeres": 99144
+    },
+    "temoins": {
+      "cases": 202,
+      "cases_inclusion_exclusion": 202,
+      "cases_nulles": 125,
+      "conjonctions_vides_compatibles": 4,
+      "fusions": 24,
+      "incompatibles": 2,
+      "indices_theta": 388,
+      "largeur_0": 5,
+      "largeur_1": 6,
+      "largeur_2": 1,
+      "largeur_3": 1,
+      "largeur_4": 1,
+      "passages": 20,
+      "tables": 66,
+      "x_originaux_enumeres": 8474
+    },
+    "triples_exhaustifs_deux_arbres": {
+      "cases": 51072,
+      "cases_nulles": 23892,
+      "fusions": 13824,
+      "incompatibles": 432,
+      "indices_theta": 23808,
+      "largeur_0": 1440,
+      "largeur_1": 5472,
+      "passages": 7344,
+      "tables": 34560,
+      "x_originaux_enumeres": 58752
+    }
+  },
+  "profil_echantillons": {
+    "graines": [
+      20261127,
+      83,
+      452
+    ],
+    "instances": 96,
+    "instances_avec_largeurs_differentes": 15,
+    "instances_par_nombre_arbres_distincts": {
+      "3": 3,
+      "4": 93
+    }
+  },
+  "temoins": {
+    "aucun_parametre_fausse": {
+      "H": [
+        [
+          1,
+          0
+        ]
+      ],
+      "arbre": 0,
+      "attendu": 0,
+      "clauses": [
+        [
+          1
+        ]
+      ],
+      "compte": 0,
+      "dimension_fusion_max": 0,
+      "facteur_invisible": 1,
+      "largeur": 0,
+      "n": 1,
+      "tables": [
+        {
+          "base_bord": [],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0
+          ]
+        }
+      ]
+    },
+    "aucun_parametre_vraie": {
+      "H": [
+        [
+          1,
+          0
+        ]
+      ],
+      "arbre": 0,
+      "attendu": 1,
+      "clauses": [
+        [
+          -1
+        ]
+      ],
+      "compte": 1,
+      "dimension_fusion_max": 0,
+      "facteur_invisible": 1,
+      "largeur": 0,
+      "n": 1,
+      "tables": [
+        {
+          "base_bord": [],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            1
+          ]
+        }
+      ]
+    },
+    "aucune_variable": {
+      "H": [],
+      "arbre": null,
+      "attendu": 1,
+      "clauses": [],
+      "compte": 1,
+      "n": 0
+    },
+    "clause_dupliquee": {
+      "H": [],
+      "arbre": [
+        0,
+        1
+      ],
+      "attendu": 14,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "compte": 14,
+      "dimension_fusion_max": 3,
+      "facteur_invisible": 2,
+      "largeur": 3,
+      "n": 4,
+      "tables": [
+        {
+          "base_bord": [
+            4,
+            2,
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            4,
+            2,
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            1
+          ],
+          "table": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "base_bord": [],
+          "dimension_fusion": 3,
+          "feuilles": [
+            0,
+            1
+          ],
+          "table": [
+            7
+          ]
+        }
+      ]
+    },
+    "clause_vide": {
+      "H": [],
+      "arbre": 0,
+      "attendu": 0,
+      "clauses": [
+        []
+      ],
+      "compte": 0,
+      "dimension_fusion_max": 0,
+      "facteur_invisible": 8,
+      "largeur": 0,
+      "n": 3,
+      "tables": [
+        {
+          "base_bord": [],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0
+          ]
+        }
+      ]
+    },
+    "clauses_mixtes": {
+      "H": [
+        [
+          7,
+          0
+        ]
+      ],
+      "arbre": [
+        0,
+        1
+      ],
+      "attendu": 4,
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          3
+        ]
+      ],
+      "compte": 4,
+      "dimension_fusion_max": 2,
+      "facteur_invisible": 2,
+      "largeur": 2,
+      "n": 4,
+      "tables": [
+        {
+          "base_bord": [
+            2,
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            2,
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            1
+          ],
+          "table": [
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [],
+          "dimension_fusion": 2,
+          "feuilles": [
+            0,
+            1
+          ],
+          "table": [
+            2
+          ]
+        }
+      ]
+    },
+    "conjonction_vide": {
+      "H": [],
+      "arbre": null,
+      "attendu": 32,
+      "clauses": [],
+      "compte": 32,
+      "n": 5
+    },
+    "constante_fausse": {
+      "H": [
+        [
+          1,
+          1
+        ]
+      ],
+      "arbre": 0,
+      "attendu": 0,
+      "clauses": [
+        [
+          -1
+        ]
+      ],
+      "compte": 0,
+      "dimension_fusion_max": 0,
+      "facteur_invisible": 8,
+      "largeur": 0,
+      "n": 4,
+      "tables": [
+        {
+          "base_bord": [],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0
+          ]
+        }
+      ]
+    },
+    "constante_vraie": {
+      "H": [
+        [
+          1,
+          1
+        ]
+      ],
+      "arbre": 0,
+      "attendu": 8,
+      "clauses": [
+        [
+          1
+        ]
+      ],
+      "compte": 8,
+      "dimension_fusion_max": 0,
+      "facteur_invisible": 8,
+      "largeur": 0,
+      "n": 4,
+      "tables": [
+        {
+          "base_bord": [],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            1
+          ]
+        }
+      ]
+    },
+    "dependance_collective": {
+      "H": [
+        [
+          7,
+          0
+        ]
+      ],
+      "arbre": [
+        [
+          0,
+          1
+        ],
+        2
+      ],
+      "attendu": 0,
+      "clauses": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "compte": 0,
+      "dimension_fusion_max": 2,
+      "facteur_invisible": 2,
+      "largeur": 1,
+      "n": 4,
+      "tables": [
+        {
+          "base_bord": [
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            2
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            1
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": 2,
+          "feuilles": [
+            0,
+            1
+          ],
+          "table": [
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            2
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [],
+          "dimension_fusion": 1,
+          "feuilles": [
+            0,
+            1,
+            2
+          ],
+          "table": [
+            0
+          ]
+        }
+      ]
+    },
+    "dependance_compatible": {
+      "H": [
+        [
+          7,
+          0
+        ]
+      ],
+      "arbre": [
+        [
+          0,
+          1
+        ],
+        2
+      ],
+      "attendu": 2,
+      "clauses": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          -3
+        ]
+      ],
+      "compte": 2,
+      "dimension_fusion_max": 2,
+      "facteur_invisible": 2,
+      "largeur": 1,
+      "n": 4,
+      "tables": [
+        {
+          "base_bord": [
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            2
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            1
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": 2,
+          "feuilles": [
+            0,
+            1
+          ],
+          "table": [
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            2
+          ],
+          "table": [
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [],
+          "dimension_fusion": 1,
+          "feuilles": [
+            0,
+            1,
+            2
+          ],
+          "table": [
+            1
+          ]
+        }
+      ]
+    },
+    "incompatible": {
+      "H": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "arbre": 0,
+      "attendu": 0,
+      "clauses": [
+        [
+          2
+        ]
+      ],
+      "compte": 0,
+      "n": 2
+    },
+    "largeur_quatre": {
+      "H": [
+        [
+          273,
+          0
+        ],
+        [
+          546,
+          0
+        ],
+        [
+          1092,
+          0
+        ],
+        [
+          2184,
+          0
+        ]
+      ],
+      "arbre": [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              7
+            ]
+          ]
+        ],
+        [
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ]
+        ]
+      ],
+      "attendu": 1,
+      "clauses": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          -9
+        ],
+        [
+          -10
+        ],
+        [
+          -11
+        ],
+        [
+          -12
+        ]
+      ],
+      "compte": 1,
+      "dimension_fusion_max": 8,
+      "facteur_invisible": 1,
+      "largeur": 4,
+      "n": 12,
+      "tables": [
+        {
+          "base_bord": [
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            2
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            1
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            2,
+            1
+          ],
+          "dimension_fusion": 2,
+          "feuilles": [
+            0,
+            1
+          ],
+          "table": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            4
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            2
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            8
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            3
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            8,
+            4
+          ],
+          "dimension_fusion": 2,
+          "feuilles": [
+            2,
+            3
+          ],
+          "table": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            8,
+            4,
+            2,
+            1
+          ],
+          "dimension_fusion": 4,
+          "feuilles": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "table": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            16
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            4
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            32
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            5
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            32,
+            16
+          ],
+          "dimension_fusion": 2,
+          "feuilles": [
+            4,
+            5
+          ],
+          "table": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            64
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            6
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            128
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            7
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            128,
+            64
+          ],
+          "dimension_fusion": 2,
+          "feuilles": [
+            6,
+            7
+          ],
+          "table": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            128,
+            64,
+            32,
+            16
+          ],
+          "dimension_fusion": 4,
+          "feuilles": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "table": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            136,
+            68,
+            34,
+            17
+          ],
+          "dimension_fusion": 8,
+          "feuilles": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "table": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            17
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            8
+          ],
+          "table": [
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            34
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            9
+          ],
+          "table": [
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            34,
+            17
+          ],
+          "dimension_fusion": 2,
+          "feuilles": [
+            8,
+            9
+          ],
+          "table": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            68
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            10
+          ],
+          "table": [
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            136
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            11
+          ],
+          "table": [
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            136,
+            68
+          ],
+          "dimension_fusion": 2,
+          "feuilles": [
+            10,
+            11
+          ],
+          "table": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            136,
+            68,
+            34,
+            17
+          ],
+          "dimension_fusion": 4,
+          "feuilles": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "table": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "base_bord": [],
+          "dimension_fusion": 4,
+          "feuilles": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "table": [
+            1
+          ]
+        }
+      ]
+    },
+    "ligne_nulle_impossible": {
+      "H": [
+        [
+          0,
+          1
+        ]
+      ],
+      "arbre": null,
+      "attendu": 0,
+      "clauses": [],
+      "compte": 0,
+      "n": 0
+    },
+    "litteraux_repetes": {
+      "H": [],
+      "arbre": [
+        0,
+        1
+      ],
+      "attendu": 4,
+      "clauses": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          2,
+          1
+        ]
+      ],
+      "compte": 4,
+      "dimension_fusion_max": 1,
+      "facteur_invisible": 2,
+      "largeur": 1,
+      "n": 3,
+      "tables": [
+        {
+          "base_bord": [
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            1
+          ],
+          "table": [
+            2,
+            2
+          ]
+        },
+        {
+          "base_bord": [],
+          "dimension_fusion": 1,
+          "feuilles": [
+            0,
+            1
+          ],
+          "table": [
+            2
+          ]
+        }
+      ]
+    },
+    "noeuds_unaires": {
+      "H": [
+        [
+          7,
+          0
+        ]
+      ],
+      "arbre": [
+        [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            2
+          ]
+        ]
+      ],
+      "attendu": 0,
+      "clauses": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "compte": 0,
+      "dimension_fusion_max": 2,
+      "facteur_invisible": 2,
+      "largeur": 1,
+      "n": 4,
+      "tables": [
+        {
+          "base_bord": [
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            2
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            1
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            2
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            1
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": 2,
+          "feuilles": [
+            0,
+            1
+          ],
+          "table": [
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            2
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            2
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            2
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [],
+          "dimension_fusion": 1,
+          "feuilles": [
+            0,
+            1,
+            2
+          ],
+          "table": [
+            0
+          ]
+        }
+      ]
+    },
+    "rang_fort": {
+      "H": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          16,
+          0
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          128,
+          1
+        ],
+        [
+          256,
+          0
+        ],
+        [
+          512,
+          1
+        ],
+        [
+          1024,
+          0
+        ]
+      ],
+      "arbre": null,
+      "attendu": 2,
+      "clauses": [],
+      "compte": 2,
+      "n": 12
+    },
+    "rang_plein": {
+      "H": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          16,
+          0
+        ]
+      ],
+      "arbre": null,
+      "attendu": 1,
+      "clauses": [],
+      "compte": 1,
+      "n": 5
+    },
+    "translation_non_nulle": {
+      "H": [
+        [
+          7,
+          1
+        ]
+      ],
+      "arbre": [
+        [
+          0,
+          1
+        ],
+        2
+      ],
+      "attendu": 2,
+      "clauses": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "compte": 2,
+      "dimension_fusion_max": 2,
+      "facteur_invisible": 2,
+      "largeur": 1,
+      "n": 4,
+      "tables": [
+        {
+          "base_bord": [
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            2
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            1
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": 2,
+          "feuilles": [
+            0,
+            1
+          ],
+          "table": [
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            2
+          ],
+          "table": [
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [],
+          "dimension_fusion": 1,
+          "feuilles": [
+            0,
+            1,
+            2
+          ],
+          "table": [
+            1
+          ]
+        }
+      ]
+    },
+    "trois_litteraux_distincts": {
+      "H": [
+        [
+          7,
+          0
+        ],
+        [
+          16,
+          0
+        ],
+        [
+          32,
+          0
+        ]
+      ],
+      "arbre": [
+        [
+          0,
+          1
+        ],
+        2
+      ],
+      "attendu": 0,
+      "clauses": [
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "compte": 0,
+      "dimension_fusion_max": 2,
+      "facteur_invisible": 2,
+      "largeur": 1,
+      "n": 6,
+      "tables": [
+        {
+          "base_bord": [
+            1
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            0
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            2
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            1
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": 2,
+          "feuilles": [
+            0,
+            1
+          ],
+          "table": [
+            1,
+            0
+          ]
+        },
+        {
+          "base_bord": [
+            3
+          ],
+          "dimension_fusion": null,
+          "feuilles": [
+            2
+          ],
+          "table": [
+            0,
+            1
+          ]
+        },
+        {
+          "base_bord": [],
+          "dimension_fusion": 1,
+          "feuilles": [
+            0,
+            1,
+            2
+          ],
+          "table": [
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "total": {
+    "cases": 135069,
+    "cases_inclusion_exclusion": 202,
+    "cases_nulles": 42800,
+    "conjonctions_vides_compatibles": 4,
+    "fusions": 27243,
+    "incompatibles": 1199,
+    "indices_theta": 63737,
+    "largeur_0": 3709,
+    "largeur_1": 11127,
+    "largeur_2": 3836,
+    "largeur_3": 209,
+    "largeur_4": 41,
+    "largeur_5": 13,
+    "passages": 20138,
+    "tables": 73425,
+    "x_originaux_enumeres": 207650
+  },
+  "version": 1
+}

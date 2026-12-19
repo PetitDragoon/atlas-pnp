@@ -1,0 +1,19 @@
+arité 23 : aucune ; 8384 variables ; 55244 clauses ; 1 tours ; 71.8 s
+       71.85 real        70.95 user         0.26 sys
+           104988672  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10323  page reclaims
+                   4  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   3  voluntary context switches
+               24364  involuntary context switches
+        741806495355  instructions retired
+        233272899663  cycles elapsed
+           104841696  peak memory footprint

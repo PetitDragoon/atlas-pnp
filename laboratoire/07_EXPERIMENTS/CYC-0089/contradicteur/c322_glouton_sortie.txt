@@ -1,0 +1,2 @@
+F_2, k=9: (violations restantes, iterations) [(19, 4000), (20, 4000), (18, 4000)]
+F_2, k=8 : recherche interrompue par le contradicteur (la validation k=9 avait echoue, recherche non concluante)

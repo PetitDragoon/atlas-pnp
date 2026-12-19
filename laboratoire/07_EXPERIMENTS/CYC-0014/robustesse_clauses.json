@@ -1,0 +1,254 @@
+{
+  "source_sha256": "370f42425ecc3d4bb0c730ac53693c7d814fc21f0792dd3d5bbfc692924c71d8",
+  "ordre_variables_modeles": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "modeles_communs": [
+    "0000000000",
+    "0001000000",
+    "0011010010",
+    "0101111010",
+    "0110101011",
+    "0111101011",
+    "1001111010",
+    "1010101011",
+    "1011101011",
+    "1100001100",
+    "1101001100",
+    "1111011110"
+  ],
+  "essais": [
+    {
+      "ajout": null,
+      "occurrences": 74,
+      "modeles_bloc": 12,
+      "mots_admis": 12,
+      "compilateur": {
+        "bloc": {
+          "noeud": 117,
+          "statut": "affine",
+          "tables": 4,
+          "groupes_retenus": 2,
+          "branches": [
+            [
+              [
+                [
+                  1,
+                  2,
+                  3
+                ],
+                0
+              ]
+            ],
+            [
+              [
+                [
+                  4
+                ],
+                1
+              ]
+            ]
+          ]
+        },
+        "racine": {
+          "noeud": 146,
+          "statut": "affine",
+          "tables": 4,
+          "groupes_retenus": 2,
+          "sat": true
+        }
+      },
+      "multibranche": {
+        "clauses": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "ports": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "garde": 4,
+        "active": 0,
+        "parite": 0,
+        "liaisons": []
+      }
+    },
+    {
+      "ajout": [
+        7,
+        -8
+      ],
+      "occurrences": 75,
+      "modeles_bloc": 12,
+      "mots_admis": 12,
+      "compilateur": {
+        "bloc": {
+          "noeud": 119,
+          "statut": "affine",
+          "tables": 4,
+          "groupes_retenus": 2,
+          "branches": [
+            [
+              [
+                [
+                  1,
+                  2,
+                  3
+                ],
+                0
+              ]
+            ],
+            [
+              [
+                [
+                  4
+                ],
+                1
+              ]
+            ]
+          ]
+        },
+        "racine": {
+          "noeud": 148,
+          "statut": "affine",
+          "tables": 4,
+          "groupes_retenus": 2,
+          "sat": true
+        }
+      },
+      "multibranche": {
+        "clauses": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          75
+        ],
+        "ports": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "garde": 4,
+        "active": 0,
+        "parite": 0,
+        "liaisons": []
+      }
+    },
+    {
+      "ajout": [
+        7,
+        -10
+      ],
+      "occurrences": 75,
+      "modeles_bloc": 12,
+      "mots_admis": 12,
+      "compilateur": {
+        "bloc": {
+          "noeud": 119,
+          "statut": "refus",
+          "tables": 1,
+          "groupes_retenus": 0,
+          "pivot": 5,
+          "resolvante": [
+            -7,
+            -3,
+            8,
+            10
+          ]
+        },
+        "racine": {
+          "noeud": 148,
+          "statut": "refus",
+          "tables": 1,
+          "groupes_retenus": 0,
+          "pivot": 3,
+          "resolvante": [
+            -5,
+            4,
+            8,
+            10
+          ]
+        }
+      },
+      "multibranche": {
+        "clauses": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          75
+        ],
+        "ports": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "garde": 4,
+        "active": 0,
+        "parite": 0,
+        "liaisons": []
+      }
+    }
+  ]
+}

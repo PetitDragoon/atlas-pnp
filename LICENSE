@@ -1,0 +1,25 @@
+Atlas P contre NP · 2026
+
+Textes, fiches, données et documentation d’origine
+SPDX-License-Identifier: CC0-1.0
+
+Dans la mesure où les contributeurs détiennent les droits nécessaires, ils
+dédient ces éléments au domaine public selon CC0 1.0 Universel. Le texte
+complet, y compris la licence de repli, figure dans LICENSES/CC0-1.0.txt.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Code d’origine, y compris les scripts et sources de formalisation
+SPDX-License-Identifier: 0BSD
+
+Le texte complet figure dans LICENSES/0BSD.txt.
+https://opensource.org/license/0bsd
+
+Les éléments de tiers conservent leurs conditions d’origine. Ce choix ne
+s’étend à aucun droit sur des œuvres externes, citations, marques ou contenus
+tiers. Three.js et OrbitControls, y compris leur copie dans hors-ligne.js,
+conservent la licence MIT jointe dans
+second_cerveau_obsidian/atelier_3d/app/vendor/LICENSE-three.txt.
+
+Cette édition ne donne aucune garantie de validité scientifique. Citer le
+carnet et les sources d’origine aide à reproduire une observation. L’attribution
+au projet reste facultative pour les contributions sous CC0 ou 0BSD.

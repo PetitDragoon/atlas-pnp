@@ -1,0 +1,172 @@
+{
+ "source": "Jukna 2017",
+ "fichier": "bibliotheque/02-fonctions-booleennes-et-circuits/Jukna - More on Tardos' function (note web).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine",
+ "lignes": [
+  {
+   "Outil": "vector coloring",
+   "Page": "1",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "La relation de produit scalaire −1/(r−1) et la condition r>1, lisibles sur la page, sont renvoyées à [à compléter] : la définition n'est pas utilisable."
+  },
+  {
+   "Outil": "perfect graphs",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Définition des graphes parfaits conforme au premier paragraphe."
+  },
+  {
+   "Outil": "Lovász capacity of the complement",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "La fonction est bien la valeur de thêta sur le complément."
+  },
+  {
+   "Outil": "unit vectors",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Construction conforme ; seules les coordonnées des vecteurs sont différées."
+  },
+  {
+   "Outil": "Tardos' construction (slight modification)",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Modification de l'ajout du 31.08.2017 bien décrite (borne bilatérale, monotonie conservée) ; le terme |G|·2ε est différé."
+  },
+  {
+   "Outil": "Tardos function (with threshold)",
+   "Page": "2",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sens juste, mais la plage du seuil (entre 3 et n) et la règle « T_k = 1 ssi φ ≥ k », lisibles, manquent."
+  },
+  {
+   "Outil": "Tardos function (comparison with CLIQUE)",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Accepte les k-cliques, rejette les multipartis complets à au plus k−1 parts, peut accepter des graphes non parfaits : conforme."
+  },
+  {
+   "Outil": "Lemma 1",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Lemme 1 : ω ≤ thêta du complément ≤ χ, conforme."
+  },
+  {
+   "Outil": "CLIQUE function",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Fonction k-CLIQUE conforme à la page 2."
+  },
+  {
+   "Outil": "chromatic number",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Le nombre chromatique est seulement nommé sur la page ; la définition est apportée de mémoire (juste, mais hors source)."
+  },
+  {
+   "Outil": "slight perturbation of this function",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Perturbation par le nombre d'arêtes conforme ; formule différée."
+  },
+  {
+   "Outil": "Theorem 8.1 (Karger, Motwani and Sudan)",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Théorème 8.1 de Karger, Motwani et Sudan conforme."
+  },
+  {
+   "Outil": "clique number",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Nombre de clique seulement nommé sur la page ; définition apportée de mémoire."
+  },
+  {
+   "Outil": "polynomial time approximation algorithm (Grötschel, Lovász and Schrijver)",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Algorithme de Grötschel, Lovász et Schrijver et réserve de l'auteur sur l'erreur unilatérale : conforme."
+  },
+  {
+   "Outil": "polynomial time computable function",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Plancher de g(Ḡ,ε) encadré entre ω et χ mais non monotone : conforme ; la condition 0<ε<1/2 est différée."
+  },
+  {
+   "Outil": "monotonicity of the function",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Monotonie par suppression de contraintes : conforme."
+  },
+  {
+   "Outil": "Lemma 2",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Lemme 2 conforme ; inégalités exactes différées."
+  },
+  {
+   "Outil": "Lovász' theta-function",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Thêta résout la clique sur les graphes parfaits : conforme."
+  },
+  {
+   "Outil": "non-monotone circuits of polynomial size",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Circuits non monotones de taille polynomiale : conforme."
+  }
+ ],
+ "compte": {
+  "juste": 17,
+  "imprécise": 2,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 2,
+  "total": 19,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "cycle": "CYC-0090",
+ "domaine": "Termes élémentaires 1_A·i^ℓ·(−1)^q sur 𝔽₂ⁿ (A sous-espace affine, ℓ forme linéaire, q de degré au plus deux), coefficients complexes ; R est le plus petit nombre de termes d'une écriture exacte, R_ℝ sa version à termes et coefficients réels ; C_k est l'indicatrice d'une clause de k littéraux. Rang exact, pas approché. ψ fonction quelconque sur des variables disjointes de celles de C_k.",
+ "enonce": "Hypothèse de doublement : R(ψ ⊗ C_k) = 2·R(ψ) pour toute fonction ψ et tout k ≥ 3 ; elle donnerait R(3, m) = 2^m pour tout m.",
+ "qualification": {
+  "statut": "conjecture",
+  "auteur": "direction-cyc90",
+  "justification": "Proposée par l'explorateur C. Établie pour ψ = C₂ et ψ = C₃ (C-515) ; vérifiée par calcul pour trois ψ à un bit ; fausse pour k = 2. Non testée sur un ψ intriqué ; la seconde recherche juge un contre-exemple plausible par analogie avec le rang tensoriel. Compatible avec R(3, 3) ≥ 5 (C-516). Premier test : R(C₂ ⊗ C₂ ⊗ C₃) vaut-il 6 ?",
+  "pieces": [
+   "depot:CYC-0090/exploration-c",
+   "depot:CYC-0090/recherche-c",
+   "depot:CYC-0090/confrontation"
+  ],
+  "resume": "Conjecture : chaque clause ternaire ajoutée doublerait le nombre de termes."
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "source": "Mok 2015",
+ "fichier": "bibliotheque/07-formes-automorphes-et-theta/Mok - Endoscopic classification, quasi-split unitary groups (2013).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "Whittaker functional",
+   "Page": "45",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 45 : pi tempérée irréductible admissible de GL_N(E) admet une fonctionnelle de Whittaker omega relative à la donnée standard (B(N), lambda), unique à scalaire près, équivariante sous N_{B(N)} ; elle sert à normaliser l'opérateur d'entrelacement. Conforme."
+  },
+  {
+   "Outil": "[localisation des paramètres formels du groupe linéaire]",
+   "Page": "18",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 18 : en v non décomposé, localisation de la représentation cuspidale mu puis L-paramètre local par Langlands local (Harris-Taylor, Henniart), extension aux paramètres psi^N à valeurs dans Psi_v^+(N), la conjecture de Ramanujan n'étant pas connue. Conforme."
+  },
+  {
+   "Outil": "[produit des facteurs epsilon duaux]",
+   "Page": "63",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 63 : pour chaque beta, produit des deux facteurs epsilon égal au produit des facteurs d'Artin ; par (3.6.8) de Tate, égal à det(rho_beta compose phi)(u) pour u du groupe de Weil d'image -1 dans F^x. Conforme."
+  },
+  {
+   "Outil": "Lemma 5.3.3",
+   "Page": "112",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 112, lemme 5.3.3 : G dans E_sim(N), dim T_psi au moins 2, alors R_P(w^0, ...) = 1 pour tout w^0 de W^0_psi, donc f_G(psi,u) ne dépend que de l'image de u dans S_psi. Conforme ; l'hypothèse d'induction est invoquée dans la preuve."
+  },
+  {
+   "Outil": "Corollary 4.3.8",
+   "Page": "98",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 98, corollaire 4.3.8 : L^2_{disc, c^N, t} nul sauf si (c^N, t) provient d'un psi^N, d'où la décomposition (4.3.29) ; le texte en tire l'existence d'un changement de base faible relatif à xi. Conforme."
+  },
+  {
+   "Outil": "[translation des indices d’entrelacement par le groupe de Weyl neutre]",
+   "Page": "112",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 112 : la fibre de N_psi au-dessus de x_u est un bitorseur sous W^0_psi, l'accouplement est invariant par translation, R_P est multiplicatif, d'où l'indépendance de f_G(psi,u) dès que R_P(w^0) = 1. Conforme."
+  },
+  {
+   "Outil": "[accouplement global du paquet]",
+   "Page": "34",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 34, (2.5.1)-(2.5.2) : paquet global produit tensoriel restreint (caractère local trivial presque partout) et accouplement global égal au produit des accouplements locaux en les localisations x_v. Conforme."
+  },
+  {
+   "Outil": "[famille globale engendrée par les constituants simples]",
+   "Page": "213",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 213, (7.7.1) : famille des l_1 phi_1 + ... + l_r phi_r, l_i positifs ou nuls, après globalisation selon la proposition 7.3.1 ; p. 214 (vérifié dans le texte extrait) : ces conditions donnent l'hypothèse 6.4.1 et permettent d'appliquer les résultats globaux du § 6.4. Conforme."
+  },
+  {
+   "Outil": "Lemma 5.3.1",
+   "Page": "134",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": true,
+   "motif": "Le lemme 5.3.1 est énoncé p. 110 (f'_G(psi,s) ne dépend que de l'image de s dans S_psi) ; la page 134 ne fait que l'invoquer pour s_psi s. La ligne paraphrase cet usage plutôt que l'énoncé ; renvois pp. 135-136 (descente vers le Levi) exacts."
+  },
+  {
+   "Outil": "[caractère tordu associé au paramètre]",
+   "Page": "47",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 47, (3.2.6) : forme linéaire f-tilde donnant tr pi-tilde_{psi^N}(f-tilde), pi_{psi^N} quotient de Langlands associé et pi-tilde son extension canonique normalisée par Whittaker. « Module de Hecke tordu » désigne l'algèbre de Hecke tordue ; sens juste."
+  },
+  {
+   "Outil": "[pôle simple de la fonction L de paire]",
+   "Page": "36",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Pages 35-36 : pour phi^N conjugué-autodual, L(s, phi x phi^c) = L(s, phi x phi^vee) (p. 35), qui a un pôle simple en s = 1 par JPSS (p. 36). Conforme ; le champ Fournit parle de « facteurs de signe » pour les deux fonctions L d'Asai, formulation maladroite."
+  },
+  {
+   "Outil": "Lemma 5.7.6",
+   "Page": "245",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": true,
+   "motif": "Le lemme 5.7.6 est énoncé p. 138 (formule stable de multiplicité implique formule spectrale pour G dans E_sim(N), sous les hypothèses du § 5.7) ; p. 245 ne fait que l'appliquer. Renvois pp. 249 et 263 vérifiés ; l'hypothèse « comme ci-dessus » (paramètre elliptique, donnée simple) n'est pas restituée."
+  },
+  {
+   "Outil": "Proposition 7.5.4",
+   "Page": "211",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 211, proposition 7.5.4 (a) : pour phi dans Phi_2(G), seuls les pi de Pi_2(G) contribuent sur H_cusp(G) ; (b) p. 212 : somme des c c-barre égale à |S_phi| si y_1 = y_2, nulle sinon (b(tau) = 1). Conforme."
+  },
+  {
+   "Outil": "[positivité de la forme stable du paramètre epsilon]",
+   "Page": "158",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 158 : le texte affirme que f^G(psi) sur G = G_1 x G_2 est une somme à coefficients positifs ou nuls de caractères irréductibles de pi_1 tensoriel pi_2, la justification suivant p. 159. Conforme."
+  },
+  {
+   "Outil": "supplementary parameter",
+   "Page": "167",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 167, (6.3.2) : psi_+ = psi_1 + psi^N avec N_1 minimal, G_+ unique élément de E_sim(N_+) de même parité que G, N_{+,-} = N_2 + ... + N_r < N. Hypothèse « carré intégrable » confirmée p. 166 (psi dans F_2(G))."
+  },
+  {
+   "Outil": "[isolement du caractère local à une place décomposée]",
+   "Page": "270",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 270, preuve de la proposition 10.0.3 : pour psi^N elliptique les Levi propres ne contribuent pas, puis, f^v fixé en v décomposée, la trace discrète vaut c fois f_v(pi_{psi_v}), c dépendant de f^v. Conforme ; la formule stable de multiplicité (théorème 5.1.2) qui sert ici n'est pas citée."
+  },
+  {
+   "Outil": "Lemma 3.3.3",
+   "Page": "56",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 56, lemme 3.3.3 : dans la situation du lemme 3.3.2, choix des corps et de u avec des représentations cuspidales pi'_i de GL_{N'_i}(A_E) de composante pi'_i en u et non ramifiées (vecteur fixe par un compact maximal spécial) ailleurs ; supercuspidalité invoquée via Shahidi. Conforme."
+  },
+  {
+   "Outil": "Proposition 6.1.5",
+   "Page": "157",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 157, proposition 6.1.5 : pour psi^N epsilon-paramètre et tout G* de E_sim(N), tr R_disc = 0 = 0S_disc = S_disc, et epsilon(1/2, mu_1 x mu_2^c) = 1. Conforme."
+  },
+  {
+   "Outil": "descent property of the Langlands-Kottwitz-Shelstad transfer",
+   "Page": "111",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 111 : propriété de descente du transfert de Langlands-Kottwitz-Shelstad f'(psi') = f'_{M_x}(psi'_{M_x}), valeur inchangée par translation de s_x dans T_{psi,x} (composante neutre du centralisateur). Conforme."
+  },
+  {
+   "Outil": "[paquet d’un paramètre générique composé]",
+   "Page": "217",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 217 : de (7.7.16) et de l'intégralité de n_phi on tire, pour chaque xi, un unique pi(xi) de multiplicité un, d'où le paquet (7.7.17) ; p. 218 (vérifié dans le texte extrait) : accouplement parfait et disjonction des paquets pour phi distincts. Conforme."
+  }
+ ],
+ "compte": {
+  "juste": 18,
+  "imprécise": 2,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 2
+ }
+}

@@ -1,0 +1,10 @@
+Cycles cachés de longueurs 6 et 8 : 250 et 653
+Masques candidats au poids 8 : 6864
+Masques réalisables : 6864
+Classes produits sur tous les poids du profil : 144416
+Ancres (1 = poids 1, 2 = poids 15, 3 = les deux) ; composantes, classes initiales, orientations initiales
+0 0 0 0
+1 0 0 0
+2 0 0 0
+3 2 39028 1185581126728
+Accord entre les deux dénombrements sur les 6 864 quadruplets de facteurs.

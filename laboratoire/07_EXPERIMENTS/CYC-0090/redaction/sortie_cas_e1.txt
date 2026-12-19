@@ -1,0 +1,5 @@
+contraction g(a, c, d) = ['1j', '2j', '(2+2j)', '(2+2j)', '(1+1j)', '(2+2j)', '(2+2j)', '(2+2j)']
+norme^2 = 47.00000000000001 ; borne de Hadamard norme^2 * 8^3 = 24064.000000000004 < P : True
+rang 1 : 0 ; écritures à 2 termes : 0 ; écritures à 3 termes : 0 => rang > 3 : True
+inclusion-exclusion à 4 termes sur les 32 points : True
+python3 -B cas_e1.py  4.15s user 0.04s system 99% cpu 4.206 total

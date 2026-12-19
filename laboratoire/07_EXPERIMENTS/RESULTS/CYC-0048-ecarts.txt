@@ -1,0 +1,51 @@
+Tailles exactes sur quatre entrées (coût,effectif) : [(0, 6), (1, 64), (2, 456), (3, 2474), (4, 10624), (5, 24184), (6, 25008), (7, 2720)]
+Inconnues après le coût 6 : 2720. Constructions à 7 : 2720. Comptabilité : 65536 tables distinctes ; coût maximal 7.
+Panel, 6→7, 64 types × 256 positions. Histogrammes j=0…8 après masque.
+nombre quadratiques | N | C | K | W | T | h (décimal) | histogrammes pair/impair
+2 | 72 | 0 | 0 | 0 | 0 | [6, 9, 18, 20, 33, 40, 65, 72, 96, 130, 132, 144] | [((128, 0, 0, 0, 0, 0, 0, 0, 0), (128, 0, 0, 0, 0, 0, 0, 0, 0))]
+2 | 124 | -8 | 72 | 8 | 40 | [111, 123, 125, 159, 183, 190, 215, 222, 235, 237, 246, 249] | [((104, 16, 8, 0, 0, 0, 0, 0, 0), (96, 24, 8, 0, 0, 0, 0, 0, 0))]
+2 | 148 | 16 | 64 | 16 | 32 | [27, 29, 39, 46, 53, 58, 71, 78, 83, 92, 114, 116, 139, 141, 163, 172, 177, 184, 197, 202, 209, 216, 226, 228] | [((100, 16, 12, 0, 0, 0, 0, 0, 0), (104, 24, 0, 0, 0, 0, 0, 0, 0))]
+3 | 112 | 0 | 0 | 0 | 0 | [24, 36, 66, 129] | [((128, 0, 0, 0, 0, 0, 0, 0, 0), (128, 0, 0, 0, 0, 0, 0, 0, 0))]
+3 | 144 | 120 | 312 | 120 | 168 | [126, 189, 219, 231] | [((52, 0, 48, 0, 24, 0, 4, 0, 0), (92, 0, 24, 0, 12, 0, 0, 0, 0))]
+3 | 188 | 208 | 208 | 208 | 208 | [23, 43, 77, 113, 142, 178, 212, 232] | [((52, 0, 48, 12, 12, 0, 0, 4, 0), (128, 0, 0, 0, 0, 0, 0, 0, 0))]
+Population par L : 48 classes fortes, 7120 sources ; 16 nulles, 1312 sources. Total 8432. Dans le bloc de 17, les 680 triples sont testés : 15 triples internes de dérivée constante pour 2 quadratiques, 1 pour 3.
+Coefficients sur λ : K=664, T=448, W=328, C=304. Prix libre économisé=336 ; centre +304, rayon −664, borne gauche +968, borne droite −360.
+Contrôle n=M=4, p=2, I=(0,1,2), V=13624, 8V=108992, |R|=10624, exclus=0. Filtre fort initial identique pour chaque masque.
+fort :
+  R N=5896 C=10496 K=17600 W=10928 T=12944
+  D N=312 C=1440 K=1440 W=1440 T=1440
+  commun N=5584 C=9056 K=16160 W=9776 T=12176
+  P_D=45/3406 ; solde commun=283/3406 ; prix libre commun=47/524
+faible :
+  R N=4728 C=0 K=0 W=0 T=0
+  D N=0 C=0 K=0 W=0 T=0
+  commun N=4728 C=0 K=0 W=0 T=0
+  P_D=0 ; solde commun=0 ; prix libre commun=0
+entier :
+  R N=10624 C=10496 K=17600 W=10928 T=12944
+  D N=312 C=1440 K=1440 W=1440 T=1440
+  commun N=10312 C=9056 K=16160 W=9776 T=12176
+  P_D=45/3406 ; solde commun=283/3406 ; prix libre commun=47/524
+Population stable de tables, n=7, d=1, |P|=21, H au triple fixé=3, masse relative=1/7, borne=1/7.
+Population stable de tables, n=8, d=2, |P|=210, H au triple fixé=75, masse relative=5/14, borne=3/7.
+49 : e30 admis=707173340451261419106233350541177186165516
+L=90343522559835015249795187261314865105419055401229042170797752320
+L0=61427667512177619871531199855167821851024234526016425074621094906552499763156160154588374106112
+U=511761805197944668047778207380919748165797262516434900837230961810913574680954583121920000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+Quantités bornées par fractions exactes, décimales arrondies vers l’extérieur :
+  λ = 1 λ ∈ [1.76534E-121, 1.47074E-30]
+  population totale = 8432 λ ∈ [1.48853E-117, 1.24012E-26]
+  fortes = 7120 λ ∈ [1.25692E-117, 1.04716E-26]
+  prix libre économisé = 336 λ ∈ [5.93155E-119, 4.94166E-28]
+  gain gauche = 968 λ ∈ [1.70885E-118, 1.42367E-27]
+  gain droit = 360 λ ∈ [6.35523E-119, 5.29463E-28]
+  intérieur L0/U ≥ 1.20031E-91 > 2^−303
+  n=49, coefficient de population d=1 : 1/392.
+  n=52, coefficient de population d=1 : 1/442.
+P_4 : (paires touchées, minorité exacte, triples) = [(2, '1/2', 4)]
+P_6 : (paires touchées, minorité exacte, triples) = [(2, '3/8', 12), (3, '1/8', 8)]
+P_8 : (paires touchées, minorité exacte, triples) = [(2, '9/32', 24), (3, '3/32', 32)]
+P_10 : (paires touchées, minorité exacte, triples) = [(2, '27/128', 40), (3, '9/128', 80)]
+P_46 : (paires touchées, minorité exacte, triples) = [(2, '10460353203/8796093022208', 1012), (3, '3486784401/8796093022208', 14168)]
+49 : triples internes au bloc de 46, 15180/18424=3795/4606. Calcul exhaustif des dérivées sur tables jusqu’à 10, factorisation exacte à 46.
+Damier formel : sur les 256 tables à 3+6 variables, bloc connexe, aucun contrôle, poids = parité signée. Avec couches imposées : C=±1024, W=T=K=1024.

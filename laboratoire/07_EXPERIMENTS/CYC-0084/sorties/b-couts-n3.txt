@@ -1,0 +1,5 @@
+  n=3 niveau 1: etats lus 1, nouvelles normales de cout 1: 15, etats suivants 2, 0.0s
+  n=3 niveau 2: etats lus 2, nouvelles normales de cout 2: 57, etats suivants 12, 0.0s
+  n=3 niveau 3: etats lus 12, nouvelles normales de cout 3: 40, etats suivants 77, 0.0s
+  n=3 niveau 4: etats lus 77, nouvelles normales de cout 4: 12, etats suivants 725, 0.0s
+3 [(0, 5), (1, 33), (2, 114), (3, 80), (4, 24)]

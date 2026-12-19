@@ -1,0 +1,169 @@
+
+===== n = 2, N = 4, cout maximal 1 =====
+|E_j| : {0: 4, 1: 16}
+O3 : max_F max_x C(F xor e_x) - C(F) = 1 ; k_j = {0: 1, 1: 0} ; k mesure = 1 ; borne prouvee k = n = 2
+O4 (k = n) : j | |E_(j-k)| | |E_j| | N|E_(j-k)| <= |E_j|log2|E_j| ? | rapport | borne log2|E_j|/N | borne renforcee
+   2 | 4 | 16 | True | 0.2500 | 1.0000 | 0.6667
+   3 | 16 | 16 | True | 1.0000 | 1.0000 | 1.0000
+   echecs pour k = 1..n (k, j, |S|, |T|, forme simple, forme renforcee) : []
+Aretes internes : j | |E_j| | e(E_j) | (1/2)|E_j|log2|E_j| | ok
+   0 | 4 | 0 | 4.0 | True
+   1 | 16 | 32 | 32.0 | True
+O6 : b | log2|E_b| exact | (2b+1)log2(n+b+2)+4b
+   0 | 2.000 | 2.000 | True
+   1 | 4.000 | 10.966 | True
+O1 en petit : p=1, t=0, d=2, |P|=2^1
+   j | |E_j| | theta_j | theta'_j | theta*_j | kappa_j | nb profils atteints
+   0 | 4 | 0 | 0 | 0 | 0 (0.0000) | 1/2
+   1 | 16 | 0 | 0 | 1 | 1 (1.0000) | 2/2
+   cout mesure d'une translation par P : max_F max_H C(F+H)-C(F) = 1 (d = 2)
+
+===== n = 3, N = 8, cout maximal 4 =====
+|E_j| : {0: 5, 1: 38, 2: 152, 3: 232, 4: 256}
+O3 : max_F max_x C(F xor e_x) - C(F) = 2 ; k_j = {0: 2, 1: 2, 2: 2, 3: 1, 4: 0} ; k mesure = 2 ; borne prouvee k = n = 3
+O4 (k = n) : j | |E_(j-k)| | |E_j| | N|E_(j-k)| <= |E_j|log2|E_j| ? | rapport | borne log2|E_j|/N | borne renforcee
+   3 | 5 | 232 | True | 0.0216 | 0.9822 | 0.5745
+   4 | 38 | 256 | True | 0.1484 | 1.0000 | 0.7440
+   5 | 152 | 256 | True | 0.5938 | 1.0000 | 0.9141
+   6 | 232 | 256 | True | 0.9062 | 1.0000 | 0.9826
+   7 | 256 | 256 | True | 1.0000 | 1.0000 | 1.0000
+   echecs pour k = 1..n (k, j, |S|, |T|, forme simple, forme renforcee) : []
+Aretes internes : j | |E_j| | e(E_j) | (1/2)|E_j|log2|E_j| | ok
+   0 | 5 | 0 | 5.8 | True
+   1 | 38 | 0 | 99.7 | True
+   2 | 152 | 352 | 550.8 | True
+   3 | 232 | 848 | 911.5 | True
+   4 | 256 | 1024 | 1024.0 | True
+O6 : b | log2|E_b| exact | (2b+1)log2(n+b+2)+4b
+   0 | 2.322 | 2.322 | True
+   1 | 5.248 | 11.755 | True
+   2 | 7.248 | 22.037 | True
+   3 | 7.858 | 33.000 | True
+   4 | 8.000 | 44.529 | True
+O1 en petit : p=3, t=1, d=9, |P|=2^4
+   j | |E_j| | theta_j | theta'_j | theta*_j | kappa_j | nb profils atteints
+   0 | 5 | 0 | 0 | 0 | 0 (0.0000) | 1/16
+   1 | 38 | 0 | 0 | 0 | 0 (0.0000) | 4/16
+   2 | 152 | 0 | 0 | 0 | 0 (0.0000) | 15/16
+   3 | 232 | 0 | 0 | 12/29 | 16/29 (0.5517) | 16/16
+   4 | 256 | 0 | 0 | 1 | 1 (1.0000) | 16/16
+   cout mesure d'une translation par P : max_F max_H C(F+H)-C(F) = 4 (d = 9)
+
+===== n = 4, N = 16, cout maximal 7 =====
+|E_j| : {0: 6, 1: 70, 2: 526, 3: 3000, 4: 13624, 5: 37808, 6: 62816, 7: 65536}
+O3 : max_F max_x C(F xor e_x) - C(F) = 3 ; k_j = {0: 3, 1: 3, 2: 3, 3: 3, 4: 3, 5: 2, 6: 1, 7: 0} ; k mesure = 3 ; borne prouvee k = n = 4
+O4 (k = n) : j | |E_(j-k)| | |E_j| | N|E_(j-k)| <= |E_j|log2|E_j| ? | rapport | borne log2|E_j|/N | borne renforcee
+   4 | 6 | 13624 | True | 0.0004 | 0.8584 | 0.4669
+   5 | 70 | 37808 | True | 0.0019 | 0.9504 | 0.5878
+   6 | 526 | 62816 | True | 0.0084 | 0.9962 | 0.6942
+   7 | 3000 | 65536 | True | 0.0458 | 1.0000 | 0.7824
+   8 | 13624 | 65536 | True | 0.2079 | 1.0000 | 0.8759
+   9 | 37808 | 65536 | True | 0.5769 | 1.0000 | 0.9527
+   10 | 62816 | 65536 | True | 0.9585 | 1.0000 | 0.9962
+   11 | 65536 | 65536 | True | 1.0000 | 1.0000 | 1.0000
+   echecs pour k = 1..n (k, j, |S|, |T|, forme simple, forme renforcee) : []
+Aretes internes : j | |E_j| | e(E_j) | (1/2)|E_j|log2|E_j| | ok
+   0 | 6 | 0 | 7.8 | True
+   1 | 70 | 0 | 214.5 | True
+   2 | 526 | 0 | 2377.2 | True
+   3 | 3000 | 4544 | 17326.1 | True
+   4 | 13624 | 42624 | 93555.1 | True
+   5 | 37808 | 202272 | 287461.9 | True
+   6 | 62816 | 483328 | 500607.2 | True
+   7 | 65536 | 524288 | 524288.0 | True
+O6 : b | log2|E_b| exact | (2b+1)log2(n+b+2)+4b
+   0 | 2.585 | 2.585 | True
+   1 | 6.129 | 12.422 | True
+   2 | 9.039 | 23.000 | True
+   3 | 11.551 | 34.189 | True
+   4 | 13.734 | 45.897 | True
+   5 | 15.206 | 58.054 | True
+   6 | 15.939 | 70.605 | True
+   7 | 16.000 | 83.507 | True
+O1 en petit : p=6, t=4, d=24, |P|=2^10
+   j | |E_j| | theta_j | theta'_j | theta*_j | kappa_j | nb profils atteints
+   0 | 6 | 0 | 0 | 0 | 0 (0.0000) | 1/1024
+   1 | 70 | 0 | 0 | 0 | 0 (0.0000) | 7/1024
+   2 | 526 | 0 | 0 | 0 | 0 (0.0000) | 51/1024
+   3 | 3000 | 0 | 0 | 0 | 0 (0.0000) | 307/1024
+   4 | 13624 | 0 | 0 | 0 | 0 (0.0000) | 761/1024
+   5 | 37808 | 0 | 0 | 0 | 0 (0.0000) | 1022/1024
+   6 | 62816 | 0 | 0 | 0 | 1600/1963 (0.8151) | 1024/1024
+   7 | 65536 | 0 | 0 | 1 | 1 (1.0000) | 1024/1024
+   cout mesure d'une translation par P : max_F max_H C(F+H)-C(F) = 7 (d = 24)
+
+===== O2 : |dS| >= |S|(N - log2|S|) pour tout S de {0,1}^N, N <= 4 =====
+   N=1 : 3 ensembles non vides, marge minimale 0.0000, cas d'egalite 3, aucune violation : True
+   N=2 : 15 ensembles non vides, marge minimale 0.0000, cas d'egalite 9, aucune violation : True
+   N=3 : 255 ensembles non vides, marge minimale 0.0000, cas d'egalite 27, aucune violation : True
+   N=4 : 65535 ensembles non vides, marge minimale 0.0000, cas d'egalite 81, aucune violation : True
+
+===== O5-O7 : premier n et majorants de log2 theta_n =====
+   c=1, beta=1/4 : premier n avec m>=d et L<=N-1 : 103 (a=547879, m=547775, d=541059); L=2.308e+07, L<=N-1 : True
+      n=103: log2 theta <= -412571 (L/N)^p ; -417824 (L/(2N-L))^p ; -421930 (L'/(2N-L'))^p avec m! ; -446077 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -411047 ; log2 theta' <= p+t+min = -263973
+      n=113: log2 theta <= -544334 (L/N)^p ; -550662 (L/(2N-L))^p ; -555739 (L'/(2N-L'))^p avec m! ; -585557 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -542626 ; log2 theta' <= p+t+min = -345093
+      n=153: log2 theta <= -1.34842e+06 (L/N)^p ; -1.36005e+06 (L/(2N-L))^p ; -1.37001e+06 (L'/(2N-L'))^p avec m! ; -1.42901e+06 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -1.34594e+06 ; log2 theta' <= p+t+min = -832109
+      n=206: log2 theta <= -3.28695e+06 (L/N)^p ; -3.30806e+06 (L/(2N-L))^p ; -3.32697e+06 (L'/(2N-L'))^p avec m! ; -3.44196e+06 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -3.28338e+06 ; log2 theta' <= p+t+min = -1.98502e+06
+   c=1, beta=1/2 : premier n avec m>=d et L<=N-1 : 41 (a=36168, m=36126, d=33620); L=1.239e+06, L<=N-1 : True
+      n=41: log2 theta <= -17023 (L/N)^p ; -17843 (L/(2N-L))^p ; -18446.4 (L'/(2N-L'))^p avec m! ; -20815.7 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -16810 ; log2 theta' <= p+t+min = -9335.67
+      n=51: log2 theta <= -32798.6 (L/N)^p ; -34073.6 (L/(2N-L))^p ; -35079.2 (L'/(2N-L'))^p avec m! ; -39063.6 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -32512.5 ; log2 theta' <= p+t+min = -16963.6
+      n=91: log2 theta <= -186939 (L/N)^p ; -191034 (L/(2N-L))^p ; -194652 (L'/(2N-L'))^p avec m! ; -210154 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -186322 ; log2 theta' <= p+t+min = -84574.5
+      n=82: log2 theta <= -136699 (L/N)^p ; -140020 (L/(2N-L))^p ; -142911 (L'/(2N-L'))^p avec m! ; -155070 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -136161 ; log2 theta' <= p+t+min = -63188.6
+   c=1, beta=3/4 : premier n avec m>=d et L<=N-1 : 23 (a=6777, m=6753, d=5819); L=1.989e+05, L<=N-1 : True
+      n=23: log2 theta <= -1365.75 (L/N)^p ; -1614.4 (L/(2N-L))^p ; -1792.3 (L'/(2N-L'))^p avec m! ; -2134.65 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -1306.75 ; log2 theta' <= p+t+min = -110.655
+      n=33: log2 theta <= -4147.15 (L/N)^p ; -4673.5 (L/(2N-L))^p ; -5090.05 (L'/(2N-L'))^p avec m! ; -5986.58 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -4047.14 ; log2 theta' <= p+t+min = -2.57695
+      n=73: log2 theta <= -46725.6 (L/N)^p ; -49353.6 (L/(2N-L))^p ; -51731.8 (L'/(2N-L'))^p avec m! ; -58466.6 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -46423.7 ; log2 theta' <= p+t+min = 6357.44
+      n=46: log2 theta <= -11457.9 (L/N)^p ; -12492.6 (L/(2N-L))^p ; -13370.4 (L'/(2N-L'))^p avec m! ; -15484 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -11297.1 ; log2 theta' <= p+t+min = 730.958
+   c=1, beta=9/10 : premier n avec m>=d et L<=N-1 : 17 (a=2373, m=2355, d=2312); L=6.224e+04, L<=N-1 : True
+      n=17: log2 theta <= -146.109 (L/N)^p ; -228.921 (L/(2N-L))^p ; -340.725 (L'/(2N-L'))^p avec m! ; -253.617 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -115.872 ; log2 theta' <= p+t+min = 562.383
+      n=27: log2 theta <= -711.004 (L/N)^p ; -995.659 (L/(2N-L))^p ; -1300.53 (L'/(2N-L'))^p avec m! ; -1382.14 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -650.053 ; log2 theta' <= p+t+min = 1893.86
+      n=67: log2 theta <= -13161.5 (L/N)^p ; -15346.6 (L/(2N-L))^p ; -17380.2 (L'/(2N-L'))^p avec m! ; -20206.7 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -12938.8 ; log2 theta' <= p+t+min = 29909.3
+      n=34: log2 theta <= -1517.76 (L/N)^p ; -2014.21 (L/(2N-L))^p ; -2508.65 (L'/(2N-L'))^p avec m! ; -2796.46 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -1431.67 ; log2 theta' <= p+t+min = 3748.54
+   c=1, beta=99/100 : premier n avec m>=d et L<=N-1 : 92 (a=28446194666476323949793018, m=28446194666476323949792925, d=385112); L=4.924e+27, L<=N-1 : True
+      n=92: log2 theta <= -33.4576 (L/N)^p ; -66.7308 (L/(2N-L))^p ; -6363.67 (L'/(2N-L'))^p avec m! ; nan Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = 274.185 ; log2 theta' <= p+t+min = 129733
+      n=102: log2 theta <= -529.77 (L/N)^p ; -1024.27 (L/(2N-L))^p ; -8520.37 (L'/(2N-L'))^p avec m! ; nan Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -177.707 ; log2 theta' <= p+t+min = 176321
+      n=142: log2 theta <= -4888.78 (L/N)^p ; -8534.65 (L/(2N-L))^p ; -21633.7 (L'/(2N-L'))^p avec m! ; nan Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -4349.78 ; log2 theta' <= p+t+min = 472302
+      n=184: log2 theta <= -15134.3 (L/N)^p ; -24387.9 (L/(2N-L))^p ; -44767.5 (L'/(2N-L'))^p avec m! ; nan Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -14386.4 ; log2 theta' <= p+t+min = 1.02309e+06
+   c=100, beta=1/4 : premier n avec m>=d et L<=N-1 : 136 (a=1263225, m=1263088, d=1248480); L=5.625e+07, L<=N-1 : True
+      n=136: log2 theta <= -1.01214e+06 (L/N)^p ; -1.02132e+06 (L/(2N-L))^p ; -1.02859e+06 (L'/(2N-L'))^p avec m! ; -1.07498e+06 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -1.00653e+06 ; log2 theta' <= p+t+min = -655758
+      n=146: log2 theta <= -1.24595e+06 (L/N)^p ; -1.25654e+06 (L/(2N-L))^p ; -1.26513e+06 (L'/(2N-L'))^p avec m! ; -1.31949e+06 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -1.23997e+06 ; log2 theta' <= p+t+min = -800825
+      n=186: log2 theta <= -2.53915e+06 (L/N)^p ; -2.55636e+06 (L/(2N-L))^p ; -2.57119e+06 (L'/(2N-L'))^p avec m! ; -2.66416e+06 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -2.53161e+06 ; log2 theta' <= p+t+min = -1.59171e+06
+      n=272: log2 theta <= -7.81137e+06 (L/N)^p ; -7.84822e+06 (L/(2N-L))^p ; -7.88187e+06 (L'/(2N-L'))^p avec m! ; -8.09787e+06 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -7.80035e+06 ; log2 theta' <= p+t+min = -4.74398e+06
+   c=1000, beta=1/2 : premier n avec m>=d et L<=N-1 : 67 (a=181313, m=181245, d=148137); L=7.057e+06, L<=N-1 : True
+      n=67: log2 theta <= -97835.4 (L/N)^p ; -100046 (L/(2N-L))^p ; -101738 (L'/(2N-L'))^p avec m! ; -110232 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -96102.8 ; log2 theta' <= p+t+min = -60116.2
+      n=77: log2 theta <= -143759 (L/N)^p ; -146685 (L/(2N-L))^p ; -149051 (L'/(2N-L'))^p avec m! ; -160612 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -141811 ; log2 theta' <= p+t+min = -84536.3
+      n=117: log2 theta <= -467472 (L/N)^p ; -474258 (L/(2N-L))^p ; -480301 (L'/(2N-L'))^p avec m! ; -509682 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -464609 ; log2 theta' <= p+t+min = -242766
+      n=134: log2 theta <= -689108 (L/N)^p ; -698019 (L/(2N-L))^p ; -706106 (L'/(2N-L'))^p avec m! ; -745944 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -685842 ; log2 theta' <= p+t+min = -344949
+   c=2, beta=1/4 : premier n avec m>=d et L<=N-1 : 109 (a=732168, m=732058, d=641574); L=3.145e+07, L<=N-1 : True
+      n=109: log2 theta <= -494973 (L/N)^p ; -500859 (L/(2N-L))^p ; -505483 (L'/(2N-L'))^p avec m! ; -533078 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -492952 ; log2 theta' <= p+t+min = -317258
+      n=119: log2 theta <= -642903 (L/N)^p ; -649924 (L/(2N-L))^p ; -655580 (L'/(2N-L'))^p avec m! ; -689247 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -640666 ; log2 theta' <= p+t+min = -408407
+      n=159: log2 theta <= -1.52616e+06 (L/N)^p ; -1.53872e+06 (L/(2N-L))^p ; -1.5495e+06 (L'/(2N-L'))^p avec m! ; -1.61403e+06 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -1.52302e+06 ; log2 theta' <= p+t+min = -944105
+      n=218: log2 theta <= -3.9191e+06 (L/N)^p ; -3.94275e+06 (L/(2N-L))^p ; -3.96403e+06 (L'/(2N-L'))^p avec m! ; -4.0948e+06 Harper ; forme asymptotique -p[(1-b)n - log2(2b/c)] = -3.91457e+06 ; log2 theta' <= p+t+min = -2.36813e+06
+   beta = 1 : L = (2m+1)log2(n+m+2)+4m, L' = L - log2(m!) ; borne (L'/N)^p si L' < N
+      c=1 n=44: m=399822410055 d=41624 L/N=1.8428 L'/N=0.9996 log2 theta <= -0.519233 ; renforcee -1.03827
+      c=1 n=54: m=333599972397759 d=77274 L/N=1.8609 L'/N=0.9942 log2 theta <= -11.9702 ; renforcee -23.8714
+      c=1 n=64: m=288230376151711679 d=129024 L/N=1.8750 L'/N=0.9913 log2 theta <= -25.4376 ; renforcee -50.6546
+      c=1 n=100: m=12676506002282294014967031952 d=495000 L/N=1.9071 L'/N=0.9880 log2 theta <= -86.2983 ; renforcee -171.566
+      c=1 n=200: m=8034690221294951377709810461705813012611014968913964176305 d=3980000 L/N=1.9436 L'/N=0.9890 log2 theta <= -317.724 ; renforcee -631.971
+      c=1 : premier n avec m>=d et L'<N : 44
+      c=3/2 n=16: m=2713 d=1920 L/N=1.1109 L'/N=0.6983 log2 theta <= -62.1622 ; renforcee -107.806
+      c=3/2 n=26: m=1720713 d=8450 L/N=1.1648 L'/N=0.6707 log2 theta <= -187.292 ; renforcee -320.762
+      c=3/2 n=64: m=192153584101141097 d=129024 L/N=1.2378 L'/N=0.6548 log2 theta <= -1231.66 ; renforcee -2094.22
+      c=3/2 n=100: m=8451004001521529343311354601 d=495000 L/N=1.2636 L'/N=0.6548 log2 theta <= -3024.27 ; renforcee -5142.2
+      c=3/2 n=200: m=5356460147529967585139873641137208675074009979275976117470 d=3980000 L/N=1.2918 L'/N=0.6574 log2 theta <= -12043.5 ; renforcee -20502
+      c=3/2 : premier n avec m>=d et L'<N : 16
+      c=2 n=16: m=2031 d=1920 L/N=0.8060 L'/N=0.5100 log2 theta <= -116.555 ; renforcee -185.587
+      c=2 n=26: m=1290528 d=8450 L/N=0.8577 L'/N=0.4950 log2 theta <= -329.68 ; renforcee -521.343
+      c=2 n=64: m=144115188075855807 d=129024 L/N=0.9219 L'/N=0.4878 log2 theta <= -2087.65 ; renforcee -3290.43
+      c=2 n=100: m=6338253001141147007483515925 d=495000 L/N=0.9436 L'/N=0.4890 log2 theta <= -5108.95 ; renforcee -8056.72
+      c=2 n=200: m=4017345110647475688854905230852906506305507484456982088052 d=3980000 L/N=0.9668 L'/N=0.4920 log2 theta <= -20363.2 ; renforcee -32156.8
+      c=2 : premier n avec m>=d et L'<N : 16
+      c=3 n=17: m=2552 d=2312 L/N=0.5191 L'/N=0.3268 log2 theta <= -219.455 ; renforcee -320.453
+      c=3 n=27: m=1656980 d=9477 L/N=0.5595 L'/N=0.3223 log2 theta <= -573.442 ; renforcee -835.473
+      c=3 n=64: m=96076792050570516 d=129024 L/N=0.6085 L'/N=0.3222 log2 theta <= -3294.31 ; renforcee -4799.43
+      c=3 n=100: m=4225502000760764671655677250 d=495000 L/N=0.6251 L'/N=0.3240 log2 theta <= -8047.36 ; renforcee -11735
+      c=3 n=200: m=2678230073764983792569936820568604337537004989637988058634 d=3980000 L/N=0.6426 L'/N=0.3270 log2 theta <= -32089.5 ; renforcee -46863.6
+      c=3 : premier n avec m>=d et L'<N : 17
+   (1,1/4) n=101: a=395080, m=394978, d=510050, m>=d : False
+   (1,1/4) n=102: a=465226, m=465123, d=525402, m>=d : False
+   (1,1/4) n=103: a=547879, m=547775, d=541059, m>=d : True

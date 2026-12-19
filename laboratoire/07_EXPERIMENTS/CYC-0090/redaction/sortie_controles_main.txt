@@ -1,0 +1,47 @@
+== 1. supports
+|P| = 9, |Z| = 7
+paires (A1, A2) avec P dans A1 u A2 et Z n A1 = Z n A2 : 1 ; tailles : [(16, 16)]
+hyperplans affines : 30 ; max |Z n H| = 5
+plans affines contenus dans Z : [[0, 1, 2, 3], [0, 4, 8, 12]]
+formes bilinéaires valant 1 sur tous les couples non nuls : 0
+termes de support plein valant 1 sur Z et != 1 sur tout P : 0
+== 2. rôles
+K1 : somme = C2 (x) C2 : True
+   valeurs en (0,0) : [-1, Fraction(1, 2), Fraction(1, 2)]
+   valeurs en (x0,0), x0 = 1 : [0, Fraction(1, 2), Fraction(-1, 2)]
+   valeurs en (x0,0), x0 = 2 : [0, Fraction(1, 2), Fraction(-1, 2)]
+   valeurs en (x0,0), x0 = 3 : [0, Fraction(1, 2), Fraction(-1, 2)]
+   terme de rôle j1 (valeur -1/2 en (x0,0)) : tranche x = 0 : [Fraction(1, 2), Fraction(-1, 2), Fraction(-1, 2), Fraction(-1, 2)]
+   en tout (x, y) avec x, y non nuls : valeurs {0, 1/2, 1/2} : True
+   indice du terme nul sur (X\0) x (Y\0) : {0}
+   termes invariants un par un par GL(2,2) x GL(2,2) (6^2 éléments) : True ; ensemble stable par l'échange des blocs : True
+   termes élémentaires réels : True
+K2 : somme = C2 (x) C2 : True
+   valeurs en (0,0) : [Fraction(-1, 2), Fraction(-1, 2), 1]
+   valeurs en (x0,0), x0 = 1 : [0, Fraction(1, 2), Fraction(-1, 2)]
+   valeurs en (x0,0), x0 = 2 : [0, Fraction(1, 2), Fraction(-1, 2)]
+   valeurs en (x0,0), x0 = 3 : [0, Fraction(1, 2), Fraction(-1, 2)]
+   terme de rôle j1 (valeur -1/2 en (x0,0)) : tranche x = 0 : [Fraction(-1, 2), Fraction(1, 2), Fraction(1, 2), Fraction(1, 2)]
+   en tout (x, y) avec x, y non nuls : valeurs {0, 1/2, 1/2} : True
+   indice du terme nul sur (X\0) x (Y\0) : {0}
+   termes invariants un par un par GL(2,2) x GL(2,2) (6^2 éléments) : True ; ensemble stable par l'échange des blocs : True
+   termes élémentaires réels : True
+== 3. phase cubique
+(-1)^delta sur F_2^1 élémentaire : True
+(-1)^delta sur F_2^2 élémentaire : True
+(-1)^delta sur F_2^3 élémentaire : False
+(-1)^delta sur F_2^4 élémentaire : False
+(-1)^delta sur F_2^5 élémentaire : False
+== 4. majorations
+(M1) C2(x)C2 = 1/2 1(x)1 - d(x)d + 1/2 v(x)v : 3 termes ; égalité sur les 16 points : True ; termes élémentaires réels : True ; coefficients réels : True
+(M2) C2(x)C3 = 1(x)1 - d(x)1 - 1(x)d + d(x)d : 4 termes ; égalité sur les 32 points : True ; termes élémentaires réels : True ; coefficients réels : True
+(M2) C3(x)C3 = 1(x)1 - d(x)1 - 1(x)d + d(x)d : 4 termes ; égalité sur les 64 points : True ; termes élémentaires réels : True ; coefficients réels : True
+(M2) C3(x)C2 = 1(x)1 - d(x)1 - 1(x)d + d(x)d : 4 termes ; égalité sur les 32 points : True ; termes élémentaires réels : True ; coefficients réels : True
+(M3) C2^(x)3 = 1/4 (111 + 1vv + v1v + vv1) - ddd : 5 termes ; égalité sur les 64 points : True ; termes élémentaires réels : True ; coefficients réels : True
+(M3') C2^(x)3 = ddd + 1/4 (11v + 1v1 + v11 + vvv) : 5 termes ; égalité sur les 64 points : True ; termes élémentaires réels : True ; coefficients réels : True
+(M3'') C2^(x)2, forme générale (3 termes) : 3 termes ; égalité sur les 16 points : True ; termes élémentaires réels : True ; coefficients réels : True
+(M3'') C2^(x)3, forme générale (5 termes) : 5 termes ; égalité sur les 64 points : True ; termes élémentaires réels : True ; coefficients réels : True
+(M3'') C2^(x)4, forme générale (9 termes) : 9 termes ; égalité sur les 256 points : True ; termes élémentaires réels : True ; coefficients réels : True
+(M3'') C2^(x)5, forme générale (17 termes) : 17 termes ; égalité sur les 1024 points : True ; termes élémentaires réels : True ; coefficients réels : True
+(M4) C3^(x)3 = sum_S (-1)^|S| d^S (inclusion-exclusion) : 8 termes ; égalité sur les 512 points : True ; termes élémentaires réels : True ; coefficients réels : True
+python3 -B controles_main.py  5.71s user 0.10s system 37% cpu 15.500 total

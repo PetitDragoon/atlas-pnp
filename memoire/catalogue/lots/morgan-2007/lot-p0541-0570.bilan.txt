@@ -1,0 +1,2 @@
+52 lignes ; énoncés numérotés couverts 0/0
+ligne 20 (Definition A.12) : code MSC MorganMSC inexistant, remplacé par ?

@@ -1,0 +1,180 @@
+{
+ "source": "Bombieri 2000",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Bombieri - Problems of the Millennium, the Riemann Hypothesis (Clay).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine",
+ "lignes": [
+  {
+   "Outil": "Dirichlet’s theorem",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Théorème de Dirichlet : conforme."
+  },
+  {
+   "Outil": "ξ(t) as an even entire function",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "ξ(t) entière paire, zéros de partie imaginaire entre −1/2 et 1/2 : conforme."
+  },
+  {
+   "Outil": "asymptotic expansion of the function Li(x)",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Coefficients a_k = (k−1)! du développement de Li(x) : conforme."
+  },
+  {
+   "Outil": "general Riemann hypothesis",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Fonctions L globales, équation fonctionnelle et hypothèse de Riemann attendues : conforme."
+  },
+  {
+   "Outil": "calculus of residues",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Résidus aux singularités de log ζ : conforme."
+  },
+  {
+   "Outil": "Euler product",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Produit eulérien pour Re(s) > 1 : conforme."
+  },
+  {
+   "Outil": "Ingham’s exponent",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Exposant d'Ingham 3(1−α)/(2−α) pour 1/2 < α ≤ 3/4 : conforme."
+  },
+  {
+   "Outil": "modularity of elliptic curves over Q, semistable case",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Modularité semi-stable par Wiles et Taylor–Wiles : conforme (pages 4–5)."
+  },
+  {
+   "Outil": "spacing correlations of characteristic roots",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Théorie de Katz et Sarnak, méthodes de Deligne : conforme."
+  },
+  {
+   "Outil": "Euler’s functional equation",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Remarque historique sur Euler ; la forme de l'équation n'est pas donnée par la source."
+  },
+  {
+   "Outil": "Riemann-Roch theorem",
+   "Page": "7",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Riemann–Roch seulement cité comme origine de l'équation fonctionnelle."
+  },
+  {
+   "Outil": "Carlson’s density theorem",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Densité de Carlson T^(4α(1−α)+ε) : conforme."
+  },
+  {
+   "Outil": "Cauchy’s integral",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Intégrale de Cauchy N(T) − 1 : conforme."
+  },
+  {
+   "Outil": "Riemann-Siegel formula",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Riemann–Siegel (et MacLaurin) pour calculer ζ et ζ′ : conforme."
+  },
+  {
+   "Outil": "étale cohomology",
+   "Page": "7",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Cohomologie étale d'Artin, Grothendieck et Verdier : conforme."
+  },
+  {
+   "Outil": "Explicit Formula",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Formule explicite de Weil : conforme."
+  },
+  {
+   "Outil": "characteristic roots",
+   "Page": "7",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Racines caractéristiques, valeurs propres du Frobenius : conforme."
+  },
+  {
+   "Outil": "finite derivatives of any order",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "(s−1)ζ(s) → 1 avec dérivées finies : conforme."
+  },
+  {
+   "Outil": "sum over all nontrivial zeros",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Simple convention de sommation symétrique sur les zéros."
+  },
+  {
+   "Outil": "extensions to other L-functions",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Remarque d'extension aux autres fonctions L, sans contenu propre."
+  }
+ ],
+ "compte": {
+  "juste": 20,
+  "imprécise": 0,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 4,
+  "total": 20,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

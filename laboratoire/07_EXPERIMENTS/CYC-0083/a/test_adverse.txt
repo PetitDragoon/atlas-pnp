@@ -1,0 +1,4 @@
+n=11 : sans les cinq matrices -> SAT ; matrices violées par MAJ : 1, dont parmi les cinq : 1 ; parmi les autres : []
+n=13 : sans les cinq matrices -> SAT ; matrices violées par MAJ : 1, dont parmi les cinq : 1 ; parmi les autres : []
+n=25 : sans les cinq matrices -> SAT ; matrices violées par MAJ : 1, dont parmi les cinq : 1 ; parmi les autres : []
+n=29 : sans les cinq matrices -> SAT ; matrices violées par MAJ : 1, dont parmi les cinq : 1 ; parmi les autres : []

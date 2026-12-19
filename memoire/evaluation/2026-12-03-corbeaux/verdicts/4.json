@@ -1,0 +1,47 @@
+{
+  "blocage": "4-toute longueur",
+  "verdicts": [
+    {
+      "code": "X022",
+      "verdict": "faible",
+      "raison": "La borne porte sur la largeur d’une clause impliquée par une formule donnée. Elle ne relie cette largeur ni au temps d’une machine ni aux longueurs où celle-ci se trompe.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X023",
+      "verdict": "attendu",
+      "raison": "C’est la définition usuelle de la classe qui sert d’oracle dans E^NP. Elle ne fournit aucune séparation entre classes de temps et ne dit rien sur la fréquence des désaccords.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X024",
+      "verdict": "faible",
+      "raison": "Le critère concerne les zéros et les pôles d’une fonction rationnelle. Aucun objet du blocage ne joue le rôle d’une telle fonction dont un zéro permettrait de conclure pour toutes les longueurs.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X025",
+      "verdict": "attendu",
+      "raison": "La simulation relie la satisfiabilité de circuits à la hiérarchie des temps non déterministes. La contradiction exclut l’inclusion de NEXP dans ACC⁰, mais ne donne aucune garantie sur la répartition des longueurs difficiles.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X026",
+      "verdict": "attendu",
+      "raison": "Avec les bornes 2^(6n) et 2^(7n), le théorème donne bien un langage de NE sur lequel chaque machine de temps O(2^(6n)) se trompe à une infinité de longueurs. Cette séparation reste compatible avec une infinité de longueurs où la machine répond correctement sur toutes les entrées.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X027",
+      "verdict": "attendu",
+      "raison": "L’inversion finale force une erreur quelque part dans l’intervalle attribué à la machine. Une seule longueur erronée suffit à satisfaire cette conclusion, et l’examen des branches à la première longueur est précisément le coût déjà identifié dans le blocage.",
+      "traduction": "",
+      "reste": ""
+    }
+  ]
+}

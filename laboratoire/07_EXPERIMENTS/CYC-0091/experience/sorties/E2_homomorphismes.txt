@@ -1,0 +1,12 @@
+G_{4,3} -> G_{5,3} : aucun homomorphisme (recherche complète, 215710864 nœuds)
+real 9.98
+user 9.52
+sys 0.12
+G_{4,3} -> G_{4,4} : aucun homomorphisme (recherche complète, 199184292 nœuds)
+real 9.07
+user 8.68
+sys 0.11
+G_{4,3} -> G_{4,5} : aucun homomorphisme (recherche complète, 218605308 nœuds)
+real 9.78
+user 9.47
+sys 0.09

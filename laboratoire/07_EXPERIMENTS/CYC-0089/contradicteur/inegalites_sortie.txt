@@ -1,0 +1,70 @@
+comptes de controles : {'4a': 231840, '6a': 708044, '6b': 216155, '4a-0.265': 4662, '6d': 6246, '12iii': 6246, '6c': 12006, '4b': 80200, 'C(2Q,Q)': 400, '4c1': 5116, '4c2': 14777, '5i': 6400, '5ii': 182138, '5iii': 139018, '11iii': 65520, 'inf<=sup': 32760, "inf<=B'/2": 32760, '13': 11}
+violations : 133
+violations par categorie : {'5ii-hors': 133}
+  VIOLATION ('5ii-hors', (8, 0.3333333333333333, 6, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (8, 0.6666666666666666, 3, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (14, 0.3333333333333333, 10, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (14, 0.6666666666666666, 5, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (17, 0.3333333333333333, 12, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (17, 0.6666666666666666, 6, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (20, 0.3333333333333333, 14, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (20, 0.6666666666666666, 7, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (26, 0.3333333333333333, 18, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (26, 0.6666666666666666, 9, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (29, 0.3333333333333333, 20, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (29, 0.6666666666666666, 10, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (32, 0.3333333333333333, 22, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (32, 0.6666666666666666, 11, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (34, 0.14285714285714285, 30, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (35, 0.3333333333333333, 24, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (35, 0.6666666666666666, 12, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (38, 0.3333333333333333, 26, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (38, 0.6666666666666666, 13, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (41, 0.3333333333333333, 28, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (41, 0.6666666666666666, 14, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (44, 0.3333333333333333, 30, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (44, 0.6666666666666666, 15, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (50, 0.3333333333333333, 34, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (50, 0.6666666666666666, 17, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (53, 0.3333333333333333, 36, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (53, 0.6666666666666666, 18, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (56, 0.3333333333333333, 38, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (56, 0.6666666666666666, 19, 'k0+j>Q alors que alpha+<1'))
+  VIOLATION ('5ii-hors', (59, 0.3333333333333333, 40, 'k0+j>Q alors que alpha+<1'))
+Proposition 13, max |A||Delta| exhaustif : {(2, 2): {1: 4, 2: 1}, (2, 3): {1: 16, 2: 4, 3: 1}, (2, 4): {1: 64, 2: 25, 3: 5, 4: 1}, (3, 2): {1: 20, 2: 4}}
+constante P1 s True
+constante P3 Q>149.88 True
+constante P5 alpha1<0.013479 True
+constante P5 1.007 True
+constante P5 -0.18575 True
+constante P6 0.29562 True
+constante P6 0.4814 True
+constante P6 1.1077 True
+constante P7 10.419 True
+constante P7 9.6835 True
+constante P8 n>=67.3 sqrt(l) True
+constante P8 0.0038 True
+constante P9 13.95 True
+constante seuil h(24)>0.48 True
+constante seuil 9.42 True
+constante h' > 0 pour lambda > 9.42 True
+constante lambda=27 -> < 1/50 True
+constante lambda=26.9 encore > 1/50 ? False
+constante h>0 sur [24,224] pas 0.001 True
+constante eps0 >= lambda^2/(4 sqrt l) a lambda=16 ('non annonce', 0.17022669017606912, 0.25)
+constante eps0 >= lambda^2/(4 sqrt l) a lambda=20 ('non annonce', 0.08360119845005273, 0.09765625)
+constante eps0 >= lambda^2/(4 sqrt l) a lambda=24 True
+constante eps0 >= lambda^2/(4 sqrt l) a lambda=26 True
+constante eps0 >= lambda^2/(4 sqrt l) a lambda=26.75 True
+constante eps0 >= lambda^2/(4 sqrt l) a lambda=27 True
+constante eps0 >= lambda^2/(4 sqrt l) a lambda=30 True
+constante eps0 >= lambda^2/(4 sqrt l) a lambda=40 True
+constante eps0 >= lambda^2/(4 sqrt l) a lambda=60 True
+constante eps0 >= lambda^2/(4 sqrt l) a lambda=100 True
+eps0 20 0.08360119845005273 lambda^2/(4 sqrt l) 0.09765625 1.67 lambda^2/sqrt l 0.6521875
+eps0 24 0.036928378076630464 lambda^2/(4 sqrt l) 0.03515625 1.67 lambda^2/sqrt l 0.23478749999999998
+eps0 26 0.02374089982743691 lambda^2/(4 sqrt l) 0.0206298828125 1.67 lambda^2/sqrt l 0.137774609375
+eps0 26.75 0.02001558967591136 lambda^2/(4 sqrt l) 0.016838809719176784 1.67 lambda^2/sqrt l 0.11245630682855023
+eps0 27 0.01889772159265078 lambda^2/(4 sqrt l) 0.015731226912994174 1.67 lambda^2/sqrt l 0.10505942581574029
+eps0 30 0.009287321257445868 lambda^2/(4 sqrt l) 0.006866455078125 1.67 lambda^2/sqrt l 0.045856933593749996
+eps0 40 0.0006996461575820125 lambda^2/(4 sqrt l) 0.0003814697265625 1.67 lambda^2/sqrt l 0.002547607421875

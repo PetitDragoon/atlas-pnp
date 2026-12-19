@@ -1,0 +1,5 @@
+n=1 : énoncé 6 termes, stab.py 6 termes, égaux : True
+n=2 : énoncé 60 termes, stab.py 60 termes, égaux : True
+n=3 : énoncé 1080 termes, stab.py 1080 termes, égaux : True
+n=4 : énoncé 36720 termes, stab.py 36720 termes, égaux : True
+python3 -B verif_enum.py 4  14.61s user 0.14s system 74% cpu 19.691 total

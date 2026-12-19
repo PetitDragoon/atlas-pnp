@@ -1,0 +1,13 @@
+n=M=4 V=13624 sphère=10624 mintermes=8 P0,P1 sur chacune des deux sections=(2896,1584) delta=1312
+rho=0 classes=128 somme_d=18240 somme_C=0 somme_rho_C=0 classes_C_négatif_nul_positif=(0, 128, 0)
+rho=1 classes=128 somme_d=17600 somme_C=10496 somme_rho_C=10496 classes_C_négatif_nul_positif=(0, 26, 102)
+somme_d=35840 8*sphère=84992 8*V=108992 tau=1/48 contribution_faible/V=0 résidu/V=164/1703
+n=4 famille=B noyaux_4_5=0e4e,4e0e,b1f1,f1b1
+n=4 famille=C noyaux_4_5=07f0,0ff8,13cc,15aa,33ec,55ea,aa15,cc13,ea55,ec33,f007,f80f
+n=4 famille=B plus=2 moins=2 dans_ouverture_par_signe=2 hors_ouverture_par_signe=0
+n=4 famille=C plus=6 moins=6 dans_ouverture_par_signe=6 hors_ouverture_par_signe=0
+n=49 famille=B plus=92 moins=92 dans_ouverture_par_signe=2 hors_ouverture_par_signe=90
+n=49 famille=C plus=276 moins=276 dans_ouverture_par_signe=6 hors_ouverture_par_signe=270
+sections_à_4_entrées_de_A=26 coût_maximum=2 intersection_A_ouverture=0
+n=49 M=49 q=99 r=M-2=47 m=23 majorant_descriptions<2^780 log2_nombre_tables=8388608 u_min=25 remplissage_max=22 variables_libres=23 9/[n(n-1)]=3/784 test_carré=1073088<=5531904
+n=52 M=104 q=157 r=M-2=102 m=24 majorant_descriptions<2^1850 log2_nombre_tables=16777216 u_min=79 remplissage_max=23 variables_libres=25 9/[n(n-1)]=3/884 test_carré=1166400<=7033104

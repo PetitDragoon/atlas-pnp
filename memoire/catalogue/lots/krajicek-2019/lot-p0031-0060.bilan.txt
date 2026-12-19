@@ -1,0 +1,20 @@
+159 lignes ; énoncés numérotés couverts 10/10
+ligne 20 ([codage des atomes sur un alphabet fini]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 43 (many-sorted structure) : code MSC 03B15 inexistant, remplacé par ?
+ligne 45 (strict Σ¹₁-formulas) : code MSC 03B15 inexistant, remplacé par ?
+ligne 53 (Turing machine) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 54 (deterministic machine) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 56 ([décision d’un langage]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 92 (Boolean circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 92 (Boolean circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 93 ([codage des instructions d’un circuit en 3CNF]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 94 ([graphe orienté acyclique d’un circuit]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 95 ([circuit linéaire pour la parité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 96 (Theorem 1.4.1 (Shannon’s estimate)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 97 (Theorem 1.4.2 (Savage)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 107 (Theorem 1.4.3) : code MSC 2010 94C10 remplacé par 94C11
+ligne 110 ([dépliage et mise en forme d’un circuit de AC⁰]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 113 (decision tree) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 115 (Lemma 1.4.5) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 140 ([bornes exponentielles pour les circuits restreints]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 141 ([borne supérieure de Lupanov]) : code MSC 2010 94C10 remplacé par 94C11

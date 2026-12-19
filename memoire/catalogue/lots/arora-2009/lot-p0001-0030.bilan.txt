@@ -1,0 +1,7 @@
+36 lignes ; énoncés numérotés couverts 1/13
+ligne 4 (computation) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 5 (universality) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 22 ([simulation efficace par machine de Turing]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 23 (Turing machine) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 26 (Representing objects as strings) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 37 ([algorithme calculant une fonction booléenne]) : code MSC 68Q05 inexistant, remplacé par ?

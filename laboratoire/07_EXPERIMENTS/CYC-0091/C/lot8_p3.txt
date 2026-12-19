@@ -1,0 +1,2 @@
+G_{4,3} p=3 d=6 TEMPS lignes=10813440 colonnes=11587442 rang=7782810
+          1254277120  maximum resident set size

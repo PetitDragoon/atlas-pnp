@@ -1,0 +1,4 @@
+p=1/2 : influences=['1/2', '1/2', '1/2']
+p=1/2 : totale=3/2 (≈ 1.500000) ; maximale=1/2 (≈ 0.500000) ; Fourier 4p(1-p)·totale=3/2
+p=4/9 : influences=['40/81', '40/81', '40/81']
+p=4/9 : totale=40/27 (≈ 1.481481) ; maximale=40/81 (≈ 0.493827) ; Fourier 4p(1-p)·totale=3200/2187

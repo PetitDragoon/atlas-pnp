@@ -1,0 +1,11 @@
+(a) C3xC3, 4 termes                      termes :  4  identité exacte : True  termes élémentaires : True
+(b) C2xC2, 3 termes                      termes :  3  identité exacte : True  termes élémentaires : True
+(c) C2xC2, 3 termes (2e)                 termes :  3  identité exacte : True  termes élémentaires : True
+(d) C2^3, 5 termes réels                 termes :  5  identité exacte : True  termes élémentaires : True
+(e) C2^3, 5 termes réels (2e)            termes :  5  identité exacte : True  termes élémentaires : True
+(f) C2^2, 2^(m-1)+1 termes               termes :  3  identité exacte : True  termes élémentaires : True
+(f) C2^3, 2^(m-1)+1 termes               termes :  5  identité exacte : True  termes élémentaires : True
+(f) C2^4, 2^(m-1)+1 termes               termes :  9  identité exacte : True  termes élémentaires : True
+(f) C2^5, 2^(m-1)+1 termes               termes : 17  identité exacte : True  termes élémentaires : True
+(g) C2xC3, 4 termes                      termes :  4  identité exacte : True  termes élémentaires : True
+tout est vérifié : True

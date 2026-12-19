@@ -1,0 +1,54 @@
+{
+  "blocage": "6-indiscernables sans noms",
+  "verdicts": [
+    {
+      "code": "X036",
+      "verdict": "attendu",
+      "raison": "Le théorème permet de conclure à partir d’une borne contre tous les circuits de taille polynomiale. Le passage manquant va des procédés symétriques à ces circuits quelconques et reste entièrement à établir.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X037",
+      "verdict": "attendu",
+      "raison": "Une réduction polynomiale préserve les verdicts, mais un procédé sur les entrées cibles peut exploiter leur ordre. Pour lui appliquer la borne acquise, il faudrait prouver que sa composition avec la réduction appartient à la classe de procédés déjà mise en défaut.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X038",
+      "verdict": "faible",
+      "raison": "Choisir le comptage modulo 2 et un corps de caractéristique impaire donne une borne sur le degré nécessaire pour réfuter les principes considérés. L’énoncé ne relie pas un test de rang qui séparerait deux entrées à une réfutation de degré borné.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X039",
+      "verdict": "faible",
+      "raison": "La définition d’EXP donne un plafond de temps. Elle ne fournit aucune borne inférieure sur le temps nécessaire pour distinguer deux entrées ordonnées.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X040",
+      "verdict": "faible",
+      "raison": "L’égalité des degrés des zéros et des pôles concerne les fonctions sur une courbe complète. Elle ne donne aucun critère d’indiscernabilité pour des entrées finies.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X041",
+      "verdict": "fort",
+      "raison": "Pour l’objectif général sur des entrées ordonnées, le théorème ramène la recherche d’une paire à une borne quantitative sur la prédiction du bit suivant. Pour les systèmes de Tseitin eux-mêmes, l’élimination de Gauss sépare toujours les verdicts.",
+      "traduction": "Pour un générateur polynomial G de n bits vers m > n bits, prendre comme entrée ordonnée une chaîne y et comme verdict NP la propriété « il existe s tel que G(s) = y ». Toute sortie de G est positive, tandis qu’une chaîne uniforme est positive avec probabilité au plus 2^(n−m). Si un test booléen séparait toutes les paires de verdicts opposés, son avantage de distinction serait donc au moins 1−2^(n−m). L’indiscernabilité à la marge 1/4 impose ainsi une paire que ce test confond.",
+      "reste": "Construire un tel G et prouver, contre les prédicteurs polynomiaux visés, la borne d’avantage 1/(4m) pour le bit suivant au budget de temps doublé, aux longueurs et sous le seuil minimal de temps requis par le théorème."
+    },
+    {
+      "code": "X042",
+      "verdict": "faible",
+      "raison": "Le degré défini par auto-intersection mesure une propriété géométrique d’une variété abélienne munie d’un fibré. La formule ne relie ce degré à aucune ressource de calcul du blocage.",
+      "traduction": "",
+      "reste": ""
+    }
+  ]
+}

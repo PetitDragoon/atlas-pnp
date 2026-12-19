@@ -1,0 +1,16 @@
+[contraction]
+  t=1 (g=3) : valeurs de K' = [-3, 3]
+  t=2 (g=5) : valeurs de K' = [-3, 3]
+  t=3 (g=7) : valeurs de K' = [-3, 3]
+  t=4 (g=9) : valeurs de K' = [-9, -3, 3, 9]
+  t=5 (g=11) : valeurs de K' = [-9, -3, 3, 9]
+  t=6 (g=13) : valeurs de K' = [-9, -3, 3, 9]
+  t=7 (g=15) : valeurs de K' = [-15, -9, -3, 3, 9, 15]
+  G_{2,1} : K' = S(C_0) - somme Ch, certificat de degré 3 : True ; |U| = 3 ; réfutation développée = 1 : True ; degré max = 6 (k+4 = 6) ; 13120 termes ; dénominateurs [1, 3] [1.2 s]
+  G_{3,1} : K' = S(C_0) - somme Ch, certificat de degré 3 : True ; |U| = 4 ; réfutation développée = 1 : True ; degré max = 7 (k+4 = 7) ; 55471 termes ; dénominateurs [1, 3] [3.4 s]
+  G_{2,2} : K' = S(C_0) - somme Ch, certificat de degré 3 : True ; |U| = 3 ; réfutation développée = 1 : True ; degré max = 6 (k+4 = 6) ; 17980 termes ; dénominateurs [1, 3] [0.5 s]
+  G_{4,1} : K' = S(C_0) - somme Ch, certificat de degré 3 : True ; |U| = 5 ; réfutation développée = 1 : True ; degré max = 8 (k+4 = 8) ; 214744 termes ; dénominateurs [1, 3, 9] [6.2 s]
+tout vrai [11.4 s]
+real 11.72
+user 7.52
+sys 0.30

@@ -1,0 +1,7 @@
+104 lignes ; énoncés numérotés couverts 5/6
+ligne 10 ([programme de branchement par examen successif des clauses]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 11 ([arbre de décision pour la recherche d’une clause falsifiée]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 14 (Theorem 18.1) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 15 (Resolution proofs ⇒ branching programs) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 16 (Read-once branching programs ⇒ regular resolution proofs) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 18 (Remark 18.3) : code MSC 68Q05 inexistant, remplacé par ?

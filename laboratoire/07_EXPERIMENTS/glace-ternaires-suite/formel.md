@@ -1,0 +1,28 @@
+# Contrôle de la formalisation du 28 novembre 2026
+
+Objet examiné : les quatre sections de la démonstration « Nombre quadratique de sites ternaires pour le permanent », confrontées au tableau du §2 de la démonstration CYC-0042. Vérification mathématique sur Q, sans assistant de preuve.
+
+## Quantificateurs et facteurs
+
+Pour tout m ≥ 2, toute période admissible et toute substitution exacte, soit Ω l'ensemble des orientations produisant, avant collecte, un monôme muni d'un coefficient non nul. Le permanent générique étant non nul, Ω est non vide. Pour tout sommet v, prendre son ensemble d'états Sᵥ = prᵥ Ω. Un port variant sur Sᵥ correspond à une arête prenant ses deux sens sur Ω. Un port constant impose, à l'autre bout, la direction compatible pour tous les états employés. Par suite, Ω = ∏ᴰ prᴰ Ω, où D parcourt les composantes du graphe des arêtes variables. En effet, tout tuple du produit respecte chaque arête, et tous ses facteurs locaux sont des constantes non nulles ou des variables, donc leur produit est non nul. Cela justifie la factorisation exacte des sommes, même pour une indéterminée partagée entre composantes.
+
+Dans une décomposition du permanent en deux facteurs, l'additivité du degré en chaque variable donne des alphabets disjoints. Tout produit de deux monômes issus des deux facteurs a alors un seul découpage possible et survit avec un coefficient non nul. Comme les couples de cases distinctes d'une même ligne ou colonne ne peuvent coexister dans un monôme du permanent, la connexité du graphe des cases par lignes et colonnes place tout l'alphabet dans un facteur. Il existe donc une unique composante portant un multiple scalaire non nul du permanent, même si les autres facteurs se réduisent à des constantes après collecte.
+
+## Dimensions et signes
+
+L'espace directeur Wᵥ local est le noyau de la somme des coordonnées de Q^{Sᵥ}. Son rang est |Sᵥ|−1. Pour une arête variable, l'indicatrice d'entrée à chaque bout s'évalue à 0 et 1 sur deux états locaux. Sa partie linéaire prend donc la valeur 1 sur une différence de ces deux vecteurs de base. Sur un arbre de la composante D, une relation linéaire entre les équations d'arête, restreinte au seul bloc Wᵤ d'une feuille u, annule le coefficient de l'unique arête de l'arbre incidente à u. Par récurrence, le rang vaut |D|−1. La fibre affine est non vide. En notant tᴰ le nombre de sites de cardinal 3 et fᴰ celui des singletons, sa dimension est exactement 1+tᴰ−fᴰ pour les seules équations d'arbre, donc au plus 1+tᴰ pour les affectations cohérentes. Cela comprend le singleton fixé, de dimension 0.
+
+Le passage des indicatrices aux exposants est linéaire, y compris si deux poids ont la même variable ou si une constante est négative. Collecter peut uniquement retirer des exposants de l'ensemble obtenu. Aucun signe des coefficients de composante n'intervient dans cette inclusion. Les (m−1)² différences d'exposants Eᵢⱼ+Eₘₘ−Eᵢₘ−Eₘⱼ sont réalisées en complétant le même appariement sur les m−2 lignes et colonnes restantes, y compris l'appariement vide pour m=2. Le bloc privé de sa dernière ligne et colonne prouve leur indépendance. La composante portant le permanent donne donc tᴰ ≥ (m−1)²−1 pour ses seuls sites effectivement ternaires. Ce raisonnement ne suppose jamais une orientation unique pour une projection arbitraire.
+
+## Suppression dans le montage C
+
+La source emploie l'abscisse i comme indice de colonne, l'ordonnée j comme indice de ligne, et le poids Xⱼᵢ. Dans l'étage de colonne le bit descend vers j=1. Le site B(i,j,n−1) est vide si π⁻¹(i)<j, transfère si π⁻¹(i)=j et continue si π⁻¹(i)>j. Pour A(i,j,0) le test correspondant est celui de π(j) par rapport à i. Fixer l'image ou l'antécédent prescrit laisse (m−1)! permutations. Les trois effectifs et les comptes formels et effectifs de la proposition suivent. Pour m=1 les deux extrémités se confondent sur chaque parcours et il n'y a aucune table ternaire.
+
+Le poids de chaque orientation dans ce montage est un monôme de coefficient 1 et chaque permutation a précisément une orientation. Pour un état de multiplicité k au site v, mettre uniquement ce poids à zéro supprime exactement k monômes distincts, chacun passant du coefficient 1 à 0. Cette précision concerne même la suppression d'un état de transfert portant une variable. Le nombre 2m(m−2) mesure les sites effectivement ternaires dans ce montage pour m≥2 et fournit une projection après élagage. Il ne démontre pas la minimalité vis-à-vis d'une modification simultanée des tables.
+
+## Contrôles finis indépendants
+
+1. J'ai énuméré les permutations pour m de 1 à 7 et compté, pour chaque site du carré, le signe de π(j)−i et celui de π⁻¹(i)−j. Chaque case a les trois effectifs attendus. Les nombres de sites visités dans trois états sont, dans cet ordre, 0, 0, 6, 16, 30, 48 et 70.
+2. Sur le cycle de longueur quatre à arêtes doublées, j'ai parcouru les 2⁸ orientations et trouvé 18 orientations de glace. À partir de l'union des états locaux de chaque famille de un, deux ou trois témoins, j'ai dédoublonné 835 supports distincts, recalculé toutes leurs affectations et calculé sur Q le rang des différences des indicatrices d'états. Sur 1 057 composantes, aucune dimension ne dépasse 1+tᴰ, et 409 l'atteignent. Pour les 835 supports, la multiplication des nombres de configurations des composantes redonne exactement le compte des orientations du graphe. Parmi eux, 154 présentent plusieurs composantes. Ce contrôle porte sur le lemme de graphe. Le contrôle précédent porte sur les effectifs de C.
+
+Les contrôles finis et la vérification mathématique concordent. Le minimum croît en Θ(m²). Sa valeur exacte reste entre les deux bornes démontrées.

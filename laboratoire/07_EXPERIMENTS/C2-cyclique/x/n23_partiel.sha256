@@ -1,0 +1,8 @@
+# Arité 23, instances partielles à l'arrêt (verdict « limite »), non conservées (plus de 50 Mo, pas des certificats)
+# essai 1 : ./cegar_x 23 1200 . 1 symcourt 2048 30000 3 ; 182361 variables, 2503677 clauses
+423f8ecad1de7d31aa51c5ada8a7a6452afacc0d8fc3d2b6861c5ed67565a12a  n23_partiel.cnf (essai 1, 88171268 octets)
+2c1e08a25c1ee9148d4ab089403164e31e8aa20da0cf1aaefaa48f08e51e999d  n23_partiel.matrices (essai 1, 60088248 octets)
+# essai 2 : ./cegar_x 23 1200 . 1 symcourt 2048 300000 3 ; 182361 variables, 2891438 clauses
+25077a8e413b490edc75df06d0b04740c45be82d22c648b1577beb6e129bd71e  n23_partiel.cnf (essai 2, 92948858 octets)
+# essai 3 : ./cegar_x 23 1500 . 2 symcourt 2048 900000 3 ; 182361 variables, 4144712 clauses
+51f23d2a6b15b239fee089c9b090e72f772c90caf2db0129ffd6598a2038740e  n23_partiel.cnf (essai 3, 116996260 octets)

@@ -1,0 +1,212 @@
+{
+  "phase": "apres",
+  "instant_paris": "2026-11-28T23:13:38.022327+01:00",
+  "gel_sha256": "6472413bb3caf19f38ad2eb1c0fa35572acd5007c1887e25295801ce7140029d",
+  "index_sha256": {
+    "sens": "5a636109e1d9e7ebec4fb24a91fc7d8fe948441161c5c64ef0f69dda5436c91e",
+    "ordre_vecteurs": "ee1bafdcf18e578d39aebd4a9b10b105ad87e522714371c26a321550a534777a",
+    "vecteurs": "47e0a2c52cc04ad659a0af1c054a4aa95a280b30842bd6f74db22ebcaccde2e7"
+  },
+  "effectifs": {
+    "sens": 499,
+    "atelier": 523
+  },
+  "modele": "bge-m3",
+  "recherches": [
+    {
+      "cible": "veille-barriere-localite",
+      "sens": {
+        "rang": 1,
+        "nombre_de_resultats": 268,
+        "cinq_premiers": [
+          "veille-barriere-localite/README · Une preuve de borne résiste-t-elle à quelques portes-oracles locales ? (Étudier la difficulté de mesurer la complexité, Borner les ressources nécessaires) — Une porte de faible arité lit-elle seulement quelques bits de la table ?",
+          "07-magnification · Une petite borne ciblée suffirait-elle à séparer P et NP ? (Borner les ressources nécessaires, Étudier la difficulté de mesurer la complexité)",
+          "2026-11-28-annulation-commune-aux-cibles · Quelle annulation de signes contraires survit à la réintégration de toutes les cibles ? (Borner les ressources nécessaires, Étudier la difficulté de mesurer la complexité)",
+          "2026-11-28-biais-cubique-et-paires · Que reste-t-il du biais cubique après appariement des fonctions ? (Borner les ressources nécessaires, Étudier la difficulté de mesurer la complexité)",
+          "2026-11-28-blocage-plafond-sous-le-seuil-de-magnification · Blocage · La chaîne Gap-MCSP peut-elle atteindre le seuil de magnification ? (Étudier la difficulté de mesurer la complexité, Borner les ressources nécessaires)"
+        ],
+        "ligne_cible": "veille-barriere-localite/README · Une preuve de borne résiste-t-elle à quelques portes-oracles locales ? (Étudier la difficulté de mesurer la complexité, Borner les ressources nécessaires) — Une porte de faible arité lit-elle seulement quelques bits de la table ?"
+      },
+      "atelier": {
+        "rang": 1,
+        "score_cible": 0.688216,
+        "premiers_affiches": [
+          [
+            "4 - Dépôts extérieurs/veille-barriere-localite.md",
+            0.688
+          ],
+          [
+            "1 - Fiches de fond/07-magnification.md",
+            0.657
+          ],
+          [
+            "1 - Fiches de fond/36-distinction-tables-masquees-gap-mcsp.md",
+            0.638
+          ],
+          [
+            "4 - Dépôts extérieurs/DominicBreuker-p_versus_np.md",
+            0.626
+          ],
+          [
+            "1 - Fiches de fond/03-preuves-naturelles.md",
+            0.626
+          ],
+          [
+            "4 - Dépôts extérieurs/veille-hirahara-2018.md",
+            0.622
+          ],
+          [
+            "Concepts/Contrôler un témoin ou une preuve.md",
+            0.617
+          ],
+          [
+            "Concepts/Étudier la difficulté de mesurer la complexité.md",
+            0.614
+          ],
+          [
+            "Concepts/Borner les ressources nécessaires.md",
+            0.613
+          ],
+          [
+            "2 - Constatations du laboratoire/2026-11-28-orientations-49-50.md",
+            0.611
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-277.md",
+            0.606
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-119.md",
+            0.601
+          ]
+        ]
+      }
+    },
+    {
+      "cible": "veille-hirahara-2018",
+      "sens": {
+        "rang": null,
+        "nombre_de_resultats": 0,
+        "cinq_premiers": [],
+        "ligne_cible": null
+      },
+      "atelier": {
+        "rang": 10,
+        "score_cible": 0.560989,
+        "premiers_affiches": [
+          [
+            "1 - Fiches de fond/36-distinction-tables-masquees-gap-mcsp.md",
+            0.619
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-279.md",
+            0.597
+          ],
+          [
+            "2 - Constatations du laboratoire/2026-11-28-orientations-49-50.md",
+            0.586
+          ],
+          [
+            "4 - Dépôts extérieurs/veille-barriere-localite.md",
+            0.584
+          ],
+          [
+            "1 - Fiches de fond/34-gain-partage-simplexe-gap-mcsp.md",
+            0.583
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-103.md",
+            0.575
+          ],
+          [
+            "Concepts/Choisir le modèle de calcul.md",
+            0.572
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-131.md",
+            0.569
+          ],
+          [
+            "Concepts/Compter les solutions.md",
+            0.563
+          ],
+          [
+            "4 - Dépôts extérieurs/veille-hirahara-2018.md",
+            0.561
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-104.md",
+            0.557
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-176.md",
+            0.556
+          ]
+        ]
+      }
+    },
+    {
+      "cible": "veille-liu-pass-2020",
+      "sens": {
+        "rang": null,
+        "nombre_de_resultats": 0,
+        "cinq_premiers": [],
+        "ligne_cible": null
+      },
+      "atelier": {
+        "rang": 1,
+        "score_cible": 0.614623,
+        "premiers_affiches": [
+          [
+            "4 - Dépôts extérieurs/veille-liu-pass-2020.md",
+            0.615
+          ],
+          [
+            "1 - Fiches de fond/48-masses-des-profils-quadratiques-cubiques.md",
+            0.571
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-161.md",
+            0.559
+          ],
+          [
+            "4 - Dépôts extérieurs/veille-hirahara-2018.md",
+            0.557
+          ],
+          [
+            "1 - Fiches de fond/52-collisions-du-profil-cubique.md",
+            0.554
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-277.md",
+            0.553
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-131.md",
+            0.552
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-122.md",
+            0.544
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-188.md",
+            0.542
+          ],
+          [
+            "3 - Veille OpenAI Math/openai-math-282.md",
+            0.538
+          ],
+          [
+            "1 - Fiches de fond/03-preuves-naturelles.md",
+            0.537
+          ],
+          [
+            "Concepts/Borner les ressources nécessaires.md",
+            0.534
+          ]
+        ]
+      }
+    }
+  ]
+}

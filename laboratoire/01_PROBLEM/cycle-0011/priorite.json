@@ -1,0 +1,11 @@
+{
+  "pertinence": "Les deux écarts portent sur la totalité des DAG généraux du quotient au budget nN et majorent directement l’avantage de CYC-0009.",
+  "nouveaute": "Un masque quadratique sépare l’avantage dû à la répartition dans les classes et l’avantage qui demeure après la moyenne. Aucune priorité bibliographique revendiquée.",
+  "faisabilite": "Les lois et les pertes de budget sont vérifiables sur des espaces finis. La difficulté porte sur la répartition des fonctions distinctes quand m croît.",
+  "verifiabilite": "Les deux événements témoins donnent quatre probabilités et deux tailles. La négation exige une violation sur une queue de longueurs pour un couple fixé.",
+  "progres_attendu": "Obtenir un contrôle de l’un des deux écarts dans le régime m croissant, une preuve complète ou une obstruction qui précise le domaine d’un mécanisme.",
+  "temoin_de_progres": "Une inégalité avec budget et portée vérifiés, ou une paire de circuits avec leurs probabilités exactes et leurs quantificateurs.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations indépendantes pour l’ouverture. Cinq interventions restent disponibles en cas de reprise pour rédaction, contradiction, retour au rédacteur, formalisation et audit."
+}

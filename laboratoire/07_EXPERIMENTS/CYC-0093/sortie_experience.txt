@@ -1,0 +1,80 @@
+CYC-0093 · expérience du rédacteur ; Python 3.14.8
+
+=== C1 · Identité de la moyenne (lemme 3), par énumération de tous les tirages  (t = 0.0 s)
+  [OK] loi Bin(2m, ½) − m de l'accroissement, tirages indépendants — 1146 couples, 5 (r, Q)
+  [OK] φ_ξ entière et 1-lipschitzienne pour tout tirage
+  [OK] tirage équilibré : pas ±1 de probabilité π_r chacun — 5921 couples, r ≤ 5
+  [OK] tirage équilibré sur X = [r]^Q × [r]^Q : chaque tirage vaut D·P[Y − Y' ≥ R]
+
+=== C2 · Lemme de l'ensemble sans cycle élargi (lemme 1) et potentiels  (t = 0.5 s)
+  [OK] U(ψ) sans cycle pour ψ quelconque (ex aequo compris) — 150 instances
+  [OK] le potentiel est un cas particulier, et rang(I − M) ≥ |U| sur F_p (M admissible aléatoire)
+
+=== C3 · Queue ρ₂ (lemmes 5, 6, proposition 7, corollaire 9) : monotonie, encadrement, forme 1/12, tirages équilibrés  (t = 0.6 s)
+  [OK] identité ρ₂(m+1, R) − ρ₂(m, R) = ¼(P[S = m+R−1] − P[S = m+R]) ≥ 0 — 11627 couples (exact)
+  [OK] [flottant] e^{−R²/(m−R+1)}/(2√m) ≤ ρ₂ ≤ e^{−R²/m}, et formes sans facteur polynomial — 45150 couples, m ≤ 300
+  [OK] ρ ≥ 1/12 dès que m ≥ 8R² (tirage indépendant, et équilibré pour r ≤ 7, m ≤ 90) — 164 couples (m, R), R ≤ 4, exact
+  [OK] r = 2, m = 2, R = 1 : tirage équilibré 1/4 < 5/16 tirage indépendant
+  [OK] domination ρ_π ≥ ρ₂ pour 3 ≤ r ≤ 8, m ≤ 30 (conjecture au-delà) — 3255 triplets ; r = 2 : 15 violations sur 465
+  [OK] [flottant] corollaire O1 : ρ₂(⌈Q/6⌉, R)/5 ≥ e^{−12R²/Q}/(10√m) et forme e^{−48R²/Q}/10 — 3750 couples
+
+=== C4 · Bornes additive et locale (théorème 4, proposition 10) contre le plus grand ensemble sans cycle et la couverture par cliques  (t = 2.9 s)
+  [OK] ⌈additive⌉ ≤ plus grand sans cycle, ⌈locale⌉ ≤ plus grand sans cycle ≤ couverture — 220 X ; additive atteint 44, locale 100 ; c_X exact (lo = hi) dans 203
+  [OK] témoin « 1/36 » (r = 4, R = 3) : borne additive 27/128, arrondie à 1 = c_X
+  [OK] code ternaire de distance 2, R = 2 : borne locale = 36 = |K|(|K|−1)/2 (valeur acquise)
+
+=== C5 · Lemme de protection de la partition aléatoire (lemme 13), énumération exacte  (t = 3.0 s)
+  [OK] P[protégé | β] ≥ g(β−ρ)/g(β+ρ) (exact)
+  [OK] P[protégé] ≥ (g(Δ/4−ρ)/g(Δ/2+ρ))^{8ρ/Δ} ≥ N^{−8ρ/Δ} — 616 cas (x, Δ, ρ) sur 16 espaces, N ≤ 6 ; rapport minimal 1.826 pour ρ ≥ 1
+  [OK] diamètre des morceaux < Δ pour β < Δ/2
+
+=== C6 · Borne par partition (théorème 14) : espérance exacte contre ½·N^{−8(R−1)/⌈sQ⌉}·|Far_s|  (t = 3.5 s)
+  [OK] espérance exacte ≥ ½·N^{−8(R−1)/⌈sQ⌉}·|Far_s| — 34 cas (X, s, R) ; rapport minimal 1.000
+  [OK] espérance ≤ plus grand ensemble sans cycle (cohérence)
+  [OK] chaque réalisation donne un U(ψ) sans cycle
+
+=== C7 · Limites de la question 1, proposition 11 (cliques à distance propre R, copies, motif au-delà de 3R − 2)  (t = 3.6 s)
+  [OK] cliques de C(R, ⌊R/2⌋) étiquettes, distance propre R, tous les arcs (c_X = 1) — R = 2 à 7
+  [OK] g copies sans marquage : c_X = g exactement (sans cycle = couverture)
+  [OK] au-delà de 3R − 2 : voisinages sortants sans arc — 60 X
+  [OK] au-delà de 3R − 2 : c_X ≥ ⌈(√(8|U|+1) − 1)/4⌉
+  [OK] deux groupes : 2m étiquettes très éloignées, c_X = m
+
+=== C8 · Cube binaire recopié (propositions 18, 19) : renumérotation, et plafond de la moyenne aveugle  (t = 3.6 s)
+  [OK] dist ≤ R − 1 sur K équivaut à dist ≤ ⌈R/b⌉ − 1 sur {1, 2}^k (arcs et diagonale) — k = 2, 3 ; b = 2, 3
+  [OK] t = ½, k = 4 : borne additive ≤ N²·e^{−t²Q} et s'effondre ; c_X ∈ [37, 48] fixe — Q = 4 : 15.3 ; Q = 16 : 0.107 ; Q = 64 : 1.03e-07 ; Q = 256 : 7.96e-30
+
+=== C9 · Lemme de coupe (lemme 22) sur le graphe de Heawood et le double revêtement de Petersen  (t = 3.6 s)
+  [OK] BᵀB exact (2I + J ; J − A + 2I), accord ≤ M(2/r + σ₂/3), clauses mêlées ≥ γ₀(n − p)/6 — Heawood r=2: accord max 21/21; Heawood r=5: accord max 10/21; Heawood r=8: accord max 7/21; Petersen double r=4: accord max 23/30; Petersen double r=7: accord max 15/30
+
+=== C10 · Des positions aux étiquettes éloignées, et simplification de h (lemmes 23, 24)  (t = 7.2 s)
+  [OK] Σ dist ≥ ηQM ; occurrences éloignées ≥ (η − s)M ; h·|Far_s(X)| ≥ occurrences éloignées — 240 instances
+
+=== C11 · Un seul horaire de clause ; formule à clauses disjointes (propositions 30, 31)  (t = 7.2 s)
+  [OK] un seul horaire de clause : B' sans arc interne, matrice diagonale de rang |B'| (c_X = |B'|) — 80 X
+  [OK] clauses disjointes : équilibre tenu, q = 0, c = 0, E = log₂(2Qr) + 2n/r — n = 12 : E = 14.2 ; n = 30 : E = 16.8 ; n = 300 : E = 23.5 ; n = 30000 : E = 36.7
+
+=== C12 · Construction des horaires de la majoration (théorème 29) : équilibre et multiplicité h  (t = 12.2 s)
+  [OK] équilibre des variables et h ≤ T + 2 ≤ 9n/D + 9/N₀ + 3 — (r, Q, n) = (4, 2, 3000) : h = 107 ≤ T + 2 = 108 ; (r, Q, n) = (4, 2, 6000) : h = 212 ≤ T + 2 = 213 ; (r, Q, n) = (3, 3, 5000) : h = 65 ≤ T + 2 = 65 ; (r, Q, n) = (2, 4, 4000) : h = 143 ≤ T + 2 = 143 ; (r, Q, n) = (5, 2, 8000) : h = 118 ≤ T + 2 = 118
+
+=== C13 · [flottant] Évaluation des planchers et du majorant, théorèmes 26 à 29 (valeurs d'essai pour les constantes citées)  (t = 12.3 s)
+  [OK] constantes du théorème 15 du cycle 89 recalculées, et majorant avec h ≤ 9,03·n/D — A(16) = 2.63470, B(16) = 0.00879, κ₁ = 7.9305, κ₁/2 + 4,505/256 = 3.9828
+    ℓ = log₂ n | sans source θ/(32 ln2)(ln Λ)²/Λ | Arora (C_e = 1) 5θ/(2 ln2)·lnΛ/√Λ | Chang (β = 1/256) βθ/(8 ln2)(lnΛ)^{3/2}/√Λ | majorant 4λ²/√ℓ | implicite sans source
+    θ ≈ 0,0539 (2√2 + 0,01)
+      10 | 1.473e-04 | 4.785e-02 | 2.395e-05 | 1.250e+01 | 1.128e-03
+      16 | 6.147e-06 | 9.774e-03 | 6.251e-06 | 4.000e+00 | 3.896e-05
+      32 | 3.881e-10 | 7.766e-05 | 7.084e-08 | 6.250e-02 | 2.197e-09
+      64 | 3.676e-19 | 2.390e-09 | 3.096e-12 | 3.815e-06 | 2.045e-18
+     128 | 8.037e-38 | 1.118e-18 | 2.052e-21 | 3.553e-15 | 4.537e-37
+    θ = 1 − √2/3
+      10 | 1.446e-03 | 4.696e-01 | 2.350e-04 | 1.250e+01 | 7.528e-03
+      16 | 6.033e-05 | 9.593e-02 | 6.135e-05 | 4.000e+00 | 2.904e-04
+      32 | 3.809e-09 | 7.622e-04 | 6.953e-07 | 6.250e-02 | 1.853e-08
+      64 | 3.608e-18 | 2.346e-08 | 3.039e-11 | 3.815e-06 | 1.857e-17
+     128 | 7.888e-37 | 1.097e-17 | 2.014e-20 | 3.553e-15 | 4.281e-36
+  [OK] plancher implicite ≥ plancher explicite ; hypothèse sur n tenue ; majorant > plancher
+
+=== C14 · Obligation O1 : distance moyenne sous équilibre (lemme 8, corollaire 9), K exactement équilibrés  (t = 12.3 s)
+  [OK] K équilibré, r ≥ 3 : P[dist ≥ ⌈Q/6⌉] ≥ 1/5 — r = 3, Q = 24, |K| = 300 : fraction 0.997 ; r = 4, Q = 24, |K| = 300 : fraction 0.997 ; r = 5, Q = 30, |K| = 300 : fraction 0.997 ; r = 8, Q = 30, |K| = 320 : fraction 0.997
+
+Bilan : 0 échec(s) ; durée totale 12.7 s

@@ -1,0 +1,43 @@
+header nav a.lang {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  border: 1px solid #ffffff52;
+  border-radius: 2rem;
+  padding: 3px;
+  color: #fff;
+  text-decoration: none;
+  font: 600 12px/1.5 system-ui, sans-serif;
+  letter-spacing: .03em;
+  white-space: nowrap;
+  pointer-events: auto;
+}
+header nav a.lang:hover, header nav a.lang:focus-visible {
+  border-color: #fff;
+  text-decoration: none;
+  outline-offset: 3px;
+}
+.lang span {padding: 2px 8px; border-radius: inherit}
+.lang .on {color: #102f35; background: #daf6ea}
+.lang:hover .off, .lang:focus-visible .off {text-decoration: underline}
+.translation {display: block; font-size: .82rem; line-height: 1.4; margin-top: 6px}
+#entete .retour {display: flex; align-items: center; white-space: nowrap}
+.retour a.lang {margin-left: 12px}
+@media (max-width: 700px) {
+  header nav a.lang {font-size: 11px}
+  .lang span {padding: 2px 6px}
+  header:not(.top):not(#entete) nav a.lang {position: absolute; top: 17px; right: 4%}
+  .top-inner nav {height: 42px; min-height: 42px; gap: 12px}
+  .top-inner {padding-block: 6px}
+  #entete .retour {font-size: clamp(11px,3.2vw,13px)}
+  .retour a.lang {margin-left: 6px}
+  #entete {top: 6px}
+}
+@media(max-width: 419px) {
+  .top-inner nav {width: 100%; min-height: 34px; height: 34px}
+  .top-inner nav a.lang {margin-left: auto}
+  .top-inner {padding-top: 10px}
+}
+@media (max-width: 760px) {
+  #p-note.volet, #p-top.volet {top: 46px}
+}

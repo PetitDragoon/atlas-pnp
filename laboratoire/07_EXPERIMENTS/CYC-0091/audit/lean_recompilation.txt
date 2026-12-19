@@ -1,0 +1,78 @@
+# Recompilation de Pont.lean par l'auditeur, copie hors du dépôt (/tmp/session
+# SHA-256 source et noyau :
+ece70825e06f9b3588d92449cb869dcc795f406fa95c674e9b2d27a2a8adaefc  /tmp/session
+9544be237d91099efe1db8cb97d0c359fa13aa94f565e9972bfb8b63abbcb437  /local/Desktop/PNP/.outils/lean-4.24.0-darwin_aarch64/bin/lean
+# grep sorry|admit|native_decide|decide +kernel|^axiom|^import|implemented_by|extern|unsafe|opaque : 0 occurrence(s)
+# commande : lean -DwarningAsError=true Pont.lean ; mesures /usr/bin/time -l :
+      100.32 real       127.03 user        20.96 sys
+          2149351424  maximum resident set size
+          3703547160  peak memory footprint
+code 0
+# sortie (67 lignes #print axioms) :
+'Cyc91.phi_symetrise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.face_identite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.XX_certificat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.sigma_booleen' depends on axioms: [propext]
+'Cyc91.E1_propre' depends on axioms: [propext]
+'Cyc91.E2_propre' depends on axioms: [propext]
+'Cyc91.deux_pas_montants' depends on axioms: [propext]
+'Cyc91.parite_face' depends on axioms: [propext]
+'Cyc91.pi_nul' depends on axioms: [propext]
+'Cyc91.colorations_face' does not depend on any axioms
+'Cyc91.comptes' does not depend on any axioms
+'Cyc91.faces_cycles' does not depend on any axioms
+'Cyc91.deux_faces' does not depend on any axioms
+'Cyc91.liens_cycles' does not depend on any axioms
+'Cyc91.nb_coherentes' does not depend on any axioms
+'Cyc91.charge_totale' does not depend on any axioms
+'Cyc91.sumN_zero' depends on axioms: [propext]
+'Cyc91.sumN_add' depends on axioms: [propext, Quot.sound]
+'Cyc91.sumN_mul' depends on axioms: [propext]
+'Cyc91.sumN_le' depends on axioms: [propext, Quot.sound]
+'Cyc91.sumN_comm' depends on axioms: [propext, Quot.sound]
+'Cyc91.countP_sumN' depends on axioms: [propext, Quot.sound]
+'Cyc91.countP_flatMap' depends on axioms: [propext]
+'Cyc91.existe_nul' depends on axioms: [propext, Quot.sound]
+'Cyc91.coupe_norm' does not depend on any axioms
+'Cyc91.nbCoupe_norm' depends on axioms: [propext]
+'Cyc91.nbCoupe_perm' depends on axioms: [propext, Quot.sound]
+'Cyc91.chemin_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.coupe_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.coupe_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.hyp_coupe' depends on axioms: [propext, Quot.sound]
+'Cyc91.couples_impairs' does not depend on any axioms
+'Cyc91.hypCoupe_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.coupe_L1_petits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.coupe_L2_petits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.bord_dsym' does not depend on any axioms
+'Cyc91.parite_xor' does not depend on any axioms
+'Cyc91.charge_dsym' depends on axioms: [propext, Quot.sound]
+'Cyc91.countP_xor_le' depends on axioms: [propext, Quot.sound]
+'Cyc91.card_dsym' depends on axioms: [propext, Quot.sound]
+'Cyc91.parite_faux' does not depend on any axioms
+'Cyc91.rel_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.rel_symm' does not depend on any axioms
+'Cyc91.rel_trans' depends on axioms: [propext, Quot.sound]
+'Cyc91.un_pas_moins_un' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.connexe_de_parents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.axiome_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.parents_ok' does not depend on any axioms
+'Cyc91.parentsOK_spec' depends on axioms: [propext, Quot.sound]
+'Cyc91.relation_transitive_petits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.un_pas_moins_un_petits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.noyau_nul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.hyp_Int' depends on axioms: [propext, Quot.sound]
+'Cyc91.hyp_F3' depends on axioms: [propext]
+'Cyc91.F2_echoue' depends on axioms: [propext]
+'Cyc91.sumI_perm' depends on axioms: [propext, Quot.sound]
+'Cyc91.sumI_append' depends on axioms: [propext, Quot.sound]
+'Cyc91.sumI_flatMap' depends on axioms: [propext, Quot.sound]
+'Cyc91.sumI_add' depends on axioms: [propext, Quot.sound]
+'Cyc91.sumI_sub_const' depends on axioms: [propext, Quot.sound]
+'Cyc91.sumI_congr' does not depend on any axioms
+'Cyc91.q1c_lineaire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.q1c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.hyp_q1c' does not depend on any axioms
+'Cyc91.q1c_F2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc91.hyp_q1d' does not depend on any axioms
+'Cyc91.q1d_petits' depends on axioms: [propext, Classical.choice, Quot.sound]

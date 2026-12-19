@@ -1,0 +1,42 @@
+{
+  "cycle": "CYC-0075",
+  "periode": 6,
+  "lecture": "liaison 0 de A vers B",
+  "sites": 432,
+  "liaisons": 864,
+  "arcs_caches": 863,
+  "etat_bloque_au_plafond_douze": false,
+  "plus_court_depuis_P": 12,
+  "nombre_de_mouvements_douze_depuis_P": 781,
+  "plafond_exact_premier_mouvement": 12,
+  "cycles_caches_par_longueur": {
+    "6": 858,
+    "8": 1284,
+    "10": 10248,
+    "12": 43467
+  },
+  "variables": 864,
+  "clauses": {
+    "lecture": 1,
+    "quotas": 3456,
+    "cycles": 111714,
+    "total": 115171
+  },
+  "sha256_dimacs": "16f94f46a1356a0fbd8f20450dca19c2239d3dff3c8e1978108f3968a0d54f2c",
+  "trace_complete": {
+    "ajouts_rup": 313969,
+    "octets": 62488072,
+    "sha256": "243ac71992e601a7290c1c9846a3403460d53e7e717dd9f6ebd72e342409e075"
+  },
+  "certificat_archive": {
+    "ajouts_rup": 146626,
+    "clauses_initiales_citees": 11942,
+    "octets_xz": 5490160,
+    "sha256_xz": "56a22e0186071ecc194389a4dce577373941ec71ac21f64e8a98039fcec44fda"
+  },
+  "traces_independantes": {
+    "B": 255002,
+    "C": 261469
+  },
+  "connexite_au_plafond_douze": "non déterminée"
+}

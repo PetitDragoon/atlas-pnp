@@ -1,0 +1,9 @@
+m=4 n=3 mode=full tranche=0/1 max|D|=2 histo: 0:16720936 1:34680 2:21600 ; point max : {1} {0} {0} {} {0} {}
+paires canoniques : 40
+m=4 n=3 mode=red tranche=0/1 max|D|=2 histo: 0:11422 1:40 2:18 ; point max : {} {0} {} {0} {0} {1}
+paires canoniques : 40
+m=4 n=4 mode=red tranche=0/1 max|D|=2 histo: 0:123314 1:75 2:21 ; point max : {} {0} {} {0} {} {0} {0} {1}
+paires canoniques : 108
+m=5 n=3 mode=red tranche=0/1 max|D|=2 histo: 0:215666 1:118 2:36 ; point max : {} {0} {} {0} {0} {1}
+paires canoniques : 362
+m=6 n=3 mode=red tranche=0/1 max|D|=4 histo: 0:7971152 1:581 2:225 3:2 4:4 ; point max : {} {0} {0} {1} {0} {3}

@@ -1,0 +1,7 @@
+témoin I4 dims [4, 4] corps F_2 ; r = 3 termes ; 24 variables ; 6 poids de graduation
+  P_2 (degré <= 4) : 88 colonnes, 127 lignes, incompatible, 0.00s
+  P_3 (degré <= 6) : 1120 colonnes, 971 lignes, RÉSOLUBLE, 0.03s
+  certificat : 262 termes, degré max 6, vérifié par développement : True (0.00s)
+  témoin dual (Q_2) : support 27 monômes ; vérifié par force brute sur 46800 produits m*f, deg m <= 3 : True (0.17s)
+RESULTAT I4 F_2 D=6 (multiplicateurs 4)
+TEMPS 0.20

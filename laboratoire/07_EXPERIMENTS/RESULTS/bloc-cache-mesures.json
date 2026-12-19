@@ -1,0 +1,54 @@
+{
+  "historique/degres": {
+    "essais": 24,
+    "propositions": 24,
+    "blocs_confirmes": 24,
+    "max_noeuds_alloues_par_projection": 112,
+    "max_noeuds_du_support_final": 7,
+    "reussites_uniques_exactes": 24,
+    "blocs_confirmes_hors_cible": 0
+  },
+  "historique/portes": {
+    "essais": 24,
+    "propositions": 24,
+    "blocs_confirmes": 24,
+    "max_noeuds_alloues_par_projection": 112,
+    "max_noeuds_du_support_final": 7,
+    "reussites_uniques_exactes": 24,
+    "blocs_confirmes_hors_cible": 0
+  },
+  "irregulier/degres": {
+    "essais": 24,
+    "propositions": 6,
+    "blocs_confirmes": 0,
+    "max_noeuds_alloues_par_projection": 0,
+    "max_noeuds_du_support_final": 0,
+    "reussites_uniques_exactes": 0,
+    "blocs_confirmes_hors_cible": 0
+  },
+  "irregulier/portes": {
+    "essais": 24,
+    "propositions": 24,
+    "blocs_confirmes": 24,
+    "max_noeuds_alloues_par_projection": 116,
+    "max_noeuds_du_support_final": 7,
+    "reussites_uniques_exactes": 24,
+    "blocs_confirmes_hors_cible": 0
+  },
+  "decor_seul/degres": {
+    "essais": 24,
+    "propositions": 9,
+    "blocs_confirmes": 0,
+    "max_noeuds_alloues_par_projection": 0,
+    "max_noeuds_du_support_final": 0,
+    "essais_avec_annonce_confirmee": 0
+  },
+  "decor_seul/portes": {
+    "essais": 24,
+    "propositions": 0,
+    "blocs_confirmes": 0,
+    "max_noeuds_alloues_par_projection": 0,
+    "max_noeuds_du_support_final": 0,
+    "essais_avec_annonce_confirmee": 0
+  }
+}

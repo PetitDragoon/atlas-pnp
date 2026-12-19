@@ -1,0 +1,25 @@
+<!-- Vérification bibliographique du 29 novembre 2026 par une session GPT-6.2 Astra avec recherche web, rendue après le lancement de l'audit. La direction et l'auditeur n'ont relu aucune de ces sources. -->
+
+# CYC-0078 · Sources des énoncés externes
+
+## 1. Énoncé G · Gap Label Cover
+
+**Barto–Bulín–Krokhin–Opršal, JACM 2021, théorème 5.7** (**5.8** dans arXiv v3). Il existe \(C_1,C_2>0\) tels que, pour tout \(\varepsilon>0\) et tout entier \(N\ge C_1\varepsilon^{-C_2}\), \(\mathrm{GLC}_{1,\varepsilon}(N)\) est NP-dur. Les définitions 3.8 et 5.6 du JACM précisent la promesse. Sur un graphe biparti \(U,V\), chaque arête \(e=uv\) porte une application totale \(\pi_e:[r]\to[\ell]\), avec \(1\le r,\ell\le N\). L’arête est satisfaite si \(\pi_e(a_v)=a_u\). La valeur est la fraction maximale d’arêtes satisfaites par un étiquetage. Pour \(0<\varepsilon<1\), il faut distinguer valeur \(1\) et valeur \(\le\varepsilon\). On peut donc fixer \(N\) indépendamment de l’instance. [JACM, texte lu](https://pure-oai.bham.ac.uk/ws/portalfiles/portal/209062513/3457606.pdf) · [arXiv v3, texte lu](https://arxiv.org/pdf/1811.00970)
+
+Le **théorème 4** d’Arora–Lund–Motwani–Sudan–Szegedy, dans le manuscrit des auteurs, donne \(\mathrm{NP}=\bigcup_{c>0}\mathrm{PCP}(c\log n,q)\) pour un entier constant \(q\), avec complétude parfaite. BBKO citent également Arora–Safra. Le **théorème 1.1** de Raz donne, pour un jeu à deux joueurs en un tour dont les alphabets de réponses ont un produit de tailles \(s\ge2\), \(w(G^{\otimes k})\le W(w(G))^{k/\log_2 s}\), où \(W(z)<1\) pour \(z<1\). C’est l’amplification utilisée pour atteindre \(\varepsilon\). [ALMSS, texte lu](https://people.seas.harvard.edu/~madhusudan/papers/1992/almss-journ.pdf) · [Arora–Safra, texte lu](https://www.cs.umd.edu/users/gasarch/TOPICS/pcp/AS.pdf) · [Raz, texte lu](https://doi.org/10.1137/S0097539795280895)
+
+## 2. Critère de choix borné
+
+**BBKO, corollaire 5.12 du JACM** (**5.13** dans arXiv v3). Soit un gabarit fixé de structures relationnelles finies de même signature, \(A\to B\), et \(\mathcal M=\mathrm{Pol}(A,B)\). Supposons qu’une constante \(k\) et une application \(I\) associent à chaque \(f\in\mathcal M^{(m)}\) un ensemble \(I(f)\subseteq[m]\) de taille au plus \(k\). Si, pour toute \(\pi:[m]\to[n]\), on a \(\pi(I(f))\cap I(f^\pi)\ne\varnothing\), alors \(\mathrm{PCSP}(A,B)\) est NP-dur. Les arités sont positives (définition 2.20). Le choix \(\pi=\mathrm{id}\) impose la non-vacuité. Le lemme 5.11 utilise la probabilité \(1/k^2\) dans la preuve. [JACM, texte lu](https://pure-oai.bham.ac.uk/ws/portalfiles/portal/209062513/3457606.pdf) · [arXiv v3, texte lu](https://arxiv.org/pdf/1811.00970#page=32)
+
+## 3. Statut de \(\mathrm{PCSP}(R,\mathrm{NAE}_4)\) sans négations ni constantes
+
+**Preuve de NP-dureté publiée ou prépubliée en 2026 pour ce couple, à permutation ou complément global près — non trouvé.** Brandts–Živný, **théorème 10** (ICALP 2021), s’applique directement à \(R=(1\text{-in-}4)\cup\{0011\}\). Le tuple ajouté ayant poids pair, leur conclusion est que l’algorithme combiné BLP+AIP ne résout pas ce PCSP. [Brandts–Živný, texte lu](https://drops.dagstuhl.de/storage/00lipics/lipics-vol198-icalp2021/LIPIcs.ICALP.2021.121/LIPIcs.ICALP.2021.121.pdf#page=6)
+
+**Daoud, KTH 2026.** Le résumé dénombre 165 classes quaternaires *promise-useful*, 382 *promise-useless* et six non classées. Texte intégral, tableau numéroté des six classes et correspondance de \(R\) avec les numéros 3, 5 ou 6 — **non trouvé**. [DiVA, résumé indexé lu](https://kth.diva-portal.org/smash/latest.jsf?fs=false&language=en&p=236) · [Essays.se, reprise du résumé, seconde main](https://www.essays.se/essay/fcbca25e1f/)
+
+**Fixation unilatérale après normalisation, sans pliage — non trouvé.** Austrin–Håstad–Martinsson, **théorème 2.15** de la version intégrale, concluent à la NP-dureté du problème plié, avec ou sans idempotence, si chaque polymorphisme admet une affectation partielle de taille uniformément bornée forçant \(1\). Le pliage exige \(f(\bar x)=\overline{f(x)}\). Ici, vérification directe, le OU binaire envoie deux tuples de \(R\) sur un tuple de poids 1 à 3. Ce polymorphisme est déjà idempotent et viole le pliage. [AHM, définition 2.13 et théorème 2.15, texte lu](https://arxiv.org/pdf/2511.21450#page=12)
+
+Sans pliage, **BBKO, proposition 5.16**, suffit si un homomorphisme de minions mène à un minion booléen où, pour chaque fonction, un même ensemble borné force \(0\) à zéros et \(1\) à uns. **AGH, théorème 4.7**, exige des polymorphismes pliés d’arité essentielle bornée et un prédicat fort utilisant tout le domaine à chaque position. **Brandts–Wrochna–Živný, corollaire 4.2**, exige une intersection des choix le long de toute chaîne de mineurs de longueur fixée. [BBKO, texte lu](https://pure-oai.bham.ac.uk/ws/portalfiles/portal/209062513/3457606.pdf) · [AGH, texte lu](https://www.csc.kth.se/~johanh/sat52sicomp.pdf) · [BWŽ, texte lu](https://www.cs.ox.ac.uk/people/standa.zivny/publications/bwz21toct-preprint.pdf)
+
+Aucun complément de mémoire.

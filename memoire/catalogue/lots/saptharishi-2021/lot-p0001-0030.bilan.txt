@@ -1,0 +1,9 @@
+59 lignes ; énoncés numérotés couverts 18/24
+ligne 21 (Definition 2.1 (Arithmetic circuits and formulas)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 22 (Definition 2.2 (Algebraic Branching Program)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 23 (width of the ABP) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 24 (depth) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 27 (Constant depth circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 29 (exponentiation gates) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 35 (Iterated-Matrix-Multiplication polynomial) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 46 ([degré syntaxique d’un circuit booléen]) : code MSC 68Q05 inexistant, remplacé par ?

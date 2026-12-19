@@ -1,0 +1,4 @@
+94 lignes ; énoncés numérotés couverts 15/18
+ligne 47 (term unification) : code MSC 68T15 inexistant, remplacé par ?
+ligne 48 (most general unifier) : code MSC 68T15 inexistant, remplacé par ?
+ligne 49 (Lemma 2.5.2) : code MSC 68T15 inexistant, remplacé par ?

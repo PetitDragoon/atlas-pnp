@@ -1,0 +1,6 @@
+  aleatoire 0 : r=1 : force brute 0, recherche 0, egaux True ; r=2 : force brute 0, recherche 0, egaux True | brute 174.9 s, recherche 0.0 s -> OK
+  plantee r=2 (867, 1076) : r=1 : force brute 0, recherche 0, egaux True ; r=2 : force brute 3, recherche 3, egaux True | brute 198.5 s, recherche 0.0 s -> OK
+  plantee r=2 (48, 472) : r=1 : force brute 0, recherche 0, egaux True ; r=2 : force brute 1, recherche 1, egaux True | brute 156.0 s, recherche 0.0 s -> OK
+  plantee r=1 (1044,) : r=1 : force brute 1, recherche 1, egaux True ; r=2 : force brute 182, recherche 182, egaux True | brute 117.6 s, recherche 0.1 s -> OK
+VERDICT paires3 : OK
+python3 -B controles.py paires3  471.60s user 5.77s system 73% cpu 10:47.29 total

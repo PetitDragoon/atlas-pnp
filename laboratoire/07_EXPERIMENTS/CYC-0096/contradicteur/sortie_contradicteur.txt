@@ -1,0 +1,357 @@
+Fri Dec 11 19:24:22 CET 2026
+== Formats non carrés et corps non premiers : transport + témoin, sur tenseurs aléatoires, W plongé, sommes dégénérées, rang 2
+  Q [2, 3, 4] aléatoire : cas A, aplatissement [[0, 1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 99 termes ; témoin L : 0 violation sur 807576 couples (m, J), deg m ≤ 5
+  Q [2, 3, 4] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 696 termes ; témoin L : 0 violation sur 807576 couples (m, J), deg m ≤ 5
+  Q [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2] : certificat de degré ≤ 9 : False
+  Q [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [2, 3, 4] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [3, 3, 2] aléatoire : cas A, aplatissement [[0], [1, 2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 135 termes ; témoin L : 0 violation sur 366282 couples (m, J), deg m ≤ 5
+  Q [3, 3, 2] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 692 termes ; témoin L : 0 violation sur 366282 couples (m, J), deg m ≤ 5
+  Q [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1] : certificat de degré ≤ 9 : False
+  Q [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [3, 3, 2] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  Q [2, 2, 2, 3] aléatoire : cas A, aplatissement [[0, 1], [2, 3]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 147 termes ; témoin L : 0 violation sur 11536800 couples (m, J), deg m ≤ 7
+  Q [2, 2, 2, 3] W plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 544 termes
+  Q [2, 2, 2, 3] W₄ plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 4688 termes
+  Q [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 1, 2, 2] : certificat de degré ≤ 12 : False
+  Q [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2, 2] : certificat de degré ≤ 12 : False
+  Q [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2, 2] : certificat de degré ≤ 12 : False
+  Q [2, 2, 2, 3] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F2 [2, 3, 4] aléatoire : cas A, aplatissement [[0, 1], [2]] ; certificat transporté : somme = 1 True, degré 6 (borne 6), 22 termes
+  F2 [2, 3, 4] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 6 (borne 6), 21 termes
+  F2 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F2 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1] : certificat de degré ≤ 9 : False
+  F2 [2, 3, 4] somme dégénérée de 3 : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 6 (borne 6), 18 termes
+  F2 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 1, 2] : certificat de degré ≤ 9 : False
+  F2 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 1, 1] : certificat de degré ≤ 9 : False
+  F2 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F2 [2, 3, 4] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F2 [3, 3, 2] aléatoire : cas A, aplatissement [[0], [1, 2]] ; certificat transporté : somme = 1 True, degré 6 (borne 6), 29 termes
+  F2 [3, 3, 2] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 6 (borne 6), 36 termes
+  F2 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F2 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 1, 1] : certificat de degré ≤ 9 : False
+  F2 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 1, 1] : certificat de degré ≤ 9 : False
+  F2 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1] : certificat de degré ≤ 9 : False
+  F2 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F2 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1] : certificat de degré ≤ 9 : False
+  F2 [3, 3, 2] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F2 [2, 2, 2, 3] aléatoire : cas A, aplatissement [[0, 1], [2, 3]] ; certificat transporté : somme = 1 True, degré 8 (borne 8), 34 termes
+  F2 [2, 2, 2, 3] W plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 8 (borne 8), 18 termes
+  F2 [2, 2, 2, 3] W₄ plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 8 (borne 8), 164 termes
+  F2 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1, 2] : certificat de degré ≤ 12 : False
+  F2 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 1, 2, 2] : certificat de degré ≤ 12 : False
+  F2 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1, 2] : certificat de degré ≤ 12 : False
+  F2 [2, 2, 2, 3] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 1, 2, 2] : certificat de degré ≤ 12 : False
+  F3 [2, 3, 4] aléatoire : cas A, aplatissement [[0, 1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 33 termes ; témoin L : 0 violation sur 807576 couples (m, J), deg m ≤ 5
+  F3 [2, 3, 4] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 138 termes ; témoin L : 0 violation sur 807576 couples (m, J), deg m ≤ 5
+  F3 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F3 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2] : certificat de degré ≤ 9 : False
+  F3 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2] : certificat de degré ≤ 9 : False
+  F3 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 1, 2] : certificat de degré ≤ 9 : False
+  F3 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2] : certificat de degré ≤ 9 : False
+  F3 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F3 [2, 3, 4] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2] : certificat de degré ≤ 9 : False
+  F3 [3, 3, 2] aléatoire : cas A, aplatissement [[0], [1, 2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 61 termes ; témoin L : 0 violation sur 366282 couples (m, J), deg m ≤ 5
+  F3 [3, 3, 2] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 412 termes ; témoin L : 0 violation sur 366282 couples (m, J), deg m ≤ 5
+  F3 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1] : certificat de degré ≤ 9 : False
+  F3 [3, 3, 2] somme dégénérée de 3 : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 138 termes
+  F3 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2] : certificat de degré ≤ 9 : False
+  F3 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F3 [3, 3, 2] somme dégénérée de 3 : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 320 termes
+  F3 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F3 [3, 3, 2] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1] : certificat de degré ≤ 9 : False
+  F3 [2, 2, 2, 3] aléatoire : cas A, aplatissement [[0, 1], [2, 3]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 61 termes ; témoin L : 0 violation sur 11536800 couples (m, J), deg m ≤ 7
+  F3 [2, 2, 2, 3] W plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 113 termes
+  F3 [2, 2, 2, 3] W₄ plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 376 termes
+  F3 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F3 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 1, 2, 2] : certificat de degré ≤ 12 : False
+  F3 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1, 2] : certificat de degré ≤ 12 : False
+  F3 [2, 2, 2, 3] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F4 [2, 3, 4] aléatoire : cas A, aplatissement [[0, 1], [2]] ; certificat transporté : somme = 1 True, degré 6 (borne 6), 67 termes
+  F4 [2, 3, 4] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 6 (borne 6), 60 termes
+  F4 [2, 3, 4] somme dégénérée de 3 : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 6 (borne 6), 21 termes
+  F4 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [2, 3, 4] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [3, 3, 2] aléatoire : cas A, aplatissement [[0], [1, 2]] ; certificat transporté : somme = 1 True, degré 6 (borne 6), 29 termes
+  F4 [3, 3, 2] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 6 (borne 6), 60 termes
+  F4 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1] : certificat de degré ≤ 9 : False
+  F4 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [3, 3, 2] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F4 [2, 2, 2, 3] aléatoire : cas A, aplatissement [[0, 1], [2, 3]] ; certificat transporté : somme = 1 True, degré 8 (borne 8), 46 termes
+  F4 [2, 2, 2, 3] W plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 8 (borne 8), 76 termes
+  F4 [2, 2, 2, 3] W₄ plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 8 (borne 8), 44 termes
+  F4 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F4 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 1, 2] : certificat de degré ≤ 12 : False
+  F4 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F4 [2, 2, 2, 3] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F5 [2, 3, 4] aléatoire : cas A, aplatissement [[0, 1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 39 termes ; témoin L : 0 violation sur 807576 couples (m, J), deg m ≤ 5
+  F5 [2, 3, 4] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 388 termes ; témoin L : 0 violation sur 807576 couples (m, J), deg m ≤ 5
+  F5 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [2, 3, 4] somme dégénérée de 3 : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 118 termes
+  F5 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [2, 3, 4] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [3, 3, 2] aléatoire : cas A, aplatissement [[0], [1, 2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 75 termes ; témoin L : 0 violation sur 366282 couples (m, J), deg m ≤ 5
+  F5 [3, 3, 2] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 28 termes ; témoin L : 0 violation sur 366282 couples (m, J), deg m ≤ 5
+  F5 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [3, 3, 2] somme dégénérée de 3 : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 458 termes
+  F5 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [3, 3, 2] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F5 [2, 2, 2, 3] aléatoire : cas A, aplatissement [[0, 1], [2, 3]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 82 termes ; témoin L : 0 violation sur 11536800 couples (m, J), deg m ≤ 7
+  F5 [2, 2, 2, 3] W plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 622 termes
+  F5 [2, 2, 2, 3] W₄ plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 2220 termes
+  F5 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F5 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F5 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F5 [2, 2, 2, 3] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F9 [2, 3, 4] aléatoire : cas A, aplatissement [[0, 1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 63 termes ; témoin L : 0 violation sur 807576 couples (m, J), deg m ≤ 5
+  F9 [2, 3, 4] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 536 termes ; témoin L : 0 violation sur 807576 couples (m, J), deg m ≤ 5
+  F9 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [2, 3, 4] somme dégénérée de 3 : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 201 termes
+  F9 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [2, 3, 4] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [3, 3, 2] aléatoire : cas A, aplatissement [[0], [1, 2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 87 termes ; témoin L : 0 violation sur 366282 couples (m, J), deg m ≤ 5
+  F9 [3, 3, 2] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 478 termes ; témoin L : 0 violation sur 366282 couples (m, J), deg m ≤ 5
+  F9 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1] : certificat de degré ≤ 9 : False
+  F9 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [3, 3, 2] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F9 [2, 2, 2, 3] aléatoire : cas A, aplatissement [[0, 1], [2, 3]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 90 termes ; témoin L : 0 violation sur 11536800 couples (m, J), deg m ≤ 7
+  F9 [2, 2, 2, 3] W plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 492 termes
+  F9 [2, 2, 2, 3] W₄ plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 1352 termes
+  F9 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 1, 2, 2] : certificat de degré ≤ 12 : False
+  F9 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F9 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 1, 2] : certificat de degré ≤ 12 : False
+  F9 [2, 2, 2, 3] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [1, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F1000003 [2, 3, 4] aléatoire : cas A, aplatissement [[0, 1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 147 termes ; témoin L : 0 violation sur 807576 couples (m, J), deg m ≤ 5
+  F1000003 [2, 3, 4] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 696 termes ; témoin L : 0 violation sur 807576 couples (m, J), deg m ≤ 5
+  F1000003 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [2, 3, 4] somme dégénérée de 3 : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 696 termes
+  F1000003 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [2, 3, 4] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [2, 3, 4] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [3, 3, 2] aléatoire : cas A, aplatissement [[0], [1, 2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 147 termes ; témoin L : 0 violation sur 366282 couples (m, J), deg m ≤ 5
+  F1000003 [3, 3, 2] W plongé : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 696 termes ; témoin L : 0 violation sur 366282 couples (m, J), deg m ≤ 5
+  F1000003 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [3, 3, 2] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [3, 3, 2] somme dégénérée de 3 : cas B, regroupement [[0], [1], [2]] ; certificat transporté : somme = 1 True, degré 9 (borne 9), 696 termes
+  F1000003 [3, 3, 2] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2] : certificat de degré ≤ 9 : False
+  F1000003 [2, 2, 2, 3] aléatoire : cas A, aplatissement [[0, 1], [2, 3]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 147 termes ; témoin L : 0 violation sur 11536800 couples (m, J), deg m ≤ 7
+  F1000003 [2, 2, 2, 3] W plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 696 termes
+  F1000003 [2, 2, 2, 3] W₄ plongé : cas B, regroupement [[0, 3], [1], [2]] ; certificat transporté : somme = 1 True, degré 12 (borne 12), 4688 termes
+  F1000003 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F1000003 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F1000003 [2, 2, 2, 3] somme dégénérée de 3 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2, 2] : certificat de degré ≤ 12 : False
+  F1000003 [2, 2, 2, 3] rang exactement 2 : aplatissements ≤ 2, aucune contraction vers W trouvée ; solveur sur la réduction concise [2, 2, 2, 2] : certificat de degré ≤ 12 : False
+== Solveur gradué exact (lemme 1.2), petits formats, hors générateur
+  F2 [2, 2, 2] W tourné : certificat en degré 6 : True, en degré 9 : True → D = 6 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 6
+  F2 [2, 2, 2] rang 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 1
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 3] aléatoire 2×2×3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 3] rang 2, 2×2×3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 2] aléatoire 2×2×2 nº 1 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 3] somme dégénérée 2×2×3 nº 1 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 2] aléatoire 2×2×2 nº 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 3] somme dégénérée 2×2×3 nº 2 : certificat en degré 6 : True, en degré 9 : True → D = 6 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 6
+  F2 [2, 2, 2] aléatoire 2×2×2 nº 3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 1
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 3] somme dégénérée 2×2×3 nº 3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 1
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 2] aléatoire 2×2×2 nº 4 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 3] somme dégénérée 2×2×3 nº 4 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 2] aléatoire 2×2×2 nº 5 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 3] somme dégénérée 2×2×3 nº 5 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 2] aléatoire 2×2×2 nº 6 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F2 [2, 2, 3] somme dégénérée 2×2×3 nº 6 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F3 [2, 2, 2] W tourné : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F3 [2, 2, 2] rang 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 1
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F3 [2, 2, 3] aléatoire 2×2×3 : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 3
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F3 [2, 2, 3] rang 2, 2×2×3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F3 [2, 2, 2] aléatoire 2×2×2 nº 1 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F3 [2, 2, 3] somme dégénérée 2×2×3 nº 1 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F3 [2, 2, 2] aléatoire 2×2×2 nº 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F3 [2, 2, 3] somme dégénérée 2×2×3 nº 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F3 [2, 2, 2] aléatoire 2×2×2 nº 3 : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F3 [2, 2, 3] somme dégénérée 2×2×3 nº 3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F3 [2, 2, 2] aléatoire 2×2×2 nº 4 : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F3 [2, 2, 3] somme dégénérée 2×2×3 nº 4 : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F3 [2, 2, 2] aléatoire 2×2×2 nº 5 : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F3 [2, 2, 3] somme dégénérée 2×2×3 nº 5 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F3 [2, 2, 2] aléatoire 2×2×2 nº 6 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F3 [2, 2, 3] somme dégénérée 2×2×3 nº 6 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 1
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 2] W tourné : certificat en degré 6 : True, en degré 9 : True → D = 6 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 6
+  F4 [2, 2, 2] rang 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 3] aléatoire 2×2×3 : certificat en degré 6 : True, en degré 9 : True → D = 6 ; aplat. max 3
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 6
+  F4 [2, 2, 3] rang 2, 2×2×3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 2] aléatoire 2×2×2 nº 1 : certificat en degré 6 : True, en degré 9 : True → D = 6 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 6
+  F4 [2, 2, 3] somme dégénérée 2×2×3 nº 1 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 2] aléatoire 2×2×2 nº 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 3] somme dégénérée 2×2×3 nº 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 2] aléatoire 2×2×2 nº 3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 3] somme dégénérée 2×2×3 nº 3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 2] aléatoire 2×2×2 nº 4 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 3] somme dégénérée 2×2×3 nº 4 : certificat en degré 6 : True, en degré 9 : True → D = 6 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 6
+  F4 [2, 2, 2] aléatoire 2×2×2 nº 5 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 3] somme dégénérée 2×2×3 nº 5 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 2] aléatoire 2×2×2 nº 6 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F4 [2, 2, 3] somme dégénérée 2×2×3 nº 6 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 2] W tourné : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F5 [2, 2, 2] rang 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 3] aléatoire 2×2×3 : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 3
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F5 [2, 2, 3] rang 2, 2×2×3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 2] aléatoire 2×2×2 nº 1 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 3] somme dégénérée 2×2×3 nº 1 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 2] aléatoire 2×2×2 nº 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 3] somme dégénérée 2×2×3 nº 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 2] aléatoire 2×2×2 nº 3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 3] somme dégénérée 2×2×3 nº 3 : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F5 [2, 2, 2] aléatoire 2×2×2 nº 4 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 3] somme dégénérée 2×2×3 nº 4 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 2] aléatoire 2×2×2 nº 5 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 3] somme dégénérée 2×2×3 nº 5 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 2] aléatoire 2×2×2 nº 6 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F5 [2, 2, 3] somme dégénérée 2×2×3 nº 6 : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F9 [2, 2, 2] W tourné : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F9 [2, 2, 2] rang 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 3] aléatoire 2×2×3 : certificat en degré 6 : False, en degré 9 : True → D = 9 ; aplat. max 3
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang > 2 ; D prédit 9
+  F9 [2, 2, 3] rang 2, 2×2×3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 2] aléatoire 2×2×2 nº 1 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 3] somme dégénérée 2×2×3 nº 1 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 2] aléatoire 2×2×2 nº 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 3] somme dégénérée 2×2×3 nº 2 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 2] aléatoire 2×2×2 nº 3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 3] somme dégénérée 2×2×3 nº 3 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 2] aléatoire 2×2×2 nº 4 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 3] somme dégénérée 2×2×3 nº 4 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 2] aléatoire 2×2×2 nº 5 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 3] somme dégénérée 2×2×3 nº 5 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 2] aléatoire 2×2×2 nº 6 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+  F9 [2, 2, 3] somme dégénérée 2×2×3 nº 6 : certificat en degré 6 : False, en degré 9 : False → D = > 9 ; aplat. max 2
+    classement indépendant (mineur 3 × 3 ou contraction trouvée) : rang ≤ 2 ; D prédit ∞
+== Rang 3 sur 𝔽₂ mais 2 sur 𝔽₄ : tranches I et C (polynôme caractéristique x² + x + 1)
+  rangs des tranches s·M1 + t·M2 sur 𝔽₂ : [(1, 0, 2), (0, 1, 2), (1, 1, 2)] → aucun rang 1, donc rang sur 𝔽₂ ≥ 3
+  décomposition en deux termes sur 𝔽₄ trouvée : True (premier terme ([1, 2], [1, 2], [3, 1])) → rang 2 sur 𝔽̄₂, pas de certificat
+  solveur sur 𝔽₂ : certificat en degré 6 : False, en degré 9 : False
+  forme normale vers W : None
+== Avec axiomes de corps x² = x sur 𝔽₂ (hypothèse « variables libres » retirée), même tenseur
+  avec x² = x : certificat (réduit multilinéaire) dès deg m + 3 ≤ 5
+== Caractéristique 2 : minorant 2d sans graduation (tous les multiplicateurs de degré ≤ d − 1)
+  F2 [2, 3, 4] aléatoire : certificat de degré ≤ 5 (multiplicateurs quelconques de degré ≤ 2, 4560 colonnes) : False
+  F2 [3, 3, 2] aléatoire : certificat de degré ≤ 5 (multiplicateurs quelconques de degré ≤ 2, 2754 colonnes) : False
+  F4 [2, 3, 4] aléatoire : certificat de degré ≤ 5 (multiplicateurs quelconques de degré ≤ 2, 4560 colonnes) : False
+  F4 [3, 3, 2] aléatoire : certificat de degré ≤ 5 (multiplicateurs quelconques de degré ≤ 2, 2754 colonnes) : False
+== Nécessité de l'équilibrage dans le transport : certificat de W déséquilibré par une syzygie de Koszul
+  regroupement [[0, 3], [1], [2]] ; certificat de W déséquilibré : somme 1 True, degré 9, équilibré False
+  transport du certificat équilibré : degré 12 ; du déséquilibré : somme 1 True, degré 14 (> 3d = 12 : la graduation est nécessaire)
+VERDICT : OK (89.1 s)
+real 89.19
+user 86.19
+sys 0.80

@@ -1,0 +1,9 @@
+G_{4,4} : 46 sommets, p = 1000003, |H| = 108 (premier, ordre premier à p : décision exacte)
+d=1 : orbites de taille d = 6, inconnues = 7, lignes ajoutées = 46, rang = 6, arène = 6, réfutation = non  [0.0 s]
+d=2 : orbites de taille d = 144, inconnues = 151, lignes ajoutées = 270, rang = 81, arène = 150, réfutation = non  [0.0 s]
+d=3 : orbites de taille d = 4009, inconnues = 4160, lignes ajoutées = 6336, rang = 3391, arène = 7092, réfutation = non  [0.0 s]
+d=4 : orbites de taille d = 106341, inconnues = 110501, lignes ajoutées = 172387, rang = 90629, arène = 293543, réfutation = non  [0.2 s]
+d=5 : orbites de taille d = 2308312, inconnues = 2418813, lignes ajoutées = 4466322, rang = 2229710, arène = 8779938, réfutation = non  [9.9 s]
+DESIGN de degré 5 sur F_1000003 : 4645361 équations revérifiées, 0 fausses ; lambda(vide) = 1
+RÉSULTAT : d_NS >= 6 sur F_1000003 (certificat : design invariant vérifié)
+[16.9 s]

@@ -1,0 +1,199 @@
+CYC-0082 · explorateur C · relevé brut (2 décembre 2026)
+Programmes : laboratoire/07_EXPERIMENTS/CYC-0082/c/ · solveurs CaDiCaL et Kissat (Homebrew) · Python 3, bibliothèque standard
+Les réponses « aucun » reposent sur les solveurs, sauf mention d'un recontrôle. Les témoins sont recontrôlés par énumération directe des 6^n matrices.
+
+== recompte.py (R2, majorité) ==
+arité 3 : 5 ensembles de lignes minimaux ; symétries pliées et idempotentes : 7 ; unates : 7 ; recontrôle direct : True (0.0 s)
+arité 4 : 36 ensembles de lignes minimaux ; symétries pliées et idempotentes : 56 ; unates : 52 ; recontrôle direct : True (0.0 s)
+arité 5 : 471 ensembles de lignes minimaux ; symétries pliées et idempotentes : 1046 ; unates : 851 ; recontrôle direct : True (5.1 s)
+   exemple non unate (table de vérité, x = 0..31) : 01010000010001001101110111110101 · sens par coordonnée : [1, -1, -1, None, 1]
+   nombre de coordonnées non monotones parmi les non unates : {1: 75, 3: 60, 2: 60}
+majorité d'arité 3 : symétrie
+majorité d'arité 5 : symétrie
+majorité d'arité 7 : symétrie
+majorité d'arité 9 : pas une symétrie · effectifs {'00111': 1, '01011': 1, '01100': 3, '01101': 0, '10001': 2, '10010': 2}, poids des lignes [4, 4, 4, 4, 4]
+majorité d'arité 11 : pas une symétrie · effectifs {'00111': 1, '01011': 1, '01100': 3, '01101': 1, '10001': 2, '10010': 3}, poids des lignes [5, 5, 5, 5, 5]
+majorité d'arité 13 : pas une symétrie · effectifs {'00111': 1, '01011': 1, '01100': 3, '01101': 2, '10001': 2, '10010': 4}, poids des lignes [6, 6, 6, 6, 6]
+majorité d'arité 15 : pas une symétrie · effectifs {'00111': 1, '01011': 1, '01100': 3, '01101': 3, '10001': 2, '10010': 5}, poids des lignes [7, 7, 7, 7, 7]
+
+== enumere.py 6 ==
+arité 6 : 46816 symétries, dont 33496 unates (118 s)
+
+== contraintes.py (nombre de clauses après retrait des clauses sous-sumées) ==
+arité 5 : 355 · arité 6 : 4380 · arité 7 : 41461 · arité 8 : 337638 · arité 9 : 2508535
+
+== mesures.py (énumération complète, arités 5 et 6) ==
+
+Énumération complète · arité 5 · 1046 fonctions
+  I_p0.5    min 1.0000 (f = ffff0000)  max 2.8750 (f = e9696968)
+  M_p0.5    min 0.3750 (f = fee8e880)  max 1.0000 (f = ffff0000)
+  I_p0.25   min 1.0000 (f = ffff0000)  max 2.6797 (f = e9696968)
+  M_p0.25   min 0.2109 (f = fee8e880)  max 1.0000 (f = ffff0000)
+  I_p0.1    min 0.2430 (f = fee8e880)  max 2.9686 (f = d5555554)
+  M_p0.1    min 0.0486 (f = fee8e880)  max 1.0000 (f = ffff0000)
+  I_sh      min 1.0000 (f = fffcc000)  max 2.6000 (f = e9696968)
+  M_sh      min 0.2000 (f = fee8e880)  max 1.0000 (f = ffff0000)
+  N_u0.1    min 1.0000 (f = ffff0000)  max 5.0000 (f = fffe8000)
+  N_u0.2    min 1.0000 (f = ffff0000)  max 5.0000 (f = ffe8e800)
+  N_u0.3    min 1.0000 (f = ffff0000)  max 5.0000 (f = fee8e880)
+  N_sh0.1   min 1.0000 (f = ffff0000)  max 5.0000 (f = fffe8000)
+  N_sh0.2   min 1.0000 (f = ffff0000)  max 5.0000 (f = fee8e880)
+  N_sh0.3   min 0.0000 (f = fee8e880)  max 5.0000 (f = f7717110)
+
+Sous-ensemble non unate · arité 5 · 195 fonctions
+  I_p0.5    min 1.7500 (f = ff533500)  max 2.8750 (f = e9696968)
+  M_p0.5    min 0.3750 (f = fee4d880)  max 0.8750 (f = e9696968)
+  I_p0.25   min 1.2422 (f = fee4d880)  max 2.6797 (f = e9696968)
+  M_p0.25   min 0.2578 (f = fee4d880)  max 0.6953 (f = fd7d4140)
+  I_p0.1    min 0.4734 (f = fee4d880)  max 2.3438 (f = e9696968)
+  M_p0.1    min 0.1062 (f = fee4d880)  max 0.8362 (f = fd7d4140)
+  I_sh      min 1.1333 (f = fee4d880)  max 2.6000 (f = e9696968)
+  M_sh      min 0.2333 (f = fee4d880)  max 0.7333 (f = fd7d4140)
+  N_u0.1    min 4.0000 (f = fcc33cc0)  max 5.0000 (f = ff533500)
+  N_u0.2    min 3.0000 (f = fdaaaa40)  max 5.0000 (f = ff533500)
+  N_u0.3    min 2.0000 (f = ff533500)  max 5.0000 (f = fee4d880)
+  N_sh0.1   min 4.0000 (f = fcc33cc0)  max 5.0000 (f = ff533500)
+  N_sh0.2   min 2.0000 (f = ff533500)  max 5.0000 (f = fee4d880)
+  N_sh0.3   min 0.0000 (f = fee4d880)  max 5.0000 (f = e9696968)
+  (0 s)
+
+Énumération complète · arité 6 · 46816 fonctions
+  I_p0.5    min 1.0000 (f = ffffffff00000000)  max 3.0000 (f = e969696969696968)
+  M_p0.5    min 0.3750 (f = fffcfcc0fcc0c000)  max 1.0000 (f = ffffffff00000000)
+  I_p0.25   min 1.0000 (f = ffffffff00000000)  max 3.0000 (f = e969696969696968)
+  M_p0.25   min 0.2109 (f = fffcfcc0fcc0c000)  max 1.0000 (f = ffffffff00000000)
+  I_p0.1    min 0.2430 (f = fffefee8e8808000)  max 3.3620 (f = d555555555555554)
+  M_p0.1    min 0.0486 (f = fee8e880fee8e880)  max 1.0000 (f = ffffffff00000000)
+  I_sh      min 1.0000 (f = ffffffff00000000)  max 3.0000 (f = d555aaaaaaaa5554)
+  M_sh      min 0.2000 (f = fffcfcc0fcc0c000)  max 1.0000 (f = ffffffff00000000)
+  N_u0.1    min 1.0000 (f = ffffffff00000000)  max 6.0000 (f = ffffff7171000000)
+  N_u0.2    min 1.0000 (f = ffffffff00000000)  max 6.0000 (f = fffefee8e8808000)
+  N_u0.3    min 1.0000 (f = ffffffff00000000)  max 5.0000 (f = fffdfcc0fcc04000)
+  N_sh0.1   min 1.0000 (f = ffffffff00000000)  max 6.0000 (f = ffff7f1717010000)
+  N_sh0.2   min 1.0000 (f = ffffffff00000000)  max 6.0000 (f = fff5ddd4d4445000)
+  N_sh0.3   min 0.0000 (f = fffdfcc0fcc04000)  max 6.0000 (f = fd7d7d7d41414140)
+
+Sous-ensemble non unate · arité 6 · 13320 fonctions
+  I_p0.5    min 1.6250 (f = ffffff5335000000)  max 3.0000 (f = e969696969696968)
+  M_p0.5    min 0.3750 (f = fffcfc30f3c0c000)  max 0.9375 (f = e969696969696968)
+  I_p0.25   min 1.2422 (f = fffcfc70f1c0c000)  max 3.0000 (f = e969696969696968)
+  M_p0.25   min 0.2578 (f = fffcfc30f3c0c000)  max 0.8477 (f = fff77ff710011000)
+  I_p0.1    min 0.4734 (f = fff4ccc0fcccd000)  max 3.0000 (f = e969696969696968)
+  M_p0.1    min 0.1062 (f = fff0ccc0fcccf000)  max 0.9181 (f = fff77ff710011000)
+  I_sh      min 1.1333 (f = fff4fcccccc0d000)  max 3.0000 (f = d555aaaaaaaa5554)
+  M_sh      min 0.2333 (f = fffcfc30f3c0c000)  max 0.8667 (f = fff77ff710011000)
+  N_u0.1    min 3.0000 (f = fffdaaaaaaaa4000)  max 6.0000 (f = ffffff5335000000)
+  N_u0.2    min 1.0000 (f = fff77ff710011000)  max 5.0000 (f = ffff553333550000)
+  N_u0.3    min 1.0000 (f = ffffff5335000000)  max 5.0000 (f = fffcfc70f1c0c000)
+  N_sh0.1   min 3.0000 (f = ffff553553550000)  max 6.0000 (f = ffff771f07110000)
+  N_sh0.2   min 1.0000 (f = ffffff5335000000)  max 6.0000 (f = ff7f717171710100)
+  N_sh0.3   min 0.0000 (f = fffcfc70f1c0c000)  max 6.0000 (f = fd7d7d7d41414140)
+  2-à-1 (arité 6 → 3), Sel = {Inf_u ≥ 0.1} : Sel vide pour 0 fonctions ; min Pr[pi(Sel f) ∩ Sel(f^pi) ≠ ∅] = 1.000 (f = ffffffff00000000, |Sel| = 1) ; max |Sel| = 6
+  2-à-1 (arité 6 → 3), Sel = {Inf_u ≥ 0.2} : Sel vide pour 0 fonctions ; min Pr[pi(Sel f) ∩ Sel(f^pi) ≠ ∅] = 0.600 (f = f777777171111110, |Sel| = 3) ; max |Sel| = 6
+  2-à-1 (arité 6 → 3), Sel = {Inf_sh ≥ 0.1} : Sel vide pour 0 fonctions ; min Pr[pi(Sel f) ∩ Sel(f^pi) ≠ ∅] = 1.000 (f = ffffffff00000000, |Sel| = 1) ; max |Sel| = 6
+  2-à-1 (arité 6 → 3), Sel = {Inf_sh ≥ 0.2} : Sel vide pour 0 fonctions ; min Pr[pi(Sel f) ∩ Sel(f^pi) ≠ ∅] = 0.800 (f = fff7f77551101000, |Sel| = 2) ; max |Sel| = 6
+  (102 s)
+
+== extremes.py (dichotomies SAT, arités 5 à 7) ==
+minmax arité 5 : k = 3 classes, soit influence maximale 0.3750 ; témoin recontrôlé par énumération directe : True
+   influences uniformes du témoin : [0.375, 0.375, 0.375, 0.375, 0.375] (totale 1.8750) ; unate : True
+   table (hex, bit x = f(x)) : 8e08ef8e
+maxtot arité 5 : k = 23 classes, soit influence totale 2.8750 ; témoin recontrôlé par énumération directe : True
+   influences uniformes du témoin : [0.875, 0.875, 0.125, 0.125, 0.875] (totale 2.8750) ; unate : False
+   table (hex, bit x = f(x)) : e6669998
+maxmin arité 5 : k = 3 classes, soit influence minimale 0.3750 ; témoin recontrôlé par énumération directe : True
+   influences uniformes du témoin : [0.375, 0.375, 0.375, 0.375, 0.375] (totale 1.8750) ; unate : True
+   table (hex, bit x = f(x)) : 8e08ef8e
+minmax arité 6 : k = 6 classes, soit influence maximale 0.3750 ; témoin recontrôlé par énumération directe : True
+   influences uniformes du témoin : [0.375, 0.375, 0.375, 0.375, 0.375, 0.0] (totale 1.8750) ; unate : False
+   table (hex, bit x = f(x)) : efe8e808efe8e808
+maxtot arité 6 : k = 48 classes, soit influence totale 3.0000 ; témoin recontrôlé par énumération directe : True
+   influences uniformes du témoin : [0.0625, 0.9375, 0.9375, 0.0625, 0.0625, 0.9375] (totale 3.0000) ; unate : False
+   table (hex, bit x = f(x)) : bc3c3c3cc3c3c3c2
+maxmin arité 6 : k = 4 classes, soit influence minimale 0.2500 ; témoin recontrôlé par énumération directe : True
+   influences uniformes du témoin : [0.25, 0.625, 0.25, 0.25, 0.25, 0.25] (totale 1.8750) ; unate : True
+   table (hex, bit x = f(x)) : 80c8c8ecc8ececfe
+minmax arité 7 : k = 10 classes, soit influence maximale 0.3125 ; témoin recontrôlé par énumération directe : True
+   influences uniformes du témoin : [0.3125, 0.25, 0.3125, 0.25, 0.3125, 0.3125, 0.25] (totale 2.0000) ; unate : True
+   table (hex, bit x = f(x)) : b2fa22f230ba0000ffffa2f3b0bba0b2
+maxtot arité 7 : k = 97 classes, soit influence totale 3.0312 ; témoin recontrôlé par énumération directe : True
+   influences uniformes du témoin : [0.0312, 0.0312, 0.9688, 0.9688, 0.0312, 0.0312, 0.9688] (totale 3.0312) ; unate : False
+   table (hex, bit x = f(x)) : 8ff00ff00ff00ff0f00ff00ff00ff00e
+maxmin arité 7 : k = 10 classes, soit influence minimale 0.3125 ; témoin recontrôlé par énumération directe : True
+   influences uniformes du témoin : [0.3125, 0.3125, 0.3125, 0.3125, 0.3125, 0.3125, 0.3125] (totale 2.1875) ; unate : True
+   table (hex, bit x = f(x)) : b2fb20b220b20020fbffb2fbb2fb20b2
+
+
+== deux_a_un.py 6 ==
+
+Toutes les symétries : arité 6, 46816 fonctions, 15 couplages
+  loi uniforme, delta = 0.1 : Sel vide pour 0 ; max |Sel| = 6 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 1.000 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.200 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.200
+  loi uniforme, delta = 0.2 : Sel vide pour 0 ; max |Sel| = 6 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 0.600 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.200 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.200
+  loi uniforme, delta = 0.3 : Sel vide pour 0 ; max |Sel| = 5 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 0.200 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.200 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.200
+  loi Shapley, delta = 0.1 : Sel vide pour 0 ; max |Sel| = 6 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 1.000 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.200 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.200
+  loi Shapley, delta = 0.2 : Sel vide pour 0 ; max |Sel| = 6 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 0.800 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.200 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.200
+  loi Shapley, delta = 0.3 : Sel vide pour 486 ; max |Sel| = 6 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 0.600 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.200 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.200
+(78 s)
+
+
+== deux_a_un.py 8 30 ==
+témoins SAT : 30 ; recontrôle direct des 10 premiers : True
+
+Témoins SAT + X_{n-3} : arité 8, 31 fonctions, 105 couplages
+  loi uniforme, delta = 0.1 : Sel vide pour 0 ; max |Sel| = 7 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 1.000 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.457 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.457
+  loi uniforme, delta = 0.2 : Sel vide pour 0 ; max |Sel| = 7 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 0.971 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.457 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.457
+  loi uniforme, delta = 0.3 : Sel vide pour 0 ; max |Sel| = 5 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 0.286 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.562 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.562
+  loi Shapley, delta = 0.1 : Sel vide pour 0 ; max |Sel| = 8 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 1.000 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.457 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.457
+  loi Shapley, delta = 0.2 : Sel vide pour 0 ; max |Sel| = 8 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 0.971 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.562 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.562
+  loi Shapley, delta = 0.3 : Sel vide pour 0 ; max |Sel| = 6 ; min Pr[pi(Sel) ∩ Sel(f^pi) ≠ ∅] = 0.886 ; min_i Pr[Inf_pi(i) ≥ 0.05] = 0.562 ; min_i Pr[Inf_pi(i) ≥ 0.1] = 0.562
+(56 s)
+
+
+== xnor3.py (famille X_k) ==
+Famille X_k : vérification finie sur les 63 parties T et les 216 triplets : True
+  k = 1 (arité 4) : pliée True, idempotente True, unate False, énumération directe True ; influences uniformes [0.75, 0.75, 0.75, 0.25] (totale 2.5000) ; Shapley totale 2.0000, max 0.5000
+  k = 2 (arité 5) : pliée True, idempotente True, unate False, énumération directe True ; influences uniformes [0.875, 0.875, 0.875, 0.125, 0.125] (totale 2.8750) ; Shapley totale 2.6000, max 0.6000
+  k = 3 (arité 6) : pliée True, idempotente True, unate False, énumération directe True ; influences uniformes [0.9375, 0.9375, 0.9375, 0.0625, 0.0625, 0.0625] (totale 3.0000) ; Shapley totale 3.0000, max 0.6667
+  k = 4 (arité 7) : pliée True, idempotente True, unate False, énumération directe True ; influences uniformes [0.9688, 0.9688, 0.9688, 0.0312, 0.0312, 0.0312, 0.0312] (totale 3.0312) ; Shapley totale 3.2857, max 0.7143
+  k = 5 (arité 8) : pliée True, idempotente True, unate False, énumération directe True ; influences uniformes [0.9844, 0.9844, 0.9844, 0.0156, 0.0156, 0.0156, 0.0156, 0.0156] (totale 3.0312) ; Shapley totale 3.5000, max 0.7500
+  k = 6 (arité 9) : pliée True, idempotente True, unate False, énumération directe None ; influences uniformes [0.9922, 0.9922, 0.9922, 0.0078, 0.0078, 0.0078, 0.0078, 0.0078, 0.0078] (totale 3.0234) ; Shapley totale 3.6667, max 0.7778
+
+== symétries cycliques (cegar.py N cyclique) ==
+arité 5 : témoin (Maj5) · arité 7 : témoin (Maj7) · arité 9 : aucune (3 tours) · arité 11 : aucune (89 tours, 60 s, CaDiCaL)
+arité 13 : non conclu (arrêt à 600 s, 150 tours)
+m = 9 : aucune symétrie cyclique (CEGAR, 1 s) ; 1550 clauses, 29 variables ; insatisfiabilité recontrôlée par DPLL Python : True (0 s)
+coeur.py 11 : recontrôle DPLL Python non conclu en 900 s (l'absence à l'arité 11 repose sur CaDiCaL seul)
+
+== orbite.py 5 16 (obstruction à une orbite) ==
+m = 5 : pas d'obstruction à une orbite
+m = 6 : x = 111000, décalages pour x (0, 3, 3, 0, 3), pour ¬x (0, 3, 3, 0, 3)
+m = 7 : pas d'obstruction à une orbite
+m = 8 : x = 11110000, décalages pour x (0, 4, 4, 0, 4), pour ¬x (0, 4, 4, 0, 4)
+m = 9 : pas d'obstruction à une orbite
+m = 10 : x = 1111100000, décalages pour x (0, 5, 5, 0, 5), pour ¬x (0, 5, 5, 0, 5)
+m = 11 : pas d'obstruction à une orbite
+m = 12 : x = 111111000000, décalages pour x (0, 6, 6, 0, 6), pour ¬x (0, 6, 6, 0, 6)
+m = 13 : pas d'obstruction à une orbite
+m = 14 : x = 11111110000000, décalages pour x (0, 7, 7, 0, 7), pour ¬x (0, 7, 7, 0, 7)
+m = 15 : pas d'obstruction à une orbite
+m = 16 : x = 1111111100000000, décalages pour x (0, 8, 8, 0, 8), pour ¬x (0, 8, 8, 0, 8)
+
+== familles.py (compositions de majorités) ==
+Maj3 (arité 3) : symétrie
+Maj5 (arité 5) : symétrie
+Maj7 (arité 7) : symétrie
+Maj3∘Maj3 (arité 9) : non, matrice 01011 10010 01100 01100 10010 10001 10001 01101 00111
+Maj3∘Maj5 (arité 15) : non, matrice 10001 10001 01011 01101 00111 01101 01101 10010 10010 10010 10010 01100 01100 01101 01101
+Maj5∘Maj3 (arité 15) : non, matrice 01100 10010 01101 01100 00111 10001 01011 01011 01100 10001 01100 10010 10010 10010 10010
+Maj7∘Maj3 (arité 21) : non, matrice 01100 01100 01011 01100 01100 01011 10001 01101 10001 01011 10010 00111 00111 10010 00111 10001 01100 10010 10010 10010 01011
+
+(Maj3∘Maj7, arité 21 : non conclu en 600 s ; arité 27 non essayée)
+
+== requete9.py (requêtes ponctuelles, arité 8) ==
+maxtot K = 195 (influence totale ≥ 3,047) : non conclu (Kissat arrêté à 1 500 s). X_5 donne 194 classes (3,03125).
+minmax K = 19 : TÉMOIN (6 s) ; matrice violée (SAT indépendant) : None ; énumération directe : True
+   influences : [0.2969, 0.2969, 0.2969, 0.2969, 0.2656, 0.0156, 0.2656, 0.2656] totale 2.0 · unate True
+   table : 8000f8880000f888eca0fca8eca0fca8eac0fac8eac0fac8eee0ffffeee0fffe
+minmax K = 18 (influence max ≤ 0,281) : non conclu (CaDiCaL arrêté à 600 s)
+maxmin K = 20 (toutes les influences ≥ 0,3125) : interrompu sans réponse
+Note : unité K = classes d'arêtes pivots modulo le pliage ; influence = K / 2^(n-2).

@@ -1,0 +1,12 @@
+{
+  "_mode_d_emploi": "Réglages propres au coffre PNP. Les clés absentes prennent les valeurs par défaut de pipeline/reglages.py.",
+  "coffre": "../Second cerveau PNP",
+  "nom_obsidian": "Second cerveau PNP",
+  "titre": "Atelier du second cerveau",
+  "surtitre": "P contre NP",
+  "dossiers_ouvrages": [],
+  "dossier_concepts": "_aucun",
+  "_pourquoi_dossier_concepts": "Les 20 concepts PNP sont des étiquettes larges (jusqu'à 367 fiches sur 430). Les laisser compter comme voisins communs supprimerait tous les ponts cachés : ils sont donc traités comme des notes de navigation dès que leur degré est aberrant.",
+  "pilier": "^[1-4] - ",
+  "port": 8773
+}

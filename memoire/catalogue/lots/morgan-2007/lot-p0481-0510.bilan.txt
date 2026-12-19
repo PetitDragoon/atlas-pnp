@@ -1,0 +1,2 @@
+85 lignes ; énoncés numérotés couverts 34/34
+ligne 71 (Remark 19.29) : code MSC MISSING inexistant, remplacé par ?

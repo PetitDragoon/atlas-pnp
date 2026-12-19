@@ -1,0 +1,17 @@
+n = 4, N = 16, p + t = 10, coût maximal = 7
+j=0: |E|=6, rho=0.8333, nu(exist iness)=1.0000, Delta=0.9990, kappa=0 (0.0000), borne classes=0.9990, part classes pleines=0.0000, frag minterme=0.0000 <= log2|E|/N=0.1616, sphère=1.0000
+      S=11: nu(B_h)=1.0000, E chi=+1.0000 ; S=111: nu(B_h)=1.0000, E chi=+1.0000  [identité E chi = somme sur B_h vérifiée]
+j=1: |E|=70, rho=0.5429, nu(exist iness)=1.0000, Delta=0.9932, kappa=0 (0.0000), borne classes=0.9962, part classes pleines=0.0000, frag minterme=0.0000 <= log2|E|/N=0.3831, sphère=0.9143
+      S=11: nu(B_h)=0.7714, E chi=+0.7714 ; S=111: nu(B_h)=1.0000, E chi=+1.0000  [identité E chi = somme sur B_h vérifiée]
+j=2: |E|=526, rho=0.2890, nu(exist iness)=1.0000, Delta=0.9502, kappa=0 (0.0000), borne classes=0.9772, part classes pleines=0.0000, frag minterme=0.0000 <= log2|E|/N=0.5649, sphère=0.8669
+      S=11: nu(B_h)=0.6350, E chi=+0.5437 ; S=111: nu(B_h)=0.8327, E chi=+0.7567  [identité E chi = somme sur B_h vérifiée]
+j=3: |E|=3000, rho=0.0773, nu(exist iness)=0.2820, Delta=0.7104, kappa=0 (0.0000), borne classes=0.9331, part classes pleines=0.0000, frag minterme=0.1893 <= log2|E|/N=0.7219, sphère=0.8247
+      S=11: nu(B_h)=0.6480, E chi=+0.3493 ; S=111: nu(B_h)=0.7213, E chi=+0.4133  [identité E chi = somme sur B_h vérifiée]
+j=4: |E|=13624, rho=0.0188, nu(exist iness)=0.0691, Delta=0.4398, kappa=0 (0.0000), borne classes=0.7680, part classes pleines=0.0000, frag minterme=0.3911 <= log2|E|/N=0.8584, sphère=0.7798
+      S=11: nu(B_h)=0.4783, E chi=+0.1967 ; S=111: nu(B_h)=0.5564, E chi=+0.2272  [identité E chi = somme sur B_h vérifiée]
+j=5: |E|=37808, rho=0.0068, nu(exist iness)=0.0249, Delta=0.1895, kappa=0 (0.0000), borne classes=0.4156, part classes pleines=0.0000, frag minterme=0.6687 <= log2|E|/N=0.9504, sphère=0.6397
+      S=11: nu(B_h)=0.2662, E chi=+0.0817 ; S=111: nu(B_h)=0.3110, E chi=+0.0918  [identité E chi = somme sur B_h vérifiée]
+j=6: |E|=62816, rho=0.0041, nu(exist iness)=0.0150, Delta=0.0193, kappa=1600/1963 (0.8151), borne classes=0.0411, part classes pleines=0.0000, frag minterme=0.9618 <= log2|E|/N=0.9962, sphère=0.3981
+      S=11: nu(B_h)=0.0362, E chi=+0.0056 ; S=111: nu(B_h)=0.0352, E chi=+0.0097  [identité E chi = somme sur B_h vérifiée]
+j=7: |E|=65536, rho=0.0039, nu(exist iness)=0.0144, Delta=0.0000, kappa=1 (1.0000), borne classes=0.0000, part classes pleines=1.0000, frag minterme=1.0000 <= log2|E|/N=1.0000, sphère=0.0415
+      S=11: nu(B_h)=0.0000, E chi=+0.0000 ; S=111: nu(B_h)=0.0000, E chi=+0.0000  [identité E chi = somme sur B_h vérifiée]

@@ -1,0 +1,8 @@
+Cible E5 sur F_2^4 ; valeurs aux points 0..15 : [0, 1, 1, 1, 0, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 2]
+  r=1 : 36720 termes testes, 0 ecriture(s) ; r=2 : 36720 images Q(g), 0 ecriture(s) ; 0.3 s
+  r=3 : 36720 termes g1, 674160840 images, 8690400 paires candidates (8690400 liees, 0 hors du span), jokers nuls 0, replis exacts 0 ; 0 ecriture(s) ; 131.3 s
+Niveau r=1 : 0 ecriture(s)
+Niveau r=2 : 0 ecriture(s)
+Niveau r=3 : 0 ecriture(s)
+Temps total 131.9 s
+python3 -B executer.py E5 3  1278.61s user 10.82s system 977% cpu 2:11.93 total

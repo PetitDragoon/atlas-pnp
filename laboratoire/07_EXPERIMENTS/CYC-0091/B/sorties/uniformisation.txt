@@ -1,0 +1,6 @@
+N = 1 : formules = énoncé pour G_{2,1} (20 arêtes, attendu (2k+1)(2r+2) = 20)
+N = 2 : formules = énoncé pour G_{3,2} (42 arêtes, attendu (2k+1)(2r+2) = 42)
+N = 3 : formules = énoncé pour G_{4,3} (72 arêtes, attendu (2k+1)(2r+2) = 72)
+N = 4 : formules = énoncé pour G_{5,4} (110 arêtes, attendu (2k+1)(2r+2) = 110)
+N = 5 : formules = énoncé pour G_{6,5} (156 arêtes, attendu (2k+1)(2r+2) = 156)
+N = 6 : formules = énoncé pour G_{7,6} (210 arêtes, attendu (2k+1)(2r+2) = 210)

@@ -1,0 +1,66 @@
+{
+  "initial/original": {
+    "essais": 24,
+    "resultats_exacts": 24,
+    "blocs_attendus": 24,
+    "blocs_confirmes": 24,
+    "blocs_supplementaires": 0,
+    "propositions": 318
+  },
+  "initial/recable": {
+    "essais": 24,
+    "resultats_exacts": 24,
+    "blocs_attendus": 24,
+    "blocs_confirmes": 24,
+    "blocs_supplementaires": 0,
+    "propositions": 342
+  },
+  "decor_seul": {
+    "essais": 24,
+    "resultats_exacts": 24,
+    "blocs_attendus": 0,
+    "blocs_confirmes": 0,
+    "blocs_supplementaires": 0,
+    "propositions": 86
+  },
+  "autre_cablage": {
+    "essais": 24,
+    "resultats_exacts": 24,
+    "blocs_attendus": 24,
+    "blocs_confirmes": 24,
+    "blocs_supplementaires": 0,
+    "propositions": 126
+  },
+  "leurre": {
+    "essais": 24,
+    "resultats_exacts": 24,
+    "blocs_attendus": 0,
+    "blocs_confirmes": 0,
+    "blocs_supplementaires": 0,
+    "propositions": 126
+  },
+  "reserve/original": {
+    "essais": 8,
+    "resultats_exacts": 8,
+    "blocs_attendus": 8,
+    "blocs_confirmes": 8,
+    "blocs_supplementaires": 0,
+    "propositions": 105
+  },
+  "reserve/recable": {
+    "essais": 8,
+    "resultats_exacts": 8,
+    "blocs_attendus": 8,
+    "blocs_confirmes": 8,
+    "blocs_supplementaires": 0,
+    "propositions": 113
+  },
+  "deux_compteurs": {
+    "essais": 1,
+    "resultats_exacts": 1,
+    "blocs_attendus": 2,
+    "blocs_confirmes": 2,
+    "blocs_supplementaires": 0,
+    "propositions": 12
+  }
+}

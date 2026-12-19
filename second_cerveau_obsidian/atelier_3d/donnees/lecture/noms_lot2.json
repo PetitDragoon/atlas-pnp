@@ -1,0 +1,62 @@
+[
+ {
+  "id": 1,
+  "nom": "Physique statistique, couplages et glace Ih",
+  "description": "Veille de physique statistique (amas FK, modèles de spins, percolation) et de graphes (couplages, degrés prescrits, Ramsey) transférée à la glace Ih et aux cercles de lampes. Groupe large, nom de compromis ; en bordure, constatations sur la glace.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-223.md",
+   "3 - Veille OpenAI Math/openai-math-131.md",
+   "3 - Veille OpenAI Math/openai-math-113.md",
+   "3 - Veille OpenAI Math/openai-math-215.md",
+   "3 - Veille OpenAI Math/openai-math-216.md",
+   "3 - Veille OpenAI Math/openai-math-157.md",
+   "3 - Veille OpenAI Math/openai-math-213.md",
+   "3 - Veille OpenAI Math/openai-math-120.md",
+   "3 - Veille OpenAI Math/openai-math-170.md",
+   "3 - Veille OpenAI Math/openai-math-228.md",
+   "2 - Constatations du laboratoire/2026-11-28-glace-borne-quadratique-sites-ternaires.md",
+   "2 - Constatations du laboratoire/2026-11-28-glace-minimum-huit-periode-quatre.md",
+   "2 - Constatations du laboratoire/2026-11-28-glace-apres-propagation.md"
+  ]
+ },
+ {
+  "id": 7,
+  "nom": "Géométrie riemannienne, immersions et plongements",
+  "description": "Veille de géométrie différentielle et métrique : géodésiques, immersions isométriques, formes symplectiques, ensembles nodaux, plongements à distorsion bornée ; appuis locaux dispersés, groupe assez hétérogène. En bordure, isopérimétrie du tore, points fixes hamiltoniens, relation de Chow.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-344.md",
+   "3 - Veille OpenAI Math/openai-math-094.md",
+   "3 - Veille OpenAI Math/openai-math-342.md",
+   "3 - Veille OpenAI Math/openai-math-350.md",
+   "3 - Veille OpenAI Math/openai-math-302.md",
+   "3 - Veille OpenAI Math/openai-math-084.md",
+   "3 - Veille OpenAI Math/openai-math-334.md",
+   "3 - Veille OpenAI Math/openai-math-098.md",
+   "3 - Veille OpenAI Math/openai-math-333.md",
+   "3 - Veille OpenAI Math/openai-math-331.md",
+   "3 - Veille OpenAI Math/openai-math-354.md",
+   "3 - Veille OpenAI Math/openai-math-053.md",
+   "3 - Veille OpenAI Math/openai-math-347.md"
+  ]
+ },
+ {
+  "id": 8,
+  "nom": "Homotopie stable et détecteur du tore",
+  "description": "Veille de topologie (homotopie chromatique, variétés de dimension quatre, conjecture de Quillen) donnant des certificats d’algèbre linéaire au détecteur du tore de CYC-0030 et CYC-0021. Hétérogène : s’y mêlent Ramsey euclidien, tenseurs et, en bordure, billard et quotient affine.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-310.md",
+   "3 - Veille OpenAI Math/openai-math-311.md",
+   "3 - Veille OpenAI Math/openai-math-172.md",
+   "3 - Veille OpenAI Math/openai-math-305.md",
+   "3 - Veille OpenAI Math/openai-math-379.md",
+   "3 - Veille OpenAI Math/openai-math-293.md",
+   "3 - Veille OpenAI Math/openai-math-320.md",
+   "3 - Veille OpenAI Math/openai-math-321.md",
+   "3 - Veille OpenAI Math/openai-math-191.md",
+   "3 - Veille OpenAI Math/openai-math-319.md",
+   "3 - Veille OpenAI Math/openai-math-316.md",
+   "3 - Veille OpenAI Math/openai-math-150.md",
+   "3 - Veille OpenAI Math/openai-math-313.md"
+  ]
+ }
+]

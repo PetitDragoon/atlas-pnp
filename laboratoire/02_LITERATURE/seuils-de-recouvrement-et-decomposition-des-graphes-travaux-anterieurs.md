@@ -1,0 +1,24 @@
+# Seuils de recouvrement et décomposition des graphes · Travaux antérieurs employés
+
+Liste établie d’après les bibliographies des manuscrits et les passages où chacun emploie les travaux. [M1, p. 11](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Graph-Decompositions-at-the-Integral-Expectation-Threshold-October-5-2026/graph-threshold-decompositions.pdf#page=11) · [M2, p. 11 et suiv.](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Integral-and-fractional-expectation-thresholds-are-equivalent-September-23-2026/paper.pdf#page=11) · [M3, p. 9 et suiv.](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Talagrands-discrete-convexity-conjecture-September-23-2026/paper.pdf#page=9)
+
+[Revenir à la fiche de la famille 175](../../fiches/openai-math-175/README.md)
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| Ruben Ascoli, Xiaoyu He, Jinyoung Park et Michel Talagrand, *A reformulation of the discrete Convexity Conjecture via k-thresholds* | 2026 | M1 [1], p. 3, 8 et 11. La scission par dégénérescence, les centres d’étoiles et le partage par parité sont adaptés à la partition. | à verser |
+| OpenAI, *Talagrand’s discrete-convexity conjecture* | 2026 | M1 [6], p. 2–3. La couverture à densité inchangée fournit le théorème 2.1, puis le corollaire sur une copie contenue dans une union. | [fiche 175, M3](../../fiches/openai-math-175/README.md) |
+| Wassily Hoeffding, *Probability inequalities for sums of bounded random variables* | 1963 | M1 [4], p. 6. L’inégalité borne la probabilité d’échec des tests portant sur les voisinages. | à verser |
+| Philip Hall, *On representatives of subsets* | 1935 | M1 [3], p. 6. Le critère de couplage fournit des représentants distincts parmi les sommets utilisables. | à verser |
+| Jinyoung Park et Huy Tuan Pham, *On a conjecture of Talagrand on selector processes and a consequence on positive empirical processes* | 2024 | M2 [13], p. 3–4. Le choix de fragments minimaux entre dans l’estimation simultanée aux différentes échelles. | à verser |
+| Huy Tuan Pham, *A sharp version of Talagrand’s selector process conjecture and an application to rounding fractional covers* | 2025 | M2 [15], p. 3–4 et 8. Les tours de fragments et la distribution du poids d’un motif entre ses sommets relient sélection et couverture. | à verser |
+| Witold Bednorz, Rafał Martynek et Rafał Meller, *The suprema of selector processes with the application to positive infinitely divisible processes* | 2022 | M2 [2], p. 3–4. Les troncatures maximales servent à choisir les fragments qui vérifient les inégalités à toutes les échelles. | à verser |
+| Quentin Dubroff, Jeff Kahn et Jinyoung Park, *Note on a conjecture of Talagrand: expectation thresholds vs. fractional expectation thresholds* | 2024 | M2 [4], p. 8. Le passage d’une estimation de sélection à un arrondi de la couverture reprend leur démarche. | à verser |
+| Chen Li, *On p-Spread Measures* | 2026 | M2 [11], p. 10, M3 [6], p. 2–3 et 7. La couverture fractionnaire donne le corollaire à deux unions. Le noyau signé à deux lignes sert aussi de point de départ à M3. | à verser |
+| Jinyoung Park, *A dimension-free comparison between expectation thresholds and fractional expectation thresholds* | 2026 | M2 [12], p. 10, M3 [9], p. 2 et 7. Le théorème 3.4 donne la formulation en couverture du résultat fractionnaire utilisé pour deux unions. | à verser |
+| OpenAI, *Integral and fractional expectation thresholds are equivalent* | 2026 | M3 [8], p. 2. Le théorème 1.1 convertit la couverture fractionnaire en couverture entière dans le corollaire à deux unions. | [fiche 175, M2](../../fiches/openai-math-175/README.md) |
+| Ehud Friedgut, *On the measure of intersecting families, uniqueness and stability* | 2008 | M3 [4], p. 3 et 7. Antécédent de l’opérateur signé sous mesure biaisée que M3 construit pour plusieurs lignes. | à verser |
+| David Ellis, Yuval Filmus et Ehud Friedgut, *Triangle-intersecting families of graphs* | 2012 | M3 [2], p. 3 et 7. Les opérateurs produits signés et leur analyse sous mesure biaisée précèdent l’identité employée ici. | à verser |
+| Ryan O’Donnell, *Analysis of Boolean Functions* | 2014 | M3 [7], p. 6. La base orthonormale pour une mesure produit biaisée fixe la normalisation du poids global. | à verser |
+| Thomas Fischer et Yury Person, *Further remarks on fractional vs. expectation thresholds* | 2025 | M3 [3], p. 3. Les unions d’arêtes tirées au hasard constituent un précédent de la construction de couverture. M3 démontre son propre lemme. | à verser |
+| Michel Talagrand, *Are many small sets explicitly small?* | 2010 | M2 [17], p. 3, M3 [11], p. 2. Les poids de la formulation initiale sont convertis en couverture fractionnaire. Le lien avec les sélecteurs donne aussi une conséquence de M3. | à verser |

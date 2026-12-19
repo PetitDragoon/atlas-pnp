@@ -1,0 +1,3 @@
+79 lignes ; énoncés numérotés couverts 20/20
+ligne 24 ([changement de variables pour la forme minorante]) : type « transformation » hors liste
+ligne 81 : 10 cellules, écartée

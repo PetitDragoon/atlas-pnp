@@ -1,0 +1,180 @@
+{
+ "source": "Bombieri 1974",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Bombieri - Counting points on curves over finite fields (1974).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine",
+ "lignes": [
+  {
+   "Outil": "Riemann-Roch theorem on C × C",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Riemann–Roch sur C×C seulement cité comme voie de preuve antérieure."
+  },
+  {
+   "Outil": "(2)",
+   "Page": "2",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "L'équation fonctionnelle ω_i ω_(2g−i) = q, lisible et nommée sur la page, est renvoyée à [à compléter] ; l'outil n'est pas identifiable."
+  },
+  {
+   "Outil": "zeros of f and poles of f",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Nombre de zéros = nombre de pôles, avec multiplicités : conforme."
+  },
+  {
+   "Outil": "(iii)",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "(iii) dim R_(m+1) ≤ dim R_m + 1 : conforme."
+  },
+  {
+   "Outil": "(i)",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "(i) dim R_m ≤ m+1 : conforme."
+  },
+  {
+   "Outil": "(8)",
+   "Page": "8",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sens juste, mais la borne (8) q + (2g′+1)q^(1/2) + 1, lisible, est différée."
+  },
+  {
+   "Outil": "inequality (4)",
+   "Page": "2",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sens juste, mais la borne 2g q^(r/2) de (4), qui est tout l'outil, est différée."
+  },
+  {
+   "Outil": "approximation argument",
+   "Page": "7",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sens juste, mais l'estimation suffisante ν_1 = q + O(q^(1/2)) et la réduction à q puissance paire manquent."
+  },
+  {
+   "Outil": "subspace of powers",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sous-espace R_ℓ^(p^μ) des puissances p^μ : conforme."
+  },
+  {
+   "Outil": "We have also",
+   "Page": "8",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sens juste, mais la relation sur H et la conclusion ν_1(C) = q + O(q^(1/2)) sont différées ; le nom « We have also » n'est pas un nom d'outil."
+  },
+  {
+   "Outil": "finite base field extension",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Extension finie du corps pour que G agisse sur k : conforme."
+  },
+  {
+   "Outil": "ord f",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Simple notation de l'ordre en x_0."
+  },
+  {
+   "Outil": "basis of Rₘ",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Base à ordres strictement croissants, tirée de (iii) : conforme."
+  },
+  {
+   "Outil": "Stark [1]",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Remarque historique sur Stark (q = 13)."
+  },
+  {
+   "Outil": "normal extension",
+   "Page": "7",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Extension normale de k̄(t) normale aussi sur k̄(C) : conforme."
+  },
+  {
+   "Outil": "hyperderivatives",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Hyperdérivées jusqu'à l'ordre m−1 chez Stepanov et Schmidt : conforme."
+  },
+  {
+   "Outil": "dimension of ker(δ)",
+   "Page": "6",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sens juste, mais la minoration de dim ker(δ) et la condition ℓ, m ≥ g, lisibles, sont différées."
+  },
+  {
+   "Outil": "Galois covering",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "C′ → C → P^1, sous-groupe H de G : conforme."
+  },
+  {
+   "Outil": "number of such points of C′ with Frobenius substitution",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "ν_1(C′,η) : conforme."
+  },
+  {
+   "Outil": "purely transcendental subfield",
+   "Page": "7",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sous-corps purement transcendant k̄(t) avec extension séparable : conforme."
+  }
+ ],
+ "compte": {
+  "juste": 14,
+  "imprécise": 6,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 3,
+  "total": 20,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

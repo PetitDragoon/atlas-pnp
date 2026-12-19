@@ -1,0 +1,34 @@
+Tailles exactes sur quatre entrées (coût,effectif) : [(0, 6), (1, 64), (2, 456), (3, 2474), (4, 10624), (5, 24184), (6, 25008), (7, 2720)]
+Inconnues après le coût 6 : 2720. Constructions à 7 : 2720. Comptabilité : 65536 tables distinctes ; coût maximal 7.
+Quatre entrées, dénominateur 4. Toutes les tables distinctes de CYC-0039.
+r=4 maximum=3/4 témoins_dans_la_boule=320 exemple=0x0018 coût=4 faces_impaires=[0, 2, 2, 2]
+r=5 maximum=4/4 témoins_dans_la_boule=304 exemple=0x0180 coût=5 faces_impaires=[2, 2, 2, 2]
+r=6 maximum=4/4 témoins_dans_la_boule=1632 exemple=0x0119 coût=6 faces_impaires=[2, 2, 2, 2]
+r=7 maximum=4/4 témoins_dans_la_boule=2048 exemple=0x0116 coût=7 faces_impaires=[2, 2, 2, 2]
+Cinq entrées, dénominateur 20. Une ligne par rayon de boule.
+r=1 maximum=0/20 table=0x00000000 faces_impaires=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0] tables_vues_à_1_portes=2
+r=2 maximum=2/20 table=0x80808080 faces_impaires=[4, 0, 0, 0, 0, 0, 0, 0, 0, 0] tables_vues_à_2_portes=10
+  circuit et,0,1 et,2,5
+r=3 maximum=4/20 table=0x08800880 faces_impaires=[4, 4, 0, 0, 0, 0, 0, 0, 0, 0] tables_vues_à_3_portes=109
+  circuit et,0,1 xor,2,3 et,5,6
+r=4 maximum=8/20 table=0x06600000 faces_impaires=[0, 0, 0, 0, 4, 4, 0, 4, 4, 0] tables_vues_à_4_portes=1100
+  circuit xor,0,1 xor,2,3 et,4,5 et,6,7
+r=5 maximum=12/20 table=0x00424200 faces_impaires=[0, 4, 4, 4, 4, 0, 4, 4, 0, 0] tables_vues_à_5_portes=16370
+  circuit xor,0,1 xor,0,2 xor,3,4 et,5,6 et,7,8
+r=6 maximum=16/20 table=0x10080240 faces_impaires=[4, 4, 4, 4, 0, 4, 4, 4, 0, 4] tables_vues_à_6_portes=226935
+  circuit xor,0,1 xor,0,2 xor,1,3 xor,4,5 et,6,7 et,8,9
+r=7 maximum=16/20 table=0x10080240 faces_impaires=[4, 4, 4, 4, 0, 4, 4, 4, 0, 4] tables_vues_à_7_portes=3072862
+  circuit xor,0,1 xor,0,2 xor,1,3 xor,4,5 et,6,7 et,8,9
+Prix par support au repère 49, parties négative puis positive.
+k=45 négatif=7095/9212 positif=9075/9212
+k=46 négatif=3795/4606 positif=18285/18424
+k=47 négatif=69/98 positif=391/392
+k=48 négatif=184/245 positif=1
+k=49 négatif=3/5 positif=1
+Maximum négatif sur les 50 supports = 3795/4606 (k=46, ≈ 0.823925314807).
+Codage sur toute la couche, fraction intérieure ≥ 1/288121.
+Supports ≥48, codes au plus 12465, extrémité positive 12465/12466.
+Support 46, codes au plus 81075, prix des autres ≤ 7095/9212, extrémité négative −6546375/7945448.
+Intervalle arrondi vers l'extérieur [−0,823915152425 ; 0,999919781807].
+Calendrier, c=1 β=1/4 n=256 M=72057594037927679 blocs=5. Budget dictionnaire ≤ 45035996273705216, cubique ≤ 5592576.
+Distance absolue aux cubiques ≥ 5404319551725978. Déficit moyen de module ≥ 2702159775862989/9999804826534626636779590265350287722208395875724719110447556954923377875704872960 (≈ 2.702212515881e-67).

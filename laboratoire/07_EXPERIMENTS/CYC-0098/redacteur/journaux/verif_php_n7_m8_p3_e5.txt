@@ -1,0 +1,2 @@
+pigeons n=7 m=8 p=3 e=5 : support 79040, relations contrôlées 1408456, échecs 0, l(r_1^e) = 2 -> TÉMOIN VALIDE
+python3 -I verif_php.py temoins/php_n7_m8_p3_e5.txt 7 8 3 5  3.05s user 0.04s system 97% cpu 3.153 total

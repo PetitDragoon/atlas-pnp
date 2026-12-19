@@ -1,0 +1,4 @@
+96 lignes ; énoncés numérotés couverts 4/4
+ligne 33 (decision tree) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 77 (t-round communication protocol) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 81 (Remark 12.2) : code MSC 68Q05 inexistant, remplacé par ?

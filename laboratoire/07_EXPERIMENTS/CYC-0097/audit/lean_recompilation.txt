@@ -1,0 +1,43 @@
+'Cyc97.SAI.add_left_comm' does not depend on any axioms
+'Cyc97.SAI.zero_add' does not depend on any axioms
+'Cyc97.SAI.add_mul' does not depend on any axioms
+'Cyc97.SAI.le_refl' does not depend on any axioms
+'Cyc97.SAI.le_antisymm' does not depend on any axioms
+'Cyc97.SAI.le_trans' does not depend on any axioms
+'Cyc97.SAI.zero_le' does not depend on any axioms
+'Cyc97.SAI.le_iff_absorbe' does not depend on any axioms
+'Cyc97.SAI.monotonie' does not depend on any axioms
+'Cyc97.SAI.monotonie_droite' does not depend on any axioms
+'Cyc97.SAI.scission' does not depend on any axioms
+'Cyc97.SAI.le_add_gauche' does not depend on any axioms
+'Cyc97.SAI.le_add_droite' does not depend on any axioms
+'Cyc97.SAI.scission_somme' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.le_somme' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.mul_somme' does not depend on any axioms
+'Cyc97.SAI.somme_add' does not depend on any axioms
+'Cyc97.SAI.somme_filtre_mono' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.distingue_iff' depends on axioms: [propext]
+'Cyc97.SAI.irredondance' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.irredondance_famille' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.distincts_de' does not depend on any axioms
+'Cyc97.SAI.non_nul_de' does not depend on any axioms
+'Cyc97.SAI.sous_sommes_injectives' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.length_masques' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.mem_masques_length' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.nodup_masques' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.tiroirs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc97.SAI.nodup_map_inj' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.masque_ext' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.borne_cardinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc97.SAI.croise_le' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.admissible_irredondante' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.localisation' depends on axioms: [propext]
+'Cyc97.SAI.localisation_f' depends on axioms: [propext]
+'Cyc97.SAI.localisation_egal' depends on axioms: [propext]
+'Cyc97.SAI.carre_somme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc97.SAI.prefixe_vivant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc97.SAI.croise_le_H' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.D_iff' depends on axioms: [propext]
+'Cyc97.SAI.irredondance_objets' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.D_irredondante' depends on axioms: [propext, Quot.sound]
+'Cyc97.SAI.localisation_objets' depends on axioms: [propext, Classical.choice, Quot.sound]

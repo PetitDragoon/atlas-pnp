@@ -1,0 +1,11 @@
+G_{3,4} : 36 sommets, p = 1000003, |H| = 84 (premier, ordre premier à p : décision exacte)
+d=1 : orbites de taille d = 6, inconnues = 7, lignes ajoutées = 36, rang = 6, arène = 6, réfutation = non  [0.0 s]
+d=2 : orbites de taille d = 114, inconnues = 121, lignes ajoutées = 210, rang = 66, arène = 120, réfutation = non  [0.0 s]
+d=3 : orbites de taille d = 2394, inconnues = 2515, lignes ajoutées = 3876, rang = 2061, arène = 4226, réfutation = non  [0.0 s]
+d=4 : orbites de taille d = 47057, inconnues = 49572, lignes ajoutées = 79002, rang = 41150, arène = 129383, réfutation = non  [0.1 s]
+d=5 : orbites de taille d = 55835, inconnues = 105407, lignes ajoutées = 66903, rang = 84712, arène = 254445, réfutation = OUI  [0.1 s]
+RÉSULTAT : d_NS <= 5 sur F_1000003
+RÉSULTAT : d_NS = 5 sur F_1000003 (le degré 4 n'avait pas de réfutation)
+real 0.13
+user 0.12
+sys 0.00

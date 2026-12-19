@@ -1,0 +1,1 @@
+python3 -I -B e8_sat.py > sortie_e8.txt  148.91s user 0.96s system 99% cpu 2:30.82 total

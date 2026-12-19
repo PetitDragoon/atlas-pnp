@@ -1,0 +1,40 @@
+G*_{1,1} F_5 degré 4 (convention stricte) : lignes=6 rang=6 réfutation=non
+G*_{1,1} F_5 degré 5 (convention stricte) : lignes=78 rang=78 réfutation=non
+G*_{1,1} F_5 degré 6 (convention stricte) : lignes=474 rang=456 réfutation=non
+G*_{1,1} F_5 degré 7 (convention stricte) : lignes=1794 rang=1488 réfutation=non
+G*_{1,1} F_5 degré 8 (convention stricte) : lignes=4764 rang=2920 réfutation=non
+G*_{1,1} F_5 degré 9 (convention stricte) : lignes=9516 rang=3844 réfutation=non
+G*_{1,1} F_5 degré 10 (convention stricte) : lignes=10666 rang=3984 réfutation=OUI
+real 0.20
+user 0.09
+sys 0.02
+G*_{1,1} F_3 degré 4 (convention stricte) : lignes=6 rang=6 réfutation=non
+G*_{1,1} F_3 degré 5 (convention stricte) : lignes=78 rang=78 réfutation=non
+G*_{1,1} F_3 degré 6 (convention stricte) : lignes=474 rang=456 réfutation=non
+G*_{1,1} F_3 degré 7 (convention stricte) : lignes=1794 rang=1488 réfutation=non
+G*_{1,1} F_3 degré 8 (convention stricte) : lignes=4764 rang=2920 réfutation=non
+G*_{1,1} F_3 degré 9 (convention stricte) : lignes=9516 rang=3844 réfutation=non
+G*_{1,1} F_3 degré 10 (convention stricte) : lignes=10666 rang=3984 réfutation=OUI
+real 0.14
+user 0.08
+sys 0.02
+G*_{1,2} F_5 degré 4 (convention stricte) : lignes=9 rang=9 réfutation=non
+G*_{1,2} F_5 degré 5 (convention stricte) : lignes=171 rang=171 réfutation=non
+G*_{1,2} F_5 degré 6 (convention stricte) : lignes=1548 rang=1521 réfutation=non
+G*_{1,2} F_5 degré 7 (convention stricte) : lignes=8892 rang=8271 réfutation=non
+G*_{1,2} F_5 degré 8 (convention stricte) : lignes=36432 rang=30137 réfutation=non
+G*_{1,2} F_5 degré 9 (convention stricte) : lignes=113544 rang=76533 réfutation=non
+G*_{1,2} F_5 degré 10 (convention stricte) : lignes=217393 rang=124201 réfutation=OUI
+real 1.18
+user 0.81
+sys 0.08
+G*_{1,2} F_3 degré 4 (convention stricte) : lignes=9 rang=9 réfutation=non
+G*_{1,2} F_3 degré 5 (convention stricte) : lignes=171 rang=171 réfutation=non
+G*_{1,2} F_3 degré 6 (convention stricte) : lignes=1548 rang=1521 réfutation=non
+G*_{1,2} F_3 degré 7 (convention stricte) : lignes=8892 rang=8271 réfutation=non
+G*_{1,2} F_3 degré 8 (convention stricte) : lignes=36432 rang=30137 réfutation=non
+G*_{1,2} F_3 degré 9 (convention stricte) : lignes=113544 rang=76533 réfutation=non
+G*_{1,2} F_3 degré 10 (convention stricte) : lignes=217393 rang=124201 réfutation=OUI
+real 1.21
+user 0.86
+sys 0.07

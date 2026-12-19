@@ -1,0 +1,8 @@
+r=3 Q=2 R=2 |B'|=36 rang cible k=8 essai 0: residu 4.002e+00
+r=3 Q=2 R=2 |B'|=36 rang cible k=8 essai 1: residu 4.007e+00
+r=3 Q=2 R=2 |B'|=36 rang cible k=8 essai 2: residu 4.004e+00
+r=3 Q=2 R=2 |B'|=36 rang cible k=8 essai 3: residu 4.002e+00
+r=3 Q=2 R=2 |B'|=36 rang cible k=9 essai 0: residu 1.925e-03
+r=3 Q=2 R=2 |B'|=36 rang cible k=9 essai 1: residu 1.002e+00
+r=2 Q=3 R=2 |B'|=32 rang cible k=8 essai 0: residu 7.430e-03
+r=2 Q=3 R=2 |B'|=32 rang cible k=8 essai 1: residu 5.455e-04

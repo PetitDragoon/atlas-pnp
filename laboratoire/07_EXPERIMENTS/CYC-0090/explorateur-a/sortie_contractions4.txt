@@ -1,0 +1,125 @@
+== C3C3_prod_0_0
+   Psi = [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (1, 0), (1, 0), (1, 0), (0, 0), (1, 0), (1, 0), (1, 0), (0, 0), (1, 0), (1, 0), (1, 0)]
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe de symétrie d'ordre 72, conjugaison oui, 651 représentants de g1 (somme des orbites = 36720)
+  ... 100/651 représentants, candidats mod P : 62002, exacts : 2
+  ... 200/651 représentants, candidats mod P : 124002, exacts : 2
+  ... 300/651 représentants, candidats mod P : 186002, exacts : 2
+  ... 400/651 représentants, candidats mod P : 248002, exacts : 2
+   rang <= 3 : candidats mod P 281500, exacts 5
+   durée 61.8 s
+   RANG 3, écriture : termes (0, 20529, 21136)
+== C3C3_prod_0_1
+   Psi = [(0, 0), (1, 0), (1, 0), (1, 0), (0, 0), (2, 0), (2, 0), (2, 0), (0, 0), (2, 0), (2, 0), (2, 0), (0, 0), (2, 0), (2, 0), (2, 0)]
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe de symétrie d'ordre 36, conjugaison oui, 1151 représentants de g1 (somme des orbites = 36720)
+  ... 100/1151 représentants, candidats mod P : 62000, exacts : 0
+  ... 200/1151 représentants, candidats mod P : 124000, exacts : 0
+  ... 300/1151 représentants, candidats mod P : 186000, exacts : 0
+  ... 400/1151 représentants, candidats mod P : 248000, exacts : 0
+  ... 500/1151 représentants, candidats mod P : 310000, exacts : 0
+  ... 600/1151 représentants, candidats mod P : 372000, exacts : 0
+  ... 700/1151 représentants, candidats mod P : 434000, exacts : 0
+  ... 800/1151 représentants, candidats mod P : 496000, exacts : 0
+  ... 900/1151 représentants, candidats mod P : 558000, exacts : 0
+  ... 1000/1151 représentants, candidats mod P : 620000, exacts : 0
+  ... 1100/1151 représentants, candidats mod P : 682000, exacts : 0
+   rang <= 3 : candidats mod P 713620, exacts 0
+   durée 167.6 s
+   RANG >= 4 (certifié)
+== C3C3_prod_0_i
+   Psi = [(0, 0), (0, 1), (0, 1), (0, 1), (0, 0), (1, 1), (1, 1), (1, 1), (0, 0), (1, 1), (1, 1), (1, 1), (0, 0), (1, 1), (1, 1), (1, 1)]
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe de symétrie d'ordre 36, conjugaison non, 1763 représentants de g1 (somme des orbites = 36720)
+  ... 100/1763 représentants, candidats mod P : 62000, exacts : 0
+  ... 200/1763 représentants, candidats mod P : 124000, exacts : 0
+  ... 300/1763 représentants, candidats mod P : 186000, exacts : 0
+  ... 400/1763 représentants, candidats mod P : 248000, exacts : 0
+  ... 500/1763 représentants, candidats mod P : 310000, exacts : 0
+  ... 600/1763 représentants, candidats mod P : 372000, exacts : 0
+  ... 700/1763 représentants, candidats mod P : 434000, exacts : 0
+  ... 800/1763 représentants, candidats mod P : 496000, exacts : 0
+  ... 900/1763 représentants, candidats mod P : 558000, exacts : 0
+  ... 1000/1763 représentants, candidats mod P : 620000, exacts : 0
+  ... 1100/1763 représentants, candidats mod P : 682000, exacts : 0
+  ... 1200/1763 représentants, candidats mod P : 744000, exacts : 0
+  ... 1300/1763 représentants, candidats mod P : 806000, exacts : 0
+  ... 1400/1763 représentants, candidats mod P : 868000, exacts : 0
+  ... 1500/1763 représentants, candidats mod P : 930000, exacts : 0
+  ... 1600/1763 représentants, candidats mod P : 992000, exacts : 0
+  ... 1700/1763 représentants, candidats mod P : 1054000, exacts : 0
+   rang <= 3 : candidats mod P 1093060, exacts 0
+   durée 344.0 s
+   RANG >= 4 (certifié)
+== C3C3_prod_0_mi
+   Psi = [(0, 0), (0, -1), (0, -1), (0, -1), (0, 0), (1, -1), (1, -1), (1, -1), (0, 0), (1, -1), (1, -1), (1, -1), (0, 0), (1, -1), (1, -1), (1, -1)]
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe de symétrie d'ordre 36, conjugaison non, 1763 représentants de g1 (somme des orbites = 36720)
+  ... 100/1763 représentants, candidats mod P : 62000, exacts : 0
+  ... 200/1763 représentants, candidats mod P : 124000, exacts : 0
+  ... 300/1763 représentants, candidats mod P : 186000, exacts : 0
+  ... 400/1763 représentants, candidats mod P : 248000, exacts : 0
+  ... 500/1763 représentants, candidats mod P : 310000, exacts : 0
+  ... 600/1763 représentants, candidats mod P : 372000, exacts : 0
+  ... 700/1763 représentants, candidats mod P : 434000, exacts : 0
+  ... 800/1763 représentants, candidats mod P : 496000, exacts : 0
+  ... 900/1763 représentants, candidats mod P : 558000, exacts : 0
+  ... 1000/1763 représentants, candidats mod P : 620000, exacts : 0
+  ... 1100/1763 représentants, candidats mod P : 682000, exacts : 0
+  ... 1200/1763 représentants, candidats mod P : 744000, exacts : 0
+  ... 1300/1763 représentants, candidats mod P : 806000, exacts : 0
+  ... 1400/1763 représentants, candidats mod P : 868000, exacts : 0
+  ... 1500/1763 représentants, candidats mod P : 930000, exacts : 0
+  ... 1600/1763 représentants, candidats mod P : 992000, exacts : 0
+  ... 1700/1763 représentants, candidats mod P : 1054000, exacts : 0
+   rang <= 3 : candidats mod P 1093060, exacts 0
+   durée 561.6 s
+   RANG >= 4 (certifié)
+== C3C3_prod_1_0
+   Psi = [(0, 0), (0, 0), (0, 0), (0, 0), (1, 0), (2, 0), (2, 0), (2, 0), (1, 0), (2, 0), (2, 0), (2, 0), (1, 0), (2, 0), (2, 0), (2, 0)]
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe de symétrie d'ordre 36, conjugaison oui, 1151 représentants de g1 (somme des orbites = 36720)
+  ... 100/1151 représentants, candidats mod P : 62000, exacts : 0
+  ... 200/1151 représentants, candidats mod P : 124000, exacts : 0
+  ... 300/1151 représentants, candidats mod P : 186000, exacts : 0
+  ... 400/1151 représentants, candidats mod P : 248000, exacts : 0
+  ... 500/1151 représentants, candidats mod P : 310000, exacts : 0
+  ... 600/1151 représentants, candidats mod P : 372000, exacts : 0
+  ... 700/1151 représentants, candidats mod P : 434000, exacts : 0
+  ... 800/1151 représentants, candidats mod P : 496000, exacts : 0
+  ... 900/1151 représentants, candidats mod P : 558000, exacts : 0
+  ... 1000/1151 représentants, candidats mod P : 620000, exacts : 0
+  ... 1100/1151 représentants, candidats mod P : 682000, exacts : 0
+   rang <= 3 : candidats mod P 713620, exacts 0
+   durée 281.8 s
+   RANG >= 4 (certifié)
+== C3C3_prod_1_1
+   Psi = [(1, 0), (2, 0), (2, 0), (2, 0), (2, 0), (4, 0), (4, 0), (4, 0), (2, 0), (4, 0), (4, 0), (4, 0), (2, 0), (4, 0), (4, 0), (4, 0)]
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe de symétrie d'ordre 72, conjugaison oui, 651 représentants de g1 (somme des orbites = 36720)
+  ... 100/651 représentants, candidats mod P : 62001, exacts : 1
+  ... 200/651 représentants, candidats mod P : 124001, exacts : 1
+  ... 300/651 représentants, candidats mod P : 186001, exacts : 1
+  ... 400/651 représentants, candidats mod P : 248001, exacts : 1
+  ... 500/651 représentants, candidats mod P : 310003, exacts : 3
+  ... 600/651 représentants, candidats mod P : 372003, exacts : 3
+   rang <= 3 : candidats mod P 403623, exacts 3
+   durée 256.8 s
+   RANG 3, écriture : termes (0, 20336, 21329)
+== C3C3_prod_1_i
+   Psi = [(0, 1), (0, 2), (0, 2), (0, 2), (1, 1), (2, 2), (2, 2), (2, 2), (1, 1), (2, 2), (2, 2), (2, 2), (1, 1), (2, 2), (2, 2), (2, 2)]
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe de symétrie d'ordre 36, conjugaison non, 1763 représentants de g1 (somme des orbites = 36720)
+  ... 100/1763 représentants, candidats mod P : 62000, exacts : 0
+  ... 200/1763 représentants, candidats mod P : 124000, exacts : 0
+  ... 300/1763 représentants, candidats mod P : 186000, exacts : 0
+  ... 400/1763 représentants, candidats mod P : 248000, exacts : 0
+  ... 500/1763 représentants, candidats mod P : 310000, exacts : 0
+  ... 600/1763 représentants, candidats mod P : 372000, exacts : 0
+  ... 700/1763 représentants, candidats mod P : 434000, exacts : 0
+  ... 800/1763 représentants, candidats mod P : 496000, exacts : 0
+  ... 900/1763 représentants, candidats mod P : 558000, exacts : 0
+  ... 1000/1763 représentants, candidats mod P : 620000, exacts : 0
+  ... 1100/1763 représentants, candidats mod P : 682000, exacts : 0
+  ... 1200/1763 représentants, candidats mod P : 744000, exacts : 0
+[calcul interrompu par l'explorateur le 7 décembre 2026 vers 18 h 35 pendant la 7e cible (C3C3_prod_1_i), après 6 cibles complètes, pour libérer la machine ; les cibles suivantes n'ont pas été traitées]

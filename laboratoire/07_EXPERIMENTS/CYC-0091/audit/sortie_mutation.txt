@@ -1,0 +1,8 @@
+monômes propres non constants de coefficient non nul : 324
+coefficient de 1 (×L) : 108 ; c = 108 ; facteurs premiers à inverser : [2, 2, 3, 3, 3] et ceux de L
+VERDICT : ÉCHEC
+temps 2.3 s
+monômes propres non constants de coefficient non nul : 216
+coefficient de 1 (×L) : 108 ; c = 108 ; facteurs premiers à inverser : [2, 2, 3, 3, 3] et ceux de L
+VERDICT : ÉCHEC
+temps 1.4 s

@@ -1,0 +1,29 @@
+262 lignes ; énoncés numérotés couverts 0/0
+ligne 108 ([famille quadratique paramétrée par un multiplicateur]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 152 (Mandelbrot set) : code MSC 37F45 inexistant, remplacé par ?
+ligne 153 ([application de Böttcher du plan des paramètres]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 154 ([potentiel de l’ensemble de Mandelbrot]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 155 ([équipotentielles de l’ensemble de Mandelbrot]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 156 ([rayons externes de l’ensemble de Mandelbrot]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 157 (J-equivalent) : code MSC 37F45 inexistant, remplacé par ?
+ligne 158 (J-stability) : code MSC 37F45 inexistant, remplacé par ?
+ligne 159 (central component) : code MSC 37F45 inexistant, remplacé par ?
+ligne 162 (hyperbolic component) : code MSC 37F45 inexistant, remplacé par ?
+ligne 163 (multiplier map) : code MSC 37F45 inexistant, remplacé par ?
+ligne 164 (center) : code MSC 37F45 inexistant, remplacé par ?
+ligne 165 (root) : code MSC 37F45 inexistant, remplacé par ?
+ligne 166 ([adressage des composantes par les rayons périodiques]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 167 ([dénombrement des composantes de période donnée]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 168 ([correspondance des rayons à la racine et au centre]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 169 ([régions de stabilité structurelle quadratique]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 170 (The hyperbolicity conjecture) : code MSC 37F45 inexistant, remplacé par ?
+ligne 172 (The local connectivity conjecture) : code MSC 37F45 inexistant, remplacé par ?
+ligne 173 ([conséquences de la connexité locale de Mandelbrot]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 174 ([dimension de Hausdorff de la frontière de Mandelbrot]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 175 (universality of M) : code MSC 37F45 inexistant, remplacé par ?
+ligne 179 ([lieu de connexité d’une famille de type quadratique]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 180 ([copie de Mandelbrot par restriction du quatrième itéré]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 181 ([densité des paramètres critiques prépériodiques]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 182 ([similitude asymptotique entre Mandelbrot et Julia]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 186 ([famille à un paramètre pour l’itération de Newton cubique]) : code MSC 37F45 inexistant, remplacé par ?
+ligne 187 ([coloration du plan des paramètres de Newton]) : code MSC 37F45 inexistant, remplacé par ?

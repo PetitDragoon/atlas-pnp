@@ -1,0 +1,11 @@
+E entier, n=4, m=1, A=70, poids J={0: 70}, paires ordonnées en collision=4900, X=1, seuil=False.
+E entier, n=4, m=2, A=526, poids J={0: 398, 1: 128}, paires ordonnées en collision=217540, X=39601/69169, seuil=False.
+E entier, n=4, m=3, A=3000, poids J={0: 1512, 1: 1216, 2: 272}, paires ordonnées en collision=5268800, X=961/5625, seuil=False.
+E entier, n=4, m=4, A=13624, poids J={0: 5080, 1: 6560, 2: 1984}, paires ordonnées en collision=97599296, X=149769/2900209, seuil=True.
+E entier, n=6, m=1, A=164, poids J={0: 164}, paires ordonnées en collision=26896, X=3, seuil=False.
+E entier, n=6, m=2, A=2444, poids J={0: 2188, 1: 256}, paires ordonnées en collision=5372048, X=969691/373321, seuil=False.
+Sous-famille à poids central, n=52, poids=[25], b₁=0, b₂=-1/49, terme de rang deux=300/2401, X=5379717996352321582003945/35668842455268364703238423.
+Sous-famille à poids central, n=53, poids=[25, 26], b₁=0, b₂=-1/51, terme de rang deux=100/867, X=928152189445573001162905/6777314575655856278261607.
+Sous-famille avec surplus en zéro, n=52, k=25, ajoutées=17592186044416, α=1/65, TV cubique=33554431/2181038080, X=33554431/4225.
+Témoin de surplus à n=52 : 44 portes, profil mixte relu (0,0).
+Sous-famille avec surplus en zéro, n=64, k=31, ajoutées=36028797018963968, α=1/129, TV cubique=2147483647/277025390592, X=2147483647/16641.

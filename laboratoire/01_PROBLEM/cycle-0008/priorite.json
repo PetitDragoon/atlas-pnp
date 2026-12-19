@@ -1,0 +1,10 @@
+{
+  "pertinence": "Traiter les supports non constants qui empêchaient la variante à drapeau de CYC-0006.",
+  "nouveaute": "Éprouver la sélection en cours de fusion sur le même arbre, avec preuves de non-constance et un témoin de limite du format.",
+  "faisabilite": "Réutiliser le sélecteur, les frontières et les oracles de CYC-0006. Contrôler de petites projections exactes.",
+  "verifiabilite": "Vérifier chaque clé aux petites tailles et produire une borne de représentation accompagnée d'un nœud identifié.",
+  "progres_attendu": "Rendre accessibles les triplets positifs et isoler une famille dont la relation de bord résiste au langage choisi.",
+  "temoin_de_progres": "Règle reproductible, descripteurs vérifiés et comparaison sur une même frontière.",
+  "plafond_appels": 6,
+  "niveau_vise": 3
+}

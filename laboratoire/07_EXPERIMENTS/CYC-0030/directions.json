@@ -1,0 +1,1010 @@
+[
+  {
+    "n": 3,
+    "p": 11,
+    "alphabet_garde": 4,
+    "occurrences_A": 4,
+    "occurrences_B": 4,
+    "masque": false,
+    "graine": null,
+    "sha256_dimacs": "b4894f73041457bf6be8546018ff5dd9cbeb79c2b7aa03821d5bf40d3c24a646",
+    "pas_par_ancre_signee": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        -5,
+        4,
+        0
+      ],
+      [
+        6,
+        5,
+        0
+      ],
+      [
+        7,
+        0,
+        2
+      ],
+      [
+        8,
+        6,
+        0
+      ],
+      [
+        9,
+        7,
+        0
+      ],
+      [
+        -10,
+        8,
+        0
+      ]
+    ],
+    "essais_saturation": 7918,
+    "tours": [
+      [
+        2,
+        488
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "historique": {
+      "rang": 252,
+      "dimension": 13,
+      "candidats_total": 11,
+      "H_decouvert": false,
+      "candidats_incidents_H": 11,
+      "tailles": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "droites_paralleles_verifiees": true,
+      "certificats_incidents_H": 0
+    },
+    "variante": {
+      "rang": 262,
+      "dimension": 3,
+      "candidats_total": 1,
+      "H_decouvert": true,
+      "H_certifie": true,
+      "taille_H": 121
+    },
+    "fourni_valide": true,
+    "retraits": 1211,
+    "clauses": 9884,
+    "fraction_reduite": "173/1412",
+    "intervalle_canonique_arcs": [
+      20,
+      1229
+    ],
+    "indice_canonique_pont": 1238,
+    "sha256_indices_bruts": "0234dbd7fca6705c6d52bd54dd1b460d08f97111dca8fcbfe428edfbdee112c1"
+  },
+  {
+    "n": 3,
+    "p": 11,
+    "alphabet_garde": 4,
+    "occurrences_A": 4,
+    "occurrences_B": 4,
+    "masque": false,
+    "graine": 3019,
+    "sha256_dimacs": "459b01847f2ab7e0b104e3700c8a4d4520df88cbff60eaeebbb18f36f557f702",
+    "pas_par_ancre_signee": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        -5,
+        4,
+        0
+      ],
+      [
+        6,
+        5,
+        0
+      ],
+      [
+        7,
+        0,
+        2
+      ],
+      [
+        8,
+        6,
+        0
+      ],
+      [
+        9,
+        7,
+        0
+      ],
+      [
+        -10,
+        8,
+        0
+      ]
+    ],
+    "essais_saturation": 7918,
+    "tours": [
+      [
+        2,
+        488
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "historique": {
+      "rang": 252,
+      "dimension": 13,
+      "candidats_total": 11,
+      "H_decouvert": false,
+      "candidats_incidents_H": 11,
+      "tailles": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "droites_paralleles_verifiees": true,
+      "certificats_incidents_H": 0
+    },
+    "variante": {
+      "rang": 262,
+      "dimension": 3,
+      "candidats_total": 1,
+      "H_decouvert": true,
+      "H_certifie": true,
+      "taille_H": 121
+    },
+    "fourni_valide": true,
+    "retraits": 1211,
+    "clauses": 9884,
+    "fraction_reduite": "173/1412",
+    "intervalle_canonique_arcs": [
+      20,
+      1229
+    ],
+    "indice_canonique_pont": 1238,
+    "sha256_indices_bruts": "3f59cde819779ca2eb38edbd7e126c5ae11e24a88bfe5a18bb3972392f05d722"
+  },
+  {
+    "n": 3,
+    "p": 11,
+    "alphabet_garde": 4,
+    "occurrences_A": 4,
+    "occurrences_B": 4,
+    "masque": true,
+    "graine": null,
+    "sha256_dimacs": "fe5a6adf52e40f03ee92013153b4389225362edb9e045488b414b7ad0c175c84",
+    "pas_par_ancre_signee": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        -5,
+        4,
+        0
+      ],
+      [
+        6,
+        5,
+        0
+      ],
+      [
+        7,
+        0,
+        2
+      ],
+      [
+        8,
+        6,
+        0
+      ],
+      [
+        9,
+        7,
+        0
+      ],
+      [
+        -10,
+        8,
+        0
+      ]
+    ],
+    "essais_saturation": 22544,
+    "tours": [
+      [
+        0,
+        8665
+      ],
+      [
+        2,
+        495
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "historique": {
+      "rang": 254,
+      "dimension": 15,
+      "candidats_total": 13,
+      "H_decouvert": false,
+      "candidats_incidents_H": 11,
+      "tailles": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "droites_paralleles_verifiees": true,
+      "certificats_incidents_H": 0
+    },
+    "variante": {
+      "rang": 266,
+      "dimension": 3,
+      "candidats_total": 1,
+      "H_decouvert": true,
+      "H_certifie": true,
+      "taille_H": 121
+    },
+    "fourni_valide": true,
+    "retraits": 1211,
+    "clauses": 18689,
+    "fraction_reduite": "1211/18689",
+    "intervalle_canonique_arcs": [
+      47,
+      1256
+    ],
+    "indice_canonique_pont": 1265,
+    "sha256_indices_bruts": "84e42f5dc98f897080e3534c76ff9cc3b3f8de789564df4d9bbc29d0e10bd417"
+  },
+  {
+    "n": 3,
+    "p": 11,
+    "alphabet_garde": 4,
+    "occurrences_A": 4,
+    "occurrences_B": 4,
+    "masque": true,
+    "graine": 3019,
+    "sha256_dimacs": "98f52fd0012eb8aaf566bdee580095405ee9c520d80e91aea52f4ec2db36666a",
+    "pas_par_ancre_signee": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        -5,
+        4,
+        0
+      ],
+      [
+        6,
+        5,
+        0
+      ],
+      [
+        7,
+        0,
+        2
+      ],
+      [
+        8,
+        6,
+        0
+      ],
+      [
+        9,
+        7,
+        0
+      ],
+      [
+        -10,
+        8,
+        0
+      ]
+    ],
+    "essais_saturation": 22544,
+    "tours": [
+      [
+        0,
+        8665
+      ],
+      [
+        2,
+        495
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "historique": {
+      "rang": 254,
+      "dimension": 15,
+      "candidats_total": 13,
+      "H_decouvert": false,
+      "candidats_incidents_H": 11,
+      "tailles": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "droites_paralleles_verifiees": true,
+      "certificats_incidents_H": 0
+    },
+    "variante": {
+      "rang": 266,
+      "dimension": 3,
+      "candidats_total": 1,
+      "H_decouvert": true,
+      "H_certifie": true,
+      "taille_H": 121
+    },
+    "fourni_valide": true,
+    "retraits": 1211,
+    "clauses": 18689,
+    "fraction_reduite": "1211/18689",
+    "intervalle_canonique_arcs": [
+      47,
+      1256
+    ],
+    "indice_canonique_pont": 1265,
+    "sha256_indices_bruts": "4eea5da74156f55c114489ce0a8fef2096cee8f40ef8e5c71ee0189d4e384b5f"
+  },
+  {
+    "n": 4,
+    "p": 13,
+    "alphabet_garde": 8,
+    "occurrences_A": 8,
+    "occurrences_B": 8,
+    "masque": false,
+    "graine": null,
+    "sha256_dimacs": "c2fc404d615da903be5c13e15b5e4b6de9637f725e1d2952b8c67c1fd0fd1574",
+    "pas_par_ancre_signee": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        4,
+        4,
+        0
+      ],
+      [
+        5,
+        5,
+        0
+      ],
+      [
+        -6,
+        6,
+        0
+      ],
+      [
+        7,
+        7,
+        0
+      ],
+      [
+        -8,
+        8,
+        0
+      ],
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        10,
+        9,
+        0
+      ],
+      [
+        11,
+        10,
+        0
+      ],
+      [
+        -12,
+        11,
+        0
+      ],
+      [
+        13,
+        0,
+        2
+      ],
+      [
+        14,
+        12,
+        0
+      ]
+    ],
+    "essais_saturation": 15154,
+    "tours": [
+      [
+        2,
+        682
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "historique": {
+      "rang": 357,
+      "dimension": 15,
+      "candidats_total": 13,
+      "H_decouvert": false,
+      "candidats_incidents_H": 13,
+      "tailles": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "droites_paralleles_verifiees": true,
+      "certificats_incidents_H": 0
+    },
+    "variante": {
+      "rang": 369,
+      "dimension": 3,
+      "candidats_total": 1,
+      "H_decouvert": true,
+      "H_certifie": true,
+      "taille_H": 169
+    },
+    "fourni_valide": true,
+    "retraits": 2367,
+    "clauses": 19247,
+    "fraction_reduite": "2367/19247",
+    "intervalle_canonique_arcs": [
+      29,
+      2394
+    ],
+    "indice_canonique_pont": 2411,
+    "sha256_indices_bruts": "b4bf95a897bc04c3a1fe1b7d032067624f144a5f1e7eb489782b53f3ac54a050"
+  },
+  {
+    "n": 4,
+    "p": 13,
+    "alphabet_garde": 8,
+    "occurrences_A": 8,
+    "occurrences_B": 8,
+    "masque": false,
+    "graine": 3019,
+    "sha256_dimacs": "f903f9960747e5431b02f7e982d672b7a542254ed56c66e9e4bcbaa10f37ea81",
+    "pas_par_ancre_signee": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        4,
+        4,
+        0
+      ],
+      [
+        5,
+        5,
+        0
+      ],
+      [
+        -6,
+        6,
+        0
+      ],
+      [
+        7,
+        7,
+        0
+      ],
+      [
+        -8,
+        8,
+        0
+      ],
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        10,
+        9,
+        0
+      ],
+      [
+        11,
+        10,
+        0
+      ],
+      [
+        -12,
+        11,
+        0
+      ],
+      [
+        13,
+        0,
+        2
+      ],
+      [
+        14,
+        12,
+        0
+      ]
+    ],
+    "essais_saturation": 15154,
+    "tours": [
+      [
+        2,
+        682
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "historique": {
+      "rang": 357,
+      "dimension": 15,
+      "candidats_total": 13,
+      "H_decouvert": false,
+      "candidats_incidents_H": 13,
+      "tailles": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "droites_paralleles_verifiees": true,
+      "certificats_incidents_H": 0
+    },
+    "variante": {
+      "rang": 369,
+      "dimension": 3,
+      "candidats_total": 1,
+      "H_decouvert": true,
+      "H_certifie": true,
+      "taille_H": 169
+    },
+    "fourni_valide": true,
+    "retraits": 2367,
+    "clauses": 19247,
+    "fraction_reduite": "2367/19247",
+    "intervalle_canonique_arcs": [
+      29,
+      2394
+    ],
+    "indice_canonique_pont": 2411,
+    "sha256_indices_bruts": "316ac8ef9767f2f6cc5023c5f77e307fe1f18e26254afd4d3444708e5aded8a8"
+  },
+  {
+    "n": 4,
+    "p": 13,
+    "alphabet_garde": 8,
+    "occurrences_A": 8,
+    "occurrences_B": 8,
+    "masque": true,
+    "graine": null,
+    "sha256_dimacs": "df9722aaba576786c18643b5d7fc6ce13a74ff7f23c8fb5fea418824b3edeb68",
+    "pas_par_ancre_signee": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        4,
+        4,
+        0
+      ],
+      [
+        5,
+        5,
+        0
+      ],
+      [
+        -6,
+        6,
+        0
+      ],
+      [
+        7,
+        7,
+        0
+      ],
+      [
+        -8,
+        8,
+        0
+      ],
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        10,
+        9,
+        0
+      ],
+      [
+        11,
+        10,
+        0
+      ],
+      [
+        -12,
+        11,
+        0
+      ],
+      [
+        13,
+        0,
+        2
+      ],
+      [
+        14,
+        12,
+        0
+      ]
+    ],
+    "essais_saturation": 42391,
+    "tours": [
+      [
+        0,
+        16861
+      ],
+      [
+        2,
+        685
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "historique": {
+      "rang": 359,
+      "dimension": 17,
+      "candidats_total": 15,
+      "H_decouvert": false,
+      "candidats_incidents_H": 13,
+      "tailles": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "droites_paralleles_verifiees": true,
+      "certificats_incidents_H": 0
+    },
+    "variante": {
+      "rang": 372,
+      "dimension": 4,
+      "candidats_total": 2,
+      "H_decouvert": true,
+      "H_certifie": true,
+      "taille_H": 169
+    },
+    "fourni_valide": true,
+    "retraits": 2367,
+    "clauses": 36306,
+    "fraction_reduite": "263/4034",
+    "intervalle_canonique_arcs": [
+      68,
+      2433
+    ],
+    "indice_canonique_pont": 2450,
+    "sha256_indices_bruts": "3adcbda3a9dffc76f2405291ed14a21a8a4f9a736c0dc7c0101621a8f6202b57"
+  },
+  {
+    "n": 4,
+    "p": 13,
+    "alphabet_garde": 8,
+    "occurrences_A": 8,
+    "occurrences_B": 8,
+    "masque": true,
+    "graine": 3019,
+    "sha256_dimacs": "9dcbec39887ce2a175e8d712d326c2c91714d3fb2d9c252102aa59132426228a",
+    "pas_par_ancre_signee": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        4,
+        4,
+        0
+      ],
+      [
+        5,
+        5,
+        0
+      ],
+      [
+        -6,
+        6,
+        0
+      ],
+      [
+        7,
+        7,
+        0
+      ],
+      [
+        -8,
+        8,
+        0
+      ],
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        10,
+        9,
+        0
+      ],
+      [
+        11,
+        10,
+        0
+      ],
+      [
+        -12,
+        11,
+        0
+      ],
+      [
+        13,
+        0,
+        2
+      ],
+      [
+        14,
+        12,
+        0
+      ]
+    ],
+    "essais_saturation": 42391,
+    "tours": [
+      [
+        0,
+        16861
+      ],
+      [
+        2,
+        685
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "historique": {
+      "rang": 359,
+      "dimension": 17,
+      "candidats_total": 15,
+      "H_decouvert": false,
+      "candidats_incidents_H": 13,
+      "tailles": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "droites_paralleles_verifiees": true,
+      "certificats_incidents_H": 0
+    },
+    "variante": {
+      "rang": 372,
+      "dimension": 4,
+      "candidats_total": 2,
+      "H_decouvert": true,
+      "H_certifie": true,
+      "taille_H": 169
+    },
+    "fourni_valide": true,
+    "retraits": 2367,
+    "clauses": 36306,
+    "fraction_reduite": "263/4034",
+    "intervalle_canonique_arcs": [
+      68,
+      2433
+    ],
+    "indice_canonique_pont": 2450,
+    "sha256_indices_bruts": "aa46b24fbe150e261bac390c3683871f47fa0b5add45653244ebf44de7189abe"
+  }
+]

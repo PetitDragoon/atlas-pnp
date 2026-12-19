@@ -1,0 +1,126 @@
+CYC-0082 · programme du démonstrateur · mode complet
+
+===== Énoncés démontrés : contrôles numériques des identités (lemmes A1, A2, prop. C1, C4)  [0 s]
+  OK   lemme A1 : lignes = ∅, S2∪S3, S1∪S3, S1∪S2, S1∪S2
+  OK   lemme A2 : tailles de classes entières >= 0, somme n, cinq lignes de poids k (n < 200)
+  OK   certificat dual y = (3,2,2,1,1)/9 : y·a >= 4/9 pour tout a de A
+  OK   prop. C1 : multiensemble (1,1,3,k,2,2+k) donne cinq lignes de poids 4+k
+  OK   matrice [A ; 1] unimodulaire (déterminant -1)
+  position 1 effacée : mots distincts = True
+  position 2 effacée : mots distincts = True
+  position 3 effacée : mots distincts = True
+  position 4 effacée : mots distincts = True
+  position 5 effacée : mots distincts = False  (a3 et a4 coïncident : la ligne 5 n'est pas fonction des autres si q(a3)q(a4) > 0)
+  OK   prop. C4 corrigée : lignes 1 à 4 fonctions des quatre autres pour toute loi
+  OK   somme mod 2 de trois mots de A jamais égale à 11111
+  OK   triplets sans position de compte 2 : (a,a,a) et (a3,a3,a4) à l'ordre près
+
+===== Proposition C3 : famille X_k  [0 s]
+  OK   réduction finie : 63 parties T × 216 triplets, toujours une ligne à 1
+  OK   X_1 (arité 4) : symétrie (contrôle direct), non unate, I = 5/2 = 2.5000 ; Shapley totale 2.0000
+  OK   X_2 (arité 5) : symétrie (contrôle direct), non unate, I = 23/8 = 2.8750 ; Shapley totale 2.6000
+  OK   X_3 (arité 6) : symétrie (contrôle direct), non unate, I = 3 = 3.0000 ; Shapley totale 3.0000
+  OK   X_4 (arité 7) : symétrie (contrôle direct), non unate, I = 97/32 = 3.0312 ; Shapley totale 3.2857
+  OK   X_5 (arité 8) : symétrie (contrôle direct), non unate, I = 97/32 = 3.0312 ; Shapley totale 3.5000
+  X_6 : Shapley totale 3.6667 (limite 5 : 3 coordonnées -> 1, k coordonnées -> 2/(k+3) chacune)
+  X_8 : Shapley totale 3.9091 (limite 5 : 3 coordonnées -> 1, k coordonnées -> 2/(k+3) chacune)
+  X_10 : Shapley totale 4.0769 (limite 5 : 3 coordonnées -> 1, k coordonnées -> 2/(k+3) chacune)
+
+===== O1 · recompte  [0 s]
+  arité 3 (énumération brute, contrôle direct) : 7 symétries, 7 unates
+  arité 4 (énumération brute, contrôle direct) : 56 symétries, 52 unates
+  arité 5 (énumération brute, contrôle direct) : 1046 symétries, 851 unates
+  OK   7, 56, 1 046 ; 7, 52, 851
+  arité 6 : 5810 clauses distinctes, 46816 symétries (DPLL), 33496 unates, recontrôle direct de chaque modèle : True [14 s]
+  OK   arité 6 : 46 816 symétries, 33 496 unates
+  OK   arité 3 : chemin clauses = chemin direct
+  OK   arité 4 : chemin clauses = chemin direct
+  OK   arité 5 : chemin clauses = chemin direct
+  majorité d'arité 3 : symétrie
+  majorité d'arité 5 : symétrie
+  majorité d'arité 7 : symétrie
+  majorité d'arité 9 : non
+  majorité d'arité 11 : non
+  majorité d'arité 13 : non
+  majorité d'arité 15 : non
+
+===== O2 · mesures exactes, arités 5 et 6 (énumération complète)  [15 s]
+  arité 5, 1046 symétries :
+    μ_1/10    influence totale 0.2430 – 2.9686 ; influence max 0.0486 – 1.0000
+    μ_1/4     influence totale 1.0000 – 2.6797 ; influence max 0.2109 – 1.0000
+    μ_2/5     influence totale 1.0000 – 2.8448 ; influence max 0.3456 – 1.0000
+    μ_4/9     influence totale 1.0000 – 2.8657 ; influence max 0.3658 – 1.0000
+    uniforme  influence totale 1.0000 – 2.8750 ; influence max 0.3750 – 1.0000
+    Shapley   influence totale 1.0000 – 2.6000 ; influence max 0.2000 – 1.0000
+    uniforme : nombre de coordonnées d'influence >= 1/10 : de 1 à 5
+    uniforme : nombre de coordonnées d'influence >= 1/5 : de 1 à 5
+    uniforme : nombre de coordonnées d'influence >= 3/10 : de 1 à 5
+  arité 6, 46816 symétries :
+    μ_1/10    influence totale 0.2430 – 3.3620 ; influence max 0.0486 – 1.0000
+    μ_1/4     influence totale 1.0000 – 3.0000 ; influence max 0.2109 – 1.0000
+    μ_2/5     influence totale 1.0000 – 3.0000 ; influence max 0.3456 – 1.0000
+    μ_4/9     influence totale 1.0000 – 3.0000 ; influence max 0.3658 – 1.0000
+    uniforme  influence totale 1.0000 – 3.0000 ; influence max 0.3750 – 1.0000
+    Shapley   influence totale 1.0000 – 3.0000 ; influence max 0.2000 – 1.0000
+    uniforme : nombre de coordonnées d'influence >= 1/10 : de 1 à 6
+    uniforme : nombre de coordonnées d'influence >= 1/5 : de 1 à 6
+    uniforme : nombre de coordonnées d'influence >= 3/10 : de 1 à 5
+  OK   uniforme : max total 23/8 et 3, min de l'influence max 3/8 (arités 5, 6) ; Shapley min max 1/5
+  mineurs 2-à-1 (6 -> 3, 15 couplages) : min sur (f, i) avec Inf_i >= 1/4 de Pr[Inf_pi(i)(f^pi) >= 1/4] = 1/5 [8 s]
+  OK   proportion minimale 1/5
+
+===== O2 · arité 7 par SAT (CaDiCaL), témoins recontrôlés  [53 s]
+  49161 clauses de symétrie distinctes [0 s]
+  toutes les influences <= 10/32 : SAT [0 s] · recontrôle direct True · influences ['5/16', '1/4', '5/16', '5/16', '1/4', '1/4', '5/16'] · max 5/16 · total 2 · unate True
+  toutes les influences <= 9/32 : UNSAT [14 s] · Kissat : UNSAT
+  influence totale >= 97/32 : SAT [0 s] · recontrôle direct True · influences ['31/32', '1/32', '31/32', '1/32', '1/32', '31/32', '1/32'] · max 31/32 · total 97/32 · unate False
+  influence totale >= 98/32 : UNSAT [81 s] · Kissat : UNSAT
+  OK   arité 7 : min de l'influence max = 10/32 (verdict UNSAT non certifié par preuve)
+  OK   arité 7 : max de l'influence totale = 97/32 (verdict UNSAT non certifié par preuve)
+
+===== O4 · familles très symétriques  [149 s]
+  fonctions du seul poids (DPLL complet, sans solveur externe) : [(9, 'aucune'), (11, 'aucune'), (13, 'aucune'), (15, 'aucune'), (17, 'aucune'), (19, 'aucune'), (21, 'aucune'), (23, 'aucune'), (25, 'aucune'), (27, 'aucune'), (29, 'aucune')] [3 s]
+  OK   aucune symétrie fonction du poids aux arités impaires testées >= 9
+  OK   majorité symétrie aux arités 3, 5, 7
+  majorités signées corrigées M(a,b) symétries, 3 <= a+b <= 25 : [(1, 2), (2, 1), (3, 0), (2, 3), (3, 2), (4, 1), (5, 0), (3, 4), (4, 3), (5, 2), (6, 1), (7, 0), (4, 5), (5, 4), (6, 3), (5, 6), (6, 5), (6, 7)] [10 s]
+  OK   M(a,b) n'est pas une symétrie pour 8 <= a < 120, 0 <= b < 120 (matrice explicite du §B3)
+  OK   M(a,b) n'est pas une symétrie pour b >= a+3 (matrice explicite, a < 120, c < 60)
+  OK   cas restants (a <= 7, b <= a+1, arité <= 15) couverts par l'énumération
+  OK   18 couples, arité maximale 13 (M(6,7))
+  OK   dont 12 majorités signées L(a,b) avec a > b (énoncé B3)
+  blocs (2, 3) : SAT · contrôle par compositions : True · dépend du bloc de 3 : True · égale à M(2,3) : False [0 s]
+  blocs (3, 4) : SAT · contrôle par compositions : True · dépend du bloc de 4 : False · égale à M(3,4) : False [0 s]
+  blocs (4, 5) : SAT · contrôle par compositions : True · dépend du bloc de 5 : True · égale à M(4,5) : False [0 s]
+  blocs (5, 6) : SAT · contrôle par compositions : True · dépend du bloc de 6 : False · égale à M(5,6) : False [0 s]
+  blocs (6, 7) : SAT · contrôle par compositions : True · dépend du bloc de 7 : True · égale à M(6,7) : False [0 s]
+  blocs (7, 8) : SAT · contrôle par compositions : True · dépend du bloc de 8 : False · égale à M(7,8) : False [0 s]
+  blocs (8, 9) : UNSAT · 11598 clauses ; DPLL interne : UNSAT [0 s]
+  blocs (9, 10) : UNSAT · 21184 clauses ; DPLL interne : UNSAT [0 s]
+  blocs (10, 11) : UNSAT · 26388 clauses ; Kissat : UNSAT [0 s]
+  blocs (11, 12) : UNSAT · 19762 clauses ; Kissat : UNSAT [0 s]
+  blocs (12, 13) : UNSAT · 41726 clauses ; Kissat : UNSAT [1 s]
+  blocs (13, 14) : UNSAT · 29155 clauses ; Kissat : UNSAT [1 s]
+  blocs (7, 8) dépendant du bloc de 8 : UNSAT ; DPLL interne : UNSAT
+  OK   toute symétrie (7, 8) ignore le bloc de 8
+
+===== Point 2 · minimiseurs connus de l'influence maximale uniforme, arités 7 à 13  [166 s]
+  Maj_7                      arité  7 · symétrie (contrôle direct) True · unate True · Inf max 0.3125 · Inf totale 2.1875 · Shapley max 0.1429 · Shapley totale 1.0000 [0 s]
+  témoin SAT de B, arité 8   arité  8 · symétrie (contrôle direct) True · unate True · Inf max 0.2969 · Inf totale 2.0000 · Shapley max 0.4071 · Shapley totale 2.7571 [0 s]
+  L(6,3) = Maj_9(x, ¬y)      arité  9 · symétrie (contrôle direct) True · unate True · Inf max 0.2734 · Inf totale 2.4609 · Shapley max 0.2579 · Shapley totale 2.0952 [0 s]
+  L(5,4)                     arité  9 · symétrie (contrôle direct) True · unate True · Inf max 0.2734 · Inf totale 2.4609 · Shapley max 0.4063 · Shapley totale 3.0635 [0 s]
+  L(6,5)                     arité 11 · symétrie (contrôle direct) True · unate True · Inf max 0.2461 · Inf totale 2.7070 · Shapley max 0.3694 · Shapley totale 3.4329 [0 s]
+  M(6,7) corrigée            arité 13 · symétrie (contrôle direct) True · unate True · Inf max 0.2261 · Inf totale 2.9321 · Shapley max 0.3850 · Shapley totale 3.6200 [4 s]
+  M(5,6) corrigée            arité 11 · symétrie (contrôle direct) True · unate True · Inf max 0.2480 · Inf totale 2.7051 · Shapley max 0.4251 · Shapley totale 3.2511 [0 s]
+  M(4,5) corrigée            arité  9 · symétrie (contrôle direct) True · unate True · Inf max 0.2812 · Inf totale 2.4531 · Shapley max 0.4802 · Shapley totale 2.8413 [0 s]
+  témoin d'arité 8 : classes de coordonnées interchangeables [[0], [1], [2], [3], [4], [5], [6], [7]]
+  KKL (O'Donnell §9.6) : si I[f] <= 23/8 alors MaxInf[f] >= 9·I^-2·9^-I >= 0.00197
+  KKL (O'Donnell §9.6) : si I[f] <= 3 alors MaxInf[f] >= 9·I^-2·9^-I >= 0.00137
+  KKL (O'Donnell §9.6) : si I[f] <= 97/32 alors MaxInf[f] >= 9·I^-2·9^-I >= 0.00125
+  KKL (O'Donnell §9.6) : si I[f] <= 4 alors MaxInf[f] >= 9·I^-2·9^-I >= 8.57e-05
+  KKL (O'Donnell §9.6) : si I[f] <= 5 alors MaxInf[f] >= 9·I^-2·9^-I >= 6.1e-06
+
+===== Fin : 0 échec(s)  [171 s]
+real 171.05
+user 168.24
+sys 1.65
+exit 0

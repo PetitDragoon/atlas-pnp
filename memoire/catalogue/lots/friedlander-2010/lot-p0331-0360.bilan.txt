@@ -1,0 +1,2 @@
+93 lignes ; énoncés numérotés couverts 20/21
+ligne 31 ([passage au comptage dans un disque centré en zéro]) : type « approximation » hors liste

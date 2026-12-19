@@ -1,0 +1,8 @@
+123 lignes ; énoncés numérotés couverts 6/7
+ligne 8 ([recodage d’une matrice booléenne en signes]) : type « transformation » hors liste
+ligne 46 (Karnaugh maps) : code MSC 2010 94C10 remplacé par 94C11
+ligne 57 (Definition 13.3 (modular gates)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 71 (monotone circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 105 (branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 106 (leveled branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 107 (Theorem 13.15) : code MSC 68Q05 inexistant, remplacé par ?

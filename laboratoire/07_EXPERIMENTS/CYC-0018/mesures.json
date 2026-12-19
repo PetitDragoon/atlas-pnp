@@ -1,0 +1,49 @@
+{
+  "ordre": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "familles_exhaustives": 278,
+  "autres_formules": 6,
+  "fibres_verifiees": 4316,
+  "temoins": {
+    "contradiction": [
+      0,
+      8,
+      8,
+      0
+    ],
+    "solution_unique": [
+      1,
+      7,
+      7,
+      1
+    ],
+    "clause_vide_et_variables_libres": [
+      0,
+      4,
+      4,
+      0
+    ],
+    "conjonction_vide_et_variables_libres": [
+      8,
+      0,
+      0,
+      8
+    ],
+    "repetitions_et_tautologies": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "sortie_negative": [
+      2,
+      2,
+      2,
+      2
+    ]
+  }
+}

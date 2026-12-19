@@ -1,0 +1,5 @@
+111 lignes ; énoncés numérotés couverts 0/0
+ligne 15 ([découpage de la sphère pour la mettre à plat]) : code MSC 57N05 inexistant, remplacé par ?
+ligne 17 (conformal map) : code MSC 53A30 inexistant, remplacé par ?
+ligne 18 (Mercator projection) : code MSC 53A30 inexistant, remplacé par ?
+ligne 23 (Möbius strip) : code MSC 57N05 inexistant, remplacé par ?

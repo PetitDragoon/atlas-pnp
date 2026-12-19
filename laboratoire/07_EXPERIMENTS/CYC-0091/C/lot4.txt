@@ -1,0 +1,16 @@
+G_{5,2} p=3 d=4 refutation=non lignes=2939 colonnes=4947 rang=2554 groupe=44 reductions=2820 temps=0.0s
+G_{5,2} p=3 d=5 refutation=OUI lignes=47694 colonnes=64921 rang=38605 groupe=44 reductions=127297 temps=0.1s
+G_{5,2} p=1000003 d=4 refutation=non lignes=2939 colonnes=4947 rang=2554 groupe=44 reductions=2820 temps=0.0s
+G_{5,2} p=1000003 d=5 refutation=OUI lignes=47694 colonnes=64921 rang=38605 groupe=44 reductions=128488 temps=0.1s
+G_{3,4} p=3 d=4 refutation=non lignes=5525 colonnes=9723 rang=4880 groupe=28 reductions=4374 temps=0.0s
+G_{3,4} p=3 d=5 refutation=OUI lignes=98620 colonnes=137926 rang=80521 groupe=28 reductions=271656 temps=0.2s
+G_{3,4} p=1000003 d=4 refutation=non lignes=5525 colonnes=9723 rang=4880 groupe=28 reductions=4374 temps=0.0s
+G_{3,4} p=1000003 d=5 refutation=OUI lignes=98620 colonnes=137926 rang=80521 groupe=28 reductions=274673 temps=0.2s
+G_{6,2} p=3 d=4 refutation=non lignes=4170 colonnes=7326 rang=3689 groupe=52 reductions=3544 temps=0.0s
+G_{6,2} p=3 d=5 refutation=OUI lignes=82532 colonnes=121711 rang=69148 groupe=52 reductions=182726 temps=0.2s
+G_{6,2} p=1000003 d=4 refutation=non lignes=4170 colonnes=7326 rang=3689 groupe=52 reductions=3544 temps=0.0s
+G_{6,2} p=1000003 d=5 refutation=OUI lignes=82532 colonnes=121711 rang=69148 groupe=52 reductions=184478 temps=0.2s
+G_{4,3} p=1000003 d=5 refutation=non lignes=93218 colonnes=126546 rang=74836 groupe=36 reductions=443637 temps=0.3s
+G_{4,3} p=5 d=5 refutation=non lignes=93218 colonnes=126546 rang=74836 groupe=36 reductions=442474 temps=0.3s
+G_{4,3} p=7 d=5 refutation=non lignes=93218 colonnes=126546 rang=74836 groupe=36 reductions=443223 temps=0.3s
+G_{4,3} p=3 d=5 refutation=non lignes=837534 colonnes=1131465 rang=669645 groupe=4 reductions=6019588 temps=3.6s

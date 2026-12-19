@@ -1,0 +1,1774 @@
+{
+  "controles": [
+    {
+      "famille": "chemin",
+      "taille": 3,
+      "k": null,
+      "sites": [],
+      "graine": null,
+      "sha256_dimacs": "84950c4311fb8b0ea2f01ae1262b87f85447c228b682cfb0833d804772765f7a",
+      "occurrences": 15,
+      "litteraux": 42,
+      "ancres": 12,
+      "occurrences_bloc": 2,
+      "interieurs": 1,
+      "etats_incidents": 0,
+      "etats_essentiels": 0,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        0
+      ],
+      "clauses_relation": 0,
+      "paires_resolution": 1,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 1,
+      "occurrences_apres": 13,
+      "conditionnels": {
+        "sites_observes": [],
+        "oui": 12,
+        "non": 4,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "de8c0e73f8729b8e2487e831d1975b0d3f8302a3f374a7faabee1db2b6326ac1"
+      },
+      "observable_commun": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 24,
+        "non": 40,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "4af6a2709b63c1a0ade56599b6978df612d0a008f6140a9082dc64159b27c36e",
+        "fibres_y1_y2": [
+          "0000",
+          "1001",
+          "1001",
+          "1001",
+          "0000",
+          "0110",
+          "0110",
+          "0110",
+          "0000",
+          "1001",
+          "1001",
+          "1001",
+          "0000",
+          "0110",
+          "0110",
+          "0110"
+        ]
+      }
+    },
+    {
+      "famille": "chemin",
+      "taille": 3,
+      "k": null,
+      "sites": [],
+      "graine": 40017,
+      "sha256_dimacs": "34f93997bcbaf4cb072c1aac534cece46bf8a2b2f39d291c091a4596d5524116",
+      "occurrences": 15,
+      "litteraux": 42,
+      "ancres": 12,
+      "occurrences_bloc": 2,
+      "interieurs": 1,
+      "etats_incidents": 0,
+      "etats_essentiels": 0,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        0
+      ],
+      "clauses_relation": 0,
+      "paires_resolution": 1,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 1,
+      "occurrences_apres": 13,
+      "conditionnels": {
+        "sites_observes": [],
+        "oui": 12,
+        "non": 4,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "de8c0e73f8729b8e2487e831d1975b0d3f8302a3f374a7faabee1db2b6326ac1"
+      },
+      "observable_commun": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 24,
+        "non": 40,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "4af6a2709b63c1a0ade56599b6978df612d0a008f6140a9082dc64159b27c36e",
+        "fibres_y1_y2": [
+          "0000",
+          "1001",
+          "1001",
+          "1001",
+          "0000",
+          "0110",
+          "0110",
+          "0110",
+          "0000",
+          "1001",
+          "1001",
+          "1001",
+          "0000",
+          "0110",
+          "0110",
+          "0110"
+        ]
+      }
+    },
+    {
+      "famille": "chemin",
+      "taille": 3,
+      "k": null,
+      "sites": [
+        1
+      ],
+      "graine": null,
+      "sha256_dimacs": "3831420cc83e588161e4fbaadca8ededa2855b0aa951733e81baa74530209da3",
+      "occurrences": 17,
+      "litteraux": 46,
+      "ancres": 12,
+      "occurrences_bloc": 4,
+      "interieurs": 1,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 4,
+      "appels_influence": 1,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 15,
+      "conditionnels": {
+        "sites_observes": [
+          1
+        ],
+        "oui": 12,
+        "non": 20,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "30920dbec5ee1a4d40059254a8a612ee670d9aa4f0f93f3c5ab9c37b9a7295f1"
+      },
+      "observable_commun": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 12,
+        "non": 52,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "32094926fce66993832b994503c33d0175b9494c3d832a5e7454407fe66326ac",
+        "fibres_y1_y2": [
+          "0000",
+          "1000",
+          "1000",
+          "1000",
+          "0000",
+          "0100",
+          "0100",
+          "0100",
+          "0000",
+          "0001",
+          "0001",
+          "0001",
+          "0000",
+          "0010",
+          "0010",
+          "0010"
+        ]
+      }
+    },
+    {
+      "famille": "chemin",
+      "taille": 3,
+      "k": null,
+      "sites": [
+        1
+      ],
+      "graine": 40017,
+      "sha256_dimacs": "c70bb93756a24410ca09b70c994fa922abea40e9fe24399872592c1fac0690f8",
+      "occurrences": 17,
+      "litteraux": 46,
+      "ancres": 12,
+      "occurrences_bloc": 4,
+      "interieurs": 1,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 4,
+      "appels_influence": 1,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 15,
+      "conditionnels": {
+        "sites_observes": [
+          1
+        ],
+        "oui": 12,
+        "non": 20,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "30920dbec5ee1a4d40059254a8a612ee670d9aa4f0f93f3c5ab9c37b9a7295f1"
+      },
+      "observable_commun": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 12,
+        "non": 52,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "32094926fce66993832b994503c33d0175b9494c3d832a5e7454407fe66326ac",
+        "fibres_y1_y2": [
+          "0000",
+          "1000",
+          "1000",
+          "1000",
+          "0000",
+          "0100",
+          "0100",
+          "0100",
+          "0000",
+          "0001",
+          "0001",
+          "0001",
+          "0000",
+          "0010",
+          "0010",
+          "0010"
+        ]
+      }
+    },
+    {
+      "famille": "chemin",
+      "taille": 3,
+      "k": null,
+      "sites": [
+        2
+      ],
+      "graine": null,
+      "sha256_dimacs": "29561a9fffa06064691cd183f9923e29c019c0a1f9e3687823dbac19ba2ff283",
+      "occurrences": 17,
+      "litteraux": 46,
+      "ancres": 12,
+      "occurrences_bloc": 4,
+      "interieurs": 1,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 4,
+      "appels_influence": 1,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 15,
+      "conditionnels": {
+        "sites_observes": [
+          2
+        ],
+        "oui": 12,
+        "non": 20,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "30920dbec5ee1a4d40059254a8a612ee670d9aa4f0f93f3c5ab9c37b9a7295f1"
+      },
+      "observable_commun": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 12,
+        "non": 52,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "d47a1298ff3d8793af9375b50abcccc57092cc0df6f601d5ca0933fd4d435aeb",
+        "fibres_y1_y2": [
+          "0000",
+          "1000",
+          "1000",
+          "1000",
+          "0000",
+          "0010",
+          "0010",
+          "0010",
+          "0000",
+          "0001",
+          "0001",
+          "0001",
+          "0000",
+          "0100",
+          "0100",
+          "0100"
+        ]
+      }
+    },
+    {
+      "famille": "chemin",
+      "taille": 3,
+      "k": null,
+      "sites": [
+        2
+      ],
+      "graine": 40017,
+      "sha256_dimacs": "75b9f0d4ef984328efedee1a1bb015b22bc758f7ca1061604a55c44360edf65d",
+      "occurrences": 17,
+      "litteraux": 46,
+      "ancres": 12,
+      "occurrences_bloc": 4,
+      "interieurs": 1,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 4,
+      "appels_influence": 1,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 15,
+      "conditionnels": {
+        "sites_observes": [
+          2
+        ],
+        "oui": 12,
+        "non": 20,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "30920dbec5ee1a4d40059254a8a612ee670d9aa4f0f93f3c5ab9c37b9a7295f1"
+      },
+      "observable_commun": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 12,
+        "non": 52,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "d47a1298ff3d8793af9375b50abcccc57092cc0df6f601d5ca0933fd4d435aeb",
+        "fibres_y1_y2": [
+          "0000",
+          "1000",
+          "1000",
+          "1000",
+          "0000",
+          "0010",
+          "0010",
+          "0010",
+          "0000",
+          "0001",
+          "0001",
+          "0001",
+          "0000",
+          "0100",
+          "0100",
+          "0100"
+        ]
+      }
+    },
+    {
+      "famille": "chemin",
+      "taille": 3,
+      "k": null,
+      "sites": [
+        1,
+        2
+      ],
+      "graine": null,
+      "sha256_dimacs": "06c2fd792dd910f8279024cfead9c85c5f2c8cf22a7da0add022c2ea379f945e",
+      "occurrences": 19,
+      "litteraux": 50,
+      "ancres": 12,
+      "occurrences_bloc": 6,
+      "interieurs": 1,
+      "etats_incidents": 2,
+      "etats_essentiels": 2,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        6
+      ],
+      "clauses_relation": 6,
+      "paires_resolution": 9,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 4,
+      "occurrences_apres": 19,
+      "conditionnels": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 6,
+        "non": 58,
+        "publics_oui": 6,
+        "publics_non": 10,
+        "sha256_verdicts": "20921eae0ac60a1b3240ba813482dce56b4e1831a266c23fbcbae26e7f805fa9"
+      },
+      "observable_commun": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 6,
+        "non": 58,
+        "publics_oui": 6,
+        "publics_non": 10,
+        "sha256_verdicts": "20921eae0ac60a1b3240ba813482dce56b4e1831a266c23fbcbae26e7f805fa9",
+        "fibres_y1_y2": [
+          "0000",
+          "1000",
+          "1000",
+          "1000",
+          "0000",
+          "0000",
+          "0000",
+          "0000",
+          "0000",
+          "0001",
+          "0001",
+          "0001",
+          "0000",
+          "0000",
+          "0000",
+          "0000"
+        ]
+      }
+    },
+    {
+      "famille": "chemin",
+      "taille": 3,
+      "k": null,
+      "sites": [
+        1,
+        2
+      ],
+      "graine": 40017,
+      "sha256_dimacs": "8c8b17d52ee577e5abe5c9f89e5e0e982189b5abc41c38b23ecb2fa726c42f57",
+      "occurrences": 19,
+      "litteraux": 50,
+      "ancres": 12,
+      "occurrences_bloc": 6,
+      "interieurs": 1,
+      "etats_incidents": 2,
+      "etats_essentiels": 2,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        6
+      ],
+      "clauses_relation": 6,
+      "paires_resolution": 9,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 4,
+      "occurrences_apres": 19,
+      "conditionnels": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 6,
+        "non": 58,
+        "publics_oui": 6,
+        "publics_non": 10,
+        "sha256_verdicts": "20921eae0ac60a1b3240ba813482dce56b4e1831a266c23fbcbae26e7f805fa9"
+      },
+      "observable_commun": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 6,
+        "non": 58,
+        "publics_oui": 6,
+        "publics_non": 10,
+        "sha256_verdicts": "20921eae0ac60a1b3240ba813482dce56b4e1831a266c23fbcbae26e7f805fa9",
+        "fibres_y1_y2": [
+          "0000",
+          "1000",
+          "1000",
+          "1000",
+          "0000",
+          "0000",
+          "0000",
+          "0000",
+          "0000",
+          "0001",
+          "0001",
+          "0001",
+          "0000",
+          "0000",
+          "0000",
+          "0000"
+        ]
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 4,
+      "k": 3,
+      "sites": [],
+      "graine": null,
+      "sha256_dimacs": "153f12bf6045059c2b62331a858c9e61cf4fba4b65e670cececbd5d1b1ca20c4",
+      "occurrences": 29,
+      "litteraux": 77,
+      "ancres": 16,
+      "occurrences_bloc": 13,
+      "interieurs": 6,
+      "etats_incidents": 0,
+      "etats_essentiels": 0,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        0,
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 55,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 1,
+      "occurrences_apres": 18,
+      "conditionnels": {
+        "sites_observes": [],
+        "oui": 6,
+        "non": 10,
+        "publics_oui": 6,
+        "publics_non": 10,
+        "sha256_verdicts": "0a3bcb7832bf4aa9ec203d1ced527690e6143ef8c102afd68cfd713871bea6e6"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 4,
+      "k": 3,
+      "sites": [],
+      "graine": 40017,
+      "sha256_dimacs": "178e13f1b6a982d9afcfc04d0bf5ce8f36e7bd1d98a228cb79316ce2b731c229",
+      "occurrences": 29,
+      "litteraux": 77,
+      "ancres": 16,
+      "occurrences_bloc": 13,
+      "interieurs": 6,
+      "etats_incidents": 0,
+      "etats_essentiels": 0,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        2,
+        0
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 20,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 1,
+      "occurrences_apres": 18,
+      "conditionnels": {
+        "sites_observes": [],
+        "oui": 6,
+        "non": 10,
+        "publics_oui": 6,
+        "publics_non": 10,
+        "sha256_verdicts": "0a3bcb7832bf4aa9ec203d1ced527690e6143ef8c102afd68cfd713871bea6e6"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 4,
+      "k": 3,
+      "sites": [
+        1
+      ],
+      "graine": null,
+      "sha256_dimacs": "4cb56acd7aea9eedbda54fa4f4b32c0f6b6c565a828f629e57a306b53d3d5b12",
+      "occurrences": 31,
+      "litteraux": 81,
+      "ancres": 16,
+      "occurrences_bloc": 15,
+      "interieurs": 6,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        2,
+        6
+      ],
+      "clauses_relation": 8,
+      "paires_resolution": 92,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 24,
+      "conditionnels": {
+        "sites_observes": [
+          1
+        ],
+        "oui": 6,
+        "non": 26,
+        "publics_oui": 6,
+        "publics_non": 10,
+        "sha256_verdicts": "4358c4b1df82a2d3ac20bedfb61cc152b5d1a380d101bf58ff2c329907d69b75"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 4,
+      "k": 3,
+      "sites": [
+        1
+      ],
+      "graine": 40017,
+      "sha256_dimacs": "be7a0ca29d678ad4a83e02595f73d4bf8c08b571c64fd14bd8d6ed9008bb6770",
+      "occurrences": 31,
+      "litteraux": 81,
+      "ancres": 16,
+      "occurrences_bloc": 15,
+      "interieurs": 6,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        6,
+        2
+      ],
+      "clauses_relation": 8,
+      "paires_resolution": 28,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 24,
+      "conditionnels": {
+        "sites_observes": [
+          1
+        ],
+        "oui": 6,
+        "non": 26,
+        "publics_oui": 6,
+        "publics_non": 10,
+        "sha256_verdicts": "4358c4b1df82a2d3ac20bedfb61cc152b5d1a380d101bf58ff2c329907d69b75"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 4,
+      "k": 3,
+      "sites": [
+        2
+      ],
+      "graine": null,
+      "sha256_dimacs": "3336f0632896456763500623665fe601a27282ad4069ee402e4ec8ebcee9f3c6",
+      "occurrences": 31,
+      "litteraux": 81,
+      "ancres": 16,
+      "occurrences_bloc": 15,
+      "interieurs": 6,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        2,
+        6
+      ],
+      "clauses_relation": 8,
+      "paires_resolution": 89,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 24,
+      "conditionnels": {
+        "sites_observes": [
+          2
+        ],
+        "oui": 6,
+        "non": 26,
+        "publics_oui": 6,
+        "publics_non": 10,
+        "sha256_verdicts": "c19b26ffaafc972c15b65bbc2c8dd7a148377ddddb48220bf2d6e798796f6cf1"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 4,
+      "k": 3,
+      "sites": [
+        2
+      ],
+      "graine": 40017,
+      "sha256_dimacs": "f1e86796a6488c3502f3a4c126f15eae0dc6550f991f859593f50114ec183044",
+      "occurrences": 31,
+      "litteraux": 81,
+      "ancres": 16,
+      "occurrences_bloc": 15,
+      "interieurs": 6,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        6,
+        2
+      ],
+      "clauses_relation": 8,
+      "paires_resolution": 33,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 24,
+      "conditionnels": {
+        "sites_observes": [
+          2
+        ],
+        "oui": 6,
+        "non": 26,
+        "publics_oui": 6,
+        "publics_non": 10,
+        "sha256_verdicts": "c19b26ffaafc972c15b65bbc2c8dd7a148377ddddb48220bf2d6e798796f6cf1"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 4,
+      "k": 3,
+      "sites": [
+        1,
+        2
+      ],
+      "graine": null,
+      "sha256_dimacs": "661a7ff7168003d4d965b517b6ae9091ce85fce7c8150d05c099cda856b4597e",
+      "occurrences": 33,
+      "litteraux": 85,
+      "ancres": 16,
+      "occurrences_bloc": 17,
+      "interieurs": 6,
+      "etats_incidents": 2,
+      "etats_essentiels": 2,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        4,
+        12
+      ],
+      "clauses_relation": 16,
+      "paires_resolution": 132,
+      "appels_influence": 4,
+      "lignes_etats_par_mot": 4,
+      "occurrences_apres": 32,
+      "conditionnels": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 4,
+        "non": 60,
+        "publics_oui": 4,
+        "publics_non": 12,
+        "sha256_verdicts": "50dcd3c0da35f9670ef6a3caa599bef2090b2930e3bdffcd970c5a398ade884b"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 4,
+      "k": 3,
+      "sites": [
+        1,
+        2
+      ],
+      "graine": 40017,
+      "sha256_dimacs": "97b1921509e763cdcf2bbe983e587df106ee1c84d745231589b1ef697fa4b9d3",
+      "occurrences": 33,
+      "litteraux": 85,
+      "ancres": 16,
+      "occurrences_bloc": 17,
+      "interieurs": 6,
+      "etats_incidents": 2,
+      "etats_essentiels": 2,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        12,
+        4
+      ],
+      "clauses_relation": 16,
+      "paires_resolution": 43,
+      "appels_influence": 4,
+      "lignes_etats_par_mot": 4,
+      "occurrences_apres": 32,
+      "conditionnels": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 4,
+        "non": 60,
+        "publics_oui": 4,
+        "publics_non": 12,
+        "sha256_verdicts": "50dcd3c0da35f9670ef6a3caa599bef2090b2930e3bdffcd970c5a398ade884b"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 12,
+      "k": 289,
+      "sites": [],
+      "graine": null,
+      "sha256_dimacs": "2df0c4a62ac78aca22881d5be022cf8632b3dbee62aac890fa9328a045de1a14",
+      "occurrences": 919,
+      "litteraux": 2175,
+      "ancres": 48,
+      "occurrences_bloc": 871,
+      "interieurs": 578,
+      "etats_incidents": 0,
+      "etats_essentiels": 0,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        0,
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 3487,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 1,
+      "occurrences_apres": 50,
+      "conditionnels": {
+        "sites_observes": [],
+        "oui": 25,
+        "non": 39,
+        "publics_oui": 25,
+        "publics_non": 39,
+        "sha256_verdicts": "d67c894709fc65f189eb5ebce0a5fa5d694c89bc84e1e8af9e28ead255aad684"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 12,
+      "k": 289,
+      "sites": [],
+      "graine": 40017,
+      "sha256_dimacs": "08bca31b1a0e32257118e5878d6939ce67ebb895f261e00b4d429dad6aa85836",
+      "occurrences": 919,
+      "litteraux": 2175,
+      "ancres": 48,
+      "occurrences_bloc": 871,
+      "interieurs": 578,
+      "etats_incidents": 0,
+      "etats_essentiels": 0,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        0,
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 2301,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 1,
+      "occurrences_apres": 50,
+      "conditionnels": {
+        "sites_observes": [],
+        "oui": 25,
+        "non": 39,
+        "publics_oui": 25,
+        "publics_non": 39,
+        "sha256_verdicts": "d67c894709fc65f189eb5ebce0a5fa5d694c89bc84e1e8af9e28ead255aad684"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 12,
+      "k": 289,
+      "sites": [
+        1
+      ],
+      "graine": null,
+      "sha256_dimacs": "8ead4732776f2a49875b980f564f50d3e29d0aa7facddaaf5f8c60d98fed6620",
+      "occurrences": 921,
+      "litteraux": 2179,
+      "ancres": 48,
+      "occurrences_bloc": 873,
+      "interieurs": 578,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        2,
+        6
+      ],
+      "clauses_relation": 8,
+      "paires_resolution": 4382,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 56,
+      "conditionnels": {
+        "sites_observes": [
+          1
+        ],
+        "oui": 25,
+        "non": 103,
+        "publics_oui": 25,
+        "publics_non": 39,
+        "sha256_verdicts": "8ba9fe7b6f03f88c3971a97146bd5fe1b5c5355cf358fe053384e2ef71aabe32"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 12,
+      "k": 289,
+      "sites": [
+        1
+      ],
+      "graine": 40017,
+      "sha256_dimacs": "cda853c5f3f144b419a9cbab406070fa922e718182d2b736f024bb23aeac7297",
+      "occurrences": 921,
+      "litteraux": 2179,
+      "ancres": 48,
+      "occurrences_bloc": 873,
+      "interieurs": 578,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        2,
+        6
+      ],
+      "clauses_relation": 8,
+      "paires_resolution": 2372,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 56,
+      "conditionnels": {
+        "sites_observes": [
+          1
+        ],
+        "oui": 25,
+        "non": 103,
+        "publics_oui": 25,
+        "publics_non": 39,
+        "sha256_verdicts": "8ba9fe7b6f03f88c3971a97146bd5fe1b5c5355cf358fe053384e2ef71aabe32"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 12,
+      "k": 289,
+      "sites": [
+        2
+      ],
+      "graine": null,
+      "sha256_dimacs": "3ea1c4f0d35988a6adaafb876882253c3e25452a8e86dfafdac66ffcc8b16ce5",
+      "occurrences": 921,
+      "litteraux": 2179,
+      "ancres": 48,
+      "occurrences_bloc": 873,
+      "interieurs": 578,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        2,
+        6
+      ],
+      "clauses_relation": 8,
+      "paires_resolution": 4379,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 56,
+      "conditionnels": {
+        "sites_observes": [
+          2
+        ],
+        "oui": 25,
+        "non": 103,
+        "publics_oui": 25,
+        "publics_non": 39,
+        "sha256_verdicts": "eebbfc85905f2a449af6c837de1c6fdfa385da6442ec76576889a111a994d1c2"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 12,
+      "k": 289,
+      "sites": [
+        2
+      ],
+      "graine": 40017,
+      "sha256_dimacs": "575776133f07ceca98eff9788c21162a4a7e635201138345e7727d72c8306e33",
+      "occurrences": 921,
+      "litteraux": 2179,
+      "ancres": 48,
+      "occurrences_bloc": 873,
+      "interieurs": 578,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        2,
+        6
+      ],
+      "clauses_relation": 8,
+      "paires_resolution": 2388,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 2,
+      "occurrences_apres": 56,
+      "conditionnels": {
+        "sites_observes": [
+          2
+        ],
+        "oui": 25,
+        "non": 103,
+        "publics_oui": 25,
+        "publics_non": 39,
+        "sha256_verdicts": "eebbfc85905f2a449af6c837de1c6fdfa385da6442ec76576889a111a994d1c2"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 12,
+      "k": 289,
+      "sites": [
+        1,
+        2
+      ],
+      "graine": null,
+      "sha256_dimacs": "0c421cc0538a8da7e8b8f3fd7737d8d19ea466d779e1fc39ea1deedd1e0c3553",
+      "occurrences": 923,
+      "litteraux": 2183,
+      "ancres": 48,
+      "occurrences_bloc": 875,
+      "interieurs": 578,
+      "etats_incidents": 2,
+      "etats_essentiels": 2,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        4,
+        12
+      ],
+      "clauses_relation": 16,
+      "paires_resolution": 5280,
+      "appels_influence": 4,
+      "lignes_etats_par_mot": 4,
+      "occurrences_apres": 64,
+      "conditionnels": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 15,
+        "non": 241,
+        "publics_oui": 15,
+        "publics_non": 49,
+        "sha256_verdicts": "ff93e7019abcb817ba5d65244179424410a2068a4ed7a7037ce03158d5bb3be7"
+      }
+    },
+    {
+      "famille": "anneau",
+      "taille": 12,
+      "k": 289,
+      "sites": [
+        1,
+        2
+      ],
+      "graine": 40017,
+      "sha256_dimacs": "a669245630bb2b37cf8564221fb78091ecbc0a2f9f22e5d6ea76f45f9ff05315",
+      "occurrences": 923,
+      "litteraux": 2183,
+      "ancres": 48,
+      "occurrences_bloc": 875,
+      "interieurs": 578,
+      "etats_incidents": 2,
+      "etats_essentiels": 2,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        4,
+        12
+      ],
+      "clauses_relation": 16,
+      "paires_resolution": 2467,
+      "appels_influence": 4,
+      "lignes_etats_par_mot": 4,
+      "occurrences_apres": 64,
+      "conditionnels": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 15,
+        "non": 241,
+        "publics_oui": 15,
+        "publics_non": 49,
+        "sha256_verdicts": "ff93e7019abcb817ba5d65244179424410a2068a4ed7a7037ce03158d5bb3be7"
+      }
+    }
+  ],
+  "croissance": [
+    {
+      "m": 3,
+      "s": 0,
+      "sha256_dimacs": "84950c4311fb8b0ea2f01ae1262b87f85447c228b682cfb0833d804772765f7a",
+      "clauses_etoile_equivalente": 0,
+      "occurrences": 15,
+      "litteraux": 42,
+      "ancres": 12,
+      "occurrences_bloc": 2,
+      "interieurs": 1,
+      "etats_incidents": 0,
+      "etats_essentiels": 0,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        0
+      ],
+      "clauses_relation": 0,
+      "paires_resolution": 1,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 1
+    },
+    {
+      "m": 3,
+      "s": 1,
+      "sha256_dimacs": "3831420cc83e588161e4fbaadca8ededa2855b0aa951733e81baa74530209da3",
+      "clauses_etoile_equivalente": 2,
+      "occurrences": 17,
+      "litteraux": 46,
+      "ancres": 12,
+      "occurrences_bloc": 4,
+      "interieurs": 1,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 4,
+      "appels_influence": 1,
+      "lignes_etats_par_mot": 2
+    },
+    {
+      "m": 3,
+      "s": 2,
+      "sha256_dimacs": "06c2fd792dd910f8279024cfead9c85c5f2c8cf22a7da0add022c2ea379f945e",
+      "clauses_etoile_equivalente": 4,
+      "occurrences": 19,
+      "litteraux": 50,
+      "ancres": 12,
+      "occurrences_bloc": 6,
+      "interieurs": 1,
+      "etats_incidents": 2,
+      "etats_essentiels": 2,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        6
+      ],
+      "clauses_relation": 6,
+      "paires_resolution": 9,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 4
+    },
+    {
+      "m": 3,
+      "s": 3,
+      "sha256_dimacs": "43ca46eaae8708be39bf46b48efb06496c44d87954ef71818d92340730abe351",
+      "clauses_etoile_equivalente": 6,
+      "occurrences": 21,
+      "litteraux": 54,
+      "ancres": 12,
+      "occurrences_bloc": 8,
+      "interieurs": 1,
+      "etats_incidents": 3,
+      "etats_essentiels": 3,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        12
+      ],
+      "clauses_relation": 12,
+      "paires_resolution": 16,
+      "appels_influence": 3,
+      "lignes_etats_par_mot": 8
+    },
+    {
+      "m": 8,
+      "s": 0,
+      "sha256_dimacs": "06cd4c7ea1cef54c8b3e4d21eb3b1d127f80aeb3e5fe8e15ff8af3ba28e24fbd",
+      "clauses_etoile_equivalente": 0,
+      "occurrences": 35,
+      "litteraux": 102,
+      "ancres": 32,
+      "occurrences_bloc": 2,
+      "interieurs": 1,
+      "etats_incidents": 0,
+      "etats_essentiels": 0,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        0
+      ],
+      "clauses_relation": 0,
+      "paires_resolution": 1,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 1
+    },
+    {
+      "m": 8,
+      "s": 1,
+      "sha256_dimacs": "71ee2b03d9f89d311f8254d1735ab63efb280e9570cc0a84a13485a271b0fbee",
+      "clauses_etoile_equivalente": 2,
+      "occurrences": 37,
+      "litteraux": 106,
+      "ancres": 32,
+      "occurrences_bloc": 4,
+      "interieurs": 1,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 4,
+      "appels_influence": 1,
+      "lignes_etats_par_mot": 2
+    },
+    {
+      "m": 8,
+      "s": 2,
+      "sha256_dimacs": "abe45ef65584e600b09116f09f968b6f9bb1abe6a9008f2f7917772311a836f0",
+      "clauses_etoile_equivalente": 4,
+      "occurrences": 39,
+      "litteraux": 110,
+      "ancres": 32,
+      "occurrences_bloc": 6,
+      "interieurs": 1,
+      "etats_incidents": 2,
+      "etats_essentiels": 2,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        6
+      ],
+      "clauses_relation": 6,
+      "paires_resolution": 9,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 4
+    },
+    {
+      "m": 8,
+      "s": 4,
+      "sha256_dimacs": "c2f99e716abe2d6e184cce703be27d53d461bb3918e43d737b08c37d3d987816",
+      "clauses_etoile_equivalente": 8,
+      "occurrences": 43,
+      "litteraux": 118,
+      "ancres": 32,
+      "occurrences_bloc": 10,
+      "interieurs": 1,
+      "etats_incidents": 4,
+      "etats_essentiels": 4,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        20
+      ],
+      "clauses_relation": 20,
+      "paires_resolution": 25,
+      "appels_influence": 4,
+      "lignes_etats_par_mot": 16
+    },
+    {
+      "m": 8,
+      "s": 8,
+      "sha256_dimacs": "b5ccc75a184ddb5d7d55584c4b9d9431980b3ced2ab071a84c1b05f5ea02de7c",
+      "clauses_etoile_equivalente": 16,
+      "occurrences": 51,
+      "litteraux": 134,
+      "ancres": 32,
+      "occurrences_bloc": 18,
+      "interieurs": 1,
+      "etats_incidents": 8,
+      "etats_essentiels": 8,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        72
+      ],
+      "clauses_relation": 72,
+      "paires_resolution": 81,
+      "appels_influence": 8,
+      "lignes_etats_par_mot": 256
+    },
+    {
+      "m": 16,
+      "s": 0,
+      "sha256_dimacs": "11c74a06959e8fc927c5f0fe5d78958423797acd14e8d92752577cb8c922cf8c",
+      "clauses_etoile_equivalente": 0,
+      "occurrences": 67,
+      "litteraux": 198,
+      "ancres": 64,
+      "occurrences_bloc": 2,
+      "interieurs": 1,
+      "etats_incidents": 0,
+      "etats_essentiels": 0,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        0
+      ],
+      "clauses_relation": 0,
+      "paires_resolution": 1,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 1
+    },
+    {
+      "m": 16,
+      "s": 1,
+      "sha256_dimacs": "05a8efcace0bab5e3bcf6fe4378240abb318b1281b0b70b7cf5f9d0ba26b145c",
+      "clauses_etoile_equivalente": 2,
+      "occurrences": 69,
+      "litteraux": 202,
+      "ancres": 64,
+      "occurrences_bloc": 4,
+      "interieurs": 1,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 4,
+      "appels_influence": 1,
+      "lignes_etats_par_mot": 2
+    },
+    {
+      "m": 16,
+      "s": 2,
+      "sha256_dimacs": "99113900558961dcf833320bddf14793439c93391d93a5f5e2d97d23f645cc50",
+      "clauses_etoile_equivalente": 4,
+      "occurrences": 71,
+      "litteraux": 206,
+      "ancres": 64,
+      "occurrences_bloc": 6,
+      "interieurs": 1,
+      "etats_incidents": 2,
+      "etats_essentiels": 2,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        6
+      ],
+      "clauses_relation": 6,
+      "paires_resolution": 9,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 4
+    },
+    {
+      "m": 16,
+      "s": 8,
+      "sha256_dimacs": "4fcccda6a99ebef4a9b15636923c88da4c24c840f741109e4ee30a645d2308ef",
+      "clauses_etoile_equivalente": 16,
+      "occurrences": 83,
+      "litteraux": 230,
+      "ancres": 64,
+      "occurrences_bloc": 18,
+      "interieurs": 1,
+      "etats_incidents": 8,
+      "etats_essentiels": 8,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        72
+      ],
+      "clauses_relation": 72,
+      "paires_resolution": 81,
+      "appels_influence": 8,
+      "lignes_etats_par_mot": 256
+    },
+    {
+      "m": 16,
+      "s": 16,
+      "sha256_dimacs": "d61a56b2f9ff879b134ef8db80b6ec8f5c1ef733acef30028a80f4145925c748",
+      "clauses_etoile_equivalente": 32,
+      "occurrences": 99,
+      "litteraux": 262,
+      "ancres": 64,
+      "occurrences_bloc": 34,
+      "interieurs": 1,
+      "etats_incidents": 16,
+      "etats_essentiels": 16,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        272
+      ],
+      "clauses_relation": 272,
+      "paires_resolution": 289,
+      "appels_influence": 16,
+      "lignes_etats_par_mot": 65536
+    },
+    {
+      "m": 32,
+      "s": 0,
+      "sha256_dimacs": "a329a6ff5f7db5444906513356c2c96ce3fefbaccb86dfb5b45d5b95cfc9a5af",
+      "clauses_etoile_equivalente": 0,
+      "occurrences": 131,
+      "litteraux": 390,
+      "ancres": 128,
+      "occurrences_bloc": 2,
+      "interieurs": 1,
+      "etats_incidents": 0,
+      "etats_essentiels": 0,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        0
+      ],
+      "clauses_relation": 0,
+      "paires_resolution": 1,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 1
+    },
+    {
+      "m": 32,
+      "s": 1,
+      "sha256_dimacs": "0e3b0430552113feb29cc0ddb48110a7c216ac6343ce431ea2727ac6dafdf5c8",
+      "clauses_etoile_equivalente": 2,
+      "occurrences": 133,
+      "litteraux": 394,
+      "ancres": 128,
+      "occurrences_bloc": 4,
+      "interieurs": 1,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 4,
+      "appels_influence": 1,
+      "lignes_etats_par_mot": 2
+    },
+    {
+      "m": 32,
+      "s": 2,
+      "sha256_dimacs": "97d0c0fc0dfa7638df7db7611a4dd6eda74ea1d62bc52e084c02c14212e627bf",
+      "clauses_etoile_equivalente": 4,
+      "occurrences": 135,
+      "litteraux": 398,
+      "ancres": 128,
+      "occurrences_bloc": 6,
+      "interieurs": 1,
+      "etats_incidents": 2,
+      "etats_essentiels": 2,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        6
+      ],
+      "clauses_relation": 6,
+      "paires_resolution": 9,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 4
+    },
+    {
+      "m": 32,
+      "s": 16,
+      "sha256_dimacs": "fdb160c1e98542ee473ac929a2d42159191d28b8a1af33619fb171baac0cac0c",
+      "clauses_etoile_equivalente": 32,
+      "occurrences": 163,
+      "litteraux": 454,
+      "ancres": 128,
+      "occurrences_bloc": 34,
+      "interieurs": 1,
+      "etats_incidents": 16,
+      "etats_essentiels": 16,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        272
+      ],
+      "clauses_relation": 272,
+      "paires_resolution": 289,
+      "appels_influence": 16,
+      "lignes_etats_par_mot": 65536
+    },
+    {
+      "m": 32,
+      "s": 32,
+      "sha256_dimacs": "12ab26ce743c7e765ac430220dd03f95f00a53d9032f4071a73a2f97fec0aa83",
+      "clauses_etoile_equivalente": 64,
+      "occurrences": 195,
+      "litteraux": 518,
+      "ancres": 128,
+      "occurrences_bloc": 66,
+      "interieurs": 1,
+      "etats_incidents": 32,
+      "etats_essentiels": 32,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        1056
+      ],
+      "clauses_relation": 1056,
+      "paires_resolution": 1089,
+      "appels_influence": 32,
+      "lignes_etats_par_mot": 4294967296
+    },
+    {
+      "m": 64,
+      "s": 0,
+      "sha256_dimacs": "3abf9b0ba372bde0320d55345788675ff3ed563ed0576b9ddd93f41f53777686",
+      "clauses_etoile_equivalente": 0,
+      "occurrences": 259,
+      "litteraux": 774,
+      "ancres": 256,
+      "occurrences_bloc": 2,
+      "interieurs": 1,
+      "etats_incidents": 0,
+      "etats_essentiels": 0,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        0
+      ],
+      "clauses_relation": 0,
+      "paires_resolution": 1,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 1
+    },
+    {
+      "m": 64,
+      "s": 1,
+      "sha256_dimacs": "2006997209be424fc1c4bbeb67deef5c8ebc84880d9cb8ed715196d5a1266ef5",
+      "clauses_etoile_equivalente": 2,
+      "occurrences": 261,
+      "litteraux": 778,
+      "ancres": 256,
+      "occurrences_bloc": 4,
+      "interieurs": 1,
+      "etats_incidents": 1,
+      "etats_essentiels": 1,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 4,
+      "appels_influence": 1,
+      "lignes_etats_par_mot": 2
+    },
+    {
+      "m": 64,
+      "s": 2,
+      "sha256_dimacs": "a525a2324091584394bf295876d8c086148086e3af970af33bc7928e3943c79e",
+      "clauses_etoile_equivalente": 4,
+      "occurrences": 263,
+      "litteraux": 782,
+      "ancres": 256,
+      "occurrences_bloc": 6,
+      "interieurs": 1,
+      "etats_incidents": 2,
+      "etats_essentiels": 2,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        6
+      ],
+      "clauses_relation": 6,
+      "paires_resolution": 9,
+      "appels_influence": 2,
+      "lignes_etats_par_mot": 4
+    },
+    {
+      "m": 64,
+      "s": 32,
+      "sha256_dimacs": "ee24c2845e27ecdb262382254aab75b7a182a1dc7ed9932b4a1fb368afdc52b7",
+      "clauses_etoile_equivalente": 64,
+      "occurrences": 323,
+      "litteraux": 902,
+      "ancres": 256,
+      "occurrences_bloc": 66,
+      "interieurs": 1,
+      "etats_incidents": 32,
+      "etats_essentiels": 32,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        1056
+      ],
+      "clauses_relation": 1056,
+      "paires_resolution": 1089,
+      "appels_influence": 32,
+      "lignes_etats_par_mot": 4294967296
+    },
+    {
+      "m": 64,
+      "s": 64,
+      "sha256_dimacs": "6f8cdcf27bbad07a906b1481ed8773d3219a5b0a5270bfaa6ed47b2c96f3ae23",
+      "clauses_etoile_equivalente": 128,
+      "occurrences": 387,
+      "litteraux": 1030,
+      "ancres": 256,
+      "occurrences_bloc": 130,
+      "interieurs": 1,
+      "etats_incidents": 64,
+      "etats_essentiels": 64,
+      "gardes": 0,
+      "clauses_par_tranche": [
+        4160
+      ],
+      "clauses_relation": 4160,
+      "paires_resolution": 4225,
+      "appels_influence": 64,
+      "lignes_etats_par_mot": 18446744073709551616
+    }
+  ],
+  "limites": [
+    {
+      "cas": "incidence_sans_influence",
+      "sites": [],
+      "graine": null,
+      "occurrences": 16,
+      "litteraux": 45,
+      "ancres": 12,
+      "occurrences_bloc": 3,
+      "interieurs": 1,
+      "etats_incidents": 1,
+      "etats_essentiels": 0,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        0,
+        0
+      ],
+      "clauses_relation": 0,
+      "paires_resolution": 0,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 2,
+      "conditionnels": {
+        "sites_observes": [
+          2
+        ],
+        "oui": 24,
+        "non": 8,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "bbeebd097a64217cf255b4916888bdcd23c945e0efa5bb021dcc4dede72cc2c9"
+      }
+    },
+    {
+      "cas": "incidence_sans_influence",
+      "sites": [
+        1
+      ],
+      "graine": null,
+      "occurrences": 18,
+      "litteraux": 49,
+      "ancres": 12,
+      "occurrences_bloc": 5,
+      "interieurs": 1,
+      "etats_incidents": 2,
+      "etats_essentiels": 1,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        1,
+        2
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 5,
+      "appels_influence": 3,
+      "lignes_etats_par_mot": 4,
+      "conditionnels": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 12,
+        "non": 52,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "32094926fce66993832b994503c33d0175b9494c3d832a5e7454407fe66326ac"
+      }
+    },
+    {
+      "cas": "deux_copies_echangeables",
+      "graine": null,
+      "candidats": 2,
+      "tailles_blocs": [
+        6,
+        6
+      ]
+    },
+    {
+      "cas": "quartet_incomplet",
+      "graine": null,
+      "attendues": 6,
+      "proposees": 9,
+      "ancres": 8
+    },
+    {
+      "cas": "incidence_sans_influence",
+      "sites": [],
+      "graine": 40017,
+      "occurrences": 16,
+      "litteraux": 45,
+      "ancres": 12,
+      "occurrences_bloc": 3,
+      "interieurs": 1,
+      "etats_incidents": 1,
+      "etats_essentiels": 0,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        0,
+        0
+      ],
+      "clauses_relation": 0,
+      "paires_resolution": 0,
+      "appels_influence": 0,
+      "lignes_etats_par_mot": 2,
+      "conditionnels": {
+        "sites_observes": [
+          2
+        ],
+        "oui": 24,
+        "non": 8,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "bbeebd097a64217cf255b4916888bdcd23c945e0efa5bb021dcc4dede72cc2c9"
+      }
+    },
+    {
+      "cas": "incidence_sans_influence",
+      "sites": [
+        1
+      ],
+      "graine": 40017,
+      "occurrences": 18,
+      "litteraux": 49,
+      "ancres": 12,
+      "occurrences_bloc": 5,
+      "interieurs": 1,
+      "etats_incidents": 2,
+      "etats_essentiels": 1,
+      "gardes": 1,
+      "clauses_par_tranche": [
+        2,
+        1
+      ],
+      "clauses_relation": 2,
+      "paires_resolution": 5,
+      "appels_influence": 3,
+      "lignes_etats_par_mot": 4,
+      "conditionnels": {
+        "sites_observes": [
+          1,
+          2
+        ],
+        "oui": 12,
+        "non": 52,
+        "publics_oui": 12,
+        "publics_non": 4,
+        "sha256_verdicts": "32094926fce66993832b994503c33d0175b9494c3d832a5e7454407fe66326ac"
+      }
+    },
+    {
+      "cas": "deux_copies_echangeables",
+      "graine": 40017,
+      "candidats": 2,
+      "tailles_blocs": [
+        6,
+        6
+      ]
+    },
+    {
+      "cas": "quartet_incomplet",
+      "graine": 40017,
+      "attendues": 6,
+      "proposees": 9,
+      "ancres": 8
+    }
+  ]
+}

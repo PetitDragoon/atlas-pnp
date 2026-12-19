@@ -1,0 +1,4 @@
+# Sources
+CYC-0063 §6 juxtapose K faces et demande le rejet 1/2. Le problème est d’optimiser ce régime et de trouver une propriété concrète qui évite toutes les tables de coût u.
+Fiche 03 et Razborov–Rudich, Natural Proofs, §§2 et 4 (https://doi.org/10.1006/jcss.1997.1494). Confronter constructivité, densité et utilité quantitative, sous les hypothèses exactes des auteurs.
+Chow, Almost-natural proofs, théorème 5 (https://timothychow.net/almost.pdf) : boules de Hamming vides de tables faciles à lecteurs de taille linéaire dans W, garantie de densité inverse du nombre de fonctions à budget supérieur. Peut-on établir que la densité réelle atteint le seuil ? Williams, Natural Proofs versus Derandomization (https://people.csail.mit.edu/rrw/natural-journal.pdf), distingue utilité sur une infinité de longueurs et utilité presque partout.

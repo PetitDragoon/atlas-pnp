@@ -1,0 +1,7 @@
+bruit (tirages uniformes, 200000) : TV estimée 0.0281
+s=4: mu_s : TV profil ~ 0.9719, mu(une inessentielle) ~ 0.9992 | nu sur E_4 : TV profil = 0.4398, nu(une inessentielle) = 0.0691
+s=6: mu_s : TV profil ~ 0.9637, mu(une inessentielle) ~ 0.9981 | nu sur E_6 : TV profil = 0.0193, nu(une inessentielle) = 0.0150
+s=7: mu_s : TV profil ~ 0.9588, mu(une inessentielle) ~ 0.9976 | nu sur E_7 : TV profil = 0.0000, nu(une inessentielle) = 0.0144
+s=10: mu_s : TV profil ~ 0.9523, mu(une inessentielle) ~ 0.9959 | nu sur E_7 : TV profil = 0.0000, nu(une inessentielle) = 0.0144
+s=20: mu_s : TV profil ~ 0.9454, mu(une inessentielle) ~ 0.9915 | nu sur E_7 : TV profil = 0.0000, nu(une inessentielle) = 0.0144
+s=40: mu_s : TV profil ~ 0.9395, mu(une inessentielle) ~ 0.9862 | nu sur E_7 : TV profil = 0.0000, nu(une inessentielle) = 0.0144

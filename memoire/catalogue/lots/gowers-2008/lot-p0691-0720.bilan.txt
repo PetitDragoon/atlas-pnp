@@ -1,0 +1,2 @@
+229 lignes ; énoncés numérotés couverts 0/0
+ligne 79 ([réduction du calcul de volume à l’échantillonnage]) : type « réduction » hors liste

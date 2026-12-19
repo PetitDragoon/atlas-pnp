@@ -1,0 +1,9 @@
+  n=4 niveau 1: etats lus 1, nouvelles normales de cout 1: 30, etats suivants 2, 0.0s
+  n=4 niveau 2: etats lus 2, nouvelles normales de cout 2: 228, etats suivants 15, 0.0s
+  n=4 niveau 3: etats lus 15, nouvelles normales de cout 3: 1237, etats suivants 156, 0.0s
+  n=4 niveau 4: etats lus 156, nouvelles normales de cout 4: 5312, etats suivants 2396, 0.4s
+  n=4 niveau 5: etats lus 2396, nouvelles normales de cout 5: 12092, etats suivants 50865, 7.7s
+  n=4 niveau 6: etats lus 50865, nouvelles normales de cout 6: 12504, etats suivants 0, 0.7s
+  fonctions normales restantes : 1360
+  tout certifie apres 26007 etats, 9.6s
+4 [(0, 6), (1, 64), (2, 456), (3, 2474), (4, 10624), (5, 24184), (6, 25008), (7, 2720)]

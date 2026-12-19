@@ -1,0 +1,10 @@
+# Versions testées le 02/11/2026 avec Python 3.11 (numba ne suit pas toujours la dernière version de Python)
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+umap-learn==0.5.12
+numba==0.68.1
+llvmlite==0.50.0
+pynndescent==0.7.0
+joblib==1.6.0
+threadpoolctl==3.7.0

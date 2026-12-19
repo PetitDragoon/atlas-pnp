@@ -1,0 +1,10 @@
+G_{1,1} d=3 corps=3 |H|=1 : 658 colorations, 658 orbites, 898 équations réduites, rang 592 ; design trouvé ; vérifié sur 898 équations non réduites : True [0.0 s]
+   temps mur 0.05 s ; mémoire max 17 Mo
+G_{1,1} d=4 corps=3 |H|=1 : 1348 colorations, 1348 orbites, 2830 équations réduites, 2830 non réduites ; AUCUN design invariant (donc aucun design : réfutation de degré d) [0.2 s]
+   temps mur 0.24 s ; mémoire max 18 Mo
+G_{1,1} d=5 corps=3 |H|=1 : 1780 colorations, 1780 orbites, 4882 équations réduites, 4900 non réduites ; AUCUN design invariant (donc aucun design : réfutation de degré d) [0.1 s]
+   temps mur 0.17 s ; mémoire max 20 Mo
+G_{1,1} d=3 corps=Q |H|=36 : 658 colorations, 34 orbites, 45 équations réduites, rang 30 ; design trouvé ; vérifié sur 898 équations non réduites : True ; ppcm des dénominateurs = 6 [0.0 s]
+   temps mur 0.04 s ; mémoire max 16 Mo
+G_{1,1} d=4 corps=Q |H|=36 : 1348 colorations, 60 orbites, 110 équations réduites, 2830 non réduites ; AUCUN design invariant (donc aucun design : réfutation de degré d) [0.0 s]
+   temps mur 0.05 s ; mémoire max 16 Mo

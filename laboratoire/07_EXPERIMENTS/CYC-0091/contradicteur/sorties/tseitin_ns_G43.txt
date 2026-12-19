@@ -1,0 +1,19 @@
+G*_{4,3} (N=36, |E|=72, dual : formule du § 5.3 (contrôlée contre les faces par surface.py pour k, r <= 10)) : arrêt au seuil T=16, 5000007 états ; d_NS >= 20 [81.3 s]
+       81.33 real        80.70 user         0.43 sys
+           303513600  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               99641  page reclaims
+                  84  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  44  voluntary context switches
+               16611  involuntary context switches
+       1223026791874  instructions retired
+        267451450612  cycles elapsed
+           377553616  peak memory footprint

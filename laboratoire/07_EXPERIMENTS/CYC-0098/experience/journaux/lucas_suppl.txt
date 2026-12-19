@@ -1,0 +1,8 @@
+lucas p=2 n=5 N=6 = 1*2^2 + 2, K=4, degré annoncé 8 : 9467 termes, 0.1 s
+{"fichier": "pieces/lucas_p2_n5.txt", "n": 5, "N": 6, "p": 2, "D": 8, "termes": 9467, "termes_non_nuls": 9467, "deg_max_gf": 8, "monomes_produits": 24603, "monomes_en_defaut": 0, "constante": 1, "debordement": 0, "verdict": "VERIFIE"}
+lucas p=2 n=6 N=7 = 1*2^2 + 3, K=4, degré annoncé 8 : 42205 termes, 0.9 s
+{"fichier": "pieces/lucas_p2_n6.txt", "n": 6, "N": 7, "p": 2, "D": 8, "termes": 42205, "termes_non_nuls": 42205, "deg_max_gf": 8, "monomes_produits": 130393, "monomes_en_defaut": 0, "constante": 1, "debordement": 0, "verdict": "VERIFIE"}
+lucas p=5 n=6 N=7 = 1*5^1 + 2, K=5, degré annoncé 10 : 273137 termes, 6.6 s
+{"fichier": "pieces/lucas_p5_n6.txt", "n": 6, "N": 7, "p": 5, "D": 10, "termes": 273137, "termes_non_nuls": 273137, "deg_max_gf": 10, "monomes_produits": 833277, "monomes_en_defaut": 0, "constante": 1, "debordement": 0, "verdict": "VERIFIE"}
+lucas p=5 n=7 N=8 = 1*5^1 + 3, K=5, degré annoncé 10 : 1410339 termes, 55.0 s
+{"fichier": "pieces/lucas_p5_n7.txt", "n": 7, "N": 8, "p": 5, "D": 10, "termes": 1410339, "termes_non_nuls": 1410339, "deg_max_gf": 10, "monomes_produits": 4980771, "monomes_en_defaut": 0, "constante": 1, "debordement": 0, "verdict": "VERIFIE"}

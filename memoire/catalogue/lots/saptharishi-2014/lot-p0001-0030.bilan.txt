@@ -1,0 +1,5 @@
+66 lignes ; énoncés numérotés couverts 20/20
+ligne 3 (arithmetic circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 14 ([sommes de produits à facteurs de degré borné]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 23 ([représentation du produit matriciel par chemins]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 36 (low-support depth 4 circuits) : code MSC 68Q05 inexistant, remplacé par ?

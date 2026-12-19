@@ -1,0 +1,6 @@
+{"fichier": "pieces/B_p0_n4_D10_temoin.txt", "n": 4, "N": 5, "p": 0, "Dp": 8, "support": 1296, "L(1)": 24, "monomes_m": 9366819, "produits": 936681900, "echecs": 0, "verdict": "VERIFIE"}
+       18.37 real        18.21 user         0.08 sys
+{"fichier": "pieces/C_p0_n4_D10_temoin.txt", "n": 4, "N": 5, "p": 0, "Dp": 8, "support": 1296, "L(1)": 24, "monomes_m": 9366819, "produits": 936681900, "echecs": 0, "verdict": "VERIFIE"}
+       18.35 real        18.22 user         0.06 sys
+
+[exited with code 0]

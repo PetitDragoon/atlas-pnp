@@ -1,0 +1,5 @@
+137 lignes ; énoncés numérotés couverts 9/9
+ligne 41 (black-box access) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 42 (white-box (or clear-box) access) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 48 (deterministic algorithm) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 49 (Toffoli gate) : code MSC 68Q05 inexistant, remplacé par ?

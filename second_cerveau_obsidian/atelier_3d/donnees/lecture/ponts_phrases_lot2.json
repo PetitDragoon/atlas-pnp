@@ -1,0 +1,182 @@
+[
+ {
+  "rang": 21,
+  "a": "2 - Constatations du laboratoire/2026-11-28-deux-voisins-apres-coupure.md",
+  "b": "2 - Constatations du laboratoire/2026-11-28-plusieurs-fils-du-compteur.md",
+  "verdict": "fort",
+  "raison_verdict": "Les deux fiches éliminent des variables intérieures par projection sur une petite interface en gardant un témoin, sous promesse de taille, et citent toutes deux Dechter 1999, dans deux lignées distinctes (solveur par quotas, compteur de CYC-0014).",
+  "phrase": "Les deux notes semblent appliquer la même élimination par tables à témoin : une lampe à deux voisines d’un côté, un bloc d’au plus six fils intérieurs et quatre ports de l’autre.",
+  "usage": "Relier le solveur par quotas au détecteur de compteur : résumer un bloc à quatre ports avant l’élimination à deux voisines."
+ },
+ {
+  "rang": 22,
+  "a": "3 - Veille OpenAI Math/openai-math-250.md",
+  "b": "3 - Veille OpenAI Math/openai-math-256.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de théorie des groupes (plongements) dont le transfert retrouve le même critère déjà établi : la fermeture d’un cercle décidée par le produit des transitions, pour CYC-0044 et pour CYC-0033.",
+  "phrase": "Les deux notes semblent décider la fermeture d’un cercle par un produit de transitions : composition de relations entre deux bits pour CYC-0044, produit de signes sur un tour pour CYC-0033.",
+  "usage": "Rapprocher CYC-0033 et CYC-0044 ; la composition de relations de 250 garde l’existence de chemins, au-delà de la seule parité."
+ },
+ {
+  "rang": 23,
+  "a": "3 - Veille OpenAI Math/openai-math-157.md",
+  "b": "3 - Veille OpenAI Math/openai-math-170.md",
+  "verdict": "evident",
+  "raison_verdict": "Les deux fiches portent sur des graphes où cliques, mineurs de clique et ensembles indépendants sont contraints (Hadwiger, Ramsey), mais leurs transferts de laboratoire (couplage et flot, information mutuelle) n’ont pas d’idée commune.",
+  "phrase": "Les deux notes semblent partager seulement l’objet extrémal, des graphes où cliques et ensembles indépendants restent petits ; leurs transferts visent CYC-0037 et CYC-0016 d’un côté, CYC-0018 de l’autre.",
+  "usage": "Aucun usage commun de laboratoire ne ressort ; simple voisinage thématique entre deux familles de graphes extrémaux."
+ },
+ {
+  "rang": 24,
+  "a": "3 - Veille OpenAI Math/openai-math-122.md",
+  "b": "3 - Veille OpenAI Math/openai-math-182.md",
+  "verdict": "evident",
+  "raison_verdict": "Même cible (CYC-0013, fiche 44) et même formule : le mot omis se lit dans la différence des marges unaires, écrite en comptes chez 122 et en signes chez 182, avec un contre-exemple hors promesse dans chacune.",
+  "phrase": "Les deux notes semblent redémontrer la même lecture du mot manquant par différence de marges, l’une depuis les moments des traces, l’autre depuis l’orthogonalité des caractères.",
+  "usage": "Regrouper les appuis de CYC-0013 (122, 182, aussi 203 et 006) ; 122 ajoute seule le seuil de requêtes."
+ },
+ {
+  "rang": 25,
+  "a": "3 - Veille OpenAI Math/openai-math-215.md",
+  "b": "3 - Veille OpenAI Math/openai-math-216.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de modèles de spins plans dont le transfert aboutit au même compte, deux prolongements ou zéro selon la parité d’un anneau XOR, par trace de transfert (CYC-0036) et par sélection de Fourier (CYC-0044).",
+  "phrase": "Les deux notes semblent retrouver le même nombre de prolongements d’un anneau XOR, deux ou zéro selon la parité, par trace de matrices de transfert et par somme de Fourier.",
+  "usage": "Relier CYC-0036 et CYC-0044 par leur critère commun ; la trace de 215 s’étend au comptage à quatre états de CYC-0037."
+ },
+ {
+  "rang": 26,
+  "a": "3 - Veille OpenAI Math/openai-math-145.md",
+  "b": "3 - Veille OpenAI Math/openai-math-154.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles de théorie ergodique sur le mélange multiple, 154 invoquant un compagnon sur le mélange d’ordre supérieur ; elles reprennent le même exemple de trois signes et le même calcul d’inclusion-exclusion de CYC-0032.",
+  "phrase": "Les deux notes semblent illustrer la même idée : des marges par paires uniformes n’excluent pas une contrainte triple, sur la parité de trois fils comme sur le trio de règles 6, 7, 8.",
+  "usage": "Relier CYC-0014 (parité de trois fils) à CYC-0032 (trio de règles) ; les deux fiches font en partie doublon sur CYC-0032."
+ },
+ {
+  "rang": 27,
+  "a": "3 - Veille OpenAI Math/openai-math-333.md",
+  "b": "3 - Veille OpenAI Math/openai-math-334.md",
+  "verdict": "evident",
+  "raison_verdict": "Même objet mathématique, l’immersion isométrique d’une surface (existence en dimension quatre, obstruction locale en dimension trois), 333 mentionnant le compagnon ; les transferts visent des cycles différents, CYC-0027 et CYC-0032.",
+  "phrase": "Les deux notes semblent deux volets du même problème d’immersion isométrique ; côté laboratoire, l’une explique une annulation par centrage, l’autre l’insuffisance d’un résumé par paires.",
+  "usage": "Lien de classement entre les familles 333 et 334 ; aucun mécanisme commun entre CYC-0027 et CYC-0032 ne ressort."
+ },
+ {
+  "rang": 28,
+  "a": "3 - Veille OpenAI Math/openai-math-312.md",
+  "b": "3 - Veille OpenAI Math/openai-math-317.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles de théorie de l’homotopie appliquées à la même étape de CYC-0019, l’autarcie privée, avec le même contrôle sur une clause à deux bits (trois modèles, deux mots visibles).",
+  "phrase": "Les deux notes semblent lire le retrait par autarcie privée comme un relèvement à bord fixé, par bijection sur les composantes pour l’une, par rétraction vers un représentant pour l’autre.",
+  "usage": "Regrouper les deux appuis de CYC-0019, quasi-doublons ; tous deux séparent conservation du support et conservation des multiplicités."
+ },
+ {
+  "rang": 29,
+  "a": "3 - Veille OpenAI Math/openai-math-212.md",
+  "b": "3 - Veille OpenAI Math/openai-math-213.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de percolation sur réseau ; chacune transfère un argument combinatoire fini vers la glace, feuille forcée d’un arbre (CYC-0016) et couplage de bord avec annulation des liaisons internes (CYC-0026).",
+  "phrase": "Les deux notes semblent tirer de preuves de percolation un comptage fini utile à la glace : une feuille toujours disponible dans un arbre, un bord où les incidences internes s’annulent.",
+  "usage": "Relier les certificats de glace de CYC-0016 (effeuillage) et de CYC-0026 (coupure) ; 212 sert aussi les fusions de CYC-0002."
+ },
+ {
+  "rang": 30,
+  "a": "3 - Veille OpenAI Math/openai-math-180.md",
+  "b": "3 - Veille OpenAI Math/openai-math-181.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines sur les cycles d’un graphe (tour hamiltonien, partition en cycles) appliquées au même critère de CYC-0016 : retourner un cycle orienté de liaisons cachées conserve les quotas de chaque site.",
+  "phrase": "Les deux notes semblent justifier le même geste sur la glace, le retournement d’un cycle caché, l’une pour construire un second témoin, l’autre pour fabriquer des états depuis une partition en cycles.",
+  "usage": "Regrouper les appuis du critère de flèche réversible de CYC-0016 ; 181 montre qu’une partition fixée ne décide pas."
+ },
+ {
+  "rang": 31,
+  "a": "3 - Veille OpenAI Math/openai-math-286.md",
+  "b": "3 - Veille OpenAI Math/openai-math-287.md",
+  "verdict": "evident",
+  "raison_verdict": "Même objet mathématique, l’algèbre de von Neumann d’un groupe et ce qu’elle retient du groupe ; les transferts sont sans rapport, orbites de profils (CYC-0015) et produits préfixes XOR (CYC-0040).",
+  "phrase": "Les deux notes semblent deux réponses opposées à la même question, retrouver un groupe ou son rang dans son algèbre ; leurs appuis de laboratoire portent sur des étapes distinctes.",
+  "usage": "Lien de classement entre les familles 286 et 287 ; aucun usage commun entre CYC-0015 et CYC-0040 ne ressort."
+ },
+ {
+  "rang": 32,
+  "a": "3 - Veille OpenAI Math/openai-math-225.md",
+  "b": "3 - Veille OpenAI Math/openai-math-232.md",
+  "verdict": "evident",
+  "raison_verdict": "Même objet, des hauteurs aléatoires convergeant vers le champ libre gaussien, et même étape de preuve reprise : des boucles orientées indépendamment, appliquées à la glace de CYC-0016 et de CYC-0020.",
+  "phrase": "Les deux notes semblent transférer le même comptage, deux sens par boucle, vers la glace : une boucle cachée retournable pour CYC-0016, quatre circuits disjoints donnant seize états pour CYC-0020.",
+  "usage": "Relier CYC-0016 et CYC-0020 par l’inversion de boucles ; 232 ajoute la factorisation par composantes de CYC-0042."
+ },
+ {
+  "rang": 33,
+  "a": "3 - Veille OpenAI Math/openai-math-121.md",
+  "b": "3 - Veille OpenAI Math/openai-math-122.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines sur les mots et les suppressions (distance d’édition, canal de suppression), toutes deux appuis de la reconnaissance d’une omission unique dans CYC-0013 et reliées à la fiche 44.",
+  "phrase": "Les deux notes semblent traiter le mot manquant de CYC-0013 comme une suppression : distance d’édition égale à un entre listes triées, ou différence de comptes entre deux supports.",
+  "usage": "Regrouper les appuis de CYC-0013 ; les deux fiches rappellent que le coût porte sur la production des listes ou des comptes."
+ },
+ {
+  "rang": 34,
+  "a": "3 - Veille OpenAI Math/openai-math-250.md",
+  "b": "3 - Veille OpenAI Math/openai-math-253.md",
+  "verdict": "evident",
+  "raison_verdict": "Même objet, les groupes simples de présentation finie ; chaque fiche extrait de la preuve un test logique codé dans un produit, mais pour des cycles différents (CYC-0044, puis CYC-0032 et CYC-0018).",
+  "phrase": "Les deux notes semblent coder un test booléen dans une multiplication : égalité de deux indices chez 250, intersection d’événements par commutateur chez 253, là où 250 dit perdre une interdiction ternaire.",
+  "usage": "Rapprocher la limite ternaire de CYC-0044 du témoin triple de CYC-0032 ; hypothèse à vérifier avant tout lien typé."
+ },
+ {
+  "rang": 35,
+  "a": "3 - Veille OpenAI Math/openai-math-292.md",
+  "b": "3 - Veille OpenAI Math/openai-math-293.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles d’algèbres d’opérateurs appliquées à la même étape de CYC-0030, le regroupement des sites du tore par orbites des pas conservés, avec le même contrôle sur 121 sites (onze orbites, puis une).",
+  "phrase": "Les deux notes semblent décrire les mêmes classes du tore, par fonctions d’énergie nulle pour l’une, par ensembles invariants sous translation pour l’autre, avec un contrôle fini identique.",
+  "usage": "Regrouper les deux appuis de CYC-0030, quasi-doublons ; 292 ajoute le décompte par fréquences invariantes."
+ },
+ {
+  "rang": 36,
+  "a": "3 - Veille OpenAI Math/openai-math-218.md",
+  "b": "3 - Veille OpenAI Math/openai-math-223.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines (Ising, amas de Fortuin–Kasteleyn dont FK–Ising désordonné) qui vérifient la même fermeture par parité de CYC-0044, par propagation sur une forêt et par contraction signée.",
+  "phrase": "Les deux notes semblent certifier le même refus sur le cercle de CYC-0044 : un circuit de somme impaire d’un côté, une classe contenant les deux valeurs d’un état de l’autre.",
+  "usage": "Regrouper les vérifications de fermeture de CYC-0044 ; 218 sert aussi CYC-0040, 223 le comptage de CYC-0037."
+ },
+ {
+  "rang": 37,
+  "a": "3 - Veille OpenAI Math/openai-math-221.md",
+  "b": "3 - Veille OpenAI Math/openai-math-234.md",
+  "verdict": "evident",
+  "raison_verdict": "Même objet, la pression limite d’un verre de spins donnée par une formule variationnelle ; les étapes transférées diffèrent, moments de répliques pour CYC-0032 et masque de correction pour CYC-0037.",
+  "phrase": "Les deux notes semblent partager le cadre des verres de spins et un usage de comptage, mais par deux identités distinctes : développement en moments de signes, correction réversible par masque.",
+  "usage": "Lien de classement entre les familles 221 et 234 ; aucun mécanisme commun entre CYC-0032 et CYC-0037 ne ressort."
+ },
+ {
+  "rang": 38,
+  "a": "3 - Veille OpenAI Math/openai-math-202.md",
+  "b": "3 - Veille OpenAI Math/openai-math-244.md",
+  "verdict": "fort",
+  "raison_verdict": "Deux objets mathématiques sans rapport (poids d’Alperin, principe de partition) fournissent deux façons de mener le même comptage de CYC-0035 : annuler des termes signés par involution, ou découper par première clause violée.",
+  "phrase": "Les deux notes semblent attaquer le même décompte des mots violant une clause, l’une par une involution qui annule des termes signés, l’autre par des morceaux disjoints sans signe.",
+  "usage": "Confronter les deux méthodes sur le banc à seize lampes de CYC-0035 ; le lien touche aussi le comptage de CYC-0037."
+ },
+ {
+  "rang": 39,
+  "a": "3 - Veille OpenAI Math/openai-math-131.md",
+  "b": "3 - Veille OpenAI Math/openai-math-181.md",
+  "verdict": "fort",
+  "raison_verdict": "Deux objets différents (chaîne d’échanges à degrés fixés, partition d’arêtes en cycles) donnent sur la glace deux usages complémentaires de l’inversion de cycles cachés ; 131 bute sur l’absence de carrés, 181 garantit des cycles sans en exiger.",
+  "phrase": "Les deux notes semblent complémentaires : 131 tire des états de glace par inversions de carrés et reste bloquée en période quatre ; 181 garantit une partition en cycles retournables indépendamment.",
+  "usage": "Relier l’échantillonnage de CYC-0020 aux témoins de CYC-0016 : essayer les cycles d’une partition comme mouvements quand les carrés manquent."
+ },
+ {
+  "rang": 40,
+  "a": "3 - Veille OpenAI Math/openai-math-006.md",
+  "b": "3 - Veille OpenAI Math/openai-math-203.md",
+  "verdict": "evident",
+  "raison_verdict": "Même cible et même intitulé, le mot manquant de CYC-0013 (fiche 44) ; 006 le lit par la parité des comptes, 203 par les signes de masques puis par la différence de marges déjà donnée dans d’autres fiches.",
+  "phrase": "Les deux notes semblent reconstruire le même mot omis sous promesse d’omission unique : XOR des mots restants pour 006, échanges de positions dans des masques de parité pour 203.",
+  "usage": "Regrouper les appuis de CYC-0013 ; 006 se passe des marges du modèle attendu, à la différence de 203."
+ }
+]

@@ -1,0 +1,27 @@
+B. Inégalités probabilistes de l'étape 4 et de l'étape 5, lois exactes
+  800 lois, 7200 décalages ; marge minimale strictement positive de E Z₊ − ½EZ − ¼MAD : 1/288
+    (0.3 s)
+C. Mélange et lemme C (coupe à groupes de taille ≤ s), borne σ₂² certifiée en rationnels
+  K4 : σ₂² ≤ 1 certifié ; 300 couples (S,T), 400 partages ; pire (dedans − 3s)²/(σ₂²n²) = 0.250 ≤ 1
+  Fano : σ₂² ≤ 2 certifié ; 300 couples (S,T), 400 partages ; pire (dedans − 3s)²/(σ₂²n²) = 0.163 ≤ 1
+  Petersen : σ₂² ≤ 4 certifié ; 300 couples (S,T), 400 partages ; pire (dedans − 3s)²/(σ₂²n²) = 0.250 ≤ 1
+  aléatoire n=9 : σ₂² ≤ 3001/500 certifié ; 300 couples (S,T), 400 partages ; pire (dedans − 3s)²/(σ₂²n²) = 0.206 ≤ 1
+  aléatoire n=12 : σ₂² ≤ 6439/1000 certifié ; 300 couples (S,T), 400 partages ; pire (dedans − 3s)²/(σ₂²n²) = 0.182 ≤ 1
+  aléatoire n=15 : σ₂² ≤ 653/100 certifié ; 300 couples (S,T), 400 partages ; pire (dedans − 3s)²/(σ₂²n²) = 0.153 ≤ 1
+    (0.1 s)
+D. Chaîne finale par un autre chemin : optimisation directe sur π (sans les trois cas) [flottant]
+  aucun jeu (s, ρ, q) = (E, E, E) sous θn^(2/3)/29,1 − 1 n'échappe à la contradiction (31 jeux (n, θ)) ;
+  seuil exact de la chaîne (bissection) / (θ n^(2/3)) : min 0.0802, contre 1/29,1 = 0.0344
+  40 jeux déséquilibrés (S ≪ E ou ρ ≪ E, q = E) : tous exclus
+  θ = 0.05386, γ₀ = 0.9433 ; constantes devant √n : 0.1895 0.1909 0.0927 0.1160 0.1322
+  croisement théorème 13 / théorème 11 : n ≈ 1.152e+12 ; plancher non trivial pour n > 1.256e+04
+  constante du théorème 20 : (1/768)^(1/3) = 1/9.1577
+    (3.4 s)
+E. Schéma par horaires construit (M₀ admissible aléatoire) : P(0)=e_v, degré, statique, ρ^min_t ≥ H_t (proposition 30)
+  422 points (120 schémas, K4 et Fano, r ∈ {2,3}, Q ∈ {3,4}, R_s ∈ {2,3}) : ρ^min_t = H_t en 167, ρ^min_t > H_t en 255
+    (0.2 s)
+A. Vrais schémas (espaces minimaux, souvent non coordonnés) : lemmes 1, 3, 4, étape 1, étapes 3 à 5 en lois exactes
+  52224 familles (π = 1/3 compté une fois), 999 déterminants exacts, 14 espaces non coordonnés, lemme 4 atteint avec égalité 74 fois, D_t > 0 en 26 (point, π)
+    (31.1 s)
+Durée totale : 35.1 s
+SUCCÈS : aucun échec.

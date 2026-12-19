@@ -1,0 +1,12 @@
+I1 K4, r=2, Q=3, R=1 : schémas par perte, min max_t ρ_t = 2, min Σ_t ρ_t = 4 ; règle de découplage contre L17 : échecs 0
+I2 K4, r=2, Q=4, R=2, clauses au hasard : schémas par perte, min max_t ρ_t = 1, min Σ_t ρ_t = 3 ; règle de découplage contre L17 : échecs 0
+I3 chaîne n=5, r=2, Q=3, R=1 : schémas par perte, min max_t ρ_t = 2, min Σ_t ρ_t = 5 ; règle de découplage contre L17 : échecs 0
+I4 clauses disjointes n=6, r=2, Q=3, R=1 : schémas par perte, min max_t ρ_t = 0, min Σ_t ρ_t = 0 ; règle de découplage contre L17 : échecs 0
+I5 Fano, r=2, Q=3, R=1 : schémas par perte, min max_t ρ_t = 2, min Σ_t ρ_t = 4 ; règle de découplage contre L17 : échecs 0
+I6 Fano, r=2, Q=4, R=2, clauses au hasard : schémas par perte, min max_t ρ_t = 2, min Σ_t ρ_t = 7 ; règle de découplage contre L17 : échecs 0
+I7 Fano, r=3, Q=2, R=1 : schémas par perte, min max_t ρ_t = 2, min Σ_t ρ_t = 4 ; règle de découplage contre L17 : échecs 0
+I8 Fano, r=2, Q=4, R=1 : schémas par perte, min max_t ρ_t = 2, min Σ_t ρ_t = 7 ; règle de découplage contre L17 : échecs 0
+I9 Fano, r=2, Q=4, R=2 : schémas par perte, min max_t ρ_t = 1, min Σ_t ρ_t = 1 ; règle de découplage contre L17 : échecs 0
+I10 Petersen n=10, r=2, Q=3, R=1 : schémas par perte, min max_t ρ_t = 4, min Σ_t ρ_t = 8 ; règle de découplage contre L17 : échecs 0
+I11 Fano, r=2, Q=3, R=1, clauses au hasard : schémas par perte, min max_t ρ_t = 3, min Σ_t ρ_t = 8 ; règle de découplage contre L17 : échecs 0
+I12 K4, r=2, Q=4, R=1, clauses au hasard : schémas par perte, min max_t ρ_t = 2, min Σ_t ρ_t = 6 ; règle de découplage contre L17 : échecs 0

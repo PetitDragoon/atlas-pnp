@@ -1,0 +1,57 @@
+{
+  "projections": [
+    {
+      "ordre": 1,
+      "periode": 2,
+      "sites": 16,
+      "liaisons": 32,
+      "monomes": 1,
+      "coefficient_max": 1,
+      "valeur_signee": 2
+    },
+    {
+      "ordre": 2,
+      "periode": 4,
+      "sites": 128,
+      "liaisons": 256,
+      "monomes": 2,
+      "coefficient_max": 1,
+      "valeur_signee": 16
+    },
+    {
+      "ordre": 3,
+      "periode": 6,
+      "sites": 432,
+      "liaisons": 864,
+      "monomes": 6,
+      "coefficient_max": 1,
+      "valeur_signee": -872
+    },
+    {
+      "ordre": 4,
+      "periode": 8,
+      "sites": 1024,
+      "liaisons": 2048,
+      "monomes": 24,
+      "coefficient_max": 1,
+      "valeur_signee": -347568
+    },
+    {
+      "ordre": 5,
+      "periode": 10,
+      "sites": 2000,
+      "liaisons": 4000,
+      "monomes": 120,
+      "coefficient_max": 1,
+      "valeur_signee": -99263680
+    }
+  ],
+  "controle_ligne_liberee": {
+    "ordre": 2,
+    "nombre_de_monomes": 2,
+    "coefficients": [
+      2,
+      2
+    ]
+  }
+}

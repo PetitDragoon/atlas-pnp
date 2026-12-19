@@ -1,0 +1,72 @@
+== (i) Axiomes, nu, beta, max|D| (n = 1, 2, exhaustif) ==
+B       |S|=2  nu=1  beta=1  max|D| n=1: 1 (4 pts)  n=2: 1 (16 pts)
+C3      |S|=3  nu=1  beta=1  max|D| n=1: 1 (9 pts)  n=2: 1 (81 pts)
+B2      |S|=4  nu=2  beta=2  max|D| n=1: 2 (16 pts)  n=2: 2 (256 pts)
+Lambda  |S|=4  nu=1  beta=2  max|D| n=1: 1 (16 pts)  n=2: 1 (256 pts)
+Pi3     |S|=5  nu=2  beta=2  max|D| n=1: 2 (25 pts)  n=2: 2 (625 pts)
+P(Z3)   |S|=8  nu=2  beta=3  max|D| n=1: 2 (64 pts)  n=2: 2 (4096 pts)
+
+== (ii) P(Z4) : nu, familles admissibles, max|D| n = 1, 2 (n = 3 en C : pz4.c) ==
+nu = 3 ; triplets admissibles : [['{0}', '{2}', '{1,3}'], ['{1}', '{0,2}', '{3}']] ; quadruplets admissibles : 0 ; triplets examinés : 560
+beta = 4
+n=1 histogramme |D| : {0: 128, 1: 70, 2: 58}
+n=2 histogramme |D| : {0: 62668, 1: 1540, 2: 1328}
+
+== (iii) Jeux exacts, Z = S^{2n}, decision et restitution, q = 1, 2, 3 ==
+B       n=1  decision ['1/3', '0', '0']  restitution ['1/3', '0', '0']  (C_q, kappa_q, M_q, M'_q, formules) [(1, '1/2', 1, 2, True), (2, '1', 2, 2, True), (2, '1', 2, 2, True)]  ecart v2 : non
+B       n=2  decision ['3/7', '1/3', '1/5']  restitution ['3/5', '2/5', '1/5']  (C_q, kappa_q, M_q, M'_q, formules) [(1, '1/4', 1, 2, True), (2, '1/2', 2, 3, True), (3, '3/4', 3, 4, True)]  ecart v2 : non
+C3      n=1  decision ['1/3', '0', '0']  restitution ['1/3', '0', '0']  (C_q, kappa_q, M_q, M'_q, formules) [(1, '1/2', 1, 2, True), (2, '1', 2, 2, True), (2, '1', 2, 2, True)]  ecart v2 : non
+C3      n=2  decision ['3/7', '1/3', '1/5']  restitution ['3/5', '2/5', '1/5']  (C_q, kappa_q, M_q, M'_q, formules) [(1, '1/4', 1, 2, True), (2, '1/2', 2, 3, True), (3, '3/4', 3, 4, True)]  ecart v2 : non
+B2      n=1  decision ['0', '0', '0']  restitution ['0', '0', '0']  (C_q, kappa_q, M_q, M'_q, formules) [(2, '1', 2, 2, True), (2, '1', 2, 2, True), (2, '1', 2, 2, True)]  ecart v2 : non
+B2      n=2  decision ['1/3', '0', '0']  restitution ['2/5', '0', '0']  (C_q, kappa_q, M_q, M'_q, formules) [(2, '1/2', 2, 3, True), (4, '1', 4, 4, True), (4, '1', 4, 4, True)]  ecart v2 : non
+Lambda  n=1  decision ['1/3', '0', '0']  restitution ['1/3', '0', '0']  (C_q, kappa_q, M_q, M'_q, formules) [(1, '1/2', 1, 2, True), (2, '1', 2, 2, True), (2, '1', 2, 2, True)]  ecart v2 : non
+Lambda  n=2  decision ['3/7', '1/3', '1/5']  restitution ['3/5', '2/5', '1/5']  (C_q, kappa_q, M_q, M'_q, formules) [(1, '1/4', 1, 2, True), (2, '1/2', 2, 3, True), (3, '3/4', 3, 4, True)]  ecart v2 : non
+Pi3     n=1  decision ['0', '0', '0']  restitution ['1/3', '0', '0']  (C_q, kappa_q, M_q, M'_q, formules) [(2, '1', 1, 2, True), (2, '1', 2, 2, True), (2, '1', 2, 2, True)]  ecart v2 : non
+Pi3     n=2  decision ['1/3', '0', '0']  restitution ['3/5', '1/5', '0']  (C_q, kappa_q, M_q, M'_q, formules) [(2, '1/2', 1, 2, True), (4, '1', 3, 4, True), (4, '1', 4, 4, True)]  ecart v2 : non
+P(Z3)   n=1  decision ['0', '0', '0']  restitution ['0', '0', '0']  (C_q, kappa_q, M_q, M'_q, formules) [(2, '1', 2, 2, True), (2, '1', 2, 2, True), (2, '1', 2, 2, True)]  ecart v2 : non
+P(Z3)   n=2  decision ['1/3', '0', '0']  restitution ['2/5', '0', '0']  (C_q, kappa_q, M_q, M'_q, formules) [(2, '1/2', 2, 3, True), (4, '1', 4, 4, True), (4, '1', 4, 4, True)]  ecart v2 : non
+cases en ecart avec le tableau de la v2 : 0
+tirage (graine 97), trois decisions et trois restitutions :
+   B2 n=1 q=1 decision = 0
+   Pi3 n=2 q=1 decision = 1/3
+   Lambda n=2 q=3 decision = 1/5
+   B n=2 q=1 restitution = 3/5
+   B n=1 q=2 restitution = 0
+   B2 n=2 q=3 restitution = 0
+
+== (iv) Fano contre triples, B^3, n = 3 ==
+toute partie de taille <= 3 realisee comme D(z) : True (93 parties)
+Fano q=1 kappa=3/10 C=3 jeu=7/17 formule=7/17 | q=2 kappa=5/9 C=5 jeu=4/13 formule=4/13 | q=3 kappa=7/9 C=7 jeu=2/11 formule=2/11
+triples q=1 kappa=3/10 C=3 jeu=7/17 formule=7/17 | q=2 kappa=3/5 C=6 jeu=2/7 formule=2/7 | q=3 kappa=7/8 C=7 jeu=1/9 formule=1/9
+
+== (iii bis) P(Z4), Z = S^{2n} : decision et restitution (non calculees dans la v2) ==
+P(Z4) n=1 decision ['0', '0', '0'] restitution ['0', '0', '0']
+P(Z4) n=2 decision ['1/3', '0', '0'] restitution ['2/5', '0', '0']
+
+== (v) 3-SAT : cinq cas degeneres, tous les points de B et C3, et Pi3 pour r <= 2 ==
+formule vide | satisfaisable=True | |A&B|=1 | B: G_F=fchap True, points distinguants 1, extraction circuits True (tests,v)=[(0, 0)], boite noire True evals=[0] ; C3: G_F=fchap True, points distinguants 1, extraction circuits True (tests,v)=[(0, 0)], boite noire True evals=[0] ; Pi3: G_F=fchap True, points distinguants 1, extraction circuits True (tests,v)=[(0, 0)], boite noire True evals=[0]
+clause vide et (x1) | satisfaisable=False | |A&B|=0 | B: G_F=fchap True, points distinguants 0, extraction circuits True (tests,v)=[], boite noire True evals=[] ; C3: G_F=fchap True, points distinguants 0, extraction circuits True (tests,v)=[], boite noire True evals=[] ; Pi3: G_F=fchap True, points distinguants 0, extraction circuits True (tests,v)=[], boite noire True evals=[]
+tautologie (x1 v -x1) | satisfaisable=True | |A&B|=2 | B: G_F=fchap True, points distinguants 2, extraction circuits True (tests,v)=[(1, 1)], boite noire True evals=[2] ; C3: G_F=fchap True, points distinguants 14, extraction circuits True (tests,v)=[(1, 1)], boite noire True evals=[2] ; Pi3: G_F=fchap True, points distinguants 104, extraction circuits True (tests,v)=[(1, 1)], boite noire True evals=[2]
+variable repetee (x1 v x1 v -x2) | satisfaisable=True | |A&B|=3 | B: G_F=fchap True, points distinguants 3, extraction circuits True (tests,v)=[(2, 2)], boite noire True evals=[3] ; C3: G_F=fchap True, points distinguants 45, extraction circuits True (tests,v)=[(2, 2)], boite noire True evals=[3]
+clauses repetees (x1 v x2)(x1 v x2)(-x1) | satisfaisable=True | |A&B|=1 | B: G_F=fchap True, points distinguants 1, extraction circuits True (tests,v)=[(2, 2)], boite noire True evals=[5] ; C3: G_F=fchap True, points distinguants 63, extraction circuits True (tests,v)=[(2, 2)], boite noire True evals=[5]
+
+== (vi) Temoins des objections ==
+O5 : F = (x0), variables declarees {x0, x1} : affectations satisfaisantes = 2 ; |A_F & B_F| = 1
+O3 : B, n=1, Z=[((0, 1),)], q=1 : restitution exacte 1/2 (attendu 1/2), L_q = 1/3 (M=1, M'=2), decision 1/2
+O3 : B, n=2, Z=[((0, 1), (0, 1))], q=2 : restitution exacte 3/4 (attendu 3/4), L_q = 3/5 (M=1, M'=2), decision 1/2
+O1 : T3 axiomes sans absorption : True ; absorbant ? False ; 2 (x) 0 = 2
+O1 : tables non absorbantes trouvees (tailles 3 et 4, isomorphes compris) : 38
+O1 : identite G_F = H (G_F par la definition) violee : 0 fois ; circuit factorise de Q_F different de H : 12 fois
+     premier temoin circuit : un = 3 produit {(0, 0): 0, (0, 1): 1, (0, 2): 2, (0, 3): 0, (1, 1): 1, (1, 2): 1, (1, 3): 1, (2, 2): 1, (2, 3): 2, (3, 3): 3} addition {(0, 1): 1, (0, 2): 2, (0, 3): 3, (1, 2): 1, (1, 3): 1, (2, 3): 2} (x1)(vide) z = ((0, 2),) G_circ = 1 H = 2
+O1 : tables ou max|D| decroit de n=1 a n=2, ou n=2 < min(2,nu), ou > nu : 0
+
+== Exemple 4.7 (Pi3, n = 2) : adaptatif contre non adaptatif ==
+q=1 restitution adaptative 3/5 non adaptative 3/5 ; decision 1/3
+q=2 restitution adaptative 1/5 non adaptative 2/5 ; decision 0
+q=3 restitution adaptative 0 non adaptative 1/5 ; decision 0
+
+== Sans commutativite : matrices booleennes 2x2, circuit factorise de P_F contre sa somme ==
+axiomes sans commutativite : True ; commutatif : False
+F = (x1 v x2)(-x1) : P_F factorise differe de la somme en 1350 points sur 3000 tires
+
+temps total 23.9 s

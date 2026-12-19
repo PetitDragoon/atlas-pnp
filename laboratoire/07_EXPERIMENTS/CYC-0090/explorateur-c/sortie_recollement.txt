@@ -1,0 +1,22 @@
+problème c2c3 complexe classes de départ 2
+après l'étape 1 : 0 écritures partielles
+solutions finales vérifiées : 0
+problème c2c3 réel classes de départ 2
+après l'étape 1 : 0 écritures partielles
+solutions finales vérifiées : 0
+problème c3c3 complexe classes de départ 2
+après l'étape 1 : 0 écritures partielles
+après l'étape 2 : 0 écritures partielles
+solutions finales vérifiées : 0
+problème c3c3 réel classes de départ 2
+après l'étape 1 : 0 écritures partielles
+après l'étape 2 : 0 écritures partielles
+solutions finales vérifiées : 0
+problème c2c2c2 complexe classes de départ 2
+après l'étape 1 : 2 écritures partielles
+après l'étape 2 : 0 écritures partielles
+solutions finales vérifiées : 0
+problème c2c2c2 réel classes de départ 2
+après l'étape 1 : 2 écritures partielles
+après l'étape 2 : 0 écritures partielles
+solutions finales vérifiées : 0

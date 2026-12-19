@@ -1,0 +1,17 @@
+r=3 : T_r a 54 sommets, 85 arêtes, 2 composante(s), biparti = True
+r=3 : y_A + y_B - 1 nul sur les colorations propres de la fenêtre : True ; deg y = 5
+  fenêtre r=3 p=3 d=1 : lignes ajoutées=9, colonnes de taille d=27, rang=9, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=3 p=3 d=2 : lignes ajoutées=216, colonnes de taille d=297, rang=189, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=3 p=3 d=3 : lignes ajoutées=2079, colonnes de taille d=1728, rang=1596, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=3 p=3 d=4 : lignes ajoutées=10368, colonnes de taille d=5805, rang=7113, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.5 s]
+  fenêtre r=3 p=3 d=5 : lignes ajoutées=29025, colonnes de taille d=11610, rang=18831, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : False  [10.8 s]
+  fenêtre r=3 p=3 d=6 : lignes ajoutées=46440, colonnes de taille d=13824, rang=32779, appartenances={'y_A+y_B-1': 6}, témoin négatif y_A+y_B dans I_d : False  [686.7 s]
+RÉSULTAT r=3 p=3 : d_loc = 6 ; borne composée d_NS <= 11 (tout corps) ; borne annoncée par C : 3r+5 = 14
+r=3 : T_r a 54 sommets, 85 arêtes, 2 composante(s), biparti = True
+r=3 : y_A + y_B - 1 nul sur les colorations propres de la fenêtre : True ; deg y = 5
+  fenêtre r=3 p=1000003 d=1 : lignes ajoutées=9, colonnes de taille d=27, rang=9, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=3 p=1000003 d=2 : lignes ajoutées=216, colonnes de taille d=297, rang=189, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=3 p=1000003 d=3 : lignes ajoutées=2079, colonnes de taille d=1728, rang=1596, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=3 p=1000003 d=4 : lignes ajoutées=10368, colonnes de taille d=5805, rang=7113, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.5 s]
+  fenêtre r=3 p=1000003 d=5 : lignes ajoutées=29025, colonnes de taille d=11610, rang=18831, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : False  [11.3 s]
+(arrêté par le rédacteur au plafond de 20 min du test, après le degré 5)

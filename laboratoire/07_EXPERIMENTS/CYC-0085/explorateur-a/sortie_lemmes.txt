@@ -1,0 +1,7 @@
+n=4 j=1: TV(nu, eta23) = 0.9962 = 1 - eta(E_j) [exact], Delta = 0.9932 <= TV ; prop. 5 : 0 images distinctes <= |E_j hors E_j(n-1)| = 32
+n=4 j=2: TV(nu, eta23) = 0.9772 = 1 - eta(E_j) [exact], Delta = 0.9502 <= TV ; prop. 5 : 48 images distinctes <= |E_j hors E_j(n-1)| = 374
+n=4 j=3: TV(nu, eta23) = 0.9331 = 1 - eta(E_j) [exact], Delta = 0.7104 <= TV ; prop. 5 : 312 images distinctes <= |E_j hors E_j(n-1)| = 2768
+n=4 j=4: TV(nu, eta23) = 0.7680 = 1 - eta(E_j) [exact], Delta = 0.4398 <= TV ; prop. 5 : 552 images distinctes <= |E_j hors E_j(n-1)| = 13368
+n=4 j=5: TV(nu, eta23) = 0.4156 = 1 - eta(E_j) [exact], Delta = 0.1895 <= TV ; prop. 5 : 624 images distinctes <= |E_j hors E_j(n-1)| = 37552
+n=4 j=6: TV(nu, eta23) = 0.0411 = 1 - eta(E_j) [exact], Delta = 0.0193 <= TV ; prop. 5 : 624 images distinctes <= |E_j hors E_j(n-1)| = 62560
+n=4 j=7: TV(nu, eta23) = 0.0000 = 1 - eta(E_j) [exact], Delta = 0.0000 <= TV ; prop. 5 : 624 images distinctes <= |E_j hors E_j(n-1)| = 65280

@@ -1,0 +1,14 @@
+essai 0 triplet retrouvé True écritures trouvées 1 rang2 0
+essai 1 triplet retrouvé True écritures trouvées 1 rang2 0
+essai 2 triplet retrouvé True écritures trouvées 1 rang2 0
+essai 3 triplet retrouvé True écritures trouvées 1 rang2 0
+essai 4 triplet retrouvé True écritures trouvées 1 rang2 0
+essai 5 triplet retrouvé True écritures trouvées 1 rang2 0
+essai 6 triplet retrouvé True écritures trouvées 3 rang2 0
+essai 7 triplet retrouvé True écritures trouvées 1 rang2 0
+essai 8 triplet retrouvé True écritures trouvées 1 rang2 0
+essai 9 triplet retrouvé True écritures trouvées 1 rang2 0
+essai 10 triplet retrouvé True écritures trouvées 1 rang2 0
+essai 11 triplet retrouvé True écritures trouvées 40 rang2 0
+retrouvés 12 sur 12
+termes des classes invariants par GL(2,2)^2 : True

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "L",
+    "origine": "laboratoire",
+    "question": "Quel est le rang d’une coupure affine alors que Gauss compte les solutions ?",
+    "fiches": ["16-coupures-affines"],
+    "reponse": "Pour un système compatible, la fiche 16 donne le rang 2^{r(A)+r(B)−r} de la table de coupure. Gauss décide la compatibilité et compte les solutions en temps polynomial, même quand ce rang est exponentiel."
+  },
+  {
+    "id": "V",
+    "origine": "veille",
+    "question": "Quel argument de Chevalley–Warning permet de retrouver une omission unique ?",
+    "fiches": ["openai-math-006/README"],
+    "reponse": "La famille 006 reprend la somme modulo deux d’un polynôme sur le cube. À partir de quatre bits, chaque compte à un dans le modèle intact est pair. Une omission unique rend ce compte impair exactement aux positions à un du mot retiré."
+  },
+  {
+    "id": "LV",
+    "origine": "ensemble",
+    "question": "Comment retrouver le mot manquant d’une parité gardée à partir des marges et vérifier la réparation ?",
+    "fiches": ["44-tomographie-parite-et-mot-manquant", "openai-math-006/README"],
+    "relation": ["openai-math-006/README", "44-tomographie-parite-et-mot-manquant"],
+    "reponse": "La fiche 44 projette les variables privées et compte chaque mot visible une fois. La famille 006 exploite ces comptes sous promesse d’une seule omission et d’au moins quatre bits. La parité du nombre de mots qui valent un en chaque position redonne le mot retiré. La comparaison exacte des diagrammes décrite en fiche 44 vérifie qu’ajouter le candidat rétablit le support attendu."
+  }
+]

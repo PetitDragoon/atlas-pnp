@@ -1,0 +1,28 @@
+n=3 k=2: c_k(tranche)=160/399 ~ 0.401003 ; P0 total=0.401003 ; q=0.0000 ; |P0-c|=0.0000 ; Ps tranche=0.415584 ; P(piY=piZ=0|sortie ET, tranche)=0.272727
+n=4 k=2: c_k(tranche)=160/399 ~ 0.401003 ; P0 total=0.401003 ; q=0.0000 ; |P0-c|=0.0000 ; Ps tranche=0.415584 ; P(piY=piZ=0|sortie ET, tranche)=0.272727
+n=4 k=3: c_k(tranche)=75008/113085 ~ 0.663289 ; P0 total=0.644016 ; q=0.1293 ; |P0-c|=0.0193 ; Ps tranche=0.580814 ; P(piY=piZ=0|sortie ET, tranche)=0.033816
+n=5 k=2: c_k(tranche)=160/399 ~ 0.401003 ; P0 total=0.401003 ; q=0.0000 ; |P0-c|=0.0000 ; Ps tranche=0.415584 ; P(piY=piZ=0|sortie ET, tranche)=0.272727
+n=5 k=3: c_k(tranche)=75008/113085 ~ 0.663289 ; P0 total=0.652986 ; q=0.0691 ; |P0-c|=0.0103 ; Ps tranche=0.580814 ; P(piY=piZ=0|sortie ET, tranche)=0.033816
+n=5 k=4: c_k(tranche)=3245812/4185531 ~ 0.775484 ; P0 total=0.764774 ; q=0.4815 ; |P0-c|=0.0107 ; Ps tranche=0.624072 ; P(piY=piZ=0|sortie ET, tranche)=0.005709
+n=5 t=10 eps=1/4: queue exacte=1.094e-01 ; 2e^(-2e2t)=5.730e-01 ; 2^n*queue=3.500e+00 ; 2^(n+1)e^..=1.834e+01
+n=5 t=10 eps=1/10: queue exacte=7.539e-01 ; 2e^(-2e2t)=1.637e+00 ; 2^n*queue=2.412e+01 ; 2^(n+1)e^..=5.240e+01
+n=6 t=20 eps=1/4: queue exacte=4.139e-02 ; 2e^(-2e2t)=1.642e-01 ; 2^n*queue=2.649e+00 ; 2^(n+1)e^..=1.051e+01
+n=6 t=20 eps=1/10: queue exacte=5.034e-01 ; 2e^(-2e2t)=1.341e+00 ; 2^n*queue=3.222e+01 ; 2^(n+1)e^..=8.580e+01
+n=7 t=35 eps=1/4: queue exacte=1.878e-03 ; 2e^(-2e2t)=2.518e-02 ; 2^n*queue=2.404e-01 ; 2^(n+1)e^..=3.223e+00
+n=7 t=35 eps=1/10: queue exacte=3.105e-01 ; 2e^(-2e2t)=9.932e-01 ; 2^n*queue=3.974e+01 ; 2^(n+1)e^..=1.271e+02
+n=8 t=56 eps=1/4: queue exacte=2.344e-04 ; 2e^(-2e2t)=1.824e-03 ; 2^n*queue=6.002e-02 ; 2^(n+1)e^..=4.669e-01
+n=8 t=56 eps=1/10: queue exacte=1.409e-01 ; 2e^(-2e2t)=6.526e-01 ; 2^n*queue=3.607e+01 ; 2^(n+1)e^..=1.671e+02
+n=9 t=84 eps=1/4: queue exacte=4.968e-06 ; 2e^(-2e2t)=5.507e-05 ; 2^n*queue=2.544e-03 ; 2^(n+1)e^..=2.820e-02
+n=9 t=84 eps=1/10: queue exacte=6.297e-02 ; 2e^(-2e2t)=3.727e-01 ; 2^n*queue=3.224e+01 ; 2^(n+1)e^..=1.908e+02
+n=10 t=120 eps=1/4: queue exacte=3.773e-08 ; 2e^(-2e2t)=6.118e-07 ; 2^n*queue=3.863e-05 ; 2^(n+1)e^..=6.265e-04
+n=10 t=120 eps=1/10: queue exacte=3.532e-02 ; 2e^(-2e2t)=1.814e-01 ; 2^n*queue=3.617e+01 ; 2^(n+1)e^..=1.858e+02
+n=11 t=165 eps=1/4: queue exacte=6.801e-11 ; 2e^(-2e2t)=2.207e-09 ; 2^n*queue=1.393e-07 ; 2^(n+1)e^..=4.519e-06
+n=11 t=165 eps=1/10: queue exacte=1.250e-02 ; 2e^(-2e2t)=7.377e-02 ; 2^n*queue=2.559e+01 ; 2^(n+1)e^..=1.511e+02
+n=12 t=220 eps=1/4: queue exacte=5.854e-14 ; 2e^(-2e2t)=2.280e-12 ; 2^n*queue=2.398e-10 ; 2^(n+1)e^..=9.339e-09
+n=12 t=220 eps=1/10: queue exacte=3.646e-03 ; 2e^(-2e2t)=2.455e-02 ; 2^n*queue=1.493e+01 ; 2^(n+1)e^..=1.006e+02
+B2 3 fonctions normales 57 Σs 75 Λ(s)=0.2021 Λ(ord)=0.2021 96/475
+B2 4 fonctions normales 1077 Σs 1875 Λ(s)=0.3082 Λ(ord)=0.3082 13832/44875
+B2 5 fonctions normales 28473 Σs 65625 Λ(s)=0.3519 Λ(ord)=0.3673 
+ET 3 fonctions normales 32 Σs 48 Λ(s)=0.2500 Λ(ord)=0.2500 1/4
+ET 4 fonctions normales 416 Σs 960 Λ(s)=0.3269 Λ(ord)=0.3269 17/52
+ET 5 fonctions normales 7552 Σs 26880 Λ(s)=0.3898 Λ(ord)=0.4297 

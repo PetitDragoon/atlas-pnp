@@ -1,0 +1,10 @@
+sorties/H_I7_F3_D10.cert.txt 5053482 termes
+python3 -I etendre_H.py sorties/H_n6_p${p}_D10.lam  texte  30.52s user 9.61s system 96% cpu 41.654 total
+n=6 N=7 p=3 termes=5053482 deg max g*f=10 (borne 10) monômes produits=11286024 somme==1 : oui
+VÉRIFIÉ
+./bin/verif_cert sorties/H_I7_F${p}_D10.cert.txt 6  9.13s user 0.15s system 99% cpu 9.331 total
+sorties/H_I7_F5_D10.cert.txt 5429228 termes
+python3 -I etendre_H.py sorties/H_n6_p${p}_D10.lam  texte  32.81s user 13.62s system 89% cpu 51.615 total
+n=6 N=7 p=5 termes=5429228 deg max g*f=10 (borne 10) monômes produits=11336914 somme==1 : oui
+VÉRIFIÉ
+./bin/verif_cert sorties/H_I7_F${p}_D10.cert.txt 6  9.85s user 0.22s system 99% cpu 10.123 total

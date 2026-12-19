@@ -1,0 +1,4 @@
+# Confrontation
+Les trois équipes garantissent la projection en ajoutant des binaires avec un nom frais libre. A et C proposent une étoile, B code le domaine par deux feuilles au lieu d’une. Ces mécanismes masquent l’absence de binaires et donnent au constructeur la possibilité de baliser explicitement les noms à retrouver.
+
+La direction retient deux transformations. La principale traite uniformément les binaires de chaque zone et ne marque aucun des 25 noms. Toutes les clauses obtenues sont ternaires. La seconde sature les occurrences en ajoutant des implications à l’intérieur du tore, sans nom frais. La [règle figée](regle.md) cherche des domaines dont l’intersection avec chaque portée est paire et vérifie ensuite les signes. Pour attaquer ce critère, on testera aussi une clause impliquée à intersection impaire et une omission de ligne limitée à la découverte. Les explorations ont été émises dans trois contextes frais de la même famille.

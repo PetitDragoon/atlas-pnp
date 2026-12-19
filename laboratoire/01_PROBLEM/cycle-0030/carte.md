@@ -1,0 +1,3 @@
+# Obligations
+
+Isoler ce que donnent la clique et la chaîne de portes pour n arbitraire, ce qui provient de la géométrie du tore et ce qui provient seulement des gardes. Vérifier sur l'entrée entière les fibres et l'incidence après toutes les acquisitions. Une conséquence exacte peut créer une ligne d'intersection impaire. Distinguer paramètres de génération, accès du détecteur et données réservées à l'évaluation. Comptabiliser chaque occurrence brute retirée et toutes les occurrences extérieures dans le dénominateur. Comparer au masque ternaire historique pour éviter d'attribuer à la règle un succès limité à une signature de largeur.

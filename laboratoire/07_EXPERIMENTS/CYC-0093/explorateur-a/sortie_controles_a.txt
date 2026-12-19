@@ -1,0 +1,38 @@
+K1 potentiel min(dist(.,Z),R) : 60 instances, U dans B', sans cycle, rang >= |U| : OK
+K2 étiquettes à distance >= 3R-2 : 186 instances ; aucun triangle transitif ; voisinages indépendants ; max(Delta+, independant glouton) >= (sqrt(8|U|+1)-1)/4 : OK
+K3 R=2: 2 étiquettes (= C(2,1)), distance propre R, clique bidirigée, rang 1 ; deux copies : rang 2 : OK
+K3 R=3: 3 étiquettes (= C(3,1)), distance propre R, clique bidirigée, rang 1 ; deux copies : rang 2 : OK
+K3 R=4: 6 étiquettes (= C(4,2)), distance propre R, clique bidirigée, rang 1 ; deux copies : rang 2 : OK
+K3 R=5: 10 étiquettes (= C(5,2)), distance propre R, clique bidirigée, rang 1 ; deux copies : rang 2 : OK
+K3 R=6: 20 étiquettes (= C(6,3)), distance propre R, clique bidirigée, rang 1 ; deux copies : rang 2 : OK
+K3 R=7: 35 étiquettes (= C(7,3)), distance propre R, clique bidirigée, rang 1 ; deux copies : rang 2 : OK
+K4 clauses de même horaire : 40 instances, c_X(R) = |B'| exactement : OK
+K5 graphe 0: n=24, sigma2^2=7.0304, 9-sigma2^2=1.9696 ; coupe >= (9-s2^2)(n-pmax)/6 sur 40 partitions : OK ; somme dist 273 >= Q*coupées 185 ; occurrences éloignées 58 >= 22.36 : OK
+K5 graphe 1: n=24, sigma2^2=7.2748, 9-sigma2^2=1.7252 ; coupe >= (9-s2^2)(n-pmax)/6 sur 40 partitions : OK ; somme dist 263 >= Q*coupées 186 ; occurrences éloignées 56 >= 21.30 : OK
+K5 graphe 2: n=30, sigma2^2=7.5839, 9-sigma2^2=1.4161 ; coupe >= (9-s2^2)(n-pmax)/6 sur 40 partitions : OK ; somme dist 327 >= Q*coupées 221 ; occurrences éloignées 67 >= 26.44 : OK
+K5 graphe 3: n=30, sigma2^2=7.8201, 9-sigma2^2=1.1799 ; coupe >= (9-s2^2)(n-pmax)/6 sur 40 partitions : OK ; somme dist 320 >= Q*coupées 234 ; occurrences éloignées 78 >= 25.71 : OK
+K5 graphe 4: n=30, sigma2^2=7.9172, 9-sigma2^2=1.0828 ; coupe >= (9-s2^2)(n-pmax)/6 sur 40 partitions : OK ; somme dist 333 >= Q*coupées 230 ; occurrences éloignées 75 >= 27.07 : OK
+K5 graphe 5: n=36, sigma2^2=8.0220, 9-sigma2^2=0.9780 ; coupe >= (9-s2^2)(n-pmax)/6 sur 40 partitions : OK ; somme dist 405 >= Q*coupées 275 ; occurrences éloignées 86 >= 33.06 : OK
+K6 cube binaire recopié : arcs de K x K à (Q,R) = arcs de {1,2}^k x {1,2}^k à R' = floor((R-1)k/Q)+1 : OK (k<=3, Q<=9)
+K7 grille, borne de la question 1 (iii) : b(U) = (sqrt(8U+1)-1)/4 (entier : plafond)
+   |U| =        1 : c_X(R) >= 1  (b = 0.500)
+   |U| =        2 : c_X(R) >= 1  (b = 0.781)
+   |U| =        3 : c_X(R) >= 1  (b = 1.000)
+   |U| =        5 : c_X(R) >= 2  (b = 1.351)
+   |U| =       10 : c_X(R) >= 2  (b = 2.000)
+   |U| =       21 : c_X(R) >= 3  (b = 3.000)
+   |U| =       50 : c_X(R) >= 5  (b = 4.756)
+   |U| =      100 : c_X(R) >= 7  (b = 6.825)
+   |U| =     1000 : c_X(R) >= 23  (b = 22.112)
+   |U| =    10000 : c_X(R) >= 71  (b = 70.461)
+   |U| =  1000000 : c_X(R) >= 707  (b = 706.857)
+K7 grille, question 2 : exposant -(R/(beta s Q))^2 * ln N, en unités de (beta s)^-2 : t^2 ln N
+   N = 2^10 : t=0.001: 0.0000 ; t=0.01: 0.0007 ; t=0.05: 0.0173 ; t=0.1: 0.0693
+   N = 2^20 : t=0.001: 0.0000 ; t=0.01: 0.0014 ; t=0.05: 0.0347 ; t=0.1: 0.1386
+   N = 2^40 : t=0.001: 0.0000 ; t=0.01: 0.0028 ; t=0.05: 0.0693 ; t=0.1: 0.2773
+   seuil de la fraction constante : t <= beta s / sqrt(ln N) ; ln N =  [6.93, 13.86, 27.73]
+K8 clauses disjointes, n=9: r=6, Q=28, R=1, q=0, c=0 : E = log2(2Qr) + 2n/r = 11.392 ; log2 n = 3.170
+K8 clauses disjointes, n=30: r=20, Q=91, R=1, q=0, c=0 : E = log2(2Qr) + 2n/r = 14.830 ; log2 n = 4.907
+K8 clauses disjointes, n=300: r=200, Q=901, R=1, q=0, c=0 : E = log2(2Qr) + 2n/r = 21.459 ; log2 n = 8.229
+K8 clauses disjointes, n=3000: r=2000, Q=9001, R=1, q=0, c=0 : E = log2(2Qr) + 2n/r = 28.102 ; log2 n = 11.551
+Tous les contrôles sont passés.

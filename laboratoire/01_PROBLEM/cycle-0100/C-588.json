@@ -1,0 +1,29 @@
+{
+  "enonce": "Un nombre maximal p=M−1 de coupures forcées pour un classement donné implique que la fonction ne peut être calculée par une seule feuille monotone de taille polynomiale.",
+  "domaine": "M=2^t entre 2 et b, rang réalisé par un circuit de taille polynomiale, feuille commune sur toutes les fibres.",
+  "cycle": "CYC-0100",
+  "qualification": {
+    "statut": "refute",
+    "auteur": "Astra2",
+    "justification": "Le témoin à une arête est monotone et utilise la même feuille sur tous les rangs malgré le maximum de coupures.",
+    "pieces": [
+      "depot:CYC-0100/demonstration",
+      "laboratoire/05_PROOFS/CRITICISM/CYC-0100-reponse.md",
+      "depot:CYC-0100/critique",
+      "depot:CYC-0100/audit",
+      "depot:CYC-0100/experience",
+      "laboratoire/07_EXPERIMENTS/CYC-0100/verifier.py",
+      "laboratoire/07_EXPERIMENTS/CYC-0100/contre_epreuve.py",
+      "depot:CYC-0100/litterature"
+    ],
+    "echec": {
+      "temoin": "Sortie x₁ et rang min(M−1, somme des autres bits). Les deux sorties existent à chaque rang. Inversement, avec zéro NON la même sortie a p=0.",
+      "motif": "Le regroupement sans inversion est plus contraignant que la justesse d’un prolongement monotone.",
+      "detecteur": "Astra2 et Redaction100, contre-éprouvé au cycle 100",
+      "portee": "Critère fondé sur p seul pour une réalisation donnée, sans minimisation sur les réalisations.",
+      "reexamen": "Exhiber une contrainte sur les valeurs de toute une fibre, valable pour toute réalisation économique et violée par le contrôle en P.",
+      "cause": "contre-exemple",
+      "laisse": "Compression suffisante à ⌈log₂(p+1)⌉ NON. Les supports disjoints seuls ne garantissent pas des coupures distinctes."
+    }
+  }
+}

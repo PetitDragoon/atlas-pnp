@@ -1,0 +1,61 @@
+Degré du certificat quadratique sur les cercles de lampes · reconnaissance du 29 novembre 2026
+Programmes : degre.py (résidu Q_d, recherche locale) et construction.py (famille construite), même dossier.
+Q_d < 1 certifie qu'une formule n'a aucune solution. « Degré requis » : plus petit d avec Q_d < 1, calcul exact.
+
+1. Témoins du cycle 32 (six lampes, huit règles) — python3 -B degre.py temoins
+   U (sans solution) : Q_1 = 34/21, Q_2 = 0, degré requis 2. Avec les huit indicatrices et les produits 1·5 et 6·7 : 22/37.
+   S (une solution)  : Q_1 = 34/21, Q_2 = 1, Q_3 = 1.
+
+2. Recherche locale de formules sans solution, minimales — python3 -B degre.py chercher N D ESSAIS GRAINE
+   Les valeurs sont des minorants du degré nécessaire : une recherche plus longue peut trouver pire.
+   lampes  mots  degré requis de la pire formule trouvée   détail
+   6       20    2    U ; sur 40 000 essais (graine 2), meilleur Q_2 = 1/3
+   7       28    2    sur 40 000 essais (graine 2), meilleur Q_2 = 0,923
+   8       46    3    Q_2 = 1,133 (10 règles, graine 1)
+   9       78    3    meilleur Q_3 = 0,108 (1 500 essais)
+   10      122   3    meilleur Q_3 = 0,263 (1 500 essais)
+   11      198   3    meilleur Q_3 = 0,731 (8 000 essais)
+   12      324   4    Q_3 = 1,070 (12 règles, graine 2)
+   13      520   4    Q_3 = 1,408 (15 règles, graine 2)
+   Formule à 8 lampes : (-2,3,6) (2,-3,-8) (-2,3,5) (-1,-2,3) (-1,2,-3) (-3,5,-6) (-2,6,-7) (-2,4,-8) (2,-4,5) (2,3,-5)
+   Formule à 12 lampes : (1,-2,-12) (-3,4,-5) (1,4,-6) (-1,-9,12) (-4,6,9) (8,-9,-12) (2,-3,9) (7,11,-12) (-7,8,-10) (3,-11,12) (-4,5,-8) (-1,-2,3)
+
+3. Famille construite — python3 -B construction.py D [numpy|critere]
+   d   lampes  mots     règles  plus petit effectif  borne du critère   Q_d mesuré            Q_(d+1) mesuré
+   1   12      324      35      4                    Q_1 >= 4/3         31,39 (exact)         0 (exact)
+   2   18      5 780    52      8                    Q_2 >= 8/7         3,56 (flottant)       0,000000 (flottant)
+   3   27      439 206  78      16                   Q_3 >= 32/21       non mesuré            non mesuré
+   Les trois formules n'ont aucune solution (énumération). Pour d >= 4, la construction n'a pas été calculée.
+
+4. Formules sans lampe imposée — sans_imposee.py (numpy, calcul flottant, seuil Q < 1 - 1e-7)
+   Lampe imposée : au plus quatre règles de la formule ne laissent, sur une lampe, qu'une seule valeur.
+   Contrôle des formules déjà relevées (mode « connus ») :
+   U du cycle 32 (6 lampes) : degré 2, lampe imposée. Pire formule à 8 lampes du point 2 : degré 3, lampe imposée.
+   Pires formules à 12 et 13 lampes du point 2 : degré 4, aucune lampe imposée. Construction du point 3 : lampes imposées.
+
+5. Formules minimales tirées au hasard (mode « hasard », graine 1) : règles tirées uniformément jusqu'à
+   n'avoir plus de solution, puis élagage. « Ensemble » : plus grand nombre de règles enfreintes par un même réglage.
+   lampes  mots   formules sans / avec lampe imposée   règles  degré requis (sans lampe imposée)      ensemble
+   8       46     90 / 110                             10,7    2,00  {2: 90}                          3,28
+   10      122    165 / 35                             12,2    2,22  {2: 128, 3: 37}                  3,82
+   12      324    188 / 12                             14,3    3,00  {3: 188}                         4,67
+   14      842    191 / 9                              16,8    3,14  {3: 164, 4: 27}                  5,57
+   16      2 206  148 / 2                              19,1    3,97  {3: 5, 4: 143}                   6,31
+   18      5 780  60 / 0                               22,8    4,02  {4: 59, 5: 1}                    7,52
+   Avec lampe imposée : même degré moyen à 8 lampes (2,00), 2,26 à 10, 3,00 à 12 et 14.
+
+6. Pire formule sans lampe imposée (mode « pire », graine 3)
+   8 lampes  : Q_2 = 1,061, degré requis 3 — (3,-7,8) (2,4,-8) (-2,-6,8) (1,-2,-7) (2,-3,5) (-5,6,8) (-1,2,7) (1,3,-5) (-2,4,6) (-6,7,-8)
+   9 lampes  : Q_2 = 1,020, degré requis 3
+   11 lampes : meilleur Q_3 = 0,388 sur 5 000 essais (degré 3)
+   15 lampes : meilleur Q_4 = 0,430 sur 1 500 essais (degré 4)
+
+7. Variante de la construction sans lampes imposées d'avance — python3 -B construction.py D critere b
+   d   lampes  mots     règles  plus petit effectif  borne du critère (arrondie)  mesures (flottant)        lampe imposée (K = 4)
+   1   10      122      16      4                    Q_1 >= 1,43                  Q_1 = 13,56 ; Q_2 = 1,053   oui
+   2   15      1 366    22      16                   Q_2 >= 2,46                  Q_2 = 20,55 ; Q_3 = 2,110   non
+   3   21      24 478   30      20                   Q_3 >= 4,19                  non mesuré                  non
+   4   27      439 206  38      40                   Q_4 >= 7,40                  non mesuré                  non calculé
+   Une première version plaçait les lampes de chaîne en fin de cercle : au degré 4, une partie de T n'était
+   réalisée par aucun réglage et le critère ne s'appliquait pas. Les lampes de chaîne sont maintenant entre les blocs.
+   Dans cette variante, sept règles suffisent à imposer un sélecteur : « sans lampe imposée » dépend du seuil K.

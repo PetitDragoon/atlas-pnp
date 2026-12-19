@@ -1,0 +1,7 @@
+n=52 m=104 minorant_membres_appariés=29688695492536902557107989283407890245250034072011883564234771245491965796952143686907037705306112000000
+comptage=brut majorant_V12=867038096900968867671607126924905235923022620856661003206656 V104<2^1943 V12/V104<2^-144 couverture>2^-1599
+comptage=normalisé majorant_V12=10247946101174630763632941824526316015625000000000 V104<2^1523 V12/V104<2^-180 couverture>2^-1179
+n=80 m=13026 petit_rayon=25 a=2 b=11 coût_dictionnaire=144 coût_arbre=6141 bits_vérifiés=8192 V13026>=2^8192 V25/V13026<2^-7825
+n=80 vérifications_entières 2^(48*8192) > 13026^13026 >= (majorant_brut_V25)^128
+n=52 m=104 variables_actives=7 budget_suffisant=86 classes_par_signe=2^22 membres_par_classe=128 population=2^30 somme_signée=0 somme_absolue=2^30 budget_avec_partenaire=89 membres_des_classes_dans_E=2^31
+n=80 m=13026 variables_actives=80 budget_suffisant=6802 classes_par_signe=2^3234 membres_par_classe=128 population=2^3242 somme_signée=0 somme_absolue=2^3242 budget_avec_partenaire=6805 membres_des_classes_dans_E=2^3243

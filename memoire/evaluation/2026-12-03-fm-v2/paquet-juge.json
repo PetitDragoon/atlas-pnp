@@ -1,0 +1,362 @@
+[
+ {
+  "paire": "P01",
+  "fiche_1": "fiches/2026-11-29-compter-sur-le-cercle-est-difficile.md",
+  "fiche_2": "fiches/openai-math-232/README.md"
+ },
+ {
+  "paire": "P02",
+  "fiche_1": "fiches/openai-math-035/README.md",
+  "fiche_2": "fiches/openai-math-036/README.md"
+ },
+ {
+  "paire": "P03",
+  "fiche_1": "fiches/2026-11-28-glace-borne-quadratique-sites-ternaires.md",
+  "fiche_2": "fiches/openai-math-155/README.md"
+ },
+ {
+  "paire": "P04",
+  "fiche_1": "fiches/openai-math-167/README.md",
+  "fiche_2": "fiches/openai-math-183/README.md"
+ },
+ {
+  "paire": "P05",
+  "fiche_1": "fiches/47-localiser-le-compteur-par-ses-quatre-fils.md",
+  "fiche_2": "fiches/openai-math-134/README.md"
+ },
+ {
+  "paire": "P06",
+  "fiche_1": "fiches/openai-math-311/README.md",
+  "fiche_2": "fiches/openai-math-313/README.md"
+ },
+ {
+  "paire": "P07",
+  "fiche_1": "fiches/openai-math-120/README.md",
+  "fiche_2": "fiches/openai-math-131/README.md"
+ },
+ {
+  "paire": "P08",
+  "fiche_1": "fiches/openai-math-268/README.md",
+  "fiche_2": "fiches/openai-math-279/README.md"
+ },
+ {
+  "paire": "P09",
+  "fiche_1": "fiches/openai-math-179/README.md",
+  "fiche_2": "fiches/openai-math-359/README.md"
+ },
+ {
+  "paire": "P10",
+  "fiche_1": "fiches/54-loi-du-poids-cubique-dans-la-boule.md",
+  "fiche_2": "fiches/openai-math-014/README.md"
+ },
+ {
+  "paire": "P11",
+  "fiche_1": "fiches/02-relativisation.md",
+  "fiche_2": "fiches/openai-math-310/README.md"
+ },
+ {
+  "paire": "P12",
+  "fiche_1": "fiches/2026-11-28-gap-mcsp-restriction-entre-longueurs.md",
+  "fiche_2": "fiches/veille-barriere-localite/README.md"
+ },
+ {
+  "paire": "P13",
+  "fiche_1": "fiches/openai-math-056/README.md",
+  "fiche_2": "fiches/openai-math-176/README.md"
+ },
+ {
+  "paire": "P14",
+  "fiche_1": "fiches/openai-math-177/README.md",
+  "fiche_2": "fiches/openai-math-249/README.md"
+ },
+ {
+  "paire": "P15",
+  "fiche_1": "fiches/openai-math-092/README.md",
+  "fiche_2": "fiches/openai-math-155/README.md"
+ },
+ {
+  "paire": "P16",
+  "fiche_1": "fiches/openai-math-097/README.md",
+  "fiche_2": "fiches/openai-math-179/README.md"
+ },
+ {
+  "paire": "P17",
+  "fiche_1": "fiches/openai-math-351/README.md",
+  "fiche_2": "fiches/openai-math-367/README.md"
+ },
+ {
+  "paire": "P18",
+  "fiche_1": "fiches/openai-math-013/README.md",
+  "fiche_2": "fiches/openai-math-138/README.md"
+ },
+ {
+  "paire": "P19",
+  "fiche_1": "fiches/48-masses-des-profils-quadratiques-cubiques.md",
+  "fiche_2": "fiches/54-loi-du-poids-cubique-dans-la-boule.md"
+ },
+ {
+  "paire": "P20",
+  "fiche_1": "fiches/openai-math-337/README.md",
+  "fiche_2": "fiches/openai-math-367/README.md"
+ },
+ {
+  "paire": "P21",
+  "fiche_1": "fiches/openai-math-167/README.md",
+  "fiche_2": "fiches/openai-math-273/README.md"
+ },
+ {
+  "paire": "P22",
+  "fiche_1": "fiches/2026-11-28-glace-apres-propagation.md",
+  "fiche_2": "fiches/2026-11-28-glace-huit-lectures-toutes-periodes.md"
+ },
+ {
+  "paire": "P23",
+  "fiche_1": "fiches/02-relativisation.md",
+  "fiche_2": "fiches/2026-12-01-methode-verification-locale.md"
+ },
+ {
+  "paire": "P24",
+  "fiche_1": "fiches/openai-math-166/README.md",
+  "fiche_2": "fiches/openai-math-273/README.md"
+ },
+ {
+  "paire": "P25",
+  "fiche_1": "fiches/openai-math-183/README.md",
+  "fiche_2": "fiches/openai-math-186/README.md"
+ },
+ {
+  "paire": "P26",
+  "fiche_1": "fiches/openai-math-014/README.md",
+  "fiche_2": "fiches/openai-math-071/README.md"
+ },
+ {
+  "paire": "P27",
+  "fiche_1": "fiches/openai-math-155/README.md",
+  "fiche_2": "fiches/openai-math-332/README.md"
+ },
+ {
+  "paire": "P28",
+  "fiche_1": "fiches/openai-math-152/README.md",
+  "fiche_2": "fiches/openai-math-337/README.md"
+ },
+ {
+  "paire": "P29",
+  "fiche_1": "fiches/2026-11-28-plusieurs-fils-du-compteur.md",
+  "fiche_2": "fiches/46-recabler-le-compteur-de-parite.md"
+ },
+ {
+  "paire": "P30",
+  "fiche_1": "fiches/openai-math-263/README.md",
+  "fiche_2": "fiches/openai-math-356/README.md"
+ },
+ {
+  "paire": "P31",
+  "fiche_1": "fiches/2026-11-28-plusieurs-fils-du-compteur.md",
+  "fiche_2": "fiches/47-localiser-le-compteur-par-ses-quatre-fils.md"
+ },
+ {
+  "paire": "P32",
+  "fiche_1": "fiches/59-cloture-tores-comptage-signe.md",
+  "fiche_2": "fiches/openai-math-286/README.md"
+ },
+ {
+  "paire": "P33",
+  "fiche_1": "fiches/openai-math-009/README.md",
+  "fiche_2": "fiches/openai-math-183/README.md"
+ },
+ {
+  "paire": "P34",
+  "fiche_1": "fiches/openai-math-104/README.md",
+  "fiche_2": "fiches/openai-math-277/README.md"
+ },
+ {
+  "paire": "P35",
+  "fiche_1": "fiches/openai-math-284/README.md",
+  "fiche_2": "fiches/openai-math-365/README.md"
+ },
+ {
+  "paire": "P36",
+  "fiche_1": "fiches/openai-math-071/README.md",
+  "fiche_2": "fiches/openai-math-356/README.md"
+ },
+ {
+  "paire": "P37",
+  "fiche_1": "fiches/openai-math-260/README.md",
+  "fiche_2": "fiches/openai-math-367/README.md"
+ },
+ {
+  "paire": "P38",
+  "fiche_1": "fiches/2026-12-01-resolution-riemann-par-releves-theta-iteres.md",
+  "fiche_2": "fiches/26-recurrence-tests-et-largeur.md"
+ },
+ {
+  "paire": "P39",
+  "fiche_1": "fiches/47-localiser-le-compteur-par-ses-quatre-fils.md",
+  "fiche_2": "fiches/openai-math-177/README.md"
+ },
+ {
+  "paire": "P40",
+  "fiche_1": "fiches/openai-math-015/README.md",
+  "fiche_2": "fiches/openai-math-071/README.md"
+ },
+ {
+  "paire": "P41",
+  "fiche_1": "fiches/openai-math-068/README.md",
+  "fiche_2": "fiches/openai-math-358/README.md"
+ },
+ {
+  "paire": "P42",
+  "fiche_1": "fiches/openai-math-351/README.md",
+  "fiche_2": "fiches/openai-math-352/README.md"
+ },
+ {
+  "paire": "P43",
+  "fiche_1": "fiches/2026-11-28-un-fil-du-compteur-sert-au-decor.md",
+  "fiche_2": "fiches/46-recabler-le-compteur-de-parite.md"
+ },
+ {
+  "paire": "P44",
+  "fiche_1": "fiches/2026-11-29-problemes-a-promesse-booleens-etat-de-l-art.md",
+  "fiche_2": "fiches/2026-12-03-aucune-symetrie-cyclique-du-cas-16-de-9-a-23.md"
+ },
+ {
+  "paire": "P45",
+  "fiche_1": "fiches/openai-math-267/README.md",
+  "fiche_2": "fiches/openai-math-291/README.md"
+ },
+ {
+  "paire": "P46",
+  "fiche_1": "fiches/openai-math-038/README.md",
+  "fiche_2": "fiches/openai-math-039/README.md"
+ },
+ {
+  "paire": "P47",
+  "fiche_1": "fiches/2026-11-28-glace-minimum-huit-periode-quatre.md",
+  "fiche_2": "fiches/openai-math-251/README.md"
+ },
+ {
+  "paire": "P48",
+  "fiche_1": "fiches/openai-math-172/README.md",
+  "fiche_2": "fiches/openai-math-174/README.md"
+ },
+ {
+  "paire": "P49",
+  "fiche_1": "fiches/openai-math-131/README.md",
+  "fiche_2": "fiches/veille-pequalnp-a169/README.md"
+ },
+ {
+  "paire": "P50",
+  "fiche_1": "fiches/2026-11-28-intervalle-collectif-par-restrictions.md",
+  "fiche_2": "fiches/26-recurrence-tests-et-largeur.md"
+ },
+ {
+  "paire": "P51",
+  "fiche_1": "fiches/2026-11-28-glace-minimum-huit-periode-quatre.md",
+  "fiche_2": "fiches/2026-11-28-glace-quatrieme-coupe.md"
+ },
+ {
+  "paire": "P52",
+  "fiche_1": "fiches/openai-math-071/README.md",
+  "fiche_2": "fiches/openai-math-357/README.md"
+ },
+ {
+  "paire": "P53",
+  "fiche_1": "fiches/openai-math-027/README.md",
+  "fiche_2": "fiches/openai-math-303/README.md"
+ },
+ {
+  "paire": "P54",
+  "fiche_1": "fiches/2026-11-28-ecarts-de-degres-du-reste-cubique.md",
+  "fiche_2": "fiches/openai-math-321/README.md"
+ },
+ {
+  "paire": "P55",
+  "fiche_1": "fiches/openai-math-009/README.md",
+  "fiche_2": "fiches/openai-math-324/README.md"
+ },
+ {
+  "paire": "P56",
+  "fiche_1": "fiches/openai-math-099/README.md",
+  "fiche_2": "fiches/openai-math-122/README.md"
+ },
+ {
+  "paire": "P57",
+  "fiche_1": "fiches/openai-math-035/README.md",
+  "fiche_2": "fiches/openai-math-056/README.md"
+ },
+ {
+  "paire": "P58",
+  "fiche_1": "fiches/openai-math-072/README.md",
+  "fiche_2": "fiches/openai-math-148/README.md"
+ },
+ {
+  "paire": "P59",
+  "fiche_1": "fiches/openai-math-291/README.md",
+  "fiche_2": "fiches/openai-math-295/README.md"
+ },
+ {
+  "paire": "P60",
+  "fiche_1": "fiches/44-tomographie-parite-et-mot-manquant.md",
+  "fiche_2": "fiches/openai-math-284/README.md"
+ },
+ {
+  "paire": "P61",
+  "fiche_1": "fiches/2026-11-28-biais-cubique-et-paires.md",
+  "fiche_2": "fiches/openai-math-080/README.md"
+ },
+ {
+  "paire": "P62",
+  "fiche_1": "fiches/openai-math-155/README.md",
+  "fiche_2": "fiches/openai-math-320/README.md"
+ },
+ {
+  "paire": "P63",
+  "fiche_1": "fiches/openai-math-072/README.md",
+  "fiche_2": "fiches/openai-math-085/README.md"
+ },
+ {
+  "paire": "P64",
+  "fiche_1": "fiches/openai-math-104/README.md",
+  "fiche_2": "fiches/openai-math-187/README.md"
+ },
+ {
+  "paire": "P65",
+  "fiche_1": "fiches/openai-math-356/README.md",
+  "fiche_2": "fiches/openai-math-360/README.md"
+ },
+ {
+  "paire": "P66",
+  "fiche_1": "fiches/openai-math-145/README.md",
+  "fiche_2": "fiches/openai-math-154/README.md"
+ },
+ {
+  "paire": "P67",
+  "fiche_1": "fiches/openai-math-247/README.md",
+  "fiche_2": "fiches/openai-math-253/README.md"
+ },
+ {
+  "paire": "P68",
+  "fiche_1": "fiches/openai-math-275/README.md",
+  "fiche_2": "fiches/openai-math-278/README.md"
+ },
+ {
+  "paire": "P69",
+  "fiche_1": "fiches/openai-math-106/README.md",
+  "fiche_2": "fiches/openai-math-157/README.md"
+ },
+ {
+  "paire": "P70",
+  "fiche_1": "fiches/55-masquer-les-binaires-du-tore.md",
+  "fiche_2": "fiches/62-composantes-privees-et-projection-par-resolution.md"
+ },
+ {
+  "paire": "P71",
+  "fiche_1": "fiches/2026-11-28-annulation-commune-aux-cibles.md",
+  "fiche_2": "fiches/69-existence-et-annulations-dans-la-contraction.md"
+ },
+ {
+  "paire": "P72",
+  "fiche_1": "fiches/openai-math-169/README.md",
+  "fiche_2": "fiches/openai-math-172/README.md"
+ }
+]

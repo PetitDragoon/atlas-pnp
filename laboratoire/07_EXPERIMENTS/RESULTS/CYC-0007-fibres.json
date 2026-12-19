@@ -1,0 +1,100 @@
+{
+  "n2_exact": {
+    "controles": 30,
+    "toutes_les_ancres": {
+      "kappa": 2,
+      "q": 2,
+      "v": 1,
+      "volumes_occupes": [
+        2,
+        2
+      ],
+      "minimum_par_fibre": 2,
+      "tables_acceptees": 4
+    }
+  },
+  "n3_historique": {
+    "controles": 62,
+    "toutes_les_ancres": {
+      "kappa": 2,
+      "q": 6,
+      "v": 1,
+      "volumes_occupes": [
+        4,
+        8
+      ],
+      "minimum_par_fibre": 2,
+      "tables_acceptees": 14
+    }
+  },
+  "n3_rapport_b": {
+    "controles": 62,
+    "toutes_les_ancres": {
+      "kappa": 2,
+      "q": 6,
+      "v": 1,
+      "volumes_occupes": [
+        4,
+        8
+      ],
+      "minimum_par_fibre": 2,
+      "tables_acceptees": 14
+    }
+  },
+  "n3_selon_support": {
+    "controles": 62,
+    "toutes_les_ancres": {
+      "kappa": 2,
+      "q": 11,
+      "v": 10,
+      "volumes_occupes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "minimum_par_fibre": 1,
+      "tables_acceptees": 38
+    }
+  },
+  "n2_parite_sans_non": {
+    "controles": 30,
+    "toutes_les_ancres": {
+      "kappa": 1,
+      "q": 0,
+      "v": 0,
+      "volumes_occupes": [
+        8
+      ],
+      "minimum_par_fibre": 8,
+      "tables_acceptees": 8
+    }
+  },
+  "n2_sortie_constante": {
+    "controles": 30,
+    "toutes_les_ancres": {
+      "kappa": 1,
+      "q": 0,
+      "v": 0,
+      "volumes_occupes": [
+        16
+      ],
+      "minimum_par_fibre": 8,
+      "tables_acceptees": 16
+    }
+  },
+  "n2_entrees_repetees_et_partage": {
+    "controles": 30,
+    "toutes_les_ancres": {
+      "kappa": 2,
+      "q": 10,
+      "v": 1,
+      "volumes_occupes": [
+        2,
+        2
+      ],
+      "minimum_par_fibre": 1,
+      "tables_acceptees": 4
+    }
+  }
+}

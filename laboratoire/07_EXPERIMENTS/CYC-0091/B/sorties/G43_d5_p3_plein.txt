@@ -1,0 +1,3 @@
+G_{4,3} : 37 sommets, p = 3, |H| = 108 (plein, ordre divisible par p : seul un design trouvé conclut)
+d=1 : orbites de taille d = 5, inconnues = 6, lignes ajoutées = 37, rang = 1, arène = 0, réfutation = OUI  [0.0 s]
+RÉSULTAT : d_NS <= 1 sur F_3 pour les designs invariants seulement (non concluant)

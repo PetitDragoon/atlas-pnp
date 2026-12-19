@@ -1,0 +1,436 @@
+{
+ "X001": {
+  "blocage": "1-longueur 49",
+  "ID": "OUT-15711",
+  "bras": [
+   "T"
+  ]
+ },
+ "X002": {
+  "blocage": "1-longueur 49",
+  "ID": "OUT-26514",
+  "bras": [
+   "R"
+  ]
+ },
+ "X003": {
+  "blocage": "1-longueur 49",
+  "ID": "OUT-20722",
+  "bras": [
+   "R"
+  ]
+ },
+ "X004": {
+  "blocage": "1-longueur 49",
+  "ID": "OUT-19304",
+  "bras": [
+   "R"
+  ]
+ },
+ "X005": {
+  "blocage": "1-longueur 49",
+  "ID": "OUT-26566",
+  "bras": [
+   "R"
+  ]
+ },
+ "X006": {
+  "blocage": "1-longueur 49",
+  "ID": "OUT-01466",
+  "bras": [
+   "L"
+  ]
+ },
+ "X007": {
+  "blocage": "1-longueur 49",
+  "ID": "OUT-01381",
+  "bras": [
+   "T"
+  ]
+ },
+ "X008": {
+  "blocage": "1-longueur 49",
+  "ID": "OUT-04115",
+  "bras": [
+   "L"
+  ]
+ },
+ "X009": {
+  "blocage": "2-seuil de magnification",
+  "ID": "OUT-26514",
+  "bras": [
+   "R"
+  ]
+ },
+ "X010": {
+  "blocage": "2-seuil de magnification",
+  "ID": "OUT-20719",
+  "bras": [
+   "R"
+  ]
+ },
+ "X011": {
+  "blocage": "2-seuil de magnification",
+  "ID": "OUT-20722",
+  "bras": [
+   "R"
+  ]
+ },
+ "X012": {
+  "blocage": "2-seuil de magnification",
+  "ID": "OUT-26518",
+  "bras": [
+   "R"
+  ]
+ },
+ "X013": {
+  "blocage": "2-seuil de magnification",
+  "ID": "OUT-05730",
+  "bras": [
+   "L"
+  ]
+ },
+ "X014": {
+  "blocage": "2-seuil de magnification",
+  "ID": "OUT-10168",
+  "bras": [
+   "L"
+  ]
+ },
+ "X015": {
+  "blocage": "3-somme signée",
+  "ID": "OUT-16397",
+  "bras": [
+   "R"
+  ]
+ },
+ "X016": {
+  "blocage": "3-somme signée",
+  "ID": "OUT-10137",
+  "bras": [
+   "L"
+  ]
+ },
+ "X017": {
+  "blocage": "3-somme signée",
+  "ID": "OUT-10191",
+  "bras": [
+   "T"
+  ]
+ },
+ "X018": {
+  "blocage": "3-somme signée",
+  "ID": "OUT-08882",
+  "bras": [
+   "L"
+  ]
+ },
+ "X019": {
+  "blocage": "3-somme signée",
+  "ID": "OUT-27241",
+  "bras": [
+   "R"
+  ]
+ },
+ "X020": {
+  "blocage": "3-somme signée",
+  "ID": "OUT-00430",
+  "bras": [
+   "R"
+  ]
+ },
+ "X021": {
+  "blocage": "3-somme signée",
+  "ID": "OUT-03421",
+  "bras": [
+   "R"
+  ]
+ },
+ "X022": {
+  "blocage": "4-toute longueur",
+  "ID": "OUT-17809",
+  "bras": [
+   "L"
+  ]
+ },
+ "X023": {
+  "blocage": "4-toute longueur",
+  "ID": "OUT-02774",
+  "bras": [
+   "R"
+  ]
+ },
+ "X024": {
+  "blocage": "4-toute longueur",
+  "ID": "OUT-02805",
+  "bras": [
+   "L"
+  ]
+ },
+ "X025": {
+  "blocage": "4-toute longueur",
+  "ID": "OUT-18034",
+  "bras": [
+   "R"
+  ]
+ },
+ "X026": {
+  "blocage": "4-toute longueur",
+  "ID": "OUT-01243",
+  "bras": [
+   "R"
+  ]
+ },
+ "X027": {
+  "blocage": "4-toute longueur",
+  "ID": "OUT-01244",
+  "bras": [
+   "R"
+  ]
+ },
+ "X028": {
+  "blocage": "5-recouvrements",
+  "ID": "OUT-11917",
+  "bras": [
+   "L"
+  ]
+ },
+ "X029": {
+  "blocage": "5-recouvrements",
+  "ID": "OUT-20052",
+  "bras": [
+   "R"
+  ]
+ },
+ "X030": {
+  "blocage": "5-recouvrements",
+  "ID": "OUT-19539",
+  "bras": [
+   "T"
+  ]
+ },
+ "X031": {
+  "blocage": "5-recouvrements",
+  "ID": "OUT-19529",
+  "bras": [
+   "T"
+  ]
+ },
+ "X032": {
+  "blocage": "5-recouvrements",
+  "ID": "OUT-20552",
+  "bras": [
+   "R"
+  ]
+ },
+ "X033": {
+  "blocage": "5-recouvrements",
+  "ID": "OUT-03278",
+  "bras": [
+   "R"
+  ]
+ },
+ "X034": {
+  "blocage": "5-recouvrements",
+  "ID": "OUT-03244",
+  "bras": [
+   "R"
+  ]
+ },
+ "X035": {
+  "blocage": "5-recouvrements",
+  "ID": "OUT-04283",
+  "bras": [
+   "L"
+  ]
+ },
+ "X036": {
+  "blocage": "6-indiscernables sans noms",
+  "ID": "OUT-26323",
+  "bras": [
+   "R"
+  ]
+ },
+ "X037": {
+  "blocage": "6-indiscernables sans noms",
+  "ID": "OUT-10382",
+  "bras": [
+   "R"
+  ]
+ },
+ "X038": {
+  "blocage": "6-indiscernables sans noms",
+  "ID": "OUT-20445",
+  "bras": [
+   "T"
+  ]
+ },
+ "X039": {
+  "blocage": "6-indiscernables sans noms",
+  "ID": "OUT-10360",
+  "bras": [
+   "R"
+  ]
+ },
+ "X040": {
+  "blocage": "6-indiscernables sans noms",
+  "ID": "OUT-27833",
+  "bras": [
+   "L"
+  ]
+ },
+ "X041": {
+  "blocage": "6-indiscernables sans noms",
+  "ID": "OUT-01703",
+  "bras": [
+   "R"
+  ]
+ },
+ "X042": {
+  "blocage": "6-indiscernables sans noms",
+  "ID": "OUT-03063",
+  "bras": [
+   "L"
+  ]
+ },
+ "X043": {
+  "blocage": "7-partie multilinéaire",
+  "ID": "OUT-24419",
+  "bras": [
+   "R"
+  ]
+ },
+ "X044": {
+  "blocage": "7-partie multilinéaire",
+  "ID": "OUT-20757",
+  "bras": [
+   "L"
+  ]
+ },
+ "X045": {
+  "blocage": "7-partie multilinéaire",
+  "ID": "OUT-24414",
+  "bras": [
+   "R"
+  ]
+ },
+ "X046": {
+  "blocage": "7-partie multilinéaire",
+  "ID": "OUT-24489",
+  "bras": [
+   "R"
+  ]
+ },
+ "X047": {
+  "blocage": "7-partie multilinéaire",
+  "ID": "OUT-17575",
+  "bras": [
+   "L"
+  ]
+ },
+ "X048": {
+  "blocage": "7-partie multilinéaire",
+  "ID": "OUT-20370",
+  "bras": [
+   "R"
+  ]
+ },
+ "X049": {
+  "blocage": "8-point d'appui",
+  "ID": "OUT-17570",
+  "bras": [
+   "R"
+  ]
+ },
+ "X050": {
+  "blocage": "8-point d'appui",
+  "ID": "OUT-21050",
+  "bras": [
+   "T"
+  ]
+ },
+ "X051": {
+  "blocage": "8-point d'appui",
+  "ID": "OUT-21049",
+  "bras": [
+   "T"
+  ]
+ },
+ "X052": {
+  "blocage": "8-point d'appui",
+  "ID": "OUT-20963",
+  "bras": [
+   "R"
+  ]
+ },
+ "X053": {
+  "blocage": "8-point d'appui",
+  "ID": "OUT-21051",
+  "bras": [
+   "R"
+  ]
+ },
+ "X054": {
+  "blocage": "8-point d'appui",
+  "ID": "OUT-13938",
+  "bras": [
+   "L"
+  ]
+ },
+ "X055": {
+  "blocage": "8-point d'appui",
+  "ID": "OUT-02248",
+  "bras": [
+   "R"
+  ]
+ },
+ "X056": {
+  "blocage": "8-point d'appui",
+  "ID": "OUT-14453",
+  "bras": [
+   "L"
+  ]
+ },
+ "X057": {
+  "blocage": "9-témoin par oracle",
+  "ID": "OUT-22609",
+  "bras": [
+   "L"
+  ]
+ },
+ "X058": {
+  "blocage": "9-témoin par oracle",
+  "ID": "OUT-19262",
+  "bras": [
+   "R"
+  ]
+ },
+ "X059": {
+  "blocage": "9-témoin par oracle",
+  "ID": "OUT-19276",
+  "bras": [
+   "R"
+  ]
+ },
+ "X060": {
+  "blocage": "9-témoin par oracle",
+  "ID": "OUT-24282",
+  "bras": [
+   "L"
+  ]
+ },
+ "X061": {
+  "blocage": "9-témoin par oracle",
+  "ID": "OUT-01169",
+  "bras": [
+   "R"
+  ]
+ },
+ "X062": {
+  "blocage": "9-témoin par oracle",
+  "ID": "OUT-17668",
+  "bras": [
+   "R"
+  ]
+ }
+}

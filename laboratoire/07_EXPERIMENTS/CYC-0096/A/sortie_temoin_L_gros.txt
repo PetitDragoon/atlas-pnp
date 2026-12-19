@@ -1,0 +1,4 @@
+unite3     d=3 format=(3, 3, 3)  L(1)=1  couples (m,J) testés=908523  violations=0  dénominateurs de L=[1, 2]  durée=4.8s
+W4         d=4 format=(2, 2, 2, 2)  L(1)=1  couples (m,J) testés=3922512  violations=0  dénominateurs de L=[1, 2]  durée=22.4s
+VERDICT : témoin dual valable sur Q et sur F_p pour tout p impair (dénominateurs 1 et 2)
+python3 -B temoin_L.py unite3 W4  26.90s user 0.17s system 99% cpu 27.211 total

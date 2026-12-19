@@ -1,0 +1,11 @@
+Majoration : C_3(x)C_3 = 1(x)1 - d(x)1 - 1(x)d + d(x)d sur les 64 points : True
+   terme 1(x)1 élémentaire (réel) : True
+   terme d(x)1 élémentaire (réel) : True
+   terme 1(x)d élémentaire (réel) : True
+   terme d(x)d élémentaire (réel) : True
+Terme de contraction s = 1[x3=0] élémentaire : True
+Contraction Psi = [0, 3, 3, 3, 0, 4, 4, 4] ; égale à C_2 (x) (3,4) : True
+Termes à trois bits énumérés : 1080
+Rang <= 1 : False ; rang <= 2 : candidats mod P 0, exacts 0 ; rang <= 3 : candidats mod P 151200, exacts 0 ; durée 18.3 s
+=> R(C_2 (x) (3,4)) >= 4, donc R(3,2) >= 4 ; avec la majoration, R(3,2) = R_R(3,2) = 4.
+Témoin C_2 (x) (1,2) : écriture exacte en 3 termes trouvée : [(0, 159, 568)]

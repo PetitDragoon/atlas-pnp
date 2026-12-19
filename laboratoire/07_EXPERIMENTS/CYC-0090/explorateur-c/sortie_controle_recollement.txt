@@ -1,0 +1,21 @@
+classe 0 essai 0 solutions 1 plantée retrouvée True
+classe 0 essai 1 solutions 1 plantée retrouvée True
+classe 0 essai 2 solutions 1 plantée retrouvée True
+classe 0 essai 3 solutions 1 plantée retrouvée True
+classe 0 essai 4 solutions 1 plantée retrouvée True
+classe 0 essai 5 solutions 1 plantée retrouvée True
+classe 0 essai 6 solutions 1 plantée retrouvée True
+classe 0 essai 7 solutions 1 plantée retrouvée True
+classe 0 essai 8 solutions 1 plantée retrouvée True
+classe 0 essai 9 solutions 1 plantée retrouvée True
+classe 1 essai 0 solutions 1 plantée retrouvée True
+classe 1 essai 1 solutions 1 plantée retrouvée True
+classe 1 essai 2 solutions 1 plantée retrouvée True
+classe 1 essai 3 solutions 1 plantée retrouvée True
+classe 1 essai 4 solutions 1 plantée retrouvée True
+classe 1 essai 5 solutions 1 plantée retrouvée True
+classe 1 essai 6 solutions 1 plantée retrouvée True
+classe 1 essai 7 solutions 1 plantée retrouvée True
+classe 1 essai 8 solutions 1 plantée retrouvée True
+classe 1 essai 9 solutions 1 plantée retrouvée True
+retrouvées 20 sur 20

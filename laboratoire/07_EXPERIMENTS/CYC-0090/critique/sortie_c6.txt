@@ -1,0 +1,9 @@
+(b) a = 3/4 : rang 1 : False ; écritures à 2 termes : 0 ; écritures à 3 termes (après fermeture par G) : 1 ; 90 s
+     (-8) x (0, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None) ; (3) x (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0) ; (6) x (0, 2, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+(b) a = 1/4 : rang 1 : False ; écritures à 2 termes : 0 ; écritures à 3 termes (après fermeture par G) : 2 ; 95 s
+     (8) x (0, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None) ; (-1) x (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0) ; (2) x (0, 2, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+     (4) x (0, None, None, None, 2, None, None, None, 2, None, None, None, 2, None, None, None) ; (1) x (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0) ; (4) x (0, 2, 2, 2, None, None, None, None, None, None, None, None, None, None, None, None)
+(b) a = -1/2 : rang 1 : False ; écritures à 2 termes : 0 ; écritures à 3 termes (après fermeture par G) : 2 ; 82 s
+     (8) x (0, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None) ; (2) x (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0) ; (-1) x (0, 2, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+     (4) x (0, None, None, None, 0, None, None, None, 0, None, None, None, 0, None, None, None) ; (4) x (0, 0, 0, 0, None, None, None, None, None, None, None, None, None, None, None, None) ; (1) x (0, 2, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+python3 -B c6_retraits_a.py 4  981.25s user 7.58s system 369% cpu 4:27.75 total

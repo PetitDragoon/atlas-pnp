@@ -1,0 +1,12 @@
+r=1: |V|=6 |E|=5 egal_exponentiel=True biparti=True boucles=0
+r=2: |V|=18 |E|=21 egal_exponentiel=True biparti=True boucles=0
+r=3: |V|=54 |E|=85 egal_exponentiel=True biparti=True boucles=0
+r=4: |V|=162 |E|=341 egal_exponentiel=True biparti=True boucles=0
+r=5: |V|=486 |E|=1365 egal_exponentiel=True biparti=True boucles=0
+r=6: |V|=1458 |E|=5461 egal_exponentiel=True biparti=True boucles=0
+  r=1 n=3: marches fermees de longueur n = 0 ; longueur 2n (controle pair) = 76
+  r=1 n=5: marches fermees de longueur n = 0 ; longueur 2n (controle pair) = 740
+  r=1 n=7: marches fermees de longueur n = 0 ; longueur 2n (controle pair) = 7654
+  r=2 n=3: marches fermees de longueur n = 0 ; longueur 2n (controle pair) = 1824
+  r=2 n=5: marches fermees de longueur n = 0 ; longueur 2n (controle pair) = 133262
+  r=2 n=7: marches fermees de longueur n = 0 ; longueur 2n (controle pair) = 10773434

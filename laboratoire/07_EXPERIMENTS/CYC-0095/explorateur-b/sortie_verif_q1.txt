@@ -1,0 +1,30 @@
+L1 (chute de rang) : 300 matrices aléatoires exactes, échecs = 0, cas où l'ordre dépasse strictement k - rang = 87
+L6 (k = 2, d = 1) : det N_F = mineur c·c' − p·p' de la source, valeur 1 en 0, degré ≤ 2R : 100/100
+L8 (borne ⌊kR/(k−d)⌋ atteinte) : construction N = P·D(T)·P⁻¹, contrôle de (3), de P(0) = e_v, du degré ≤ R
+  k=2 d=1 R=1 diagonale : points = 2 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : False, deg det = 2
+  k=2 d=1 R=1 conjuguée : points = 2 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : True, deg det = 2
+  k=2 d=1 R=2 diagonale : points = 4 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : False, deg det = 4
+  k=2 d=1 R=2 conjuguée : points = 4 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : True, deg det = 4
+  k=2 d=1 R=3 diagonale : points = 6 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : False, deg det = 6
+  k=2 d=1 R=3 conjuguée : points = 6 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : True, deg det = 6
+  k=3 d=1 R=1 diagonale : points = 1 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : False, deg det = 2
+  k=3 d=1 R=1 conjuguée : points = 1 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : True, deg det = 2
+  k=3 d=1 R=2 diagonale : points = 3 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : False, deg det = 6
+  k=3 d=1 R=2 conjuguée : points = 3 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : True, deg det = 6
+  k=3 d=2 R=1 diagonale : points = 3 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 2 ≤ d, max rang N_F(t) = 2, coefficients propres tous non nuls aux points : False, deg det = 3
+  k=3 d=2 R=1 conjuguée : points = 3 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 2 ≤ d, max rang N_F(t) = 2, coefficients propres tous non nuls aux points : True, deg det = 3
+  k=3 d=2 R=2 diagonale : points = 6 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 2 ≤ d, max rang N_F(t) = 2, coefficients propres tous non nuls aux points : False, deg det = 6
+  k=3 d=2 R=2 conjuguée : points = 6 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 2 ≤ d, max rang N_F(t) = 2, coefficients propres tous non nuls aux points : True, deg det = 6
+  k=4 d=2 R=1 diagonale : points = 2 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 2 ≤ d, max rang N_F(t) = 2, coefficients propres tous non nuls aux points : False, deg det = 4
+  k=4 d=2 R=1 conjuguée : points = 2 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 2 ≤ d, max rang N_F(t) = 2, coefficients propres tous non nuls aux points : True, deg det = 4
+  k=4 d=1 R=2 diagonale : points = 2 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : False, deg det = 6
+  k=4 d=1 R=2 conjuguée : points = 2 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 1 ≤ d, max rang N_F(t) = 1, coefficients propres tous non nuls aux points : True, deg det = 6
+  k=4 d=3 R=2 diagonale : points = 8 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 3 ≤ d, max rang N_F(t) = 3, coefficients propres tous non nuls aux points : False, deg det = 8
+  k=4 d=3 R=2 conjuguée : points = 8 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 3 ≤ d, max rang N_F(t) = 3, coefficients propres tous non nuls aux points : True, deg det = 8
+  k=5 d=2 R=2 diagonale : points = 3 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 2 ≤ d, max rang N_F(t) = 2, coefficients propres tous non nuls aux points : False, deg det = 9
+  k=5 d=2 R=2 conjuguée : points = 3 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 2 ≤ d, max rang N_F(t) = 2, coefficients propres tous non nuls aux points : True, deg det = 9
+  k=5 d=3 R=3 diagonale : points = 7 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 3 ≤ d, max rang N_F(t) = 3, coefficients propres tous non nuls aux points : False, deg det = 14
+  k=5 d=3 R=3 conjuguée : points = 7 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 3 ≤ d, max rang N_F(t) = 3, coefficients propres tous non nuls aux points : True, deg det = 14
+  k=6 d=4 R=1 diagonale : points = 3 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 4 ≤ d, max rang N_F(t) = 4, coefficients propres tous non nuls aux points : False, deg det = 6
+  k=6 d=4 R=1 conjuguée : points = 3 = ⌊kR/(k−d)⌋, violations de (3) = 0, P(0)=e_v et deg ≤ R : True, max ρ_t = 4 ≤ d, max rang N_F(t) = 4, coefficients propres tous non nuls aux points : True, deg det = 6
+L7 : deux occurrences étrangères de la même variable v dans un groupe {v} à une ligne e_v, R = 0, 10 points : violations = 0, dims = [1, 2] ; absorbées partout sans perte

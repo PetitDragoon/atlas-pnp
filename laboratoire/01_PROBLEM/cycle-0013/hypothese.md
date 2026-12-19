@@ -1,0 +1,3 @@
+# Origine et hypothèse de travail
+
+La fiche 43 retrouve par énumération le port activant la parité et distingue le retrait de 0000. L’hypothèse de CYC-0013 est qu’une projection exacte en ROBDD, suivie d’une identification de la garde et d’une comparaison symbolique, décide si le support satisfait la spécification, même si un mot quelconque de l’une des deux tranches manque. Le point à éprouver est la possibilité de retrouver le mot précis et de rejeter les intrus sans énumérer explicitement la grande table. Le temps et les tailles des représentations intermédiaires restent à mesurer sur des instances croissantes. [Spécification](spec.md) · [Origine](../../../fiches/43-cristallographie-tomographie-et-sat.md) · [Sources](litterature.md)

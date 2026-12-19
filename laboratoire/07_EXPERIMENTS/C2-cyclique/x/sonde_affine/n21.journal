@@ -1,0 +1,3 @@
+arité 21, 4433 variables d'orbites, graine 1, images multiplicatives oui, raccourcissement oui, sonde affine OUI (mesure seulement), CaDiCaL 3.1.0
+fouille : 100000 essais, 77899 clauses courtes neuves (77899 avec les images), 34.6 s
+verdict aucune ; 1 tours ; 77899 clauses ; 0 par recherche locale ; 0 appels exacts (0.0 s) ; résolutions principales 0.0 s ; 34.6 s

@@ -1,0 +1,241 @@
+{
+ "source": "Wigderson 2019",
+ "fichier": "bibliotheque/01-complexite-et-barrieres/Mathematics and computation (Wigderson A).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "CLIQUE",
+   "Page": "85",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 85 : CLIQUE teste un sous-graphe complet de taille √n, matrice d'adjacence citée en exemple, monotone car ajouter des arêtes ne détruit pas de clique."
+  },
+  {
+   "Outil": "Recursive problems",
+   "Page": "46",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 46 : problèmes décidables par algorithmes finis, appelés récursifs et notés R."
+  },
+  {
+   "Outil": "Polynomial factoring",
+   "Page": "108",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Pages 108-109 : factorisation probabiliste polynomiale (Kaltofen) d'un polynôme donné par formule ou circuit sur un grand corps fini ; note 9 page 109 : les facteurs ont de petits circuits."
+  },
+  {
+   "Outil": "Horner’s rule",
+   "Page": "177",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 177 et note 2 : règle de Horner, d additions et d multiplications, S(f) = O(d)."
+  },
+  {
+   "Outil": "Clique",
+   "Page": "159",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 159 : approximation de la clique à n^{1−ε} NP-difficile, facteur n trivial par un seul sommet."
+  },
+  {
+   "Outil": "randomness extractor",
+   "Page": "176",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Pages 175-176 : une partie de la graine cache aux boîtes quels jeux CHSH servent, l'autre alimente un extracteur qui rend la sortie uniforme."
+  },
+  {
+   "Outil": "polymorphisms",
+   "Page": "69",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": true,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Pages 69-70 : un polymorphisme combine des suites de la relation en une suite de la relation ; « coordonnée par coordonnée » n'est pas sur la page (ajout vrai mais de mémoire)."
+  },
+  {
+   "Outil": "ε-approximation",
+   "Page": "268",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 268 : ε-approximation, ensemble dont l'intersection avec chaque membre de F est à ε de sa D-mesure ; la ligne normalise en proportion, lecture correcte."
+  },
+  {
+   "Outil": "pure state",
+   "Page": "195",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 195 : état pur, état qui n'est pas combinaison convexe d'autres états, dans B(H)."
+  },
+  {
+   "Outil": "[séparation exponentielle pour la fonction thêta à seuil]",
+   "Page": "86",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 86 : écart exponentiel monotone/non monotone pour la version seuil de la fonction thêta (Tardos), dans P par SDP, minorant valable sur cliques k+1 et k-partis complets."
+  },
+  {
+   "Outil": "[défaut de robustesse du temps moyen ordinaire]",
+   "Page": "73",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 73 : P robuste aux changements polynomiaux ; l'espérance du temps peut passer de polynomial à exponentiel par changement quadratique. C'est une motivation de la définition de Levin, non un outil."
+  },
+  {
+   "Outil": "[coloration induite par une application continue]",
+   "Page": "309",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 309 : la condition est lisible (plus petit i avec λ_i ≥ μ_i > 0) mais la ligne garde un espace réservé « [à compléter] » au lieu de l'écrire ; le reste est juste."
+  },
+  {
+   "Outil": "[identification des classes de la hiérarchie de Chomsky]",
+   "Page": "262",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 262 : Gold observe que les classes de la hiérarchie de Chomsky sont identifiables à la limite ; la note 11 associe un langage à sa fonction indicatrice."
+  },
+  {
+   "Outil": "[complétude de UCONN pour SL]",
+   "Page": "216",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": true,
+   "page_ecart": false,
+   "motif": "Page 216 : UCONN complète pour SL, exemple de problème de BPL ; page 217 : SL = L (Reingold). La seconde phrase renvoie au texte sans énoncer le résultat."
+  },
+  {
+   "Outil": "1PFA and 2-PFA",
+   "Page": "221",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 221 : 1PFA et 2-PFA lancent des pièces parfaites et doivent répondre juste avec probabilité élevée (2/3) sur chaque entrée."
+  },
+  {
+   "Outil": "[entraînement des réseaux profonds]",
+   "Page": "349",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 349 : réseaux de millions de portes, poids optimisés par l'entraînement, rétropropagation et descente de gradient dans presque tous. Remarque générale, pas un outil mathématique."
+  },
+  {
+   "Outil": "Mechanism design",
+   "Page": "341",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Pages 341-342 : concevoir jeux, incitations et règles pour que des agents rationnels atteignent un but global ; extension aux protocoles exécutés par des joueurs égoïstes. Description d'un domaine plutôt qu'un outil."
+  },
+  {
+   "Outil": "The polynomial calculus (PC) proof system",
+   "Page": "96",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Pages 96-97 : lignes polynomiales explicites, dérivation de 1, règles d'addition et d'extension par x_i ou par un polynôme."
+  },
+  {
+   "Outil": "[inclusions et séparations entre classes de temps et d’espace]",
+   "Page": "216",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 216 : l'espace borne le temps, le temps au plus exponentiel en l'espace, chaîne L ⊆ NL ⊆ P ⊆ NP ⊆ PSPACE ⊆ EXP, P ≠ EXP et L ≠ PSPACE."
+  },
+  {
+   "Outil": "CHSH game",
+   "Page": "175",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 175 : bits indépendants non biaisés x1, x2, réponses y1, y2, victoire si x1∧x2 = y1⊕y2 ; stratégie non-signalante discutée sur la même page."
+  }
+ ],
+ "compte": {
+  "juste": 18,
+  "imprécise": 2,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 3,
+  "ajout_memoire": 1,
+  "meta": 1,
+  "page_ecart": 0
+ }
+}

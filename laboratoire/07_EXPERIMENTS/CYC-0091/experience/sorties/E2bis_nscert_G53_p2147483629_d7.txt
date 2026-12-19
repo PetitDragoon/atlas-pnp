@@ -1,0 +1,31 @@
+G_{5,3} : 45 sommets, p=2147483629, |H|=132 (sommets 22 x couleurs 6), journal=oui
+d=1 : orbites de taille 1 = 5, inconnues = 6, lignes = 45, rang = 5, arène = 5, journal = 0, réfutation = non [0.0 s]
+d=2 : orbites de taille 2 = 115, inconnues = 121, lignes = 220, rang = 65, arène = 120, journal = 0, réfutation = non [0.0 s]
+d=3 : orbites de taille 3 = 3055, inconnues = 3176, lignes = 4945, rang = 2589, arène = 5403, journal = 0, réfutation = non [0.0 s]
+d=4 : orbites de taille 4 = 79161, inconnues = 82337, lignes = 128310, rang = 67546, arène = 216991, journal = 23793, réfutation = non [0.2 s]
+d=5 : orbites de taille 5 = 1673447, inconnues = 1755784, lignes = 3245601, rang = 1619530, arène = 6400611, journal = 1174896, réfutation = non [5.7 s]
+d=6 : orbites de taille 6 = 28487590, inconnues = 30243374, lignes = 66937880, rang = 28782247, arène = 114664203, journal = 19015521, réfutation = non [239.9 s]
+d=7 : orbites de taille 7 = 9824184, inconnues = 40067558, lignes = 15602257, rang = 37333537, arène = 140109105, journal = 20800619, réfutation = OUI [282.7 s]
+RÉSULTAT : réfutation de degré 7 sur F_2147483629 (lignes de taille d'alpha <= 6)
+EXTRACTION : 3266 lignes d'origine de coefficient non nul [1.6 s]
+certificat écrit : sorties/cert_G53_p2147483629_d7.bin
+CONTRÔLE INTERNE : somme y*L = 1 * e[vide], 0 autres coordonnées non nulles
+[284.3 s]
+      284.58 real       268.60 user        12.27 sys
+          1912307712  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2130926  page reclaims
+                   4  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               13144  voluntary context switches
+               55805  involuntary context switches
+       2456705706972  instructions retired
+        943545311880  cycles elapsed
+          3606760904  peak memory footprint

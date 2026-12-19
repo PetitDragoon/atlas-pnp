@@ -1,0 +1,24 @@
+# Famille 246 · Travaux antérieurs employés
+
+Liste établie d’après la bibliographie de M1 et ses renvois dans le texte, à la révision citée dans la fiche. Les numéros entre crochets sont ceux des manuscrits. [M1, p. 30–31](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-Modulus-Proof-of-Cannons-Conjecture-September-23-2026/paper.pdf#page=30)
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| Ian Agol, *[The virtual Haken conjecture](<https://doi.org/10.4171/DM/421>)* | 2013 | M1 [1] · Le § 8 déduit la fibration virtuelle, la spécialité virtuelle et la finitude résiduelle après la réalisation géométrique. | à verser |
+| L. Ahlfors, L. Bers, *[Riemann’s mapping theorem for variable metrics](<https://doi.org/10.2307/1970141>)* | 1960 | M1 [2] · La composition presque partout et le théorème mesurable permettent de redresser la structure conforme invariante (p. 7). | à verser |
+| N. Albin, P. Poggi-Corradini, *[Minimal subfamilies and the probabilistic interpretation for modulus on graphs](<https://doi.org/10.1007/s41478-016-0002-9>)* | 2016 | M1 [3] · Le théorème 5.1 donne l’identité de norme minimale pour les vecteurs d’incidence des traversées, redémontrée au lemme 3.3. | à verser |
+| K. Astala, T. Iwaniec, G. Martin, *Elliptic Partial Differential Equations and Quasiconformal Mappings in the Plane* | 2009 | M1 [4] · Les critères de dilatation, les différentielles et la géométrie des formes conformes justifient le redressement (p. 7). | à verser |
+| N. Bergeron, D. T. Wise, *[A boundary criterion for cubulation](<https://doi.org/10.1353/ajm.2012.0020>)* | 2012 | M1 [5] · Le théorème 5.3 donne la cubulation du sous-groupe préservant l’orientation dans le corollaire du § 8. | à verser |
+| M. Bonk, B. Kleiner, *[Quasisymmetric parametrizations of two-dimensional metric spheres](<https://doi.org/10.1007/s00222-002-0233-z>)* | 2002 | M1 [6] · Le théorème 10.4 est l’entrée d’uniformisation dont dérive le critère utilisé au théorème 2.5. | à verser |
+| M. Bourdon, B. Kleiner, *[Combinatorial modulus, the combinatorial Loewner property, and Coxeter groups](<https://doi.org/10.4171/GGD/177>)* | 2013 | M1 [8] · Le corollaire 3.5 transforme la borne uniforme du module en paramétrisation de la sphère du bord (p. 6). | à verser |
+| Martin R. Bridson, André Haefliger, *Metric Spaces of Non-Positive Curvature* | 1999 | M1 [9] · Les propriétés des métriques visuelles, des triangles idéaux et des éléments loxodromiques entrent dans les agrandissements (p. 4 et 18). | à verser |
+| J. W. Cannon, W. J. Floyd, W. R. Parry, *[Squaring rectangles: the finite Riemann mapping theorem](<https://personal.math.vt.edu/floyd/research/papers/mageps.pdf>)* | 1994 | M1 [11] · Les vecteurs de traversée et les coupes transverses donnent la dualité des poids dans le rectangle (p. 9). | à verser |
+| J. Heinonen, P. Koskela, *[Definitions of quasiconformality](<https://doi.org/10.1007/BF01241122>)* | 1995 | M1 [17] · La caractérisation métrique assure un contrôle quasiconforme commun pour les éléments de l’action (p. 7). | à verser |
+| J. Kahn, V. Marković, *[Immersing almost geodesic surfaces in a closed hyperbolic three manifold](<https://doi.org/10.4007/annals.2012.175.3.4>)* | 2012 | M1 [18] · Appui indirect du corollaire de cubulation du § 8. Les sous-groupes de surfaces presque géodésiques sont l’entrée du théorème de Bergeron et Wise, comme le précise M1 p. 2–3. | à verser |
+| P. Pansu, *[Dimension conforme et sphère à l’infini des variétés à courbure négative](<https://doi.org/10.5186/aasfm.1989.1424>)* | 1989 | M1 [20] · La comparaison entre énergie des diamètres et capacité sert de modèle à l’estimation par énergie des cellules (p. 11). | à verser |
+| K. Rajala, *[Uniformization of two-dimensional metric surfaces](<https://doi.org/10.1007/s00222-016-0686-0>)* | 2017 | M1 [21] · Antécédent de l’usage de fonctions extrémales et de niveaux séparateurs, adapté à deux enveloppes de chemins (p. 4). | à verser |
+| O. Schramm, *[Square tilings with prescribed combinatorics](<https://doi.org/10.1007/BF02761693>)* | 1993 | M1 [22] · Cadre de longueur extrémale discrète pour la dualité des traversées, dont M1 redonne la preuve (p. 4 et 9). | à verser |
+| D. Sullivan, *[On the ergodic theory at infinity of an arbitrary discrete group of hyperbolic motions](<https://doi.org/10.1515/9781400881550-035>)* | 1981 | M1 [23] · La structure conforme invariante permet de conjuguer l’action après uniformisation (p. 3 et 7). | à verser |
+| P. Tukia, *[On two-dimensional quasiconformal groups](<https://doi.org/10.5186/aasfm.1980.0530>)* | 1980 | M1 [24] · Le centre circonscrit des orbites de structures conformes fournit la structure mesurable invariante (p. 7). | à verser |
+
+[Fiche de la famille 246](../../fiches/openai-math-246/README.md)

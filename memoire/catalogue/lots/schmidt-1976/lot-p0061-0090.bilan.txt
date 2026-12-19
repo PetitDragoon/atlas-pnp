@@ -1,0 +1,2 @@
+69 lignes ; énoncés numérotés couverts 0/0
+ligne 7 ([réduction de l’exposant au PGCD]) : type « réduction » hors liste

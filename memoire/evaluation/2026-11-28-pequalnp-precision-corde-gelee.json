@@ -1,0 +1,9 @@
+{
+  "statut": "Question de précision conservée séparément du premier essai. Sa rédaction ne fait intervenir aucun classement.",
+  "coupure_evenement_inclus": 778,
+  "instant_paris": "2026-11-28T02:25:12.888896+01:00",
+  "distinction": "Le même dépôt mentionne le refus du cercle seul par le solveur historique et le refus du cercle muni de la corde (1,4,7) par le nouveau détecteur. Le premier essai portait sur le cercle seul ; celui-ci vise le refus du nouveau détecteur.",
+  "question": "Mon programme laisse sans réponse dix lampes en cercle dès qu’une clause supplémentaire relie trois lampes éloignées. Si je ne reçois que la liste des clauses, comment décider si toutes peuvent être satisfaites ensemble, y compris lorsque certains signes changent ?",
+  "sha256_utf8": "5a14a1d7706e10cf74794d1c67c18c8a0de4f19c7db1f4a9a3d42d6cf74dca8e",
+  "sha256_premier_double_gel": "20fef924476a1aabdb96a8e71263e6c3f1534ee931ecf803eff6c85a70e8f634"
+}

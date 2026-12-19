@@ -1,0 +1,227 @@
+[
+ {
+  "paire": "J01",
+  "classe": "faible",
+  "motif": "La fiche 229 cherche un critère de reconstruction sur un arbre qui couvre la copie parfaite, alors que la fiche 374 borne la stabilité d’une carte de Brenier en transport optimal : aucun objet commun."
+ },
+ {
+  "paire": "J02",
+  "classe": "faible",
+  "motif": "Le manque porte sur la découverte des pas d’échange et des signes dans la traduction en clauses de la loi de Bloch, et la fourniture est une minoration de volume de type Brunn–Minkowski : seuls les mots se ressemblent."
+ },
+ {
+  "paire": "J03",
+  "classe": "faible",
+  "motif": "La fiche glace demande une validation de la détection des flèches forcées sur des données hors modèle sans défaut, alors que la 294 construit une paire positive qui révèle le défaut d’additivité des quasitraces en algèbre d’opérateurs."
+ },
+ {
+  "paire": "J04",
+  "classe": "attendue",
+  "motif": "Le lien est visible dans le carnet : la fiche khanukov présente sa séparation de NP contre les circuits DAG polynomiaux comme conditionnelle à l’hypothèse R, et 25-promesse-magnification la relie déjà aux prémisses ouvertes de la voie des circuits. La fourniture déplace seulement le manque de la fiche 06 vers R, une borne de circuits tout aussi ouverte."
+ },
+ {
+  "paire": "J05",
+  "classe": "faible",
+  "motif": "La 043 cherche une donnée cohomologique calculable en temps polynomial qui détecte un témoin, tandis que la 09 énonce l’équivalence de Cook–Reckhow entre NP = coNP et les systèmes de preuve bornés : rien n’y fournit un tel invariant."
+ },
+ {
+  "paire": "J06",
+  "classe": "faible",
+  "motif": "La 040 demande un encodage polynomial et un invariant calculable des zéro-cycles qui sépare présence et absence d’un témoin, alors que la 07 donne l’implication de magnification à partir d’une borne sur Gap-MCSP : aucun invariant ni aucune traduction."
+ },
+ {
+  "paire": "J07",
+  "classe": "faible",
+  "motif": "La 63 cherche à départager deux copies d’un bloc ayant les mêmes variables visibles, et la 25 lit seulement la convention de promesse de Gap-MCSP à l’égalité au seuil supérieur : le mot « critère » est le seul point commun."
+ },
+ {
+  "paire": "J08",
+  "classe": "faible",
+  "motif": "La 011 demande la proportion limite de chaque parité du nombre de facteurs de p−1 (un problème de parité sur les premiers décalés), alors que la 012 donne une loi jointe des plus grands facteurs de n et n+1, moyennée sur tous les entiers, sans aucune information de parité."
+ },
+ {
+  "paire": "J09",
+  "classe": "faible",
+  "motif": "La 286 demande le coût de reconstruction d’un isomorphisme de groupes depuis l’algèbre de von Neumann, et la 43 identifie par énumération exhaustive le port de garde d’un bloc SAT fixé, sans borne de coût, comme elle le dit elle-même."
+ },
+ {
+  "paire": "J10",
+  "classe": "attendue",
+  "motif": "Les deux fiches sont des étapes de la même série sur le solde signé de C-208/C-238 : elles ont deux voisines communes dans le registre (solde-du-passage-au-rayon-prescrit, masse-des-sources-a-controles-multiples). La masse relative ne couvre que les petites tailles, pas les classes restantes."
+ },
+ {
+  "paire": "J11",
+  "classe": "faible",
+  "motif": "La 062 cherche le coût de calcul de l’identification d’une variété de contact avec son modèle, alors que la fiche 10 minore la longueur des réfutations du principe des tiroirs en résolution sur les parités : aucun rapport de contenu."
+ },
+ {
+  "paire": "J12",
+  "classe": "attendue",
+  "motif": "Le lien existe déjà : les deux fiches se citent mutuellement et deux relations directes les relient dans memoire/relations.json (« isole l’usage de l’oracle… », « précise par classe l’hypothèse… »)."
+ },
+ {
+  "paire": "J13",
+  "classe": "faible",
+  "motif": "La garantie-decoupage demande une construction polynomiale valable pour toute entrée, alors que cercle-cache ne traite qu’une famille à cercle caché avec un nombre logarithmique de clauses transversales et montre elle-même qu’un nombre libre de ces clauses réencode 3-SAT."
+ },
+ {
+  "paire": "J14",
+  "classe": "faible",
+  "motif": "La 024 cherche une valeur dont le plus petit antécédent par φ dépasse C fois cette valeur, alors que la 011 fournit des fibres très nombreuses. Le nombre d’antécédents ne contrôle pas la taille du plus petit d’entre eux."
+ },
+ {
+  "paire": "J15",
+  "classe": "faible",
+  "motif": "La constante optimale manquante concerne le gradient de la fonction maximale sur des disques, alors que la constante 2 fournie concerne l’inégalité de Crouzeix pour les polynômes de matrices : ce sont deux inégalités sans lien."
+ },
+ {
+  "paire": "J16",
+  "classe": "faible",
+  "motif": "La fiche 10 veut une borne de longueur de preuve robuste quand on renforce le système de preuve, et la fiche solveur-borne donne une borne de circuits pour E^NP conditionnée à un solveur SAT rapide : la fiche ne nomme aucun pont entre complexité des preuves et circuits."
+ },
+ {
+  "paire": "J17",
+  "classe": "faible",
+  "motif": "La 12 cherche un transfert de la borne VP/VNP du calcul formel vers la décision booléenne, et la 64 donne une condition de parité pour recoller des blocs SAT sur un cercle : aucun rapport avec les identités booléennes des polynômes."
+ },
+ {
+  "paire": "J18",
+  "classe": "faible",
+  "motif": "La 68 veut réduire le coût par feuille d’un arbre de sparsification, alors que la 018 donne un critère local d’appartenance à un sous-groupe normal (Margulis–Platonov) sans aucun coût."
+ },
+ {
+  "paire": "J19",
+  "classe": "faible",
+  "motif": "La 234 demande une borne d’erreur à taille finie sur la pression d’un verre de spins, et la 349 donne un volume minimal d’hypersurfaces minimales de la sphère : aucun objet commun."
+ },
+ {
+  "paire": "J20",
+  "classe": "faible",
+  "motif": "La 087 cherche les fonctions extrémales d’une inégalité de type Mahler fonctionnelle, et la 12 annonce une borne de circuits arithmétiques pour le permanent : aucun rapport."
+ },
+ {
+  "paire": "J21",
+  "classe": "forte",
+  "motif": "Passage : remplacer la reconnaissance syntaxique de la parité par un test porté sur la projection existentielle du bloc sur ses ports et états partagés (fiche 63, via la résolution de la fiche 28). Cette relation ne dépend que de l’ensemble des solutions du bloc. Elle est donc invariante par l’ajout d’une clause impliquée, puisque la fiche parité-deux-clauses constate que la localisation du bloc et les douze mots sur les ports sont inchangés."
+ },
+ {
+  "paire": "J22",
+  "classe": "attendue",
+  "motif": "Même série de repérage des blocs (CYC-0019 puis CYC-0036 et CYC-0038) : le registre note déjà que la fiche 55 remplace la signature par occurrences binaires, et la 62 en est l’étape suivante par la fiche 61. Sa garantie ne vaut que pour la famille à deux attaches et pour des ajouts de binaires, donc elle ne fournit pas la condition générale demandée."
+ },
+ {
+  "paire": "J23",
+  "classe": "faible",
+  "motif": "La 014 demande un dénombrement des fonctions booléennes par étiquette spectrale à coût fixé, alors que la 182 borne la densité des ensembles sans différence carrée (Sárközy–Furstenberg) : aucun rapport."
+ },
+ {
+  "paire": "J24",
+  "classe": "faible",
+  "motif": "Le manque porte sur un choix canonique des générateurs de l’algèbre de Grothendieck–Teichmüller graduée, et la fourniture compte les générateurs de torsion économisés dans un problème de points fixes : deux sens différents du mot « générateur »."
+ },
+ {
+  "paire": "J25",
+  "classe": "faible",
+  "motif": "La fiche ETH veut décider en temps sous-exponentiel CNF-SAT de largeur non bornée, et cercle-cache ne traite qu’une famille de 3-SAT très structurée : la largeur des clauses, qui est le point du manque, n’y figure pas."
+ },
+ {
+  "paire": "J26",
+  "classe": "faible",
+  "motif": "La 241 demande des observations qui reconstituent des suites compatibles avec l’addition dans un modèle de requêtes (automorphismes des degrés de Turing), et la 67 construit un contrôle de parité qui filtre de fausses solutions : aucun objet commun."
+ },
+ {
+  "paire": "J27",
+  "classe": "faible",
+  "motif": "La 33 veut une borne superlinéaire sur les séparateurs de Gap-MCSP qui dépasse le plafond de ses deux quantités de comptage, et la 08 donne une borne en n√log n pour un langage de E^NP obtenue par la voie algorithmique : la fonction visée, le mécanisme et le seuil diffèrent."
+ },
+ {
+  "paire": "J28",
+  "classe": "forte",
+  "motif": "Passage : faire descendre une section par un revêtement fini puis prendre la norme, après avoir montré que la monodromie est finie, comme la 068 le fait pour −K_X muni d’une métrique lisse semi-positive. C’est exactement l’étape qui manque à la 036 pour passer du représentant numérique à une puissance du fibré lui-même. Il reste à vérifier cette finitude pour le fibré adjoint de la 036."
+ },
+ {
+  "paire": "J29",
+  "classe": "faible",
+  "motif": "La fiche biais-cubique veut une borne relative sur un déséquilibre de fonctions booléennes, et la 166 minore le nombre de distances distinctes d’un nuage de points : aucun rapport."
+ },
+ {
+  "paire": "J30",
+  "classe": "faible",
+  "motif": "La 303 cherche un critère de doublement d’une copie dans une C*-algèbre non exacte, et la 159 donne des progressions arithmétiques sous divergence de la somme des inverses : aucun rapport."
+ },
+ {
+  "paire": "J31",
+  "classe": "faible",
+  "motif": "La 091 demande un codage fini des corps convexes et un temps d’opération sur ce codage, alors que la fiche 10 minore des preuves du principe des tiroirs codé en binaire : seul le mot « codage » est commun."
+ },
+ {
+  "paire": "J32",
+  "classe": "faible",
+  "motif": "La fiche Riemann a besoin d’une moyenne sur plusieurs caractères pour amortir le coût des relèvements thêta, alors que la 110 borne le coût compétitif d’un algorithme aléatoire de k-serveurs : seuls les mots « coût » et « moyenne » se rejoignent."
+ },
+ {
+  "paire": "J33",
+  "classe": "faible",
+  "motif": "La 369 demande le nombre de mots communs à trois événements quand les comptes par paires coïncident, et la 104 calcule les départs gagnants d’un jeu à gain moyen : aucun rapport."
+ },
+ {
+  "paire": "J34",
+  "classe": "faible",
+  "motif": "Les deux fiches parlent d’une explosion en temps fini, mais la 352 traite le flot de Calabi, d’ordre quatre et réduit à un profil radial par symétrie. Ce mécanisme ne transporte pas l’explosion de Navier–Stokes sans force, que la fiche donne pour ouverte."
+ },
+ {
+  "paire": "J35",
+  "classe": "faible",
+  "motif": "La 45ck demande le coût de reconnaissance d’une somme gardée quand les blocs partagent des variables, alors que la 63 suppose précisément le bloc déjà reconnu (« quand le bloc coïncide avec une composante reconnue ») et bute elle-même sur l’ambiguïté de désignation."
+ },
+ {
+  "paire": "J36",
+  "classe": "faible",
+  "motif": "La fiche écarts-de-degrés demande une estimation des annulations du solde cubique à longueur fixée, et la 205 donne un vecteur engendrant les constituants du carré tensoriel de l’escalier dans le groupe symétrique : aucun rapport."
+ },
+ {
+  "paire": "J37",
+  "classe": "faible",
+  "motif": "La 044 demande le coût d’une présentation des algèbres de Hikita, et la fiche surcoût borne la proportion de fonctions booléennes dont un pivot tombe dans un petit bloc : aucun rapport."
+ },
+ {
+  "paire": "J38",
+  "classe": "attendue",
+  "motif": "Les deux fiches appartiennent à la même série sur la glace et partagent le fait que deux états compatibles diffèrent par des cycles orientés. La question de connexité à longueur bornée est déjà suivie dans glace-connexite-globale-au-plafond et glace-decagones-et-connexite-de-la-fibre. Le critère de flèche forcée ne contrôle pas la longueur des cycles."
+ },
+ {
+  "paire": "J39",
+  "classe": "faible",
+  "motif": "La commutation virtuelle des lacets (057) ne donne pas de revêtement fini en produit : une surface abélienne simple a un groupe fondamental abélien et un fibré tangent scindé, mais aucun de ses revêtements finis n’est un produit."
+ },
+ {
+  "paire": "J40",
+  "classe": "attendue",
+  "motif": "Les deux fiches sont des étapes de la même série sur le solde signé de C-208/C-238, avec un voisinage commun dans le registre (ecarts-de-degres, blocage-somme-signee). La masse relative ne borne que les petites tailles, pas le solde entier."
+ },
+ {
+  "paire": "J41",
+  "classe": "faible",
+  "motif": "Même série sur le cercle, mais l’hypothèse de la fourniture, deux littéraux signés communs à toutes les clauses supplémentaires, est incompatible avec des supports disjoints dès qu’il y a deux clauses. Le compte exact fourni ne s’applique donc pas au cas manquant."
+ },
+ {
+  "paire": "J42",
+  "classe": "faible",
+  "motif": "La 156 demande le nombre exact de morceaux pour le problème de Borsuk, et la 349 donne un volume minimal d’hypersurfaces minimales : aucun rapport."
+ },
+ {
+  "paire": "J43",
+  "classe": "faible",
+  "motif": "La 190 veut retrouver un chemin dans une matrice binaire modifiée à partir de ses entrées, et la 181 partitionne les arêtes d’un graphe à degrés pairs en O(n) cycles : aucun rapport."
+ },
+ {
+  "paire": "J44",
+  "classe": "faible",
+  "motif": "La fiche 05 cherche un gain cumulé d’élimination de portes valable dans toutes les configurations, et la 25 lit la convention de promesse de Gap-MCSP à l’égalité : aucun mécanisme commun."
+ },
+ {
+  "paire": "J45",
+  "classe": "faible",
+  "motif": "La 064 demande le coût du codage des fibres d’une déformation à nombre de Milnor constant, et la fiche surcoût borne une proportion de fonctions booléennes : aucun rapport."
+ }
+]

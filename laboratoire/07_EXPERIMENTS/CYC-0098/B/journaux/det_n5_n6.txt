@@ -1,0 +1,18 @@
+det n=5 p=0 D=12 : 102371 termes -> sorties/I6_det_D12.cert.json (3.3 s)
+real 3.40
+user 2.96
+sys 0.14
+sorties/I6_det_D12.cert.json : n=5 corps=Q termes=102371 deg max g*f=12 (borne 12) somme==1 : True
+VÉRIFIÉ
+real 2.48
+user 2.12
+sys 0.12
+det n=6 p=0 D=14 : 4193473 termes -> sorties/I7_det_D14.cert.json (373.4 s)
+real 375.80
+user 182.71
+sys 85.01
+sorties/I7_det_D14.cert.json : n=6 corps=Q termes=4193473 deg max g*f=14 (borne 14) somme==1 : True
+VÉRIFIÉ
+real 413.65
+user 116.51
+sys 89.29

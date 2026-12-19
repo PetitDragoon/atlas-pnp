@@ -1,0 +1,9 @@
+123 lignes ; énoncés numérotés couverts 4/6
+ligne 13 (number-on-forehead model) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 15 (communication tree) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 74 : 10 cellules, écartée
+ligne 79 (DeMorgan formula) : code MSC 2010 94C10 remplacé par 94C11
+ligne 96 (layered circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 106 ([réduction du nombre de sorties des portes]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 113 (multiplexer or storage access function) : code MSC 2010 94C10 remplacé par 94C11
+ligne 117 (binary formula) : code MSC 2010 94C10 remplacé par 94C11

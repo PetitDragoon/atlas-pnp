@@ -1,0 +1,41 @@
+L17 : 900 systèmes (60 instances libres, points rationnels, R de 1 à |X| − 1, espaces aléatoires) : faisables 840, infaisables 60 ; cas où « solution » et « certificat dual » coexistent ou manquent tous deux : 0
+L22 : 2232 occurrences (150 instances libres, 2 à 4 groupes, 2 à 5 points, R de 1 à |X|) avec une seule ligne « somme » par groupe : faisables 1854, infaisables 378 ; échecs de la condition suffisante |Z| ≤ R : 0 ; échecs de la condition nécessaire |Z(x′)| ≤ R : 0 ; R = |X| − 1 : 867 cas, échecs du critère exact : 0
+L16 (ii) I1 K4 M0 = zero : ρ_t^C = [4, 4, 4] ≥ rang Wᵀ = 4 ≥ rang(E − A(0)) = 4 ≥ famille sans cycle = 2 ; support de A(0) permis : True ; ok
+L16 (ii) I1 K4 M0 = identite : ρ_t^C = [4, 4, 4] ≥ rang Wᵀ = 4 ≥ rang(E − A(0)) = 4 ≥ famille sans cycle = 2 ; support de A(0) permis : True ; ok
+L16 (ii) I1 K4 M0 = cliques : ρ_t^C = [4, 2, 4] ≥ rang Wᵀ = 2 ≥ rang(E − A(0)) = 2 ≥ famille sans cycle = 2 ; support de A(0) permis : True ; ok
+L16 (ii) I2 K4 M0 = zero : ρ_t^C = [4, 4, 4, 4] ≥ rang Wᵀ = 4 ≥ rang(E − A(0)) = 4 ≥ famille sans cycle = 2 ; support de A(0) permis : True ; ok
+L16 (ii) I2 K4 M0 = identite : ρ_t^C = [2, 2, 2, 2] ≥ rang Wᵀ = 2 ≥ rang(E − A(0)) = 2 ≥ famille sans cycle = 2 ; support de A(0) permis : True ; ok
+L16 (ii) I2 K4 M0 = cliques : ρ_t^C = [2, 2, 2, 2] ≥ rang Wᵀ = 2 ≥ rang(E − A(0)) = 2 ≥ famille sans cycle = 2 ; support de A(0) permis : True ; ok
+L16 (ii) I3 chaîne n=5 M0 = zero : ρ_t^C = [5, 5, 5] ≥ rang Wᵀ = 5 ≥ rang(E − A(0)) = 5 ≥ famille sans cycle = 2 ; support de A(0) permis : True ; ok
+L16 (ii) I3 chaîne n=5 M0 = identite : ρ_t^C = [3, 3, 3] ≥ rang Wᵀ = 3 ≥ rang(E − A(0)) = 3 ≥ famille sans cycle = 2 ; support de A(0) permis : True ; ok
+L16 (ii) I3 chaîne n=5 M0 = cliques : ρ_t^C = [3, 2, 3] ≥ rang Wᵀ = 2 ≥ rang(E − A(0)) = 2 ≥ famille sans cycle = 2 ; support de A(0) permis : True ; ok
+L16 (ii) I4 clauses disjointes n=6 M0 = zero : ρ_t^C = [6, 6, 6] ≥ rang Wᵀ = 6 ≥ rang(E − A(0)) = 6 ≥ famille sans cycle = 0 ; support de A(0) permis : True ; ok
+L16 (ii) I4 clauses disjointes n=6 M0 = identite : ρ_t^C = [0, 0, 0] ≥ rang Wᵀ = 0 ≥ rang(E − A(0)) = 0 ≥ famille sans cycle = 0 ; support de A(0) permis : True ; ok
+L16 (ii) I4 clauses disjointes n=6 M0 = cliques : ρ_t^C = [0, 0, 0] ≥ rang Wᵀ = 0 ≥ rang(E − A(0)) = 0 ≥ famille sans cycle = 0 ; support de A(0) permis : True ; ok
+L16 (ii) I5 Fano M0 = zero : ρ_t^C = [7, 7, 7] ≥ rang Wᵀ = 7 ≥ rang(E − A(0)) = 7 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) I5 Fano M0 = identite : ρ_t^C = [4, 4, 4] ≥ rang Wᵀ = 4 ≥ rang(E − A(0)) = 4 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) I5 Fano M0 = cliques : ρ_t^C = [4, 4, 4] ≥ rang Wᵀ = 3 ≥ rang(E − A(0)) = 3 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) I6 Fano M0 = zero : ρ_t^C = [7, 7, 7, 7] ≥ rang Wᵀ = 7 ≥ rang(E − A(0)) = 7 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) I6 Fano M0 = identite : ρ_t^C = [5, 5, 5, 5] ≥ rang Wᵀ = 5 ≥ rang(E − A(0)) = 5 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) I6 Fano M0 = cliques : ρ_t^C = [5, 5, 5, 5] ≥ rang Wᵀ = 4 ≥ rang(E − A(0)) = 4 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) I7 Fano M0 = zero : ρ_t^C = [7, 7] ≥ rang Wᵀ = 7 ≥ rang(E − A(0)) = 7 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) I7 Fano M0 = identite : ρ_t^C = [4, 4] ≥ rang Wᵀ = 4 ≥ rang(E − A(0)) = 4 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) I7 Fano M0 = cliques : ρ_t^C = [4, 4] ≥ rang Wᵀ = 3 ≥ rang(E − A(0)) = 3 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) I8 Fano M0 = zero : ρ_t^C = [7, 7, 7, 7] ≥ rang Wᵀ = 7 ≥ rang(E − A(0)) = 7 ≥ famille sans cycle = 4 ; support de A(0) permis : True ; ok
+L16 (ii) I8 Fano M0 = identite : ρ_t^C = [6, 6, 6, 6] ≥ rang Wᵀ = 6 ≥ rang(E − A(0)) = 6 ≥ famille sans cycle = 4 ; support de A(0) permis : True ; ok
+L16 (ii) I8 Fano M0 = cliques : ρ_t^C = [5, 6, 6, 6] ≥ rang Wᵀ = 5 ≥ rang(E − A(0)) = 5 ≥ famille sans cycle = 4 ; support de A(0) permis : True ; ok
+L16 (ii) I9 Fano M0 = zero : ρ_t^C = [7, 7, 7, 7] ≥ rang Wᵀ = 7 ≥ rang(E − A(0)) = 7 ≥ famille sans cycle = 1 ; support de A(0) permis : True ; ok
+L16 (ii) I9 Fano M0 = identite : ρ_t^C = [1, 1, 1, 1] ≥ rang Wᵀ = 1 ≥ rang(E − A(0)) = 1 ≥ famille sans cycle = 1 ; support de A(0) permis : True ; ok
+L16 (ii) I9 Fano M0 = cliques : ρ_t^C = [1, 1, 1, 1] ≥ rang Wᵀ = 1 ≥ rang(E − A(0)) = 1 ≥ famille sans cycle = 1 ; support de A(0) permis : True ; ok
+L16 (ii) I10 Petersen n=10 M0 = zero : ρ_t^C = [10, 10, 10] ≥ rang Wᵀ = 10 ≥ rang(E − A(0)) = 10 ≥ famille sans cycle = 4 ; support de A(0) permis : True ; ok
+L16 (ii) I10 Petersen n=10 M0 = identite : ρ_t^C = [7, 7, 7] ≥ rang Wᵀ = 7 ≥ rang(E − A(0)) = 7 ≥ famille sans cycle = 4 ; support de A(0) permis : True ; ok
+L16 (ii) I10 Petersen n=10 M0 = cliques : ρ_t^C = [7, 7, 6] ≥ rang Wᵀ = 6 ≥ rang(E − A(0)) = 6 ≥ famille sans cycle = 4 ; support de A(0) permis : True ; ok
+L16 (ii) I11 Fano M0 = zero : ρ_t^C = [7, 7, 7] ≥ rang Wᵀ = 7 ≥ rang(E − A(0)) = 7 ≥ famille sans cycle = 4 ; support de A(0) permis : True ; ok
+L16 (ii) I11 Fano M0 = identite : ρ_t^C = [7, 7, 7] ≥ rang Wᵀ = 7 ≥ rang(E − A(0)) = 7 ≥ famille sans cycle = 4 ; support de A(0) permis : True ; ok
+L16 (ii) I11 Fano M0 = cliques : ρ_t^C = [6, 6, 6] ≥ rang Wᵀ = 5 ≥ rang(E − A(0)) = 5 ≥ famille sans cycle = 4 ; support de A(0) permis : True ; ok
+L16 (ii) I12 K4 M0 = zero : ρ_t^C = [4, 4, 4, 4] ≥ rang Wᵀ = 4 ≥ rang(E − A(0)) = 4 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) I12 K4 M0 = identite : ρ_t^C = [4, 4, 4, 4] ≥ rang Wᵀ = 4 ≥ rang(E − A(0)) = 4 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) I12 K4 M0 = cliques : ρ_t^C = [3, 3, 4, 3] ≥ rang Wᵀ = 3 ≥ rang(E − A(0)) = 3 ≥ famille sans cycle = 3 ; support de A(0) permis : True ; ok
+L16 (ii) : échecs = 0
+Limite « aucune ligne » (K4, 3 points, R = 2) : occurrence faisable exactement quand elle est étrangère en ≤ R points : True ([(3, False), (3, False), (0, True), (3, False), (0, True), (3, False), (3, False), (0, True), (3, False), (2, True), (2, True), (2, True)])
+Limite « groupes fixes, une ligne somme » (Fano, 3 groupes, 4 points, R = 1) : faisable ⇔ (non étrangère ou groupe singleton) : True

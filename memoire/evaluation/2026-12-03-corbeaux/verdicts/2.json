@@ -1,0 +1,47 @@
+{
+  "blocage": "2-seuil de magnification",
+  "verdicts": [
+    {
+      "code": "X009",
+      "verdict": "attendu",
+      "raison": "Pour β < 1/3, la borne N^(1/3) dépasse b, donc presque toute table est un cas NON. Cette densité ne borne pas la taille d’un circuit qui sépare les cas OUI des cas NON.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X010",
+      "verdict": "attendu",
+      "raison": "En notant T_s la fonction décrite au seuil s, les cas OUI forment l’image de T_a et les cas NON le complément de l’image de T_b. Cette reformulation laisse entière la question du coût de séparation des deux ensembles.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X011",
+      "verdict": "attendu",
+      "raison": "Le comptage établit que, pour β assez petit, la plupart des tables ont une complexité supérieure à b. Il ne donne aucune borne sur le nombre de portes nécessaires pour reconnaître les cas promis.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X012",
+      "verdict": "attendu",
+      "raison": "La densité d’un critère de difficulté ne garantit ni qu’il couvre toutes les tables de complexité supérieure à b, ni que tout séparateur exige plus de N^(1+ε) portes. L’énoncé ne précise pas non plus quelle étape de preuve échouerait en présence de portes-oracles d’arité N^ε.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X013",
+      "verdict": "faible",
+      "raison": "Le crible borne le nombre de facteurs premiers de certaines valeurs polynomiales. Aucun lien n’est donné entre cette quantité et la taille d’un circuit séparant les deux cas de Gap-MCSP.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X014",
+      "verdict": "faible",
+      "raison": "La méthode certifie une récurrence pour une somme combinatoire. Aucune somme n’est identifiée dont une telle récurrence impliquerait la borne de séparation ou le transfert de magnification recherché.",
+      "traduction": "",
+      "reste": ""
+    }
+  ]
+}

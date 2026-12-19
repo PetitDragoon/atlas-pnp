@@ -1,0 +1,21 @@
+127 lignes ; énoncés numérotés couverts 3/3
+ligne 2 ([surcoût des combinaisons linéaires annulantes]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 9 (reduceDiv (Figure 7.18)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 10 ([sous-additivité de la marge]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 11 ([critère de propagation par la marge]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 12 ([invariance de la marge par affaiblissement]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 13 ([annulation de la marge après division]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 14 (roundToOne (Figure 7.19)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 15 (Pseudo-Boolean conflict analysis in RoundingSat using roundToOne (Figure 7.20)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 16 (cardinality constraint reduction rule (7.54)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 19 ([omission d’une étape de résolution]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 20 (two-watched-literals scheme) : code MSC 68T15 inexistant, remplacé par ?
+ligne 21 ([niveaux d’assertion multiples]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 23 (indexing or selector function) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 24 (lift of length ℓ of f) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 25 (search problem) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 26 (lift of length ℓ of S) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 66 ([détection des contraintes de cardinalité en prétraitement]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 67 (cardinality constraint detection “on the fly”) : code MSC 68T15 inexistant, remplacé par ?
+ligne 86 (reverse unit propagation (RUP)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 91 (satisfaction-driven clause learning (SDCL)) : code MSC 68T15 inexistant, remplacé par ?

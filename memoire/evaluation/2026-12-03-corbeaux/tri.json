@@ -1,0 +1,24 @@
+{
+  "1-longueur 49": [
+    {"ID": "OUT-01381", "raison": "Majorer le numérateur de θ_n = |E_(m−d)|/|E_m| par (m−d)^(3(m−d)) (nombre de circuits de taille m−d, degré entrant 2), avec m ≈ 2^(n/4)/n et d = 2·C(n,2)+3·C(n,3) = O(n³) ≪ m : comparé à un minorant de |E_m|, cela montre que θ_n tend vers 0, donc que le minorant de masse rejetée θ_n(1 − o(1)) tombe sous 1/4 et que les règles prolongées ne transportent pas le défaut de 49."},
+    {"ID": "OUT-15711", "raison": "Fournit le minorant de |E_m| qui manque au rapport θ_n : changer une valeur d'une table de complexité ≤ m − d coûte O(n) portes, donc chaque fonction de E_(m−d) engendre beaucoup de tables voisines dans E_m (de l'ordre de N^(d/(Cn)) en modifiant d/(Cn) entrées), ce qui fait croître |E_m|/|E_(m−d)| et force θ_n → 0."}
+  ],
+  "2-seuil de magnification": [],
+  "3-somme signée": [
+    {"ID": "OUT-10191", "raison": "Schéma d'involution renversant le signe, réalisé ici par F ↦ F(x₁,…,¬x₄,…) : négation d'une entrée (gratuite avec des portes binaires quelconques), elle conserve s(F), commute avec T (x₁x₂x₃ ne contient pas x₄), laisse invariant le coefficient a₁₂₃₄ et change t(F) en t(F)+a₁₂₃₄ ; elle apparie donc à signes opposés tous les F de la couche avec a₁₂₃₄ = 1 (puis, itérée sur x₅, x₆, …, une fraction qui ne tend pas vers zéro si ces coefficients sont équirépartis), et Δ se réduit à la sous-couche a₁₂₃₄ = 0."}
+  ],
+  "4-toute longueur": [],
+  "5-recouvrements": [
+    {"ID": "OUT-19529", "raison": "Un arbre DPLL sur les variables du cercle partitionne {0,1}^n en sous-cubes disjoints dont chaque feuille falsifie une règle : le nombre de solutions s'écrit comme somme de comptes de feuilles (tous nuls) sans aucune correction d'inclusion-exclusion, et le coût du certificat est la taille de l'arbre, indépendante du nombre de règles violées simultanément."},
+    {"ID": "OUT-19539", "raison": "Transporte toute réfutation par résolution de la formule du cercle en un programme de branchement de taille au plus le nombre de clauses, où chaque affectation suit un chemin unique vers un puits étiqueté par une règle violée : c'est la partition en paquets disjoints demandée, avec un coût fixé par la taille de résolution et non par les recouvrements."}
+  ],
+  "6-indiscernables sans noms": [
+    {"ID": "OUT-20445", "raison": "Branche « à défaut » : les bornes de degré non constantes du calcul polynomial sur 𝔽_p pour le comptage modulo un premier différent de p donnent des systèmes de parité (comptage mod 2) que la saturation de degré borné sur 𝔽_p, p ≠ 2 (élimination de Gauss sur les monômes de degré ≤ d, procédé invariant plus fort que le comptage), ne réfute pas, donc confond avec des systèmes résolubles."}
+  ],
+  "7-partie multilinéaire": [],
+  "8-point d'appui": [
+    {"ID": "OUT-21049", "raison": "C'est le critère de NP-dureté qui demande seulement, pour chaque polymorphisme plié idempotent de PCSP(A, OU₅), un ensemble borné de coordonnées dont l'image par toute chaîne de mineurs rencontre la sélection d'un terme ultérieur, sans exiger que ces coordonnées fixent la valeur ; il remplace le théorème 2.15 d'Austrin, Håstad et Martinsson là où les coalitions décisives ont la taille ⌈L/2⌉."},
+    {"ID": "OUT-21050", "raison": "Décide la direction : si les polymorphismes de type vote de PCSP(A, OU₅) contiennent des fonctions symétriques de toutes les arités (majorités), aucune sélection bornée cohérente avec les mineurs n'existe, ce qui exclut toute preuve de dureté par sélection et oriente vers l'algorithme exploitant ces symétries."}
+  ],
+  "9-témoin par oracle": []
+}

@@ -1,0 +1,189 @@
+== n=9
+s UNSATISFIABLE
+OK: 70 ajouts verifies jusqu'a la clause vide; noyau de 20 clauses d'origine sur 136
+s UNSATISFIABLE
+OK: 20 ajouts verifies jusqu'a la clause vide; noyau de 19 clauses d'origine sur 20
+verifier_lrat (labo): 20 ajouts controles
+OK: 20 clauses du noyau recalculees a partir de leurs temoins; 12 variables controlees
+== n=11
+s UNSATISFIABLE
+OK: 32 ajouts verifies jusqu'a la clause vide; noyau de 40 clauses d'origine sur 443
+s UNSATISFIABLE
+OK: 13 ajouts verifies jusqu'a la clause vide; noyau de 35 clauses d'origine sur 40
+verifier_lrat (labo): 13 ajouts controles
+OK: 40 clauses du noyau recalculees a partir de leurs temoins; 23 variables controlees
+== n=13
+s UNSATISFIABLE
+OK: 34 ajouts verifies jusqu'a la clause vide; noyau de 36 clauses d'origine sur 1076
+s UNSATISFIABLE
+OK: 16 ajouts verifies jusqu'a la clause vide; noyau de 35 clauses d'origine sur 36
+verifier_lrat (labo): 16 ajouts controles
+OK: 36 clauses du noyau recalculees a partir de leurs temoins; 24 variables controlees
+== n=15
+s UNSATISFIABLE
+OK: 648 ajouts verifies jusqu'a la clause vide; noyau de 23 clauses d'origine sur 2128
+s UNSATISFIABLE
+OK: 23 ajouts verifies jusqu'a la clause vide; noyau de 23 clauses d'origine sur 23
+verifier_lrat (labo): 23 ajouts controles
+OK: 23 clauses du noyau recalculees a partir de leurs temoins; 18 variables controlees
+== n=17
+s UNSATISFIABLE
+OK: 32 ajouts verifies jusqu'a la clause vide; noyau de 58 clauses d'origine sur 3702
+s UNSATISFIABLE
+OK: 23 ajouts verifies jusqu'a la clause vide; noyau de 48 clauses d'origine sur 58
+verifier_lrat (labo): 23 ajouts controles
+OK: 58 clauses du noyau recalculees a partir de leurs temoins; 39 variables controlees
+== n=19
+s UNSATISFIABLE
+OK: 63 ajouts verifies jusqu'a la clause vide; noyau de 70 clauses d'origine sur 5852
+s UNSATISFIABLE
+OK: 40 ajouts verifies jusqu'a la clause vide; noyau de 56 clauses d'origine sur 70
+verifier_lrat (labo): 40 ajouts controles
+OK: 70 clauses du noyau recalculees a partir de leurs temoins; 45 variables controlees
+== n=21
+s UNSATISFIABLE
+OK: 1703 ajouts verifies jusqu'a la clause vide; noyau de 38 clauses d'origine sur 8663
+s UNSATISFIABLE
+OK: 28 ajouts verifies jusqu'a la clause vide; noyau de 38 clauses d'origine sur 38
+verifier_lrat (labo): 28 ajouts controles
+OK: 38 clauses du noyau recalculees a partir de leurs temoins; 32 variables controlees
+== n=23
+s UNSATISFIABLE
+OK: 141 ajouts verifies jusqu'a la clause vide; noyau de 82 clauses d'origine sur 12236
+s UNSATISFIABLE
+OK: 29 ajouts verifies jusqu'a la clause vide; noyau de 76 clauses d'origine sur 82
+verifier_lrat (labo): 29 ajouts controles
+OK: 82 clauses du noyau recalculees a partir de leurs temoins; 60 variables controlees
+== n=25
+s UNSATISFIABLE
+OK: 112 ajouts verifies jusqu'a la clause vide; noyau de 93 clauses d'origine sur 16625
+s UNSATISFIABLE
+OK: 26 ajouts verifies jusqu'a la clause vide; noyau de 82 clauses d'origine sur 93
+verifier_lrat (labo): 26 ajouts controles
+OK: 93 clauses du noyau recalculees a partir de leurs temoins; 67 variables controlees
+== n=27
+s UNSATISFIABLE
+OK: 3353 ajouts verifies jusqu'a la clause vide; noyau de 90 clauses d'origine sur 21915
+s UNSATISFIABLE
+OK: 49 ajouts verifies jusqu'a la clause vide; noyau de 69 clauses d'origine sur 90
+verifier_lrat (labo): 49 ajouts controles
+OK: 90 clauses du noyau recalculees a partir de leurs temoins; 66 variables controlees
+== n=29
+s UNSATISFIABLE
+OK: 171 ajouts verifies jusqu'a la clause vide; noyau de 129 clauses d'origine sur 28207
+s UNSATISFIABLE
+OK: 35 ajouts verifies jusqu'a la clause vide; noyau de 123 clauses d'origine sur 129
+verifier_lrat (labo): 35 ajouts controles
+OK: 129 clauses du noyau recalculees a partir de leurs temoins; 87 variables controlees
+== n=31
+s UNSATISFIABLE
+OK: 128 ajouts verifies jusqu'a la clause vide; noyau de 114 clauses d'origine sur 35555
+s UNSATISFIABLE
+OK: 49 ajouts verifies jusqu'a la clause vide; noyau de 109 clauses d'origine sur 114
+verifier_lrat (labo): 49 ajouts controles
+OK: 114 clauses du noyau recalculees a partir de leurs temoins; 80 variables controlees
+== n=33
+s UNSATISFIABLE
+OK: 5345 ajouts verifies jusqu'a la clause vide; noyau de 95 clauses d'origine sur 44044
+s UNSATISFIABLE
+OK: 52 ajouts verifies jusqu'a la clause vide; noyau de 78 clauses d'origine sur 95
+verifier_lrat (labo): 52 ajouts controles
+OK: 95 clauses du noyau recalculees a partir de leurs temoins; 72 variables controlees
+== n=35
+s UNSATISFIABLE
+OK: 198 ajouts verifies jusqu'a la clause vide; noyau de 127 clauses d'origine sur 53775
+s UNSATISFIABLE
+OK: 35 ajouts verifies jusqu'a la clause vide; noyau de 108 clauses d'origine sur 127
+verifier_lrat (labo): 35 ajouts controles
+OK: 127 clauses du noyau recalculees a partir de leurs temoins; 92 variables controlees
+== n=37
+s UNSATISFIABLE
+OK: 155 ajouts verifies jusqu'a la clause vide; noyau de 156 clauses d'origine sur 64802
+s UNSATISFIABLE
+OK: 44 ajouts verifies jusqu'a la clause vide; noyau de 142 clauses d'origine sur 156
+verifier_lrat (labo): 44 ajouts controles
+OK: 156 clauses du noyau recalculees a partir de leurs temoins; 110 variables controlees
+== n=39
+s UNSATISFIABLE
+OK: 7793 ajouts verifies jusqu'a la clause vide; noyau de 138 clauses d'origine sur 77210
+s UNSATISFIABLE
+OK: 64 ajouts verifies jusqu'a la clause vide; noyau de 109 clauses d'origine sur 138
+verifier_lrat (labo): 64 ajouts controles
+OK: 138 clauses du noyau recalculees a partir de leurs temoins; 95 variables controlees
+== n=41
+s UNSATISFIABLE
+OK: 238 ajouts verifies jusqu'a la clause vide; noyau de 181 clauses d'origine sur 91100
+s UNSATISFIABLE
+OK: 56 ajouts verifies jusqu'a la clause vide; noyau de 151 clauses d'origine sur 181
+verifier_lrat (labo): 56 ajouts controles
+OK: 181 clauses du noyau recalculees a partir de leurs temoins; 125 variables controlees
+== n=43
+s UNSATISFIABLE
+OK: 159 ajouts verifies jusqu'a la clause vide; noyau de 183 clauses d'origine sur 106526
+s UNSATISFIABLE
+OK: 68 ajouts verifies jusqu'a la clause vide; noyau de 164 clauses d'origine sur 183
+verifier_lrat (labo): 68 ajouts controles
+OK: 183 clauses du noyau recalculees a partir de leurs temoins; 126 variables controlees
+== n=45
+s UNSATISFIABLE
+OK: 10686 ajouts verifies jusqu'a la clause vide; noyau de 127 clauses d'origine sur 123573
+s UNSATISFIABLE
+OK: 69 ajouts verifies jusqu'a la clause vide; noyau de 109 clauses d'origine sur 127
+verifier_lrat (labo): 69 ajouts controles
+OK: 127 clauses du noyau recalculees a partir de leurs temoins; 97 variables controlees
+== n=47
+s UNSATISFIABLE
+OK: 237 ajouts verifies jusqu'a la clause vide; noyau de 173 clauses d'origine sur 142342
+s UNSATISFIABLE
+OK: 48 ajouts verifies jusqu'a la clause vide; noyau de 163 clauses d'origine sur 173
+verifier_lrat (labo): 48 ajouts controles
+OK: 173 clauses du noyau recalculees a partir de leurs temoins; 133 variables controlees
+== n=49
+s UNSATISFIABLE
+OK: 198 ajouts verifies jusqu'a la clause vide; noyau de 206 clauses d'origine sur 162887
+s UNSATISFIABLE
+OK: 79 ajouts verifies jusqu'a la clause vide; noyau de 170 clauses d'origine sur 206
+verifier_lrat (labo): 79 ajouts controles
+OK: 206 clauses du noyau recalculees a partir de leurs temoins; 147 variables controlees
+== n=51
+s UNSATISFIABLE
+OK: 14038 ajouts verifies jusqu'a la clause vide; noyau de 180 clauses d'origine sur 185293
+s UNSATISFIABLE
+OK: 94 ajouts verifies jusqu'a la clause vide; noyau de 171 clauses d'origine sur 180
+verifier_lrat (labo): 94 ajouts controles
+OK: 180 clauses du noyau recalculees a partir de leurs temoins; 130 variables controlees
+== n=53
+s UNSATISFIABLE
+OK: 291 ajouts verifies jusqu'a la clause vide; noyau de 271 clauses d'origine sur 209661
+s UNSATISFIABLE
+OK: 79 ajouts verifies jusqu'a la clause vide; noyau de 242 clauses d'origine sur 271
+verifier_lrat (labo): 79 ajouts controles
+OK: 271 clauses du noyau recalculees a partir de leurs temoins; 184 variables controlees
+== n=55
+s UNSATISFIABLE
+OK: 195 ajouts verifies jusqu'a la clause vide; noyau de 234 clauses d'origine sur 236045
+s UNSATISFIABLE
+OK: 67 ajouts verifies jusqu'a la clause vide; noyau de 202 clauses d'origine sur 234
+verifier_lrat (labo): 67 ajouts controles
+OK: 234 clauses du noyau recalculees a partir de leurs temoins; 165 variables controlees
+== n=57
+s UNSATISFIABLE
+OK: 17820 ajouts verifies jusqu'a la clause vide; noyau de 226 clauses d'origine sur 264530
+s UNSATISFIABLE
+OK: 90 ajouts verifies jusqu'a la clause vide; noyau de 176 clauses d'origine sur 226
+verifier_lrat (labo): 90 ajouts controles
+OK: 226 clauses du noyau recalculees a partir de leurs temoins; 158 variables controlees
+== n=59
+s UNSATISFIABLE
+OK: 334 ajouts verifies jusqu'a la clause vide; noyau de 266 clauses d'origine sur 295217
+s UNSATISFIABLE
+OK: 86 ajouts verifies jusqu'a la clause vide; noyau de 233 clauses d'origine sur 266
+verifier_lrat (labo): 86 ajouts controles
+OK: 266 clauses du noyau recalculees a partir de leurs temoins; 187 variables controlees
+== n=61
+s UNSATISFIABLE
+OK: 235 ajouts verifies jusqu'a la clause vide; noyau de 298 clauses d'origine sur 328160
+s UNSATISFIABLE
+OK: 84 ajouts verifies jusqu'a la clause vide; noyau de 278 clauses d'origine sur 298
+verifier_lrat (labo): 84 ajouts controles
+OK: 298 clauses du noyau recalculees a partir de leurs temoins; 201 variables controlees

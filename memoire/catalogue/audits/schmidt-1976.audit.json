@@ -1,0 +1,241 @@
+{
+ "source": "Schmidt 1976",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Equations over finite fields  an elementary approach (Schmidt, Wolfgang M., 1933-).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "[complétion du carré dans la somme quadratique]",
+   "Page": "61",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Complétion du carré (3.4) donnant ψ(c - b²/4a) Σ ψ(ay²), puis module q^(1/2) par (3.5) et le théorème 3A, q impair : conforme."
+  },
+  {
+   "Outil": "[exposant minimal donnant une puissance polynomiale]",
+   "Page": "25",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Le plus petit ℓ > 0 avec 𝔜^ℓ ∈ k̄[X] divise tout m ayant cette propriété, donc ℓ | d : conforme à la page."
+  },
+  {
+   "Outil": "[réduction de l’équation additive à la caractéristique]",
+   "Page": "81",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Le passage de Z^q - Z - g(X) à Z^p - Z - a g(X) (a ∈ F_q*), via u(Z) = Z^(p^(ν-1)) + ... + Z, est juste, mais g y est appelé « polynôme additif » alors que c'est un polynôme quelconque en X ; c'est l'équation, de type Artin-Schreier, qui est additive en Z."
+  },
+  {
+   "Outil": "[forme norme de degré égal au nombre de variables]",
+   "Page": "148",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Forme norme g(X) = Π_j (ω1^(q^j) X1 + ... + ωn^(q^j) Xn), de degré n, à coefficients dans F_q, sans zéro non trivial : conforme à la remarque."
+  },
+  {
+   "Outil": "[norme du polynôme auxiliaire]",
+   "Page": "126",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "r(X) = norme de c(X, 𝔜) = Π_j c(X, 𝔜_j), polynôme du lemme 5A, degré borné page 128 par le degré total du produit symétrique : conforme."
+  },
+  {
+   "Outil": "Theorem 1D (Chevalley (1935))",
+   "Page": "148",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 1D (Chevalley) : une forme de degré d < n a un zéro non trivial dans F_q^n : conforme."
+  },
+  {
+   "Outil": "trace",
+   "Page": "46",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Trace de x ∈ F_r, r = q^κ, comme f(x) + f(x)^q + ... + f(x)^(q^(κ-1)) ∈ F_q : conforme (rappel de définition)."
+  },
+  {
+   "Outil": "[transmission des spécialisations par une application rationnelle]",
+   "Page": "253",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Si x → y et φ(y) est défini, alors φ(x) → φ(y), en chassant les dénominateurs b_i(y) ≠ 0 : conforme à la preuve de la page."
+  },
+  {
+   "Outil": "Theorem 1A, Chapter III",
+   "Page": "172",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page ne fait que rappeler le théorème 1A du chapitre III (N(f) - q = O(q^(1/2)) pour n = 2, f absolument irréductible) en vue de Deligne ; l'énoncé est fidèle mais c'est un rappel, l'outil est démontré ailleurs."
+  },
+  {
+   "Outil": "[réduction de l’exposant au PGCD]",
+   "Page": "61",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Réduction Σ ψ(ax^d) = Σ ψ(ax^(d')) avec d' = pgcd(d, q - 1), et page 65 même nombre de solutions pour les équations de puissance : conforme."
+  },
+  {
+   "Outil": "Lemma 1A",
+   "Page": "50",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 1A : χ_a(g^t) = e(at/n) donne tous les caractères de C_n, le dual est cyclique d'ordre n (page 51) : conforme."
+  },
+  {
+   "Outil": "[intersection d’ensembles algébriques]",
+   "Page": "252",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Le fait (intersection quelconque d'ensembles algébriques algébrique) est bien écrit sur la page, mais comme incise dans une preuve, pas comme outil énoncé."
+  },
+  {
+   "Outil": "Corollary 2C",
+   "Page": "206",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Corollaire 2C : N(p) = p + O(p^(1/2)) pour les grands premiers, f à coefficients entiers absolument irréductible : conforme."
+  },
+  {
+   "Outil": "[choix d’une variable de degré plein et séparable]",
+   "Page": "213",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Changement X_i' = X_i + c_i Y rendant f de degré d en Y et séparable en Y ; corps infini et irréductibilité absolue viennent du théorème 3D, page 212 voisine : conforme."
+  },
+  {
+   "Outil": "[subdivision du cube des parties fractionnaires]",
+   "Page": "71",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Cube unité découpé en N^ℓ petits cubes de côté 1/N, N^ℓ + 1 points, d'où v ≤ N^ℓ avec |vθ_j - m_j| < 1/N : conforme à (6.6)-(6.7)."
+  },
+  {
+   "Outil": "[critère de facteur par un système linéaire homogène]",
+   "Page": "203",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Système (2.2) en c et les coefficients du cofacteur, normalisation c = 1, puis page 204 annulation des déterminants (k+1) × (k+1) : conforme."
+  },
+  {
+   "Outil": "Theorem 1C (Warning’s Theorem)",
+   "Page": "147",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 1C (Warning) : N ≡ 0 (mod p) si d1 + ... + dt < n : conforme."
+  },
+  {
+   "Outil": "[séparabilité dans une variable d’une équation irréductible]",
+   "Page": "261",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "k parfait implique que f irréductible n'est pas un polynôme en Z1^p, ..., Z_{d+1}^p, d'où une variable de séparabilité : conforme."
+  },
+  {
+   "Outil": "[borne simplifiée pour le degré du polynôme auxiliaire]",
+   "Page": "126",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "deg c ≤ (ε_λ/d) qM + q(d - 1) pour q > 250 d^5 ; ε_λ est bien le degré total de e_λ (page 121) : conforme."
+  },
+  {
+   "Outil": "Lemma 5D",
+   "Page": "265",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 5D : k parfait, K et k̄ linéairement disjoints sur k si et seulement si k est algébriquement clos dans K : conforme."
+  }
+ ],
+ "compte": {
+  "juste": 19,
+  "imprécise": 1,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 2,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

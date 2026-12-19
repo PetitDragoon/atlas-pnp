@@ -1,0 +1,241 @@
+{
+ "source": "Kudla 1996",
+ "fichier": "bibliotheque/07-formes-automorphes-et-theta/Kudla - Notes on the local theta correspondence (1996).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "lignes": [
+  {
+   "Outil": "[calcul de l’invariant de Leray de trois droites]",
+   "Page": "25",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : y1, y2 normalisés par ⟨y_i,y0⟩=1, y2 = y1 + y0ρ, L = ρ/2 ; le cas « trois droites distinctes » correspond au cas c1c2c3 ≠ 0 traité dans la preuve."
+  },
+  {
+   "Outil": "Proposition 2.3",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la proposition 2.3 : mesure unique sur ker(c)\\Y, intégrande φ(xa+yc) fois ψ d'une forme quadratique en a, b, c, d."
+  },
+  {
+   "Outil": "[quotient isotypique maximal]",
+   "Page": "32",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : S(π) = S/N(π), N(π) intersection des noyaux des morphismes G̃-équivariants, action de G̃' descendue p. 33."
+  },
+  {
+   "Outil": "Theorem 7.1",
+   "Page": "55",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au théorème 7.1 (i) et (ii) : τ0 remplace π0, blocs tordus par χ_V^{-1}, queue de r-r0 puissances de |·| ; sous r0 la suite tordue par χ_V est retirée."
+  },
+  {
+   "Outil": "Proposition 4.3 (stable range)",
+   "Page": "48",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la proposition 4.3 (r ≥ 2n) et à la précision sur Sp en dimension paire, Mp genuine en dimension impaire."
+  },
+  {
+   "Outil": "Lemma 4.1",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au lemme 4.1 : invariance par carrés, symbole de Hilbert, effet de η_b, carré, puissance 4, γ(η)² = γ(-1,η)^{-1}, puissance 8."
+  },
+  {
+   "Outil": "[homomorphisme de Weil d’une série principale symplectique]",
+   "Page": "98",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : φ_λ(w) = diag(λ(w),1,λ(w)^{-1}) × w, valable pour λ ramifié, déterminé par φ_λ(ϕ_q) si λ non ramifié."
+  },
+  {
+   "Outil": "degenerate principal series representations",
+   "Page": "66",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définitions conformes, mais la page dit seulement χ^ψ « défini dans la proposition II.4.3 » ; la précision « dans le cas métaplectique » n'est pas sur la page."
+  },
+  {
+   "Outil": "Lemma 6.3",
+   "Page": "25",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au lemme 6.3 : μ(n) = (n,1) unique relèvement normalisé par P_Y, conjugaison par tout relèvement p̃ (p. 26)."
+  },
+  {
+   "Outil": "double coset decomposition",
+   "Page": "19",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : Sp(W) réunion disjointe des Pw_jP, Ω_j = {rang(c) = j}, j de 0 à n."
+  },
+  {
+   "Outil": "L-group of G",
+   "Page": "97",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : ^LG = SO(2n+1,C) × W_F."
+  },
+  {
+   "Outil": "Theorem 1.7",
+   "Page": "77",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au théorème 1.7 : r⁺_χ(π) + r⁻_χ(π) ≥ 2n."
+  },
+  {
+   "Outil": "[doublement avec forme symplectique opposée]",
+   "Page": "79",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : W_n + W_n^- donne G_n × G_n → G_2n ; critère avec π ⊗ π^∨, involution MVW sur la seconde copie (p. 80)."
+  },
+  {
+   "Outil": "[produit orthogonal de paires duales]",
+   "Page": "29",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : (G1×G2, G1'×G2') est une paire duale (réductible) dans Sp(W1+W2)."
+  },
+  {
+   "Outil": "Conjecture 1.6 (Dichotomy Conjecture)",
+   "Page": "77",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la conjecture 1.6 : unique V⁺ ou V⁻ de dimension 2n+1 et χ_V = χ avec Θ(π,V^±) ≠ 0."
+  },
+  {
+   "Outil": "tail",
+   "Page": "54",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : la queue remplit l'espace restant (p. 54), s'annule sous r0 (p. 55), queues ajoutées et retirées identiques (p. 56)."
+  },
+  {
+   "Outil": "[relèvement d’un caractère du groupe de norme un]",
+   "Page": "100",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : η̃ tiré en arrière par x ↦ x/x^σ, η̃^σ = η̃^{-1}."
+  },
+  {
+   "Outil": "[prolongement d’un quotient par évaluation en zéro]",
+   "Page": "47",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : I est une transformée de Fourier partielle (p. 46), λ = (λ0 ⊗ δ0)∘I, puis μ(φ)(h) donne l'induite p. 48."
+  },
+  {
+   "Outil": "Lemma 4.2",
+   "Page": "100",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au lemme 4.2 : bijection entre paramètres vers ^LSO(V) modulo SO(2,C) et Irr(SO(V)) en dimension 2."
+  },
+  {
+   "Outil": "[droite fixe d’une série principale non ramifiée]",
+   "Page": "95",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : droite K-fixe unique engendrée par f_λ (valeur 1 sur K), de même f_μ avec μ prolongé trivialement sur O(V0)."
+  }
+ ],
+ "compte": {
+  "juste": 19,
+  "imprécise": 1,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

@@ -1,0 +1,5 @@
+141 lignes ; énoncés numérotés couverts 3/4
+ligne 67 (path in a π-scheme) : code MSC 2010 94C10 remplacé par 94C11
+ligne 68 (cut) : code MSC 2010 94C10 remplacé par 94C11
+ligne 69 (Remark 6.25) : code MSC 2010 94C10 remplacé par 94C11
+ligne 79 (null-path-free formulas) : code MSC 2010 94C10 remplacé par 94C11

@@ -1,0 +1,27 @@
+1. Descente dans E avec perte, T(v) = 2^((log2 v)^k)
+   k=2 h=2  n=h^k=4     m=n^k=16       log2 U_T(n)=2   m^(1/k²)=2  égal : True
+   k=2 h=3  n=h^k=9     m=n^k=81       log2 U_T(n)=3   m^(1/k²)=3  égal : True
+   k=2 h=5  n=h^k=25    m=n^k=625      log2 U_T(n)=5   m^(1/k²)=5  égal : True
+   k=2 h=8  n=h^k=64    m=n^k=4096     log2 U_T(n)=8   m^(1/k²)=8  égal : True
+   k=3 h=2  n=h^k=8     m=n^k=512      log2 U_T(n)=2   m^(1/k²)=2  égal : True
+   k=3 h=3  n=h^k=27    m=n^k=19683    log2 U_T(n)=3   m^(1/k²)=3  égal : True
+   k=3 h=5  n=h^k=125   m=n^k=1953125  log2 U_T(n)=5   m^(1/k²)=5  égal : True
+   k=3 h=8  n=h^k=512   m=n^k=134217728 log2 U_T(n)=8   m^(1/k²)=8  égal : True
+
+2. Témoins faciles, perte s ↦ s^p : rapport du seuil transmis à la garantie triviale 2n−1
+   n·√log n         p=1    n=2^20: 2^+1.2  n=2^100: 2^+2.3  n=2^1000: 2^+4.0   → au-dessus du trivial à n=2^1000
+   n·√log n         p=1.25 n=2^20: 2^-3.3  n=2^100: 2^-18.3  n=2^1000: 2^-197.0   → en dessous du trivial à n=2^1000
+   n·√log n         p=2    n=2^20: 2^-9.9  n=2^100: 2^-49.3  n=2^1000: 2^-498.5   → en dessous du trivial à n=2^1000
+   n·√log n         p=3    n=2^20: 2^-13.6  n=2^100: 2^-66.6  n=2^1000: 2^-666.0   → en dessous du trivial à n=2^1000
+   n·log n          p=1    n=2^20: 2^+3.3  n=2^100: 2^+5.6  n=2^1000: 2^+9.0   → au-dessus du trivial à n=2^1000
+   n·log n          p=1.25 n=2^20: 2^-1.5  n=2^100: 2^-15.7  n=2^1000: 2^-193.0   → en dessous du trivial à n=2^1000
+   n·log n          p=2    n=2^20: 2^-8.8  n=2^100: 2^-47.7  n=2^1000: 2^-496.0   → en dessous du trivial à n=2^1000
+   n·log n          p=3    n=2^20: 2^-12.9  n=2^100: 2^-65.5  n=2^1000: 2^-664.3   → en dessous du trivial à n=2^1000
+   n^(1/δ), δ=1/3   p=1    n=2^20: 2^+39.0  n=2^100: 2^+199.0  n=2^1000: 2^+1999.0   → au-dessus du trivial à n=2^1000
+   n^(1/δ), δ=1/3   p=1.25 n=2^20: 2^+27.0  n=2^100: 2^+139.0  n=2^1000: 2^+1399.0   → au-dessus du trivial à n=2^1000
+   n^(1/δ), δ=1/3   p=2    n=2^20: 2^+9.0  n=2^100: 2^+49.0  n=2^1000: 2^+499.0   → au-dessus du trivial à n=2^1000
+   n^(1/δ), δ=1/3   p=3    n=2^20: 2^-1.0  n=2^100: 2^-1.0  n=2^1000: 2^-1.0   → en dessous du trivial à n=2^1000
+   n^(1/δ), δ=2/3   p=1    n=2^20: 2^+9.0  n=2^100: 2^+49.0  n=2^1000: 2^+499.0   → au-dessus du trivial à n=2^1000
+   n^(1/δ), δ=2/3   p=1.25 n=2^20: 2^+3.0  n=2^100: 2^+19.0  n=2^1000: 2^+199.0   → au-dessus du trivial à n=2^1000
+   n^(1/δ), δ=2/3   p=2    n=2^20: 2^-6.0  n=2^100: 2^-26.0  n=2^1000: 2^-251.0   → en dessous du trivial à n=2^1000
+   n^(1/δ), δ=2/3   p=3    n=2^20: 2^-11.0  n=2^100: 2^-51.0  n=2^1000: 2^-501.0   → en dessous du trivial à n=2^1000

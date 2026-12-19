@@ -1,0 +1,1788 @@
+{
+  "cas": {
+    "adverse_4": {
+      "oracle_transferts": 71587,
+      "procedure": {
+        "appels_fixations": 16,
+        "budget": 1,
+        "compteur": {
+          "additions_dp": 3268,
+          "appels": 16,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 16,
+          "cles_max": 16,
+          "contradictions": 0,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 16,
+          "identites_recopiees": 15,
+          "transitions_examinees": 15
+        },
+        "lecture": {
+          "clauses_lues": 4,
+          "doublons": 0,
+          "litteraux_lus": 12
+        },
+        "methode": "fusion",
+        "modeles": 71587,
+        "n": 24,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 1,
+        "reconnaissance_quota": {
+          "litteraux_examines": 12,
+          "ports": 12,
+          "raison": "nombre_de_supports",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 3,
+          "noeuds_par_profondeur": [
+            1,
+            4
+          ],
+          "paires_d_affectation_examinees": 0,
+          "paires_indexees": 12
+        },
+        "sous_familles_non_vides_d_indices": 15,
+        "t_distinct": 4,
+        "transitions_symboliques": 15
+      }
+    },
+    "adverse_8": {
+      "oracle_transferts": 5123696419,
+      "procedure": {
+        "appels_fixations": 256,
+        "budget": 1,
+        "compteur": {
+          "additions_dp": 109248,
+          "appels": 256,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 256,
+          "cles_max": 256,
+          "contradictions": 0,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 256,
+          "identites_recopiees": 255,
+          "transitions_examinees": 255
+        },
+        "lecture": {
+          "clauses_lues": 8,
+          "doublons": 0,
+          "litteraux_lus": 24
+        },
+        "methode": "fusion",
+        "modeles": 5123696419,
+        "n": 48,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 70,
+        "reconnaissance_quota": {
+          "litteraux_examines": 24,
+          "ports": 24,
+          "raison": "nombre_de_supports",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 3,
+          "noeuds_par_profondeur": [
+            1,
+            4
+          ],
+          "paires_d_affectation_examinees": 0,
+          "paires_indexees": 24
+        },
+        "sous_familles_non_vides_d_indices": 255,
+        "t_distinct": 8,
+        "transitions_symboliques": 255
+      }
+    },
+    "coherent_signe": {
+      "oracle": {
+        "modeles": 338,
+        "population": 2206,
+        "valuations_essayees": 65536
+      },
+      "procedure": {
+        "appels_fixations": 0,
+        "budget": 1,
+        "cout_quota": {
+          "additions_dp": 400,
+          "extensions": 556,
+          "transferts_quota": 1
+        },
+        "lecture": {
+          "clauses_lues": 56,
+          "doublons": 0,
+          "litteraux_lus": 168
+        },
+        "methode": "quota",
+        "modeles": 338,
+        "n": 16,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 367290,
+        "reconnaissance_quota": {
+          "litteraux_examines": 168,
+          "ports": 8,
+          "raison": "complet",
+          "reconnu": true
+        },
+        "sous_familles_non_vides_d_indices": 72057594037927935,
+        "t_distinct": 56,
+        "transitions_symboliques": 0
+      }
+    },
+    "complet": {
+      "oracle": {
+        "modeles": 205,
+        "population": 2206,
+        "valuations_essayees": 65536
+      },
+      "procedure": {
+        "appels_fixations": 0,
+        "budget": 1,
+        "cout_quota": {
+          "additions_dp": 408,
+          "extensions": 574,
+          "transferts_quota": 1
+        },
+        "lecture": {
+          "clauses_lues": 56,
+          "doublons": 0,
+          "litteraux_lus": 168
+        },
+        "methode": "quota",
+        "modeles": 205,
+        "n": 16,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 367290,
+        "reconnaissance_quota": {
+          "litteraux_examines": 168,
+          "ports": 8,
+          "raison": "complet",
+          "reconnu": true
+        },
+        "sous_familles_non_vides_d_indices": 72057594037927935,
+        "t_distinct": 56,
+        "transitions_symboliques": 0
+      },
+      "reference_fusion": {
+        "appels_fixations": 220,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 23255,
+          "appels": 220,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 6,
+          "cles_annulees": 0,
+          "cles_finales": 220,
+          "cles_max": 220,
+          "contradictions": 0,
+          "destinations_deja_presentes": 7582,
+          "feuilles_du_produit_non_elague": 72057594037927936,
+          "identites_recopiees": 7801,
+          "transitions_examinees": 7801
+        },
+        "lecture": {
+          "clauses_lues": 56,
+          "doublons": 0,
+          "litteraux_lus": 168
+        },
+        "methode": "fusion",
+        "modeles": 205,
+        "n": 16,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 367290,
+        "sous_familles_non_vides_d_indices": 72057594037927935,
+        "t_distinct": 56,
+        "transitions_symboliques": 7801
+      }
+    },
+    "complete_avec_doublon": {
+      "oracle": {
+        "modeles": 205,
+        "population": 2206,
+        "valuations_essayees": 65536
+      },
+      "procedure": {
+        "appels_fixations": 0,
+        "budget": 1,
+        "cout_quota": {
+          "additions_dp": 408,
+          "extensions": 574,
+          "transferts_quota": 1
+        },
+        "lecture": {
+          "clauses_lues": 57,
+          "doublons": 1,
+          "litteraux_lus": 171
+        },
+        "methode": "quota",
+        "modeles": 205,
+        "n": 16,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 367290,
+        "reconnaissance_quota": {
+          "litteraux_examines": 168,
+          "ports": 8,
+          "raison": "complet",
+          "reconnu": true
+        },
+        "sous_familles_non_vides_d_indices": 72057594037927935,
+        "t_distinct": 56,
+        "transitions_symboliques": 0
+      }
+    },
+    "deux_cliques": {
+      "oracle": {
+        "cliques_quatre": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "modeles": 13,
+        "population": 20,
+        "quartets_lex": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "triples_lex": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          2,
+          1
+        ],
+        "valuations_essayees": 64
+      },
+      "procedure": {
+        "appels_fixations": 14,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 194,
+          "appels": 14,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 4,
+          "cles_finales": 14,
+          "cles_max": 14,
+          "contradictions": 4,
+          "destinations_deja_presentes": 4,
+          "feuilles_du_produit_non_elague": 32,
+          "identites_recopiees": 25,
+          "transitions_examinees": 25
+        },
+        "lecture": {
+          "clauses_lues": 5,
+          "doublons": 0,
+          "litteraux_lus": 15
+        },
+        "methode": "fusion",
+        "modeles": 13,
+        "n": 6,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 5,
+        "reconnaissance_quota": {
+          "litteraux_examines": 14,
+          "raison": "polarites",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 15,
+          "noeuds_par_profondeur": [
+            1,
+            4,
+            13
+          ],
+          "paires_d_affectation_examinees": 0,
+          "paires_indexees": 15
+        },
+        "sous_familles_non_vides_d_indices": 31,
+        "t_distinct": 5,
+        "transitions_symboliques": 25
+      },
+      "reference_fusion": {
+        "appels_fixations": 14,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 194,
+          "appels": 14,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 4,
+          "cles_finales": 14,
+          "cles_max": 14,
+          "contradictions": 4,
+          "destinations_deja_presentes": 4,
+          "feuilles_du_produit_non_elague": 32,
+          "identites_recopiees": 25,
+          "transitions_examinees": 25
+        },
+        "lecture": {
+          "clauses_lues": 5,
+          "doublons": 0,
+          "litteraux_lus": 15
+        },
+        "methode": "fusion",
+        "modeles": 13,
+        "n": 6,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 5,
+        "sous_familles_non_vides_d_indices": 31,
+        "t_distinct": 5,
+        "transitions_symboliques": 25
+      }
+    },
+    "faisceau_20": {
+      "oracle_transferts": [
+        1568397606,
+        350704367,
+        4
+      ],
+      "procedure": {
+        "appels_fixations": 3,
+        "budget": 1,
+        "compteur": {
+          "additions_dp": 1285,
+          "appels": 3,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 3,
+          "cles_max": 3,
+          "contradictions": 0,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 3,
+          "identites_recopiees": 1,
+          "transitions_examinees": 2
+        },
+        "groupes": [
+          {
+            "clauses": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "paire": [
+              1,
+              3
+            ]
+          }
+        ],
+        "lecture": {
+          "clauses_lues": 20,
+          "doublons": 0,
+          "litteraux_lus": 60
+        },
+        "methode": "centres",
+        "modeles": 1217693243,
+        "n": 44,
+        "petite_trace": [
+          {
+            "coefficient": 1,
+            "compte": 1568397606,
+            "litteraux_faux": []
+          },
+          {
+            "coefficient": -1,
+            "compte": 350704367,
+            "litteraux_faux": [
+              1,
+              3
+            ]
+          },
+          {
+            "coefficient": 1,
+            "compte": 4,
+            "litteraux_faux": [
+              1,
+              3,
+              -5,
+              -7,
+              -9,
+              -11,
+              -13,
+              -15,
+              -17,
+              -19,
+              -21,
+              -23,
+              -25,
+              -27,
+              -29,
+              -31,
+              -33,
+              -35,
+              -37,
+              -39,
+              -41,
+              -43
+            ]
+          }
+        ],
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 4845,
+        "reconnaissance_quota": {
+          "litteraux_examines": 60,
+          "ports": 22,
+          "raison": "nombre_de_supports",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 3,
+          "noeuds_par_profondeur": [
+            1,
+            2
+          ],
+          "paires_d_affectation_examinees": 20,
+          "paires_indexees": 60
+        },
+        "sous_familles_non_vides_d_indices": 1048575,
+        "t_distinct": 20,
+        "transitions_symboliques": 2
+      },
+      "quartets_tous_realises_par": "01010101010101010101010101010101010101010101"
+    },
+    "faisceau_4": {
+      "oracle": {
+        "modeles": 256,
+        "population": 324,
+        "valuations_essayees": 4096
+      },
+      "oracle_transferts": [
+        324,
+        72,
+        4
+      ],
+      "procedure": {
+        "appels_fixations": 3,
+        "budget": 1,
+        "compteur": {
+          "additions_dp": 277,
+          "appels": 3,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 3,
+          "cles_max": 3,
+          "contradictions": 0,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 3,
+          "identites_recopiees": 1,
+          "transitions_examinees": 2
+        },
+        "groupes": [
+          {
+            "clauses": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "paire": [
+              1,
+              3
+            ]
+          }
+        ],
+        "lecture": {
+          "clauses_lues": 4,
+          "doublons": 0,
+          "litteraux_lus": 12
+        },
+        "methode": "centres",
+        "modeles": 256,
+        "n": 12,
+        "petite_trace": [
+          {
+            "coefficient": 1,
+            "compte": 324,
+            "litteraux_faux": []
+          },
+          {
+            "coefficient": -1,
+            "compte": 72,
+            "litteraux_faux": [
+              1,
+              3
+            ]
+          },
+          {
+            "coefficient": 1,
+            "compte": 4,
+            "litteraux_faux": [
+              1,
+              3,
+              -5,
+              -7,
+              -9,
+              -11
+            ]
+          }
+        ],
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 1,
+        "reconnaissance_quota": {
+          "litteraux_examines": 12,
+          "ports": 6,
+          "raison": "nombre_de_supports",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 3,
+          "noeuds_par_profondeur": [
+            1,
+            2
+          ],
+          "paires_d_affectation_examinees": 4,
+          "paires_indexees": 12
+        },
+        "sous_familles_non_vides_d_indices": 15,
+        "t_distinct": 4,
+        "transitions_symboliques": 2
+      },
+      "quartets_tous_realises_par": "010101010101",
+      "reference_fusion": {
+        "appels_fixations": 16,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 674,
+          "appels": 16,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 16,
+          "cles_max": 16,
+          "contradictions": 0,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 16,
+          "identites_recopiees": 15,
+          "transitions_examinees": 15
+        },
+        "lecture": {
+          "clauses_lues": 4,
+          "doublons": 0,
+          "litteraux_lus": 12
+        },
+        "methode": "fusion",
+        "modeles": 256,
+        "n": 12,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 1,
+        "sous_familles_non_vides_d_indices": 15,
+        "t_distinct": 4,
+        "transitions_symboliques": 15
+      }
+    },
+    "manquante": {
+      "oracle": {
+        "modeles": 209,
+        "population": 2206,
+        "valuations_essayees": 65536
+      },
+      "procedure": {
+        "appels_fixations": 219,
+        "budget": 1,
+        "compteur": {
+          "additions_dp": 23190,
+          "appels": 219,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 6,
+          "cles_annulees": 49,
+          "cles_finales": 219,
+          "cles_max": 219,
+          "contradictions": 0,
+          "destinations_deja_presentes": 7323,
+          "feuilles_du_produit_non_elague": 36028797018963968,
+          "identites_recopiees": 7590,
+          "transitions_examinees": 7590
+        },
+        "lecture": {
+          "clauses_lues": 55,
+          "doublons": 0,
+          "litteraux_lus": 165
+        },
+        "methode": "fusion",
+        "modeles": 209,
+        "n": 16,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 341055,
+        "reconnaissance_quota": {
+          "litteraux_examines": 165,
+          "ports": 8,
+          "raison": "nombre_de_supports",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 3,
+          "noeuds_par_profondeur": [
+            1,
+            4
+          ],
+          "paires_d_affectation_examinees": 0,
+          "paires_indexees": 165
+        },
+        "sous_familles_non_vides_d_indices": 36028797018963967,
+        "t_distinct": 55,
+        "transitions_symboliques": 7590
+      }
+    },
+    "manquante_avec_doublon": {
+      "oracle": {
+        "modeles": 209,
+        "population": 2206,
+        "valuations_essayees": 65536
+      },
+      "procedure": {
+        "appels_fixations": 219,
+        "budget": 1,
+        "compteur": {
+          "additions_dp": 23190,
+          "appels": 219,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 6,
+          "cles_annulees": 49,
+          "cles_finales": 219,
+          "cles_max": 219,
+          "contradictions": 0,
+          "destinations_deja_presentes": 7323,
+          "feuilles_du_produit_non_elague": 36028797018963968,
+          "identites_recopiees": 7590,
+          "transitions_examinees": 7590
+        },
+        "lecture": {
+          "clauses_lues": 56,
+          "doublons": 1,
+          "litteraux_lus": 168
+        },
+        "methode": "fusion",
+        "modeles": 209,
+        "n": 16,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 341055,
+        "reconnaissance_quota": {
+          "litteraux_examines": 165,
+          "ports": 8,
+          "raison": "nombre_de_supports",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 3,
+          "noeuds_par_profondeur": [
+            1,
+            4
+          ],
+          "paires_d_affectation_examinees": 0,
+          "paires_indexees": 165
+        },
+        "sous_familles_non_vides_d_indices": 36028797018963967,
+        "t_distinct": 55,
+        "transitions_symboliques": 7590
+      }
+    },
+    "meme_support_deux_signatures": {
+      "oracle": {
+        "modeles": 201,
+        "population": 2206,
+        "valuations_essayees": 65536
+      },
+      "procedure": {
+        "appels_fixations": 252,
+        "budget": 1,
+        "compteur": {
+          "additions_dp": 25943,
+          "appels": 252,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 6,
+          "cles_annulees": 0,
+          "cles_finales": 252,
+          "cles_max": 252,
+          "contradictions": 120,
+          "destinations_deja_presentes": 7650,
+          "feuilles_du_produit_non_elague": 144115188075855872,
+          "identites_recopiees": 8021,
+          "transitions_examinees": 8021
+        },
+        "lecture": {
+          "clauses_lues": 57,
+          "doublons": 0,
+          "litteraux_lus": 171
+        },
+        "methode": "fusion",
+        "modeles": 201,
+        "n": 16,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 395010,
+        "reconnaissance_quota": {
+          "litteraux_examines": 169,
+          "raison": "polarites",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 3,
+          "noeuds_par_profondeur": [
+            1,
+            4
+          ],
+          "paires_d_affectation_examinees": 0,
+          "paires_indexees": 171
+        },
+        "sous_familles_non_vides_d_indices": 144115188075855871,
+        "t_distinct": 57,
+        "transitions_symboliques": 8021
+      }
+    },
+    "petales_opposes_unsat": {
+      "oracle": {
+        "modeles": 0,
+        "population": 324,
+        "valuations_essayees": 4096
+      },
+      "procedure": {
+        "appels_fixations": 5,
+        "budget": 4,
+        "compteur": {
+          "additions_dp": 496,
+          "appels": 5,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 5,
+          "cles_max": 5,
+          "contradictions": 16,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 81,
+          "identites_recopiees": 10,
+          "transitions_examinees": 20
+        },
+        "groupes": [
+          {
+            "clauses": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "paire": [
+              1,
+              3
+            ]
+          },
+          {
+            "clauses": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "paire": [
+              1,
+              -3
+            ]
+          },
+          {
+            "clauses": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "paire": [
+              -1,
+              3
+            ]
+          },
+          {
+            "clauses": [
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "paire": [
+              -1,
+              -3
+            ]
+          }
+        ],
+        "lecture": {
+          "clauses_lues": 20,
+          "doublons": 0,
+          "litteraux_lus": 60
+        },
+        "methode": "centres",
+        "modeles": 0,
+        "n": 12,
+        "petite_trace": [
+          {
+            "coefficient": 1,
+            "compte": 324,
+            "litteraux_faux": []
+          },
+          {
+            "coefficient": -1,
+            "compte": 72,
+            "litteraux_faux": [
+              -1,
+              -3
+            ]
+          },
+          {
+            "coefficient": -1,
+            "compte": 90,
+            "litteraux_faux": [
+              1,
+              -3
+            ]
+          },
+          {
+            "coefficient": -1,
+            "compte": 90,
+            "litteraux_faux": [
+              -1,
+              3
+            ]
+          },
+          {
+            "coefficient": -1,
+            "compte": 72,
+            "litteraux_faux": [
+              1,
+              3
+            ]
+          }
+        ],
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 4845,
+        "reconnaissance_quota": {
+          "litteraux_examines": 15,
+          "raison": "polarites",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 66,
+          "noeuds_par_profondeur": [
+            1,
+            4,
+            13,
+            40,
+            5
+          ],
+          "paires_d_affectation_examinees": 50,
+          "paires_indexees": 60
+        },
+        "sous_familles_non_vides_d_indices": 1048575,
+        "t_distinct": 20,
+        "transitions_symboliques": 20
+      },
+      "reference_fusion": {
+        "appels_fixations": 93,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 4298,
+          "appels": 93,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 93,
+          "cles_max": 93,
+          "contradictions": 722,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 1048576,
+          "identites_recopiees": 814,
+          "transitions_examinees": 814
+        },
+        "lecture": {
+          "clauses_lues": 20,
+          "doublons": 0,
+          "litteraux_lus": 60
+        },
+        "methode": "fusion",
+        "modeles": 0,
+        "n": 12,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 4845,
+        "sous_familles_non_vides_d_indices": 1048575,
+        "t_distinct": 20,
+        "transitions_symboliques": 814
+      }
+    },
+    "polarites_incoherentes": {
+      "oracle": {
+        "modeles": 205,
+        "population": 2206,
+        "valuations_essayees": 65536
+      },
+      "procedure": {
+        "appels_fixations": 251,
+        "budget": 1,
+        "compteur": {
+          "additions_dp": 25878,
+          "appels": 251,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 6,
+          "cles_annulees": 49,
+          "cles_finales": 251,
+          "cles_max": 251,
+          "contradictions": 20,
+          "destinations_deja_presentes": 8283,
+          "feuilles_du_produit_non_elague": 72057594037927936,
+          "identites_recopiees": 8602,
+          "transitions_examinees": 8602
+        },
+        "lecture": {
+          "clauses_lues": 56,
+          "doublons": 0,
+          "litteraux_lus": 168
+        },
+        "methode": "fusion",
+        "modeles": 205,
+        "n": 16,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 367290,
+        "reconnaissance_quota": {
+          "litteraux_examines": 4,
+          "raison": "polarites",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 3,
+          "noeuds_par_profondeur": [
+            1,
+            4
+          ],
+          "paires_d_affectation_examinees": 0,
+          "paires_indexees": 168
+        },
+        "sous_familles_non_vides_d_indices": 72057594037927935,
+        "t_distinct": 56,
+        "transitions_symboliques": 8602
+      }
+    },
+    "quatre_triples": {
+      "oracle": {
+        "cliques_quatre": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "modeles": 88,
+        "population": 122,
+        "quartets_lex": [
+          0
+        ],
+        "triples_lex": [
+          5,
+          3,
+          2,
+          1
+        ],
+        "valuations_essayees": 1024
+      },
+      "procedure": {
+        "appels_fixations": 3,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 277,
+          "appels": 3,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 3,
+          "cles_max": 3,
+          "contradictions": 0,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 3,
+          "identites_recopiees": 1,
+          "transitions_examinees": 2
+        },
+        "groupes": [
+          {
+            "clauses": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "paire": [
+              8,
+              -10
+            ]
+          }
+        ],
+        "lecture": {
+          "clauses_lues": 4,
+          "doublons": 0,
+          "litteraux_lus": 12
+        },
+        "methode": "centres",
+        "modeles": 88,
+        "n": 10,
+        "petite_trace": [
+          {
+            "coefficient": 1,
+            "compte": 122,
+            "litteraux_faux": []
+          },
+          {
+            "coefficient": -1,
+            "compte": 34,
+            "litteraux_faux": [
+              8,
+              -10
+            ]
+          },
+          {
+            "coefficient": 1,
+            "compte": 0,
+            "litteraux_faux": [
+              -1,
+              -2,
+              4,
+              5,
+              8,
+              -10
+            ]
+          }
+        ],
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 1,
+        "reconnaissance_quota": {
+          "litteraux_examines": 12,
+          "ports": 6,
+          "raison": "nombre_de_supports",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 3,
+          "noeuds_par_profondeur": [
+            1,
+            4
+          ],
+          "paires_d_affectation_examinees": 4,
+          "paires_indexees": 12
+        },
+        "sous_familles_non_vides_d_indices": 15,
+        "t_distinct": 4,
+        "transitions_symboliques": 2
+      },
+      "reference_fusion": {
+        "appels_fixations": 16,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 743,
+          "appels": 16,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 16,
+          "cles_max": 16,
+          "contradictions": 0,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 16,
+          "identites_recopiees": 15,
+          "transitions_examinees": 15
+        },
+        "lecture": {
+          "clauses_lues": 4,
+          "doublons": 0,
+          "litteraux_lus": 12
+        },
+        "methode": "fusion",
+        "modeles": 88,
+        "n": 10,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 1,
+        "sous_familles_non_vides_d_indices": 15,
+        "t_distinct": 4,
+        "transitions_symboliques": 15
+      }
+    },
+    "quatre_triples_signe_inverse": {
+      "oracle": {
+        "cliques_quatre": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "modeles": 88,
+        "population": 122,
+        "quartets_lex": [
+          5
+        ],
+        "triples_lex": [
+          5,
+          8,
+          10,
+          9
+        ],
+        "valuations_essayees": 1024
+      },
+      "procedure": {
+        "appels_fixations": 3,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 290,
+          "appels": 3,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 3,
+          "cles_max": 3,
+          "contradictions": 0,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 3,
+          "identites_recopiees": 1,
+          "transitions_examinees": 2
+        },
+        "groupes": [
+          {
+            "clauses": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "paire": [
+              8,
+              -10
+            ]
+          }
+        ],
+        "lecture": {
+          "clauses_lues": 4,
+          "doublons": 0,
+          "litteraux_lus": 12
+        },
+        "methode": "centres",
+        "modeles": 88,
+        "n": 10,
+        "petite_trace": [
+          {
+            "coefficient": 1,
+            "compte": 122,
+            "litteraux_faux": []
+          },
+          {
+            "coefficient": -1,
+            "compte": 34,
+            "litteraux_faux": [
+              8,
+              -10
+            ]
+          },
+          {
+            "coefficient": 1,
+            "compte": 0,
+            "litteraux_faux": [
+              -1,
+              -2,
+              4,
+              -5,
+              8,
+              -10
+            ]
+          }
+        ],
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 1,
+        "reconnaissance_quota": {
+          "litteraux_examines": 12,
+          "ports": 6,
+          "raison": "nombre_de_supports",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 3,
+          "noeuds_par_profondeur": [
+            1,
+            4
+          ],
+          "paires_d_affectation_examinees": 4,
+          "paires_indexees": 12
+        },
+        "sous_familles_non_vides_d_indices": 15,
+        "t_distinct": 4,
+        "transitions_symboliques": 2
+      },
+      "reference_fusion": {
+        "appels_fixations": 16,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 849,
+          "appels": 16,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 16,
+          "cles_max": 16,
+          "contradictions": 0,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 16,
+          "identites_recopiees": 15,
+          "transitions_examinees": 15
+        },
+        "lecture": {
+          "clauses_lues": 4,
+          "doublons": 0,
+          "litteraux_lus": 12
+        },
+        "methode": "fusion",
+        "modeles": 88,
+        "n": 10,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 1,
+        "sous_familles_non_vides_d_indices": 15,
+        "t_distinct": 4,
+        "transitions_symboliques": 15
+      }
+    },
+    "quota_sous_fixation": {
+      "clauses": [
+        [
+          1,
+          -3,
+          -5
+        ],
+        [
+          1,
+          -3,
+          7
+        ],
+        [
+          1,
+          -5,
+          7
+        ],
+        [
+          -3,
+          -5,
+          7
+        ]
+      ],
+      "modeles_sous_x1_0_et_1": [
+        10,
+        20
+      ],
+      "n": 8
+    },
+    "reference_5": {
+      "oracle": {
+        "cliques_quatre": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "modeles": 5,
+        "population": 10,
+        "quartets_lex": [
+          1
+        ],
+        "triples_lex": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "valuations_essayees": 32
+      },
+      "procedure": {
+        "appels_fixations": 6,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 80,
+          "appels": 6,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 6,
+          "cles_max": 6,
+          "contradictions": 3,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 9,
+          "identites_recopiees": 4,
+          "transitions_examinees": 8
+        },
+        "groupes": [
+          {
+            "clauses": [
+              1,
+              4
+            ],
+            "paire": [
+              2,
+              -3
+            ]
+          },
+          {
+            "clauses": [
+              2,
+              3
+            ],
+            "paire": [
+              1,
+              4
+            ]
+          }
+        ],
+        "lecture": {
+          "clauses_lues": 4,
+          "doublons": 0,
+          "litteraux_lus": 12
+        },
+        "methode": "centres",
+        "modeles": 5,
+        "n": 5,
+        "petite_trace": [
+          {
+            "coefficient": 1,
+            "compte": 10,
+            "litteraux_faux": []
+          },
+          {
+            "coefficient": -1,
+            "compte": 4,
+            "litteraux_faux": [
+              2,
+              -3
+            ]
+          },
+          {
+            "coefficient": 1,
+            "compte": 1,
+            "litteraux_faux": [
+              -1,
+              2,
+              -3,
+              -4
+            ]
+          },
+          {
+            "coefficient": -1,
+            "compte": 3,
+            "litteraux_faux": [
+              1,
+              4
+            ]
+          },
+          {
+            "coefficient": 1,
+            "compte": 1,
+            "litteraux_faux": [
+              1,
+              2,
+              -3,
+              4
+            ]
+          },
+          {
+            "coefficient": 1,
+            "compte": 0,
+            "litteraux_faux": [
+              1,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 1,
+        "reconnaissance_quota": {
+          "litteraux_examines": 12,
+          "ports": 5,
+          "raison": "nombre_de_supports",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 15,
+          "noeuds_par_profondeur": [
+            1,
+            4,
+            12
+          ],
+          "paires_d_affectation_examinees": 6,
+          "paires_indexees": 12
+        },
+        "sous_familles_non_vides_d_indices": 15,
+        "t_distinct": 4,
+        "transitions_symboliques": 8
+      },
+      "reference_fusion": {
+        "appels_fixations": 7,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 92,
+          "appels": 7,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 2,
+          "cles_annulees": 2,
+          "cles_finales": 7,
+          "cles_max": 7,
+          "contradictions": 0,
+          "destinations_deja_presentes": 5,
+          "feuilles_du_produit_non_elague": 16,
+          "identites_recopiees": 13,
+          "transitions_examinees": 13
+        },
+        "lecture": {
+          "clauses_lues": 4,
+          "doublons": 0,
+          "litteraux_lus": 12
+        },
+        "methode": "fusion",
+        "modeles": 5,
+        "n": 5,
+        "petite_trace": [
+          {
+            "coefficient": 1,
+            "compte": 10,
+            "litteraux_faux": []
+          },
+          {
+            "coefficient": -1,
+            "compte": 1,
+            "litteraux_faux": [
+              1,
+              2,
+              -3
+            ]
+          },
+          {
+            "coefficient": -1,
+            "compte": 2,
+            "litteraux_faux": [
+              1,
+              -3,
+              4
+            ]
+          },
+          {
+            "coefficient": -1,
+            "compte": 3,
+            "litteraux_faux": [
+              1,
+              4,
+              -5
+            ]
+          },
+          {
+            "coefficient": 1,
+            "compte": 2,
+            "litteraux_faux": [
+              1,
+              -3,
+              4,
+              -5
+            ]
+          },
+          {
+            "coefficient": -1,
+            "compte": 3,
+            "litteraux_faux": [
+              2,
+              -3,
+              4
+            ]
+          },
+          {
+            "coefficient": 2,
+            "compte": 1,
+            "litteraux_faux": [
+              1,
+              2,
+              -3,
+              4
+            ]
+          }
+        ],
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 1,
+        "sous_familles_non_vides_d_indices": 15,
+        "t_distinct": 4,
+        "transitions_symboliques": 13
+      }
+    },
+    "reference_6": {
+      "oracle": {
+        "cliques_quatre": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "modeles": 13,
+        "population": 20,
+        "quartets_lex": [
+          0
+        ],
+        "triples_lex": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "valuations_essayees": 64
+      },
+      "procedure": {
+        "appels_fixations": 5,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 109,
+          "appels": 5,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 0,
+          "cles_finales": 5,
+          "cles_max": 5,
+          "contradictions": 1,
+          "destinations_deja_presentes": 0,
+          "feuilles_du_produit_non_elague": 6,
+          "identites_recopiees": 4,
+          "transitions_examinees": 5
+        },
+        "groupes": [
+          {
+            "clauses": [
+              1,
+              2,
+              4
+            ],
+            "paire": [
+              1,
+              -2
+            ]
+          },
+          {
+            "clauses": [
+              3
+            ],
+            "paire": [
+              -2,
+              5
+            ]
+          }
+        ],
+        "lecture": {
+          "clauses_lues": 4,
+          "doublons": 0,
+          "litteraux_lus": 12
+        },
+        "methode": "centres",
+        "modeles": 13,
+        "n": 6,
+        "petite_trace": [
+          {
+            "coefficient": 1,
+            "compte": 20,
+            "litteraux_faux": []
+          },
+          {
+            "coefficient": -1,
+            "compte": 7,
+            "litteraux_faux": [
+              1,
+              -2
+            ]
+          },
+          {
+            "coefficient": -1,
+            "compte": 2,
+            "litteraux_faux": [
+              -2,
+              5,
+              -6
+            ]
+          },
+          {
+            "coefficient": 1,
+            "compte": 2,
+            "litteraux_faux": [
+              1,
+              -2,
+              5,
+              -6
+            ]
+          },
+          {
+            "coefficient": 1,
+            "compte": 0,
+            "litteraux_faux": [
+              1,
+              -2,
+              -3,
+              -4,
+              6
+            ]
+          }
+        ],
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 1,
+        "reconnaissance_quota": {
+          "litteraux_examines": 12,
+          "ports": 6,
+          "raison": "nombre_de_supports",
+          "reconnu": false
+        },
+        "selection_centres": {
+          "branches_creees": 9,
+          "noeuds_par_profondeur": [
+            1,
+            4,
+            3
+          ],
+          "paires_d_affectation_examinees": 5,
+          "paires_indexees": 12
+        },
+        "sous_familles_non_vides_d_indices": 15,
+        "t_distinct": 4,
+        "transitions_symboliques": 5
+      },
+      "reference_fusion": {
+        "appels_fixations": 10,
+        "budget": 2,
+        "compteur": {
+          "additions_dp": 164,
+          "appels": 10,
+          "conflits": 0
+        },
+        "developpement": {
+          "bits_max_coefficient": 1,
+          "cles_annulees": 3,
+          "cles_finales": 10,
+          "cles_max": 10,
+          "contradictions": 0,
+          "destinations_deja_presentes": 3,
+          "feuilles_du_produit_non_elague": 16,
+          "identites_recopiees": 15,
+          "transitions_examinees": 15
+        },
+        "lecture": {
+          "clauses_lues": 4,
+          "doublons": 0,
+          "litteraux_lus": 12
+        },
+        "methode": "fusion",
+        "modeles": 13,
+        "n": 6,
+        "petite_trace": null,
+        "quartets_enumeres_explicitement": 0,
+        "quartets_possibles": 1,
+        "sous_familles_non_vides_d_indices": 15,
+        "t_distinct": 4,
+        "transitions_symboliques": 15
+      }
+    }
+  },
+  "controles": {
+    "appels_fixations": 420,
+    "formules": 45,
+    "graine": 350629,
+    "valuations_essayees": 8928
+  }
+}

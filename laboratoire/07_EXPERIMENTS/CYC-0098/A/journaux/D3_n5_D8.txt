@@ -1,0 +1,20 @@
+  primal D=8 : 312036 colonnes, 314726 monômes (5.8 s)
+  certificat : 10211 termes (159.3 s)
+      159.64 real       153.96 user         1.79 sys
+           571932672  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              257863  page reclaims
+                  72  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+                 244  voluntary context switches
+              123199  involuntary context switches
+            13023230  instructions retired
+            11500888  cycles elapsed
+             1130736  peak memory footprint

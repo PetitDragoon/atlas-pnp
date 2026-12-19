@@ -1,0 +1,80 @@
+[
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-quatre-pistes-de-transformation-etat-de-l-art.md",
+  "verdict": "faible",
+  "phrase": "La fiche compare quatre transformations (contraintes, composition, tranches, holographie) ; elle n'a pas de ligne « Fournit » et son « Manque » est un argument qui distingue les modèles booléen et réel. Rien sur le sort d'un critère de distinction au-delà de la longueur 49."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique.md",
+  "verdict": "faible",
+  "phrase": "La note fournit une borne arithmétique à toute taille assez grande, par une dichotomie géométrique sur le rang. Le blocage demande une borne d'un quart sur des avantages de distinction de tables masquées à de grandes longueurs ; aucun mécanisme ne passe de l'une à l'autre."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-plafond-sous-le-seuil-de-magnification.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique.md",
+  "verdict": "faible",
+  "phrase": "Rapprochement de vocabulaire (plafond, mesure). Dans la note, ce sont les mesures de rang qui saturent sur des objets simples, et la géométrie métrique les remplace ; dans le blocage, c'est le budget nN des tests qui plafonne le transfert sous N^(1+ε). La note ne fournit ni lemme contre des tests plus grands ni amplificateur moins exigeant."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-somme-signee-sans-annulation.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-compter-sur-le-cercle-est-difficile.md",
+  "verdict": "faible",
+  "phrase": "La note obtient une valeur exacte en combinant des comptes mesurés à plusieurs écarts, puis en extrapolant à l'écart zéro. Le blocage demande de borner une somme signée imposée ; l'interpolation ne fournit ni appariement ni symétrie qui force la compensation."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-borne-a-toute-longueur.md",
+  "note": "2 - Constatations du laboratoire/2026-11-28-deux-minima-sur-base-2cnf-minimale.md",
+  "verdict": "faible",
+  "phrase": "La note compte les clauses de largeur quatre nécessaires dans les réfutations de 2-CNF minimales ; son « Manque » porte sur la longueur de ces réfutations. Rien sur une diagonalisation ni sur la difficulté à chaque longueur."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-borne-a-toute-longueur.md",
+  "note": "4 - Dépôts extérieurs/veille-hirahara-2018.md",
+  "verdict": "evident",
+  "phrase": "Même écart de quantificateurs, posé ailleurs : le théorème 50 de Hirahara exige une heuristique contrôlée à chaque longueur, alors que la conjecture locale du laboratoire ne vaut qu'à certaines longueurs arbitrairement grandes. La note le constate pour la chaîne Gap-MCSP, comme la fiche Liu–Pass (lot 3), sans outil pour forcer l'erreur de l'adversaire à chaque longueur."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-indiscernables-seulement-sans-noms.md",
+  "note": "2 - Constatations du laboratoire/2026-12-01-methode-geometrie-de-la-complexite.md",
+  "verdict": "faible",
+  "phrase": "La note emploie aussi la symétrie, mais celle de l'ensemble des polynômes atteignables (adhérences d'orbites sous le groupe linéaire), pas une restriction aux procédés qui ignorent les noms. Elle ne fournit aucune paire confondue après ajout d'un ordre. [Inférence] La seule prise serait de faire porter la symétrie par la classe plutôt que par le procédé ; la méthode suppose une formulation par orbites que le blocage ne donne pas."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-indiscernables-seulement-sans-noms.md",
+  "note": "3 - Veille OpenAI Math/openai-math-285.md",
+  "verdict": "evident",
+  "phrase": "Même mécanisme que la torsion cachée : sous un masque affine, chaque signe est centré et deux adresses distinctes sont décorrélées, si bien que la variance ne voit rien, alors que la parité de huit adresses fixées, lue par sept portes XOR, sépare les tables masquées. La note le rattache au cycle 9 ; elle illustre la fragilité d'une indiscernabilité locale face à un test qui nomme ses adresses, sans fournir de notion qui y résiste."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-partie-multilineaire.md",
+  "note": "1 - Fiches de fond/15-controles-representation.md",
+  "verdict": "evident",
+  "phrase": "La note calcule le rang de la table à une coupure, mesure qui ne dépend que des valeurs sur {0,1} : c'est le type de mesure que demande le blocage. Elle en montre deux limites : le rang change avec l'ordre de lecture (2 contre 2ᵖ), et il est nul pour une table insatisfiable difficile à construire, d'où son « Manque », une mesure du coût de construction. Le lien est déjà connu : le jet 07 du schéma transportable pose la matrice d'évaluation comme analogue fonctionnel du rang sur coupures et situe la rupture à l'extraction de la composante de degré n, que la note n'aborde pas."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-partie-multilineaire.md",
+  "note": "4 - Dépôts extérieurs/veille-liu-pass-2020.md",
+  "verdict": "faible",
+  "phrase": "La note convertit programmes et circuits et constate que ces simulations ne donnent que des majorations de taille ; son « Manque » est une réduction d'un séparateur de tailles vers un estimateur de description courte. Rien sur une mesure invariante modulo x² − x ni sur les circuits arithmétiques."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-partie-multilineaire.md",
+  "note": "1 - Fiches de fond/21-benchmark-certificats.md",
+  "verdict": "faible",
+  "phrase": "Analogie de forme : deux réponses de même total, comme deux expressions de mêmes valeurs. La fiche exige un certificat plus fin sur des épreuves finies énumérables ; elle ne fournit aucune mesure de complexité qui ne dépende que des valeurs sur {0,1}ⁿ."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-temoin-choisi-par-oracle.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-compter-sur-le-cercle-est-difficile.md",
+  "verdict": "faible",
+  "phrase": "Dans la note, trouver un mot est polynomial par couplage, et c'est le compte qui est difficile ; le blocage porte sur le choix d'un même calcul acceptant d'une machine non déterministe, dont la recherche coûte cher. L'interpolation à l'écart zéro ne donne aucune règle de choix canonique."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-temoin-choisi-par-oracle.md",
+  "note": "1 - Fiches de fond/21-benchmark-certificats.md",
+  "verdict": "faible",
+  "phrase": "La fiche ventile un certificat pour départager deux réponses de même total sur une épreuve finie énumérable. Elle ne propose aucune règle déterministe qui désigne le même témoin à chaque appel."
+ }
+]

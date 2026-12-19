@@ -1,0 +1,3 @@
+215 lignes ; énoncés numérotés couverts 1/1
+ligne 179 ([critères matriciels en base orthonormale]) : code MSC 15A57 inexistant, remplacé par ?
+ligne 194 (Mandelbrot set) : code MSC 37F45 inexistant, remplacé par ?

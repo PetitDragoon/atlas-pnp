@@ -1,0 +1,2 @@
+# Sources primaires
+Le contrôle du passage 49→50 repose sur la décomposition XOR canonique, le transport 6→7 par un arbre et le recensement des 256 positions. Le résultat pour les fonds multivariés laisse 96 incidences ouvertes. Les preuves originales internes établissent aussi la stabilité des translations pour la moyenne des adresses. [Cycle 39](../../05_PROOFS/DRAFTS/CYC-0039.md) · [Audit](../../08_DECISIONS/SESSION_REPORTS/CYC-0039-audit.md) · [Identité de CYC-0034](../../05_PROOFS/DRAFTS/CYC-0034.md)

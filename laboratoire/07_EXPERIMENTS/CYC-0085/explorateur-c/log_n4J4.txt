@@ -1,0 +1,4 @@
+n 4 j 1 etats 64 |E_j| 70
+n 4 j 2 etats 3216 |E_j| 526
+n 4 j 3 etats 159480 |E_j| 3000
+n 4 j 4 etats 0 |E_j| 13624

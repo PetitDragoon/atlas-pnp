@@ -1,0 +1,389 @@
+[
+  {
+    "cas": "recable",
+    "graine": 0,
+    "clauses": 75,
+    "derivations_plantees_base_zero": [
+      [
+        58,
+        14,
+        4
+      ]
+    ],
+    "ancien_trouve_bloc_plante": false,
+    "ancien_autres_blocs": 0,
+    "nouveau_annonces": 1,
+    "nouveau_cibles_exactes": 1,
+    "nouveau_autres_annonces": 0,
+    "support": {
+      "bord_du_bloc": [
+        1,
+        8,
+        14,
+        21,
+        28
+      ],
+      "reglages_sur_cinq_fils": 12,
+      "ports_puis_borne": [
+        1,
+        8,
+        21,
+        28,
+        4
+      ],
+      "reglages_avec_la_liaison": 21,
+      "reglages_avec_le_fil_oublie": 24,
+      "faux_reglages": 3,
+      "premier_faux_reglage": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "cas": "recable",
+    "graine": 1,
+    "clauses": 75,
+    "derivations_plantees_base_zero": [
+      [
+        28,
+        22,
+        5
+      ]
+    ],
+    "ancien_trouve_bloc_plante": false,
+    "ancien_autres_blocs": 0,
+    "nouveau_annonces": 1,
+    "nouveau_cibles_exactes": 1,
+    "nouveau_autres_annonces": 0,
+    "support": {
+      "bord_du_bloc": [
+        3,
+        11,
+        19,
+        22,
+        24
+      ],
+      "reglages_sur_cinq_fils": 12,
+      "ports_puis_borne": [
+        3,
+        11,
+        19,
+        24,
+        5
+      ],
+      "reglages_avec_la_liaison": 21,
+      "reglages_avec_le_fil_oublie": 24,
+      "faux_reglages": 3,
+      "premier_faux_reglage": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "cas": "recable",
+    "graine": 2,
+    "clauses": 75,
+    "derivations_plantees_base_zero": [
+      [
+        35,
+        8,
+        26
+      ]
+    ],
+    "ancien_trouve_bloc_plante": false,
+    "ancien_autres_blocs": 0,
+    "nouveau_annonces": 1,
+    "nouveau_cibles_exactes": 1,
+    "nouveau_autres_annonces": 0,
+    "support": {
+      "bord_du_bloc": [
+        8,
+        17,
+        19,
+        29,
+        33
+      ],
+      "reglages_sur_cinq_fils": 12,
+      "ports_puis_borne": [
+        17,
+        19,
+        29,
+        33,
+        26
+      ],
+      "reglages_avec_la_liaison": 14,
+      "reglages_avec_le_fil_oublie": 24,
+      "faux_reglages": 10,
+      "premier_faux_reglage": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "cas": "recable",
+    "graine": 3,
+    "clauses": 75,
+    "derivations_plantees_base_zero": [
+      [
+        47,
+        2,
+        7
+      ]
+    ],
+    "ancien_trouve_bloc_plante": false,
+    "ancien_autres_blocs": 0,
+    "nouveau_annonces": 1,
+    "nouveau_cibles_exactes": 1,
+    "nouveau_autres_annonces": 0,
+    "support": {
+      "bord_du_bloc": [
+        2,
+        6,
+        12,
+        15,
+        23
+      ],
+      "reglages_sur_cinq_fils": 12,
+      "ports_puis_borne": [
+        6,
+        12,
+        15,
+        23,
+        7
+      ],
+      "reglages_avec_la_liaison": 20,
+      "reglages_avec_le_fil_oublie": 24,
+      "faux_reglages": 4,
+      "premier_faux_reglage": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "cas": "recable",
+    "graine": 128,
+    "clauses": 75,
+    "derivations_plantees_base_zero": [
+      [
+        33,
+        7,
+        1
+      ]
+    ],
+    "ancien_trouve_bloc_plante": false,
+    "ancien_autres_blocs": 0,
+    "nouveau_annonces": 1,
+    "nouveau_cibles_exactes": 1,
+    "nouveau_autres_annonces": 0,
+    "support": {
+      "bord_du_bloc": [
+        7,
+        12,
+        14,
+        23,
+        30
+      ],
+      "reglages_sur_cinq_fils": 12,
+      "ports_puis_borne": [
+        12,
+        14,
+        23,
+        30,
+        1
+      ],
+      "reglages_avec_la_liaison": 15,
+      "reglages_avec_le_fil_oublie": 24,
+      "faux_reglages": 9,
+      "premier_faux_reglage": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "cas": "recable",
+    "graine": 129,
+    "clauses": 75,
+    "derivations_plantees_base_zero": [
+      [
+        19,
+        16,
+        19
+      ]
+    ],
+    "ancien_trouve_bloc_plante": false,
+    "ancien_autres_blocs": 0,
+    "nouveau_annonces": 1,
+    "nouveau_cibles_exactes": 1,
+    "nouveau_autres_annonces": 0,
+    "support": {
+      "bord_du_bloc": [
+        6,
+        14,
+        16,
+        22,
+        26
+      ],
+      "reglages_sur_cinq_fils": 12,
+      "ports_puis_borne": [
+        6,
+        14,
+        22,
+        26,
+        19
+      ],
+      "reglages_avec_la_liaison": 16,
+      "reglages_avec_le_fil_oublie": 24,
+      "faux_reglages": 8,
+      "premier_faux_reglage": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "cas": "leurre",
+    "graine": 0,
+    "clauses": 65,
+    "derivations_plantees_base_zero": [
+      [
+        58,
+        20,
+        2
+      ]
+    ],
+    "ancien_trouve_bloc_plante": false,
+    "ancien_autres_blocs": 0,
+    "nouveau_annonces": 0,
+    "nouveau_cibles_exactes": 0,
+    "nouveau_autres_annonces": 0
+  },
+  {
+    "cas": "leurre",
+    "graine": 1,
+    "clauses": 65,
+    "derivations_plantees_base_zero": [
+      [
+        28,
+        12,
+        4
+      ]
+    ],
+    "ancien_trouve_bloc_plante": false,
+    "ancien_autres_blocs": 0,
+    "nouveau_annonces": 0,
+    "nouveau_cibles_exactes": 0,
+    "nouveau_autres_annonces": 0
+  },
+  {
+    "cas": "intact",
+    "graine": 0,
+    "clauses": 74,
+    "derivations_plantees_base_zero": [],
+    "ancien_trouve_bloc_plante": true,
+    "ancien_autres_blocs": 0,
+    "nouveau_annonces": 0,
+    "nouveau_cibles_exactes": 0,
+    "nouveau_autres_annonces": 0
+  },
+  {
+    "cas": "deux_liaisons",
+    "graine": 0,
+    "clauses": 76,
+    "derivations_plantees_base_zero": [
+      [
+        41,
+        14,
+        24
+      ],
+      [
+        54,
+        2,
+        12
+      ]
+    ],
+    "ancien_trouve_bloc_plante": false,
+    "ancien_autres_blocs": 0,
+    "nouveau_annonces": 0,
+    "nouveau_cibles_exactes": 0,
+    "nouveau_autres_annonces": 0
+  },
+  {
+    "cas": "nomme",
+    "clauses": 75,
+    "ports_puis_borne": [
+      1,
+      2,
+      3,
+      4,
+      11
+    ],
+    "variable_derivee": 5,
+    "clause_ajoutee": [
+      5,
+      11
+    ],
+    "reglages_globaux_exacts": [
+      [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "reglages_globaux_avec_le_fil_oublie": 5,
+    "faux_reglages_globaux": [
+      [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    ]
+  }
+]

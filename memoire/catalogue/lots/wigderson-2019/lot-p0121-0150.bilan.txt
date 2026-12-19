@@ -1,0 +1,3 @@
+126 lignes ; énoncés numérotés couverts 16/16
+ligne 2 : 10 cellules, écartée
+ligne 27 (real-time Turing machine) : code MSC 68Q05 inexistant, remplacé par ?

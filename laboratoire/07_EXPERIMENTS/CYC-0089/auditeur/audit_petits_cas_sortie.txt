@@ -1,0 +1,24 @@
+A1. Certificats du théorème 9
+  (2, 3, 2) : 8 étiquettes dans B', 0 arc vers l'avant
+  (2, 4, 3) : 10 étiquettes dans B', 0 arc vers l'avant
+  (3, 2, 2) : 8 étiquettes dans B', 0 arc vers l'avant
+  (3,2,2) version 1 : 11 arcs vers l'avant
+  ordre v2 == inverse exact de v1 ? False
+  inverse de v1 sans arc vers l'avant ? True ; même ensemble ? True
+A2. Majorations par cliques (proposition 8), rangs exacts
+  (2,3,2) : 8 parties, admissible, rang Q/F2/F3 = 8/8/8
+  (2,4,3) : 10 parties, admissible, rang Q/F2/F3 = 10/10/10
+  (3,2,2) : 9 parties (paires non ordonnées), admissible, rang Q/F2/F5 = 9/9/9
+  c(2,Q,Q) <= 1 pour Q = 1..4 (une clique, rang 1 sur Q et F2)
+A3. Théorème 7 (R = 1)
+  7 couples (r,Q) : rang(I - V0) = N(N-1)/2 sur Q et F2, ensemble acyclique de même taille
+A4. Proposition 10 (i), (ii) : construction explicite contre formule spectrale
+  60 cas ((2,2),(2,3),(3,2) ; Q, F3, F5 ; degrés 0..Q) : admissible et rang = formule
+A5. Proposition 10 (iii) sur F_p
+  F_3, f = X + 1, R = 2, Q = 6 : A_f = [0, 1, 6], pairs = [0, 6] (borne annoncée R - 1 = 1)
+  rang sur F_3 de I - V0 f(W0) (formule (i)) : 1908 ; meilleure fenêtre de 2 entiers : 1423
+A6. Théorème 3 : |S_H| = D rho et croissance de H(a) le long des arcs
+  36 triplets (r <= 5, Q <= 4, D <= 70000) : |S_H| = D rho exact, S_H dans B', croissance
+A7. Plus grand ensemble acyclique de G_2 pour (3,2,2), par recherche exhaustive
+  |B'| = 36, plus grand sous-ensemble induit acyclique = 8
+FIN : tous les contrôles de l'auditeur (petits cas) passent

@@ -1,0 +1,11 @@
+{
+  "pertinence": "Un témoin de grande incidence oblige à quantifier la masse des exceptions dans la boule de Gap-MCSP.",
+  "nouveaute": "Traiter simultanément toutes les étiquettes et polarités des contrôles, et leurs incidences sur les triples.",
+  "faisabilite": "Les restrictions donnent un budget à réutiliser dans un codage décodable des sources.",
+  "verifiabilite": "Contre-épreuve sur 128 corrections impaires, contrôle des incidences et collisions du codage sur de petits cubes.",
+  "progres_attendu": "Borne cumulative avec dénominateur V_M au rayon prescrit, reste identifié.",
+  "temoin_de_progres": "Injection sur des fonctions distinctes ou contre-exemple fini à son décodage.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations indépendantes et cinq rôles de confrontation, rédaction, expérience et revue selon le protocole. Un contradicteur préliminaire a été mandaté avant la création de ce cycle et est compté à part."
+}

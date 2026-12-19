@@ -1,0 +1,241 @@
+{
+ "source": "van Frankenhuijsen 2008",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/van Frankenhuijsen - Riemann Hypothesis for function fields (2008).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée une fois (après le premier audit)",
+ "lignes": [
+  {
+   "Outil": "[relèvement d’une identité de trace en caractéristique zéro]",
+   "Page": "7",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 7 : relèvement de P en P̃ sur un corps de nombres, réduction des racines modulo un idéal premier au-dessus de p, racines distinctes, puis Lemma 2.4 en caractéristique zéro."
+  },
+  {
+   "Outil": "Mellin transform (generating function)",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 2 : MN_C(s) = Σ N_C(n) q^{-ns}, appelée transformée de Mellin (fonction génératrice)."
+  },
+  {
+   "Outil": "Theorem 2.10",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au Theorem 2.10 : transformée par intégration contre χ_v(ηξ), inversion f(ξ) = F_vF_v f(−ξ) avec la mesure choisie, pour f continue intégrable de transformée intégrable."
+  },
+  {
+   "Outil": "Definition 2.23",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la Definition 2.23 et au paragraphe suivant : D + (α) décrit la classe, même degré par la Remark 2.19."
+  },
+  {
+   "Outil": "Remark 2.19",
+   "Page": "13",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La remarque renvoie à deux références pour |α| = 1 et dit qu'une fonction a autant de zéros que de pôles ; reformulation par le degré nul fidèle (via |a| = q^{-deg})."
+  },
+  {
+   "Outil": "field of constants",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 5 : corps des constantes = clôture algébrique de F_p dans K, supposé égal à F_q."
+  },
+  {
+   "Outil": "Remark 4.1",
+   "Page": "25",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la Remark 4.1 (action de q sur A/K* via A*/K*, action de R>0 pour Q, décalage sur la droite réelle d'après Deninger) ; c'est une remarque d'analogie et de motivation, pas un outil."
+  },
+  {
+   "Outil": "Constant Field Extensions",
+   "Page": "16",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 16 : K_n = K[X]/(m) avec m irréductible de degré n sur F_q, fonction zêta (2.20) sans le facteur q^{(g−1)s}."
+  },
+  {
+   "Outil": "Lemma 2.4",
+   "Page": "7",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au Lemma 2.4 : somme a_i^k / m'(a_i) nulle pour 0 ≤ k ≤ d−2 et égale à 1 pour k = d−1, polynôme unitaire complexe sans racine multiple."
+  },
+  {
+   "Outil": "Frobenius flow",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 5 : φ_q élève chaque coordonnée à la puissance q et définit un système dynamique discret sur C(F̄_p), dont les orbites donnent les valuations."
+  },
+  {
+   "Outil": "[formule explicite pour la courbe]",
+   "Page": "25",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la formule de ψ_C(x) page 25 : somme sur les pôles moins somme sur les zéros, termes x^ρ/ρ, log x et constantes ; seul le facteur 1/log q n'est pas mentionné."
+  },
+  {
+   "Outil": "Lemma 3.1",
+   "Page": "19",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au Lemma 3.1 : si pour tout ε il existe m avec |N_C(nm) − q^{nm} − 1| ≤ B q^{nm(1/2+ε)} pour tout n, alors l'hypothèse de Riemann vaut."
+  },
+  {
+   "Outil": "[espaces à pôle unique et bornes de dimension] (3.4)–(3.5)",
+   "Page": "20",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (3.4)–(3.5) : m+1−g ≤ l_m ≤ m+1 et l_m = m+1−g pour m > 2g−2. Défaut hors grille : le champ Famille vaut « pointPLACEHOLDER », valeur de remplissage non résolue."
+  },
+  {
+   "Outil": "Theorem 2.8",
+   "Page": "8",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Énoncé fidèle au Theorem 2.8 (K_v^+ est son propre groupe de caractères via η ↦ χ_v(η·)), mais l'hypothèse « extension finie séparable du corps rationnel » est ambiguë : la page parle d'une extension de F_q(T), pas de Q."
+  },
+  {
+   "Outil": "group of ideles",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 14 : idèles à composantes non nulles, unités presque partout, A*_0 = noyau de la norme, mesure produit donnant la mesure 1 à ∏ O_v*."
+  },
+  {
+   "Outil": "[critères de comptage pour la courbe]",
+   "Page": "26",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la Table 4.1 : HR équivaut à N_C(n) = q^n + O(q^{n/2}) et à ψ_C(x) = q^{[log_q x]}/(1−q^{-1}) + O(x^{1/2+ε})."
+  },
+  {
+   "Outil": "principal divisor",
+   "Page": "13",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 13 : (α) = Σ v(α) v pour α ∈ K*."
+  },
+  {
+   "Outil": "[générateur infinitésimal des translations]",
+   "Page": "26",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 26 (le générateur infinitésimal du décalage est la dérivation, motivation pour chercher des fonctions s'annulant aux premiers) ; fait standard cité comme motivation."
+  },
+  {
+   "Outil": "prime counting function",
+   "Page": "25",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 25 : ψ(x) = Σ_{p^k ≤ x} log p et ψ_C(x) = Σ_{n ≤ log_q x} N_C(n) = Σ_{k deg v ≤ log_q x} deg v."
+  },
+  {
+   "Outil": "two-variable zeta function",
+   "Page": "18",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la page 18 : ζ_C(s,t) pondère le degré par q^{-ns} et la dimension par q^{t l(D)}, série convergente pour Re t < Re s < 0."
+  }
+ ],
+ "compte": {
+  "juste": 19,
+  "imprécise": 1,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 2,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

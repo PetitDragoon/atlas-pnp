@@ -1,0 +1,19 @@
+103 lignes ; énoncés numérotés couverts 22/22
+ligne 2 (Definition 1.1 (Arithmetic circuits)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 3 (bounded depth circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 4 (degree of a gate) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 5 ([représentation d’un polynôme par une formule]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 8 (Remark 1.1) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 31 (ΣΠΣ circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 33 (ΣΠΣΠ circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 36 (multilinear circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 37 (syntactically multilinear circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 50 (homogeneous circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 51 (Definition 2.1 (Universal circuits)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 52 (normal-homogenous-form) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 53 (Theorem 2.1) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 54 ([graphe universel à arêtes commandées]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 59 (product-height) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 69 (bounded-coefficients circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 86 (division gates) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 100 (skeleton) : code MSC 68Q05 inexistant, remplacé par ?

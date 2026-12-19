@@ -1,0 +1,10 @@
+{
+  "pertinence": "Établir une borne sur le coût d’un comptage exact avec un arbre fourni contrôle une étape identifiée de la carte clauses et parités.",
+  "nouveaute": "Incertaine. Rechercher l’antériorité dans les décompositions de codes avant toute qualification de nouveauté.",
+  "faisabilite": "La compatibilité entre deux espaces est connue. Le coût et les multiplicités de la fusion sur un arbre restent à démontrer.",
+  "verifiabilite": "Comparer les tables à l’énumération, y compris les instances incompatibles et les paramètres libres invisibles. Donner ensuite l’invariant pour toute taille.",
+  "progres_attendu": "Passer du lemme de comptage à deux événements du cycle de réception à une récurrence précise, ou isoler une fusion que réfute un témoin.",
+  "temoin_de_progres": "Un invariant accompagné d’une dérivation et de contrôles adverses, ou un contre-exemple reproductible à une étape nommée.",
+  "plafond_appels": 6,
+  "niveau_vise": 4
+}

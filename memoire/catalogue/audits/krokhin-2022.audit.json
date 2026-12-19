@@ -1,0 +1,181 @@
+{
+ "source": "Krokhin 2022",
+ "fichier": "bibliotheque/05-contraintes-et-promesses/2208.13538v1.pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée (après l'audit du premier lot)",
+ "lignes": [
+  {
+   "Outil": "Example 5.8",
+   "Page": "24",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "c = C(k, ⌊k/2⌋) − 1 pour k ≥ 4 par itération du graphe des arcs, et 2k − 1 pour k = 3, 4, 5 : conformes."
+  },
+  {
+   "Outil": "Example 2.5 (Promise 1-in-3-Sat)",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "PCSP(T, H₂) polynomial alors que CSP(T) et CSP(H₂) sont NP-difficiles : conforme."
+  },
+  {
+   "Outil": "[coïncidence du PCSP et du CSP à cibles identiques]",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Première observation de la page 2 : conforme."
+  },
+  {
+   "Outil": "[dichotomie des PCSP booléens symétriques]",
+   "Page": "25",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Premier point de la section 5.3 : les PCSP booléens symétriques non polynomiaux sont NP-difficiles : conforme."
+  },
+  {
+   "Outil": "[représentation des PCSP par des graphes orientés]",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Fin de l'exemple 2.7 : tout PCSP équivaut à un PCSP(G, H) sur des graphes orientés : conforme."
+  },
+  {
+   "Outil": "Definition 2.16",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Préservation de l'arité et des mineures, minions sur des paires d'ensembles différentes : conformes."
+  },
+  {
+   "Outil": "Definition 2.14",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Mineure par une application π : [m] → [n], identification, permutation et variables fictives : conformes."
+  },
+  {
+   "Outil": "[arrondi par polymorphismes]",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Première des trois manières d'utiliser les polymorphismes (relaxer, résoudre, arrondir) : conforme."
+  },
+  {
+   "Outil": "Theorem 3.3",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "AIP résout le PCSP ssi fonctions alternantes de toute arité impaire ssi homomorphisme depuis le minion affine : conforme."
+  },
+  {
+   "Outil": "Example 2.19",
+   "Page": "11",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Les trois identités de la quasi-unanimité faible, satisfaites dans Pol(K₃, K₆), non satisfaites dans Pol(H₂, H_k) : conforme."
+  },
+  {
+   "Outil": "Example 5.6",
+   "Page": "24",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "PCSP(H_k, H_c) NP-difficile pour 2 ≤ k ≤ c et preuve de Wrochna par (d, r)-homomorphisme vers les projections : conforme, formulation un peu vague."
+  },
+  {
+   "Outil": "Definition 2.1",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Structure relationnelle, finitude et similarité : conformes."
+  },
+  {
+   "Outil": "arc-graph",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sommets = arcs, arêtes = chemins de longueur 2 : conforme."
+  },
+  {
+   "Outil": "alternating",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Symétrie de parité (5) et loi d'annulation (6) décrites en mots : conformes."
+  },
+  {
+   "Outil": "Example 2.21 (3- vs 5-colouring)",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Réduction de PCSP(H₂, H₂₇₄₈₀) à PCSP(K₃, K₅) et origine du nombre 27 480 (note 4) : conformes."
+  },
+  {
+   "Outil": "smooth digraph",
+   "Page": "25",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Ni source ni puits : conforme."
+  },
+  {
+   "Outil": "Example 3.1",
+   "Page": "13",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Structure sandwich sur Z conforme ; la ligne relève à raison que l'application décrite (négatifs vers 0, le reste vers 1) envoie (1,0,0) sur (1,1,1) : coquille de la source."
+  },
+  {
+   "Outil": "k-reduction",
+   "Page": "19",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Copies de B^{F_K} pour |K| ≤ k et identification par restriction : conformes."
+  },
+  {
+   "Outil": "essential arity",
+   "Page": "20",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Coordonnée essentielle et arité essentielle : conformes."
+  },
+  {
+   "Outil": "induced substructure",
+   "Page": "19",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "I[K] obtenu en retirant les tuples hors de K : conforme."
+  }
+ ],
+ "compte": {
+  "juste": 20,
+  "imprécise": 0,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "total": 20,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

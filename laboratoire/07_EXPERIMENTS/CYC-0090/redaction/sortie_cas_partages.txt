@@ -1,0 +1,9 @@
+S1op (a v b v c)(~c v d v e) : identité à 3 termes sur les 32 points : True ; termes élémentaires réels : True ; inclusion-exclusion : 3 termes non nuls
+   contraction de rang >= 3 : variables gardées ('a', 'b', 'c'), poids {'d': (1, 0), 'e': (1, 'i')}, valeurs ['0j', '(1+1j)', '(1+1j)', '(1+1j)', '1j', '1j', '1j', '1j'] => R >= 3, donc R = 3
+S2 (a v b v c)(c v d) : identité à 3 termes sur les 16 points : True ; termes élémentaires réels : True ; inclusion-exclusion : 4 termes non nuls
+   contraction de rang >= 3 : variables gardées ('a', 'b', 'c'), poids {'d': (1, 1)}, valeurs ['0', '1', '1', '1', '2', '2', '2', '2'] => R >= 3, donc R = 3
+S2op (a v b v c)(~c v d) : identité à 3 termes sur les 16 points : True ; termes élémentaires réels : True ; inclusion-exclusion : 3 termes non nuls
+   contraction de rang >= 3 : variables gardées ('a', 'b', 'c'), poids {'d': (1, 'i')}, valeurs ['0j', '(1+1j)', '(1+1j)', '(1+1j)', '1j', '1j', '1j', '1j'] => R >= 3, donc R = 3
+S3 (a v b v c)(b v c v d) : identité à 3 termes sur les 16 points : True ; termes élémentaires réels : True ; inclusion-exclusion : 4 termes non nuls
+   contraction de rang >= 3 : variables gardées ('a', 'b', 'c'), poids {'d': (1, 1)}, valeurs ['0', '1', '2', '2', '2', '2', '2', '2'] => R >= 3, donc R = 3
+python3 -B cas_partages.py  18.97s user 0.12s system 99% cpu 19.205 total

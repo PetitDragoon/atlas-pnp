@@ -1,0 +1,15 @@
+122 lignes ; énoncés numérotés couverts 4/4
+ligne 2 (⊕-BP) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 3 (read-once ⊕-BP) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 4 (oblivious read-once ⊕-BP) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 19 (replication number) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 25 ([calcul sur une entrée partielle]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 27 (size of a branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 62 (works in time T) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 65 ([temps sémantique non déterministe]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 66 (syntactic) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 67 ([programme de branchement non déterministe sur un domaine fini]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 75 ([temps compté sur les variables du vecteur]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 80 ([restriction à une matrice de contrôle fixée]) : type « réduction » hors liste
+ligne 106 (weakly read-once programs) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 107 (syntactic read-k program) : code MSC 68Q05 inexistant, remplacé par ?

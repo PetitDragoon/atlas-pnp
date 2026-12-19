@@ -1,0 +1,15 @@
+{
+  "famille": "370",
+  "modele_demande": "gpt-6.2-astra",
+  "effort_demande": "ultra",
+  "execution": "agent du chat",
+  "session": "/root/famille370",
+  "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "etat": "fiche déposée",
+  "usage": null,
+  "consigne_sha256": "3b2dfd9d7556ec9f9a7b396811e59dfde5bf7b9ec593c4e1983292fbc2995c4d",
+  "debut_epoch": 1795889035.502955,
+  "paquet_agent_sha256": "2ce4819e07c45bde56186e3cc583d10d5c8b3145f050a75dc82e93571d482649",
+  "fiche_sha256": "a11ec967ee244b87403a65f72d27f808583df0d5f75e4d7ee9e804fca0b9e9de",
+  "duree_observee_s": 114
+}

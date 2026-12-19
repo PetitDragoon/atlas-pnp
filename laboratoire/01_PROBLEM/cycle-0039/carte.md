@@ -1,0 +1,2 @@
+# Obligations
+Contrôler l’effectif en fonctions, les parités du représentant et le facteur 8V. Distinguer la sélection par le majorant K de la sélection par la vraie valeur |C|. Tester une borne de population globale, une compensation signée ou la vérification d'un panel complet de classes avec une majoration du reste au vrai rayon. Chercher une obstruction aux arguments par symétrie et confronter la largeur de l'intervalle nouveau à la largeur déjà acquise. Ne pas extrapoler le signe observé à quatre entrées.

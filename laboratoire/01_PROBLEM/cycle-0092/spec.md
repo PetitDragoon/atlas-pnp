@@ -1,0 +1,7 @@
+# CYC-0092 · CLIQUE à budget de négations fixé
+
+Quelle borne de taille donnent respectivement A-380 de pequalnp.com (unités L-clb-470 et L-clb-477) et le rapport TR26-354 de Gülce Kardeş pour le même problème de décision ? Quelle contribution attribuer à A-380 relativement à ce rapport et aux autres antécédents identifiés ?
+
+Comparer la taille minimale d'un circuit à une sortie, ET/OU à deux entrées et NON à une entrée, à partage libre, qui décide l'existence d'une clique de taille k sur v sommets avec au plus T portes NON. Le nombre de bits d'entrée est v(v−1)/2. Préciser le traitement des constantes et du câblage, les conventions de taille et les changements éventuels du nombre de portes. Relever les hypothèses, arrondis, quantificateurs et dates des sources.
+
+Sur des triplets (v,k,T) exactement identiques, établir ce qui découle directement de chaque texte et ce qui exige une démonstration supplémentaire, avec son coût. Couvrir les tailles pertinentes de clique des deux énoncés. Distinguer une borne pour chaque puissance et une même famille pour toutes les puissances, les longueurs témoins et toutes les longueurs assez grandes. Un résultat conditionnel, une absence d'implication établie ou une différence de formalisme doit être signalé à sa portée exacte. Livrables attendus : tableau commun, preuve ou obstruction à chaque comparaison, petit contrôle reproductible et conclusion bibliographique dont le périmètre est explicite. L'originalité mondiale ne se déduit pas de la comparaison de deux textes.

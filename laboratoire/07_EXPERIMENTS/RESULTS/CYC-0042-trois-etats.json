@@ -1,0 +1,76 @@
+[
+  {
+    "ordre": 1,
+    "periode": 6,
+    "sites": 432,
+    "liaisons": 864,
+    "tailles_des_supports": {
+      "1": 430,
+      "2": 2
+    },
+    "monomes": 1,
+    "coefficients": [
+      1
+    ]
+  },
+  {
+    "ordre": 2,
+    "periode": 8,
+    "sites": 1024,
+    "liaisons": 2048,
+    "tailles_des_supports": {
+      "1": 1012,
+      "2": 8,
+      "3": 4
+    },
+    "monomes": 2,
+    "coefficients": [
+      1
+    ]
+  },
+  {
+    "ordre": 3,
+    "periode": 10,
+    "sites": 2000,
+    "liaisons": 4000,
+    "tailles_des_supports": {
+      "1": 1970,
+      "2": 18,
+      "3": 12
+    },
+    "monomes": 6,
+    "coefficients": [
+      1
+    ]
+  },
+  {
+    "ordre": 4,
+    "periode": 12,
+    "sites": 3456,
+    "liaisons": 6912,
+    "tailles_des_supports": {
+      "1": 3400,
+      "2": 32,
+      "3": 24
+    },
+    "monomes": 24,
+    "coefficients": [
+      1
+    ]
+  },
+  {
+    "ordre": 5,
+    "periode": 14,
+    "sites": 5488,
+    "liaisons": 10976,
+    "tailles_des_supports": {
+      "1": 5398,
+      "2": 50,
+      "3": 40
+    },
+    "monomes": 120,
+    "coefficients": [
+      1
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+56 lignes ; énoncés numérotés couverts 22/22
+ligne 3 (Definition 25.1 (Low arity depth-4 circuits)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 12 (Definition 26.1) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 24 (Definition 26.6) : code MSC 68Q05 inexistant, remplacé par ?

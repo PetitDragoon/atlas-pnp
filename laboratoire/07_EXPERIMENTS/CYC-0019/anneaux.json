@@ -1,0 +1,7494 @@
+{
+  "dimacs": "anneau-disperse.cnf",
+  "sha256": "fcf72c400bf993e13cc842f94a4583dbe0d43c6d8fda834ca6c3ce311f013ffe",
+  "releves": [
+    {
+      "n": 3,
+      "r": 3,
+      "famille": "uniforme",
+      "presentation": "I",
+      "clauses": 140,
+      "feuilles": 49,
+      "methode_arbre": "degre",
+      "bord": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pas": [
+        1
+      ],
+      "paires_privees_signees_repetees": 3,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 16,
+      "mots_admis": 12,
+      "appels_dpll": {
+        "bloc_brut": 16,
+        "portes": 16,
+        "racine": 1
+      },
+      "inventaire_prive": {
+        "affectations_non_vides": 19682,
+        "autarcies_signees": [
+          [
+            -11,
+            -12,
+            -13
+          ],
+          [
+            11,
+            12,
+            13
+          ]
+        ]
+      },
+      "domaine_fourni": {
+        "domaine": [
+          11,
+          12,
+          13
+        ],
+        "vrais": [
+          11,
+          12,
+          13
+        ],
+        "retraits": 30,
+        "statut": "affine",
+        "tables": 4,
+        "parites_retenues": 2,
+        "branches": [
+          [
+            [
+              [
+                1,
+                2,
+                3
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                4
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 237,
+        "traitements": {
+          "brut": {
+            "clauses": 49,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 237,
+              "pivot": 5,
+              "positive": [
+                -9,
+                3,
+                5
+              ],
+              "negative": [
+                -13,
+                -5,
+                11
+              ],
+              "resolvante": [
+                -13,
+                -9,
+                3,
+                11
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 49,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 237,
+              "pivot": 5,
+              "positive": [
+                -9,
+                3,
+                5
+              ],
+              "negative": [
+                -13,
+                -5,
+                11
+              ],
+              "resolvante": [
+                -13,
+                -9,
+                3,
+                11
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 19,
+            "certificats": [
+              {
+                "methode": "composante",
+                "domaine": [
+                  11,
+                  12,
+                  13
+                ],
+                "vrais": [
+                  11,
+                  12,
+                  13
+                ],
+                "retraits": 30
+              }
+            ],
+            "statut": "affine",
+            "tables": 4,
+            "parites_retenues": 2,
+            "branches": [
+              [
+                [
+                  [
+                    1,
+                    2,
+                    3
+                  ],
+                  0
+                ]
+              ],
+              [
+                [
+                  [
+                    4
+                  ],
+                  1
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "racine": {
+        "noeud": 278,
+        "traitements": {
+          "brut": {
+            "clauses": 140,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 278,
+              "pivot": 1,
+              "positive": [
+                -13,
+                1,
+                11
+              ],
+              "negative": [
+                -2,
+                -1,
+                8
+              ],
+              "resolvante": [
+                -13,
+                -2,
+                8,
+                11
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 48,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  4,
+                  14
+                ],
+                "vrais": [
+                  4,
+                  14
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  15,
+                  16
+                ],
+                "vrais": [
+                  15,
+                  16
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  17,
+                  18
+                ],
+                "vrais": [
+                  17,
+                  18
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  19,
+                  20
+                ],
+                "vrais": [
+                  19,
+                  20
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  21,
+                  22
+                ],
+                "vrais": [
+                  21,
+                  22
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  23
+                ],
+                "vrais": [
+                  23
+                ],
+                "retraits": 3
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 278,
+              "pivot": 1,
+              "positive": [
+                -13,
+                1,
+                11
+              ],
+              "negative": [
+                -2,
+                -1,
+                8
+              ],
+              "resolvante": [
+                -13,
+                -2,
+                8,
+                11
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 21,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  4,
+                  14
+                ],
+                "vrais": [
+                  4,
+                  14
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  15,
+                  16
+                ],
+                "vrais": [
+                  15,
+                  16
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  17,
+                  18
+                ],
+                "vrais": [
+                  17,
+                  18
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  19,
+                  20
+                ],
+                "vrais": [
+                  19,
+                  20
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  21,
+                  22
+                ],
+                "vrais": [
+                  21,
+                  22
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  23
+                ],
+                "vrais": [
+                  23
+                ],
+                "retraits": 3
+              },
+              {
+                "methode": "composante",
+                "domaine": [
+                  11,
+                  12,
+                  13
+                ],
+                "vrais": [
+                  11,
+                  12,
+                  13
+                ],
+                "retraits": 27
+              }
+            ],
+            "statut": "affine",
+            "tables": 9,
+            "parites_retenues": 2,
+            "branches": [
+              []
+            ],
+            "mot_vide_accepte": true
+          }
+        }
+      }
+    },
+    {
+      "n": 3,
+      "r": 3,
+      "famille": "uniforme",
+      "presentation": "R",
+      "clauses": 140,
+      "feuilles": 49,
+      "methode_arbre": "degre",
+      "bord": [
+        16,
+        2,
+        20,
+        11
+      ],
+      "pas": [
+        1
+      ],
+      "paires_privees_signees_repetees": 3,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 16,
+      "mots_admis": 12,
+      "appels_dpll": {
+        "bloc_brut": 16,
+        "portes": 16,
+        "racine": 1
+      },
+      "inventaire_prive": {
+        "affectations_non_vides": 19682,
+        "autarcies_signees": [
+          [
+            -9,
+            -12,
+            -17
+          ],
+          [
+            9,
+            12,
+            17
+          ]
+        ]
+      },
+      "domaine_fourni": {
+        "domaine": [
+          9,
+          12,
+          17
+        ],
+        "vrais": [
+          9,
+          12,
+          17
+        ],
+        "retraits": 30,
+        "statut": "affine",
+        "tables": 4,
+        "parites_retenues": 2,
+        "branches": [
+          [
+            [
+              [
+                2,
+                16,
+                20
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                11
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 216,
+        "traitements": {
+          "brut": {
+            "clauses": 49,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 216,
+              "pivot": 5,
+              "positive": [
+                -17,
+                5,
+                9
+              ],
+              "negative": [
+                -5,
+                15,
+                20
+              ],
+              "resolvante": [
+                -17,
+                9,
+                15,
+                20
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 49,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 216,
+              "pivot": 5,
+              "positive": [
+                -17,
+                5,
+                9
+              ],
+              "negative": [
+                -5,
+                15,
+                20
+              ],
+              "resolvante": [
+                -17,
+                9,
+                15,
+                20
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 19,
+            "certificats": [
+              {
+                "methode": "composante",
+                "domaine": [
+                  9,
+                  12,
+                  17
+                ],
+                "vrais": [
+                  9,
+                  12,
+                  17
+                ],
+                "retraits": 30
+              }
+            ],
+            "statut": "affine",
+            "tables": 4,
+            "parites_retenues": 2,
+            "branches": [
+              [
+                [
+                  [
+                    2,
+                    16,
+                    20
+                  ],
+                  0
+                ]
+              ],
+              [
+                [
+                  [
+                    11
+                  ],
+                  1
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "racine": {
+        "noeud": 278,
+        "traitements": {
+          "brut": {
+            "clauses": 140,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 278,
+              "pivot": 2,
+              "positive": [
+                -17,
+                2,
+                9
+              ],
+              "negative": [
+                -16,
+                -2,
+                14
+              ],
+              "resolvante": [
+                -17,
+                -16,
+                9,
+                14
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 48,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  1,
+                  11
+                ],
+                "vrais": [
+                  1,
+                  11
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  4
+                ],
+                "vrais": [
+                  3,
+                  4
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  6,
+                  7
+                ],
+                "vrais": [
+                  6,
+                  7
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  10,
+                  13
+                ],
+                "vrais": [
+                  10,
+                  13
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  21,
+                  22
+                ],
+                "vrais": [
+                  21,
+                  22
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  23
+                ],
+                "vrais": [
+                  23
+                ],
+                "retraits": 3
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 278,
+              "pivot": 2,
+              "positive": [
+                -17,
+                2,
+                9
+              ],
+              "negative": [
+                -16,
+                -2,
+                14
+              ],
+              "resolvante": [
+                -17,
+                -16,
+                9,
+                14
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 21,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  1,
+                  11
+                ],
+                "vrais": [
+                  1,
+                  11
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  4
+                ],
+                "vrais": [
+                  3,
+                  4
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  6,
+                  7
+                ],
+                "vrais": [
+                  6,
+                  7
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  10,
+                  13
+                ],
+                "vrais": [
+                  10,
+                  13
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  21,
+                  22
+                ],
+                "vrais": [
+                  21,
+                  22
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  23
+                ],
+                "vrais": [
+                  23
+                ],
+                "retraits": 3
+              },
+              {
+                "methode": "composante",
+                "domaine": [
+                  9,
+                  12,
+                  17
+                ],
+                "vrais": [
+                  9,
+                  12,
+                  17
+                ],
+                "retraits": 27
+              }
+            ],
+            "statut": "affine",
+            "tables": 9,
+            "parites_retenues": 2,
+            "branches": [
+              []
+            ],
+            "mot_vide_accepte": true
+          }
+        }
+      }
+    },
+    {
+      "n": 3,
+      "r": 11,
+      "famille": "dispersé",
+      "presentation": "I",
+      "clauses": 360,
+      "feuilles": 129,
+      "methode_arbre": "degre",
+      "bord": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paires_privees_signees_repetees": 0,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 16,
+      "mots_admis": 12,
+      "appels_dpll": {
+        "bloc_brut": 16,
+        "portes": 16,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "vrais": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "retraits": 110,
+        "statut": "affine",
+        "tables": 4,
+        "parites_retenues": 2,
+        "branches": [
+          [
+            [
+              [
+                1,
+                2,
+                3
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                4
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 639,
+        "traitements": {
+          "brut": {
+            "clauses": 129,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 639,
+              "pivot": 5,
+              "positive": [
+                -9,
+                3,
+                5
+              ],
+              "negative": [
+                -21,
+                -5,
+                15
+              ],
+              "resolvante": [
+                -21,
+                -9,
+                3,
+                15
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 129,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 639,
+              "pivot": 5,
+              "positive": [
+                -9,
+                3,
+                5
+              ],
+              "negative": [
+                -21,
+                -5,
+                15
+              ],
+              "resolvante": [
+                -21,
+                -9,
+                3,
+                15
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 129,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 639,
+              "pivot": 5,
+              "positive": [
+                -9,
+                3,
+                5
+              ],
+              "negative": [
+                -21,
+                -5,
+                15
+              ],
+              "resolvante": [
+                -21,
+                -9,
+                3,
+                15
+              ]
+            }
+          }
+        }
+      },
+      "racine": {
+        "noeud": 718,
+        "traitements": {
+          "brut": {
+            "clauses": 360,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 718,
+              "pivot": 1,
+              "positive": [
+                -21,
+                1,
+                11
+              ],
+              "negative": [
+                -2,
+                -1,
+                8
+              ],
+              "resolvante": [
+                -21,
+                -2,
+                8,
+                11
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 120,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  4,
+                  22
+                ],
+                "vrais": [
+                  4,
+                  22
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  23,
+                  24
+                ],
+                "vrais": [
+                  23,
+                  24
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  26
+                ],
+                "vrais": [
+                  25,
+                  26
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  27,
+                  28
+                ],
+                "vrais": [
+                  27,
+                  28
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  30
+                ],
+                "vrais": [
+                  29,
+                  30
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  31,
+                  32
+                ],
+                "vrais": [
+                  31,
+                  32
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  37,
+                  38
+                ],
+                "vrais": [
+                  37,
+                  38
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  39
+                ],
+                "vrais": [
+                  39
+                ],
+                "retraits": 3
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 718,
+              "pivot": 1,
+              "positive": [
+                -21,
+                1,
+                11
+              ],
+              "negative": [
+                -2,
+                -1,
+                8
+              ],
+              "resolvante": [
+                -21,
+                -2,
+                8,
+                11
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 120,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  4,
+                  22
+                ],
+                "vrais": [
+                  4,
+                  22
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  23,
+                  24
+                ],
+                "vrais": [
+                  23,
+                  24
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  26
+                ],
+                "vrais": [
+                  25,
+                  26
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  27,
+                  28
+                ],
+                "vrais": [
+                  27,
+                  28
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  30
+                ],
+                "vrais": [
+                  29,
+                  30
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  31,
+                  32
+                ],
+                "vrais": [
+                  31,
+                  32
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  37,
+                  38
+                ],
+                "vrais": [
+                  37,
+                  38
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  39
+                ],
+                "vrais": [
+                  39
+                ],
+                "retraits": 3
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 718,
+              "pivot": 1,
+              "positive": [
+                -21,
+                1,
+                11
+              ],
+              "negative": [
+                -2,
+                -1,
+                8
+              ],
+              "resolvante": [
+                -21,
+                -2,
+                8,
+                11
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "n": 3,
+      "r": 11,
+      "famille": "dispersé",
+      "presentation": "R",
+      "clauses": 360,
+      "feuilles": 129,
+      "methode_arbre": "degre",
+      "bord": [
+        28,
+        10,
+        12,
+        23
+      ],
+      "pas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paires_privees_signees_repetees": 0,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 16,
+      "mots_admis": 12,
+      "appels_dpll": {
+        "bloc_brut": 16,
+        "portes": 16,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          2,
+          7,
+          13,
+          14,
+          15,
+          18,
+          19,
+          22,
+          27,
+          34,
+          39
+        ],
+        "vrais": [
+          2,
+          7,
+          13,
+          14,
+          15,
+          18,
+          19,
+          22,
+          27,
+          34,
+          39
+        ],
+        "retraits": 110,
+        "statut": "affine",
+        "tables": 4,
+        "parites_retenues": 2,
+        "branches": [
+          [
+            [
+              [
+                10,
+                12,
+                28
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                23
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 422,
+        "traitements": {
+          "brut": {
+            "clauses": 129,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 422,
+              "pivot": 2,
+              "positive": [
+                -39,
+                2,
+                24
+              ],
+              "negative": [
+                -26,
+                -2,
+                19
+              ],
+              "resolvante": [
+                -39,
+                -26,
+                19,
+                24
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 129,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 422,
+              "pivot": 2,
+              "positive": [
+                -39,
+                2,
+                24
+              ],
+              "negative": [
+                -26,
+                -2,
+                19
+              ],
+              "resolvante": [
+                -39,
+                -26,
+                19,
+                24
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 129,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 422,
+              "pivot": 2,
+              "positive": [
+                -39,
+                2,
+                24
+              ],
+              "negative": [
+                -26,
+                -2,
+                19
+              ],
+              "resolvante": [
+                -39,
+                -26,
+                19,
+                24
+              ]
+            }
+          }
+        }
+      },
+      "racine": {
+        "noeud": 718,
+        "traitements": {
+          "brut": {
+            "clauses": 360,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 718,
+              "pivot": 2,
+              "positive": [
+                -39,
+                2,
+                24
+              ],
+              "negative": [
+                -26,
+                -2,
+                19
+              ],
+              "resolvante": [
+                -39,
+                -26,
+                19,
+                24
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 120,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  1,
+                  23
+                ],
+                "vrais": [
+                  1,
+                  23
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  4
+                ],
+                "vrais": [
+                  3,
+                  4
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  5,
+                  6
+                ],
+                "vrais": [
+                  5,
+                  6
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  8,
+                  9
+                ],
+                "vrais": [
+                  8,
+                  9
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  16,
+                  17
+                ],
+                "vrais": [
+                  16,
+                  17
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  20,
+                  21
+                ],
+                "vrais": [
+                  20,
+                  21
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  31
+                ],
+                "vrais": [
+                  25,
+                  31
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  32,
+                  33
+                ],
+                "vrais": [
+                  32,
+                  33
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  38
+                ],
+                "vrais": [
+                  38
+                ],
+                "retraits": 3
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 718,
+              "pivot": 2,
+              "positive": [
+                -39,
+                2,
+                24
+              ],
+              "negative": [
+                -26,
+                -2,
+                19
+              ],
+              "resolvante": [
+                -39,
+                -26,
+                19,
+                24
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 120,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  1,
+                  23
+                ],
+                "vrais": [
+                  1,
+                  23
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  4
+                ],
+                "vrais": [
+                  3,
+                  4
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  5,
+                  6
+                ],
+                "vrais": [
+                  5,
+                  6
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  8,
+                  9
+                ],
+                "vrais": [
+                  8,
+                  9
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  16,
+                  17
+                ],
+                "vrais": [
+                  16,
+                  17
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  20,
+                  21
+                ],
+                "vrais": [
+                  20,
+                  21
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  31
+                ],
+                "vrais": [
+                  25,
+                  31
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  32,
+                  33
+                ],
+                "vrais": [
+                  32,
+                  33
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  38
+                ],
+                "vrais": [
+                  38
+                ],
+                "retraits": 3
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 718,
+              "pivot": 2,
+              "positive": [
+                -39,
+                2,
+                24
+              ],
+              "negative": [
+                -26,
+                -2,
+                19
+              ],
+              "resolvante": [
+                -39,
+                -26,
+                19,
+                24
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "n": 3,
+      "r": 11,
+      "famille": "uniforme",
+      "presentation": "I",
+      "clauses": 360,
+      "feuilles": 129,
+      "methode_arbre": "degre",
+      "bord": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pas": [
+        1
+      ],
+      "paires_privees_signees_repetees": 11,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 16,
+      "mots_admis": 12,
+      "appels_dpll": {
+        "bloc_brut": 16,
+        "portes": 16,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "vrais": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "retraits": 110,
+        "statut": "affine",
+        "tables": 4,
+        "parites_retenues": 2,
+        "branches": [
+          [
+            [
+              [
+                1,
+                2,
+                3
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                4
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 639,
+        "traitements": {
+          "brut": {
+            "clauses": 129,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 639,
+              "pivot": 5,
+              "positive": [
+                -9,
+                3,
+                5
+              ],
+              "negative": [
+                -21,
+                -5,
+                11
+              ],
+              "resolvante": [
+                -21,
+                -9,
+                3,
+                11
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 129,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 639,
+              "pivot": 5,
+              "positive": [
+                -9,
+                3,
+                5
+              ],
+              "negative": [
+                -21,
+                -5,
+                11
+              ],
+              "resolvante": [
+                -21,
+                -9,
+                3,
+                11
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 19,
+            "certificats": [
+              {
+                "methode": "composante",
+                "domaine": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20,
+                  21
+                ],
+                "vrais": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20,
+                  21
+                ],
+                "retraits": 110
+              }
+            ],
+            "statut": "affine",
+            "tables": 4,
+            "parites_retenues": 2,
+            "branches": [
+              [
+                [
+                  [
+                    1,
+                    2,
+                    3
+                  ],
+                  0
+                ]
+              ],
+              [
+                [
+                  [
+                    4
+                  ],
+                  1
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "racine": {
+        "noeud": 718,
+        "traitements": {
+          "brut": {
+            "clauses": 360,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 718,
+              "pivot": 1,
+              "positive": [
+                -21,
+                1,
+                11
+              ],
+              "negative": [
+                -2,
+                -1,
+                8
+              ],
+              "resolvante": [
+                -21,
+                -2,
+                8,
+                11
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 120,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  4,
+                  22
+                ],
+                "vrais": [
+                  4,
+                  22
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  23,
+                  24
+                ],
+                "vrais": [
+                  23,
+                  24
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  26
+                ],
+                "vrais": [
+                  25,
+                  26
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  27,
+                  28
+                ],
+                "vrais": [
+                  27,
+                  28
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  30
+                ],
+                "vrais": [
+                  29,
+                  30
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  31,
+                  32
+                ],
+                "vrais": [
+                  31,
+                  32
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  37,
+                  38
+                ],
+                "vrais": [
+                  37,
+                  38
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  39
+                ],
+                "vrais": [
+                  39
+                ],
+                "retraits": 3
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 718,
+              "pivot": 1,
+              "positive": [
+                -21,
+                1,
+                11
+              ],
+              "negative": [
+                -2,
+                -1,
+                8
+              ],
+              "resolvante": [
+                -21,
+                -2,
+                8,
+                11
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 21,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  4,
+                  22
+                ],
+                "vrais": [
+                  4,
+                  22
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  23,
+                  24
+                ],
+                "vrais": [
+                  23,
+                  24
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  26
+                ],
+                "vrais": [
+                  25,
+                  26
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  27,
+                  28
+                ],
+                "vrais": [
+                  27,
+                  28
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  30
+                ],
+                "vrais": [
+                  29,
+                  30
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  31,
+                  32
+                ],
+                "vrais": [
+                  31,
+                  32
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  37,
+                  38
+                ],
+                "vrais": [
+                  37,
+                  38
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  39
+                ],
+                "vrais": [
+                  39
+                ],
+                "retraits": 3
+              },
+              {
+                "methode": "composante",
+                "domaine": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20,
+                  21
+                ],
+                "vrais": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20,
+                  21
+                ],
+                "retraits": 99
+              }
+            ],
+            "statut": "affine",
+            "tables": 9,
+            "parites_retenues": 2,
+            "branches": [
+              []
+            ],
+            "mot_vide_accepte": true
+          }
+        }
+      }
+    },
+    {
+      "n": 3,
+      "r": 11,
+      "famille": "uniforme",
+      "presentation": "R",
+      "clauses": 360,
+      "feuilles": 129,
+      "methode_arbre": "degre",
+      "bord": [
+        28,
+        10,
+        12,
+        23
+      ],
+      "pas": [
+        1
+      ],
+      "paires_privees_signees_repetees": 11,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 16,
+      "mots_admis": 12,
+      "appels_dpll": {
+        "bloc_brut": 16,
+        "portes": 16,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          2,
+          7,
+          13,
+          14,
+          15,
+          18,
+          19,
+          22,
+          27,
+          34,
+          39
+        ],
+        "vrais": [
+          2,
+          7,
+          13,
+          14,
+          15,
+          18,
+          19,
+          22,
+          27,
+          34,
+          39
+        ],
+        "retraits": 110,
+        "statut": "affine",
+        "tables": 4,
+        "parites_retenues": 2,
+        "branches": [
+          [
+            [
+              [
+                10,
+                12,
+                28
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                23
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 422,
+        "traitements": {
+          "brut": {
+            "clauses": 129,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 422,
+              "pivot": 2,
+              "positive": [
+                -26,
+                -19,
+                2
+              ],
+              "negative": [
+                -11,
+                -2,
+                27
+              ],
+              "resolvante": [
+                -26,
+                -19,
+                -11,
+                27
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 129,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 422,
+              "pivot": 2,
+              "positive": [
+                -26,
+                -19,
+                2
+              ],
+              "negative": [
+                -11,
+                -2,
+                27
+              ],
+              "resolvante": [
+                -26,
+                -19,
+                -11,
+                27
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 19,
+            "certificats": [
+              {
+                "methode": "composante",
+                "domaine": [
+                  2,
+                  7,
+                  13,
+                  14,
+                  15,
+                  18,
+                  19,
+                  22,
+                  27,
+                  34,
+                  39
+                ],
+                "vrais": [
+                  2,
+                  7,
+                  13,
+                  14,
+                  15,
+                  18,
+                  19,
+                  22,
+                  27,
+                  34,
+                  39
+                ],
+                "retraits": 110
+              }
+            ],
+            "statut": "affine",
+            "tables": 4,
+            "parites_retenues": 2,
+            "branches": [
+              [
+                [
+                  [
+                    10,
+                    12,
+                    28
+                  ],
+                  0
+                ]
+              ],
+              [
+                [
+                  [
+                    23
+                  ],
+                  1
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "racine": {
+        "noeud": 718,
+        "traitements": {
+          "brut": {
+            "clauses": 360,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 718,
+              "pivot": 2,
+              "positive": [
+                -26,
+                -19,
+                2
+              ],
+              "negative": [
+                -11,
+                -2,
+                27
+              ],
+              "resolvante": [
+                -26,
+                -19,
+                -11,
+                27
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 120,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  1,
+                  23
+                ],
+                "vrais": [
+                  1,
+                  23
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  4
+                ],
+                "vrais": [
+                  3,
+                  4
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  5,
+                  6
+                ],
+                "vrais": [
+                  5,
+                  6
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  8,
+                  9
+                ],
+                "vrais": [
+                  8,
+                  9
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  16,
+                  17
+                ],
+                "vrais": [
+                  16,
+                  17
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  20,
+                  21
+                ],
+                "vrais": [
+                  20,
+                  21
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  31
+                ],
+                "vrais": [
+                  25,
+                  31
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  32,
+                  33
+                ],
+                "vrais": [
+                  32,
+                  33
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  38
+                ],
+                "vrais": [
+                  38
+                ],
+                "retraits": 3
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 718,
+              "pivot": 2,
+              "positive": [
+                -26,
+                -19,
+                2
+              ],
+              "negative": [
+                -11,
+                -2,
+                27
+              ],
+              "resolvante": [
+                -26,
+                -19,
+                -11,
+                27
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 21,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  1,
+                  23
+                ],
+                "vrais": [
+                  1,
+                  23
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  4
+                ],
+                "vrais": [
+                  3,
+                  4
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  5,
+                  6
+                ],
+                "vrais": [
+                  5,
+                  6
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  8,
+                  9
+                ],
+                "vrais": [
+                  8,
+                  9
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  16,
+                  17
+                ],
+                "vrais": [
+                  16,
+                  17
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  20,
+                  21
+                ],
+                "vrais": [
+                  20,
+                  21
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  31
+                ],
+                "vrais": [
+                  25,
+                  31
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  32,
+                  33
+                ],
+                "vrais": [
+                  32,
+                  33
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  38
+                ],
+                "vrais": [
+                  38
+                ],
+                "retraits": 3
+              },
+              {
+                "methode": "composante",
+                "domaine": [
+                  2,
+                  7,
+                  13,
+                  14,
+                  15,
+                  18,
+                  19,
+                  22,
+                  27,
+                  34,
+                  39
+                ],
+                "vrais": [
+                  2,
+                  7,
+                  13,
+                  14,
+                  15,
+                  18,
+                  19,
+                  22,
+                  27,
+                  34,
+                  39
+                ],
+                "retraits": 99
+              }
+            ],
+            "statut": "affine",
+            "tables": 9,
+            "parites_retenues": 2,
+            "branches": [
+              []
+            ],
+            "mot_vide_accepte": true
+          }
+        }
+      }
+    },
+    {
+      "n": 4,
+      "r": 5,
+      "famille": "uniforme",
+      "presentation": "I",
+      "clauses": 288,
+      "feuilles": 98,
+      "methode_arbre": "degre",
+      "bord": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pas": [
+        1
+      ],
+      "paires_privees_signees_repetees": 5,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 32,
+      "mots_admis": 24,
+      "appels_dpll": {
+        "bloc_brut": 32,
+        "portes": 32,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "vrais": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "retraits": 70,
+        "statut": "affine",
+        "tables": 5,
+        "parites_retenues": 3,
+        "branches": [
+          [
+            [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                5
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 505,
+        "traitements": {
+          "brut": {
+            "clauses": 98,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 505,
+              "pivot": 6,
+              "positive": [
+                -11,
+                3,
+                6
+              ],
+              "negative": [
+                -19,
+                -6,
+                15
+              ],
+              "resolvante": [
+                -19,
+                -11,
+                3,
+                15
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 98,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 505,
+              "pivot": 6,
+              "positive": [
+                -11,
+                3,
+                6
+              ],
+              "negative": [
+                -19,
+                -6,
+                15
+              ],
+              "resolvante": [
+                -19,
+                -11,
+                3,
+                15
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 28,
+            "certificats": [
+              {
+                "methode": "composante",
+                "domaine": [
+                  15,
+                  16,
+                  17,
+                  18,
+                  19
+                ],
+                "vrais": [
+                  15,
+                  16,
+                  17,
+                  18,
+                  19
+                ],
+                "retraits": 70
+              }
+            ],
+            "statut": "affine",
+            "tables": 5,
+            "parites_retenues": 3,
+            "branches": [
+              [
+                [
+                  [
+                    1,
+                    2,
+                    3,
+                    4
+                  ],
+                  0
+                ]
+              ],
+              [
+                [
+                  [
+                    5
+                  ],
+                  1
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "racine": {
+        "noeud": 574,
+        "traitements": {
+          "brut": {
+            "clauses": 288,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 574,
+              "pivot": 1,
+              "positive": [
+                -19,
+                1,
+                15
+              ],
+              "negative": [
+                -2,
+                -1,
+                10
+              ],
+              "resolvante": [
+                -19,
+                -2,
+                10,
+                15
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 98,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  5,
+                  20
+                ],
+                "vrais": [
+                  5,
+                  20
+                ],
+                "retraits": 43
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  21,
+                  22
+                ],
+                "vrais": [
+                  21,
+                  22
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  23,
+                  24
+                ],
+                "vrais": [
+                  23,
+                  24
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  26
+                ],
+                "vrais": [
+                  25,
+                  26
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  27,
+                  28
+                ],
+                "vrais": [
+                  27,
+                  28
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  30
+                ],
+                "vrais": [
+                  29,
+                  30
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  31,
+                  32
+                ],
+                "vrais": [
+                  31,
+                  32
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 9
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 574,
+              "pivot": 1,
+              "positive": [
+                -19,
+                1,
+                15
+              ],
+              "negative": [
+                -2,
+                -1,
+                10
+              ],
+              "resolvante": [
+                -19,
+                -2,
+                10,
+                15
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 33,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  5,
+                  20
+                ],
+                "vrais": [
+                  5,
+                  20
+                ],
+                "retraits": 43
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  21,
+                  22
+                ],
+                "vrais": [
+                  21,
+                  22
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  23,
+                  24
+                ],
+                "vrais": [
+                  23,
+                  24
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  26
+                ],
+                "vrais": [
+                  25,
+                  26
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  27,
+                  28
+                ],
+                "vrais": [
+                  27,
+                  28
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  30
+                ],
+                "vrais": [
+                  29,
+                  30
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  31,
+                  32
+                ],
+                "vrais": [
+                  31,
+                  32
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "composante",
+                "domaine": [
+                  15,
+                  16,
+                  17,
+                  18,
+                  19
+                ],
+                "vrais": [
+                  15,
+                  16,
+                  17,
+                  18,
+                  19
+                ],
+                "retraits": 65
+              }
+            ],
+            "statut": "affine",
+            "tables": 5,
+            "parites_retenues": 3,
+            "branches": [
+              []
+            ],
+            "mot_vide_accepte": true
+          }
+        }
+      }
+    },
+    {
+      "n": 4,
+      "r": 5,
+      "famille": "uniforme",
+      "presentation": "R",
+      "clauses": 288,
+      "feuilles": 98,
+      "methode_arbre": "degre",
+      "bord": [
+        28,
+        21,
+        14,
+        27,
+        26
+      ],
+      "pas": [
+        1
+      ],
+      "paires_privees_signees_repetees": 5,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 32,
+      "mots_admis": 24,
+      "appels_dpll": {
+        "bloc_brut": 32,
+        "portes": 32,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          5,
+          9,
+          18,
+          22,
+          30
+        ],
+        "vrais": [
+          5,
+          9,
+          18,
+          22,
+          30
+        ],
+        "retraits": 70,
+        "statut": "affine",
+        "tables": 5,
+        "parites_retenues": 3,
+        "branches": [
+          [
+            [
+              [
+                14,
+                21,
+                27,
+                28
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                26
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 336,
+        "traitements": {
+          "brut": {
+            "clauses": 98,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 336,
+              "pivot": 1,
+              "positive": [
+                -30,
+                1,
+                22
+              ],
+              "negative": [
+                -1,
+                11,
+                32
+              ],
+              "resolvante": [
+                -30,
+                11,
+                22,
+                32
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 98,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 336,
+              "pivot": 1,
+              "positive": [
+                -30,
+                1,
+                22
+              ],
+              "negative": [
+                -1,
+                11,
+                32
+              ],
+              "resolvante": [
+                -30,
+                11,
+                22,
+                32
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 28,
+            "certificats": [
+              {
+                "methode": "composante",
+                "domaine": [
+                  5,
+                  9,
+                  18,
+                  22,
+                  30
+                ],
+                "vrais": [
+                  5,
+                  9,
+                  18,
+                  22,
+                  30
+                ],
+                "retraits": 70
+              }
+            ],
+            "statut": "affine",
+            "tables": 5,
+            "parites_retenues": 3,
+            "branches": [
+              [
+                [
+                  [
+                    14,
+                    21,
+                    27,
+                    28
+                  ],
+                  0
+                ]
+              ],
+              [
+                [
+                  [
+                    26
+                  ],
+                  1
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "racine": {
+        "noeud": 574,
+        "traitements": {
+          "brut": {
+            "clauses": 288,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 574,
+              "pivot": 1,
+              "positive": [
+                -30,
+                1,
+                22
+              ],
+              "negative": [
+                -1,
+                11,
+                32
+              ],
+              "resolvante": [
+                -30,
+                11,
+                22,
+                32
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 98,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  26
+                ],
+                "vrais": [
+                  3,
+                  26
+                ],
+                "retraits": 43
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  6,
+                  7
+                ],
+                "vrais": [
+                  6,
+                  7
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  8,
+                  12
+                ],
+                "vrais": [
+                  8,
+                  12
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  13,
+                  15
+                ],
+                "vrais": [
+                  13,
+                  15
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  16,
+                  23
+                ],
+                "vrais": [
+                  16,
+                  23
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  24,
+                  25
+                ],
+                "vrais": [
+                  24,
+                  25
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  31
+                ],
+                "vrais": [
+                  29,
+                  31
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 9
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 574,
+              "pivot": 1,
+              "positive": [
+                -30,
+                1,
+                22
+              ],
+              "negative": [
+                -1,
+                11,
+                32
+              ],
+              "resolvante": [
+                -30,
+                11,
+                22,
+                32
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 33,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  26
+                ],
+                "vrais": [
+                  3,
+                  26
+                ],
+                "retraits": 43
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  6,
+                  7
+                ],
+                "vrais": [
+                  6,
+                  7
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  8,
+                  12
+                ],
+                "vrais": [
+                  8,
+                  12
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  13,
+                  15
+                ],
+                "vrais": [
+                  13,
+                  15
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  16,
+                  23
+                ],
+                "vrais": [
+                  16,
+                  23
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  24,
+                  25
+                ],
+                "vrais": [
+                  24,
+                  25
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  31
+                ],
+                "vrais": [
+                  29,
+                  31
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 9
+              },
+              {
+                "methode": "composante",
+                "domaine": [
+                  5,
+                  9,
+                  18,
+                  22,
+                  30
+                ],
+                "vrais": [
+                  5,
+                  9,
+                  18,
+                  22,
+                  30
+                ],
+                "retraits": 65
+              }
+            ],
+            "statut": "affine",
+            "tables": 5,
+            "parites_retenues": 3,
+            "branches": [
+              []
+            ],
+            "mot_vide_accepte": true
+          }
+        }
+      }
+    },
+    {
+      "n": 4,
+      "r": 17,
+      "famille": "dispersé",
+      "presentation": "I",
+      "clauses": 762,
+      "feuilles": 266,
+      "methode_arbre": "degre",
+      "bord": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "paires_privees_signees_repetees": 0,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 32,
+      "mots_admis": 24,
+      "appels_dpll": {
+        "bloc_brut": 32,
+        "portes": 32,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "vrais": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "retraits": 238,
+        "statut": "affine",
+        "tables": 5,
+        "parites_retenues": 3,
+        "branches": [
+          [
+            [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                5
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 1393,
+        "traitements": {
+          "brut": {
+            "clauses": 266,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1393,
+              "pivot": 6,
+              "positive": [
+                -11,
+                3,
+                6
+              ],
+              "negative": [
+                -31,
+                -6,
+                20
+              ],
+              "resolvante": [
+                -31,
+                -11,
+                3,
+                20
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 266,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1393,
+              "pivot": 6,
+              "positive": [
+                -11,
+                3,
+                6
+              ],
+              "negative": [
+                -31,
+                -6,
+                20
+              ],
+              "resolvante": [
+                -31,
+                -11,
+                3,
+                20
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 266,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1393,
+              "pivot": 6,
+              "positive": [
+                -11,
+                3,
+                6
+              ],
+              "negative": [
+                -31,
+                -6,
+                20
+              ],
+              "resolvante": [
+                -31,
+                -11,
+                3,
+                20
+              ]
+            }
+          }
+        }
+      },
+      "racine": {
+        "noeud": 1522,
+        "traitements": {
+          "brut": {
+            "clauses": 762,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1522,
+              "pivot": 1,
+              "positive": [
+                -31,
+                1,
+                15
+              ],
+              "negative": [
+                -2,
+                -1,
+                10
+              ],
+              "resolvante": [
+                -31,
+                -2,
+                10,
+                15
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 254,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  5,
+                  32
+                ],
+                "vrais": [
+                  5,
+                  32
+                ],
+                "retraits": 79
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  37,
+                  38
+                ],
+                "vrais": [
+                  37,
+                  38
+                ],
+                "retraits": 49
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  39,
+                  40
+                ],
+                "vrais": [
+                  39,
+                  40
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  41,
+                  42
+                ],
+                "vrais": [
+                  41,
+                  42
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  43,
+                  44
+                ],
+                "vrais": [
+                  43,
+                  44
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  45,
+                  46
+                ],
+                "vrais": [
+                  45,
+                  46
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  47,
+                  48
+                ],
+                "vrais": [
+                  47,
+                  48
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  49,
+                  50
+                ],
+                "vrais": [
+                  49,
+                  50
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  51,
+                  52
+                ],
+                "vrais": [
+                  51,
+                  52
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  53,
+                  54
+                ],
+                "vrais": [
+                  53,
+                  54
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  55,
+                  56
+                ],
+                "vrais": [
+                  55,
+                  56
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  57,
+                  58
+                ],
+                "vrais": [
+                  57,
+                  58
+                ],
+                "retraits": 9
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1522,
+              "pivot": 1,
+              "positive": [
+                -31,
+                1,
+                15
+              ],
+              "negative": [
+                -2,
+                -1,
+                10
+              ],
+              "resolvante": [
+                -31,
+                -2,
+                10,
+                15
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 254,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  5,
+                  32
+                ],
+                "vrais": [
+                  5,
+                  32
+                ],
+                "retraits": 79
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  37,
+                  38
+                ],
+                "vrais": [
+                  37,
+                  38
+                ],
+                "retraits": 49
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  39,
+                  40
+                ],
+                "vrais": [
+                  39,
+                  40
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  41,
+                  42
+                ],
+                "vrais": [
+                  41,
+                  42
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  43,
+                  44
+                ],
+                "vrais": [
+                  43,
+                  44
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  45,
+                  46
+                ],
+                "vrais": [
+                  45,
+                  46
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  47,
+                  48
+                ],
+                "vrais": [
+                  47,
+                  48
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  49,
+                  50
+                ],
+                "vrais": [
+                  49,
+                  50
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  51,
+                  52
+                ],
+                "vrais": [
+                  51,
+                  52
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  53,
+                  54
+                ],
+                "vrais": [
+                  53,
+                  54
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  55,
+                  56
+                ],
+                "vrais": [
+                  55,
+                  56
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  57,
+                  58
+                ],
+                "vrais": [
+                  57,
+                  58
+                ],
+                "retraits": 9
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1522,
+              "pivot": 1,
+              "positive": [
+                -31,
+                1,
+                15
+              ],
+              "negative": [
+                -2,
+                -1,
+                10
+              ],
+              "resolvante": [
+                -31,
+                -2,
+                10,
+                15
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "n": 4,
+      "r": 17,
+      "famille": "dispersé",
+      "presentation": "R",
+      "clauses": 762,
+      "feuilles": 266,
+      "methode_arbre": "degre",
+      "bord": [
+        20,
+        15,
+        43,
+        39,
+        40
+      ],
+      "pas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "paires_privees_signees_repetees": 0,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 32,
+      "mots_admis": 24,
+      "appels_dpll": {
+        "bloc_brut": 32,
+        "portes": 32,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          2,
+          5,
+          7,
+          9,
+          11,
+          13,
+          16,
+          19,
+          23,
+          26,
+          28,
+          31,
+          32,
+          48,
+          49,
+          52,
+          55
+        ],
+        "vrais": [
+          2,
+          5,
+          7,
+          9,
+          11,
+          13,
+          16,
+          19,
+          23,
+          26,
+          28,
+          31,
+          32,
+          48,
+          49,
+          52,
+          55
+        ],
+        "retraits": 238,
+        "statut": "affine",
+        "tables": 5,
+        "parites_retenues": 3,
+        "branches": [
+          [
+            [
+              [
+                15,
+                20,
+                39,
+                43
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                40
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 1082,
+        "traitements": {
+          "brut": {
+            "clauses": 266,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1082,
+              "pivot": 2,
+              "positive": [
+                -55,
+                2,
+                20
+              ],
+              "negative": [
+                -36,
+                -2,
+                26
+              ],
+              "resolvante": [
+                -55,
+                -36,
+                20,
+                26
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 266,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1082,
+              "pivot": 2,
+              "positive": [
+                -55,
+                2,
+                20
+              ],
+              "negative": [
+                -36,
+                -2,
+                26
+              ],
+              "resolvante": [
+                -55,
+                -36,
+                20,
+                26
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 266,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1082,
+              "pivot": 2,
+              "positive": [
+                -55,
+                2,
+                20
+              ],
+              "negative": [
+                -36,
+                -2,
+                26
+              ],
+              "resolvante": [
+                -55,
+                -36,
+                20,
+                26
+              ]
+            }
+          }
+        }
+      },
+      "racine": {
+        "noeud": 1522,
+        "traitements": {
+          "brut": {
+            "clauses": 762,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1522,
+              "pivot": 2,
+              "positive": [
+                -55,
+                2,
+                20
+              ],
+              "negative": [
+                -36,
+                -2,
+                26
+              ],
+              "resolvante": [
+                -55,
+                -36,
+                20,
+                26
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 254,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  1,
+                  40
+                ],
+                "vrais": [
+                  1,
+                  40
+                ],
+                "retraits": 79
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  8
+                ],
+                "vrais": [
+                  3,
+                  8
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  10,
+                  12
+                ],
+                "vrais": [
+                  10,
+                  12
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  14,
+                  17
+                ],
+                "vrais": [
+                  14,
+                  17
+                ],
+                "retraits": 49
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  18,
+                  21
+                ],
+                "vrais": [
+                  18,
+                  21
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  22,
+                  24
+                ],
+                "vrais": [
+                  22,
+                  24
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  30
+                ],
+                "vrais": [
+                  29,
+                  30
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  35
+                ],
+                "vrais": [
+                  33,
+                  35
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  38,
+                  41
+                ],
+                "vrais": [
+                  38,
+                  41
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  42,
+                  44
+                ],
+                "vrais": [
+                  42,
+                  44
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  45,
+                  46
+                ],
+                "vrais": [
+                  45,
+                  46
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  47,
+                  50
+                ],
+                "vrais": [
+                  47,
+                  50
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  53,
+                  54
+                ],
+                "vrais": [
+                  53,
+                  54
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  56,
+                  57
+                ],
+                "vrais": [
+                  56,
+                  57
+                ],
+                "retraits": 9
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1522,
+              "pivot": 2,
+              "positive": [
+                -55,
+                2,
+                20
+              ],
+              "negative": [
+                -36,
+                -2,
+                26
+              ],
+              "resolvante": [
+                -55,
+                -36,
+                20,
+                26
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 254,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  1,
+                  40
+                ],
+                "vrais": [
+                  1,
+                  40
+                ],
+                "retraits": 79
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  8
+                ],
+                "vrais": [
+                  3,
+                  8
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  10,
+                  12
+                ],
+                "vrais": [
+                  10,
+                  12
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  14,
+                  17
+                ],
+                "vrais": [
+                  14,
+                  17
+                ],
+                "retraits": 49
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  18,
+                  21
+                ],
+                "vrais": [
+                  18,
+                  21
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  22,
+                  24
+                ],
+                "vrais": [
+                  22,
+                  24
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  30
+                ],
+                "vrais": [
+                  29,
+                  30
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  35
+                ],
+                "vrais": [
+                  33,
+                  35
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  38,
+                  41
+                ],
+                "vrais": [
+                  38,
+                  41
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  42,
+                  44
+                ],
+                "vrais": [
+                  42,
+                  44
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  45,
+                  46
+                ],
+                "vrais": [
+                  45,
+                  46
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  47,
+                  50
+                ],
+                "vrais": [
+                  47,
+                  50
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  53,
+                  54
+                ],
+                "vrais": [
+                  53,
+                  54
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  56,
+                  57
+                ],
+                "vrais": [
+                  56,
+                  57
+                ],
+                "retraits": 9
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1522,
+              "pivot": 2,
+              "positive": [
+                -55,
+                2,
+                20
+              ],
+              "negative": [
+                -36,
+                -2,
+                26
+              ],
+              "resolvante": [
+                -55,
+                -36,
+                20,
+                26
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "n": 5,
+      "r": 7,
+      "famille": "uniforme",
+      "presentation": "I",
+      "clauses": 488,
+      "feuilles": 163,
+      "methode_arbre": "degre",
+      "bord": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pas": [
+        1
+      ],
+      "paires_privees_signees_repetees": 7,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 64,
+      "mots_admis": 48,
+      "appels_dpll": {
+        "bloc_brut": 64,
+        "portes": 64,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "vrais": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "retraits": 126,
+        "statut": "affine",
+        "tables": 6,
+        "parites_retenues": 4,
+        "branches": [
+          [
+            [
+              [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                6
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 875,
+        "traitements": {
+          "brut": {
+            "clauses": 163,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 875,
+              "pivot": 7,
+              "positive": [
+                -13,
+                3,
+                7
+              ],
+              "negative": [
+                -25,
+                -7,
+                19
+              ],
+              "resolvante": [
+                -25,
+                -13,
+                3,
+                19
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 163,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 875,
+              "pivot": 7,
+              "positive": [
+                -13,
+                3,
+                7
+              ],
+              "negative": [
+                -25,
+                -7,
+                19
+              ],
+              "resolvante": [
+                -25,
+                -13,
+                3,
+                19
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 37,
+            "certificats": [
+              {
+                "methode": "composante",
+                "domaine": [
+                  19,
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25
+                ],
+                "vrais": [
+                  19,
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25
+                ],
+                "retraits": 126
+              }
+            ],
+            "statut": "affine",
+            "tables": 6,
+            "parites_retenues": 4,
+            "branches": [
+              [
+                [
+                  [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  0
+                ]
+              ],
+              [
+                [
+                  [
+                    6
+                  ],
+                  1
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "racine": {
+        "noeud": 974,
+        "traitements": {
+          "brut": {
+            "clauses": 488,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 974,
+              "pivot": 1,
+              "positive": [
+                -25,
+                1,
+                19
+              ],
+              "negative": [
+                -2,
+                -1,
+                12
+              ],
+              "resolvante": [
+                -25,
+                -2,
+                12,
+                19
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 165,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  6,
+                  26
+                ],
+                "vrais": [
+                  6,
+                  26
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  27,
+                  28
+                ],
+                "vrais": [
+                  27,
+                  28
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  30
+                ],
+                "vrais": [
+                  29,
+                  30
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  31,
+                  32
+                ],
+                "vrais": [
+                  31,
+                  32
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  37,
+                  38
+                ],
+                "vrais": [
+                  37,
+                  38
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  39,
+                  40
+                ],
+                "vrais": [
+                  39,
+                  40
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  41,
+                  42
+                ],
+                "vrais": [
+                  41,
+                  42
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  43,
+                  44
+                ],
+                "vrais": [
+                  43,
+                  44
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  45
+                ],
+                "vrais": [
+                  45
+                ],
+                "retraits": 5
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 974,
+              "pivot": 1,
+              "positive": [
+                -25,
+                1,
+                19
+              ],
+              "negative": [
+                -2,
+                -1,
+                12
+              ],
+              "resolvante": [
+                -25,
+                -2,
+                12,
+                19
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 46,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  6,
+                  26
+                ],
+                "vrais": [
+                  6,
+                  26
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  27,
+                  28
+                ],
+                "vrais": [
+                  27,
+                  28
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  29,
+                  30
+                ],
+                "vrais": [
+                  29,
+                  30
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  31,
+                  32
+                ],
+                "vrais": [
+                  31,
+                  32
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  33,
+                  34
+                ],
+                "vrais": [
+                  33,
+                  34
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  36
+                ],
+                "vrais": [
+                  35,
+                  36
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  37,
+                  38
+                ],
+                "vrais": [
+                  37,
+                  38
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  39,
+                  40
+                ],
+                "vrais": [
+                  39,
+                  40
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  41,
+                  42
+                ],
+                "vrais": [
+                  41,
+                  42
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  43,
+                  44
+                ],
+                "vrais": [
+                  43,
+                  44
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  45
+                ],
+                "vrais": [
+                  45
+                ],
+                "retraits": 5
+              },
+              {
+                "methode": "composante",
+                "domaine": [
+                  19,
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25
+                ],
+                "vrais": [
+                  19,
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25
+                ],
+                "retraits": 119
+              }
+            ],
+            "statut": "affine",
+            "tables": 7,
+            "parites_retenues": 4,
+            "branches": [
+              []
+            ],
+            "mot_vide_accepte": true
+          }
+        }
+      }
+    },
+    {
+      "n": 5,
+      "r": 7,
+      "famille": "uniforme",
+      "presentation": "R",
+      "clauses": 488,
+      "feuilles": 163,
+      "methode_arbre": "degre",
+      "bord": [
+        1,
+        38,
+        8,
+        32,
+        2,
+        3
+      ],
+      "pas": [
+        1
+      ],
+      "paires_privees_signees_repetees": 7,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 64,
+      "mots_admis": 48,
+      "appels_dpll": {
+        "bloc_brut": 64,
+        "portes": 64,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          4,
+          16,
+          31,
+          33,
+          35,
+          43,
+          44
+        ],
+        "vrais": [
+          4,
+          16,
+          31,
+          33,
+          35,
+          43,
+          44
+        ],
+        "retraits": 126,
+        "statut": "affine",
+        "tables": 6,
+        "parites_retenues": 4,
+        "branches": [
+          [
+            [
+              [
+                1,
+                2,
+                8,
+                32,
+                38
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                3
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 875,
+        "traitements": {
+          "brut": {
+            "clauses": 163,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 875,
+              "pivot": 4,
+              "positive": [
+                -43,
+                -40,
+                4
+              ],
+              "negative": [
+                -27,
+                -4,
+                44
+              ],
+              "resolvante": [
+                -43,
+                -40,
+                -27,
+                44
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 163,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 875,
+              "pivot": 4,
+              "positive": [
+                -43,
+                -40,
+                4
+              ],
+              "negative": [
+                -27,
+                -4,
+                44
+              ],
+              "resolvante": [
+                -43,
+                -40,
+                -27,
+                44
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 37,
+            "certificats": [
+              {
+                "methode": "composante",
+                "domaine": [
+                  4,
+                  16,
+                  31,
+                  33,
+                  35,
+                  43,
+                  44
+                ],
+                "vrais": [
+                  4,
+                  16,
+                  31,
+                  33,
+                  35,
+                  43,
+                  44
+                ],
+                "retraits": 126
+              }
+            ],
+            "statut": "affine",
+            "tables": 6,
+            "parites_retenues": 4,
+            "branches": [
+              [
+                [
+                  [
+                    1,
+                    2,
+                    8,
+                    32,
+                    38
+                  ],
+                  0
+                ]
+              ],
+              [
+                [
+                  [
+                    3
+                  ],
+                  1
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "racine": {
+        "noeud": 974,
+        "traitements": {
+          "brut": {
+            "clauses": 488,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 974,
+              "pivot": 1,
+              "positive": [
+                -44,
+                1,
+                35
+              ],
+              "negative": [
+                -38,
+                -1,
+                14
+              ],
+              "resolvante": [
+                -44,
+                -38,
+                14,
+                35
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 165,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  7
+                ],
+                "vrais": [
+                  3,
+                  7
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  9,
+                  11
+                ],
+                "vrais": [
+                  9,
+                  11
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  12,
+                  15
+                ],
+                "vrais": [
+                  12,
+                  15
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  18,
+                  19
+                ],
+                "vrais": [
+                  18,
+                  19
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  20,
+                  23
+                ],
+                "vrais": [
+                  20,
+                  23
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  24,
+                  25
+                ],
+                "vrais": [
+                  24,
+                  25
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  26,
+                  28
+                ],
+                "vrais": [
+                  26,
+                  28
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  30,
+                  34
+                ],
+                "vrais": [
+                  30,
+                  34
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  36,
+                  37
+                ],
+                "vrais": [
+                  36,
+                  37
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  41,
+                  42
+                ],
+                "vrais": [
+                  41,
+                  42
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  45
+                ],
+                "vrais": [
+                  45
+                ],
+                "retraits": 5
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 974,
+              "pivot": 1,
+              "positive": [
+                -44,
+                1,
+                35
+              ],
+              "negative": [
+                -38,
+                -1,
+                14
+              ],
+              "resolvante": [
+                -44,
+                -38,
+                14,
+                35
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 46,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  7
+                ],
+                "vrais": [
+                  3,
+                  7
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  9,
+                  11
+                ],
+                "vrais": [
+                  9,
+                  11
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  12,
+                  15
+                ],
+                "vrais": [
+                  12,
+                  15
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  18,
+                  19
+                ],
+                "vrais": [
+                  18,
+                  19
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  20,
+                  23
+                ],
+                "vrais": [
+                  20,
+                  23
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  24,
+                  25
+                ],
+                "vrais": [
+                  24,
+                  25
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  26,
+                  28
+                ],
+                "vrais": [
+                  26,
+                  28
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  30,
+                  34
+                ],
+                "vrais": [
+                  30,
+                  34
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  36,
+                  37
+                ],
+                "vrais": [
+                  36,
+                  37
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  41,
+                  42
+                ],
+                "vrais": [
+                  41,
+                  42
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  45
+                ],
+                "vrais": [
+                  45
+                ],
+                "retraits": 5
+              },
+              {
+                "methode": "composante",
+                "domaine": [
+                  4,
+                  16,
+                  31,
+                  33,
+                  35,
+                  43,
+                  44
+                ],
+                "vrais": [
+                  4,
+                  16,
+                  31,
+                  33,
+                  35,
+                  43,
+                  44
+                ],
+                "retraits": 119
+              }
+            ],
+            "statut": "affine",
+            "tables": 7,
+            "parites_retenues": 4,
+            "branches": [
+              []
+            ],
+            "mot_vide_accepte": true
+          }
+        }
+      }
+    },
+    {
+      "n": 5,
+      "r": 19,
+      "famille": "dispersé",
+      "presentation": "I",
+      "clauses": 1082,
+      "feuilles": 379,
+      "methode_arbre": "degre",
+      "bord": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "paires_privees_signees_repetees": 0,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 64,
+      "mots_admis": 48,
+      "appels_dpll": {
+        "bloc_brut": 64,
+        "portes": 64,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "vrais": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "retraits": 342,
+        "statut": "affine",
+        "tables": 6,
+        "parites_retenues": 4,
+        "branches": [
+          [
+            [
+              [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                6
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 1997,
+        "traitements": {
+          "brut": {
+            "clauses": 379,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1997,
+              "pivot": 7,
+              "positive": [
+                -13,
+                3,
+                7
+              ],
+              "negative": [
+                -37,
+                -7,
+                25
+              ],
+              "resolvante": [
+                -37,
+                -13,
+                3,
+                25
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 379,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1997,
+              "pivot": 7,
+              "positive": [
+                -13,
+                3,
+                7
+              ],
+              "negative": [
+                -37,
+                -7,
+                25
+              ],
+              "resolvante": [
+                -37,
+                -13,
+                3,
+                25
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 379,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1997,
+              "pivot": 7,
+              "positive": [
+                -13,
+                3,
+                7
+              ],
+              "negative": [
+                -37,
+                -7,
+                25
+              ],
+              "resolvante": [
+                -37,
+                -13,
+                3,
+                25
+              ]
+            }
+          }
+        }
+      },
+      "racine": {
+        "noeud": 2162,
+        "traitements": {
+          "brut": {
+            "clauses": 1082,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 2162,
+              "pivot": 1,
+              "positive": [
+                -37,
+                1,
+                19
+              ],
+              "negative": [
+                -2,
+                -1,
+                12
+              ],
+              "resolvante": [
+                -37,
+                -2,
+                12,
+                19
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 369,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  6,
+                  38
+                ],
+                "vrais": [
+                  6,
+                  38
+                ],
+                "retraits": 93
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  39,
+                  40
+                ],
+                "vrais": [
+                  39,
+                  40
+                ],
+                "retraits": 69
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  41,
+                  42
+                ],
+                "vrais": [
+                  41,
+                  42
+                ],
+                "retraits": 65
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  43,
+                  44
+                ],
+                "vrais": [
+                  43,
+                  44
+                ],
+                "retraits": 61
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  45,
+                  46
+                ],
+                "vrais": [
+                  45,
+                  46
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  47,
+                  48
+                ],
+                "vrais": [
+                  47,
+                  48
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  49,
+                  50
+                ],
+                "vrais": [
+                  49,
+                  50
+                ],
+                "retraits": 49
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  51,
+                  52
+                ],
+                "vrais": [
+                  51,
+                  52
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  53,
+                  54
+                ],
+                "vrais": [
+                  53,
+                  54
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  55,
+                  56
+                ],
+                "vrais": [
+                  55,
+                  56
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  57,
+                  58
+                ],
+                "vrais": [
+                  57,
+                  58
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  59,
+                  60
+                ],
+                "vrais": [
+                  59,
+                  60
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  61,
+                  62
+                ],
+                "vrais": [
+                  61,
+                  62
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  63,
+                  64
+                ],
+                "vrais": [
+                  63,
+                  64
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  65,
+                  66
+                ],
+                "vrais": [
+                  65,
+                  66
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  67,
+                  68
+                ],
+                "vrais": [
+                  67,
+                  68
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  69
+                ],
+                "vrais": [
+                  69
+                ],
+                "retraits": 5
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 2162,
+              "pivot": 1,
+              "positive": [
+                -37,
+                1,
+                19
+              ],
+              "negative": [
+                -2,
+                -1,
+                12
+              ],
+              "resolvante": [
+                -37,
+                -2,
+                12,
+                19
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 369,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  6,
+                  38
+                ],
+                "vrais": [
+                  6,
+                  38
+                ],
+                "retraits": 93
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  39,
+                  40
+                ],
+                "vrais": [
+                  39,
+                  40
+                ],
+                "retraits": 69
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  41,
+                  42
+                ],
+                "vrais": [
+                  41,
+                  42
+                ],
+                "retraits": 65
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  43,
+                  44
+                ],
+                "vrais": [
+                  43,
+                  44
+                ],
+                "retraits": 61
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  45,
+                  46
+                ],
+                "vrais": [
+                  45,
+                  46
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  47,
+                  48
+                ],
+                "vrais": [
+                  47,
+                  48
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  49,
+                  50
+                ],
+                "vrais": [
+                  49,
+                  50
+                ],
+                "retraits": 49
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  51,
+                  52
+                ],
+                "vrais": [
+                  51,
+                  52
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  53,
+                  54
+                ],
+                "vrais": [
+                  53,
+                  54
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  55,
+                  56
+                ],
+                "vrais": [
+                  55,
+                  56
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  57,
+                  58
+                ],
+                "vrais": [
+                  57,
+                  58
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  59,
+                  60
+                ],
+                "vrais": [
+                  59,
+                  60
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  61,
+                  62
+                ],
+                "vrais": [
+                  61,
+                  62
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  63,
+                  64
+                ],
+                "vrais": [
+                  63,
+                  64
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  65,
+                  66
+                ],
+                "vrais": [
+                  65,
+                  66
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  67,
+                  68
+                ],
+                "vrais": [
+                  67,
+                  68
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  69
+                ],
+                "vrais": [
+                  69
+                ],
+                "retraits": 5
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 2162,
+              "pivot": 1,
+              "positive": [
+                -37,
+                1,
+                19
+              ],
+              "negative": [
+                -2,
+                -1,
+                12
+              ],
+              "resolvante": [
+                -37,
+                -2,
+                12,
+                19
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "n": 5,
+      "r": 19,
+      "famille": "dispersé",
+      "presentation": "R",
+      "clauses": 1082,
+      "feuilles": 379,
+      "methode_arbre": "degre",
+      "bord": [
+        23,
+        46,
+        64,
+        1,
+        61,
+        54
+      ],
+      "pas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "paires_privees_signees_repetees": 0,
+      "modeles_globaux_constants_verifies": 2,
+      "mots_controles": 64,
+      "mots_admis": 48,
+      "appels_dpll": {
+        "bloc_brut": 64,
+        "portes": 64,
+        "racine": 1
+      },
+      "domaine_fourni": {
+        "domaine": [
+          7,
+          18,
+          30,
+          31,
+          32,
+          34,
+          36,
+          42,
+          44,
+          48,
+          50,
+          51,
+          52,
+          55,
+          58,
+          62,
+          63,
+          65,
+          66
+        ],
+        "vrais": [
+          7,
+          18,
+          30,
+          31,
+          32,
+          34,
+          36,
+          42,
+          44,
+          48,
+          50,
+          51,
+          52,
+          55,
+          58,
+          62,
+          63,
+          65,
+          66
+        ],
+        "retraits": 342,
+        "statut": "affine",
+        "tables": 6,
+        "parites_retenues": 4,
+        "branches": [
+          [
+            [
+              [
+                1,
+                23,
+                46,
+                61,
+                64
+              ],
+              0
+            ]
+          ],
+          [
+            [
+              [
+                54
+              ],
+              1
+            ]
+          ]
+        ]
+      },
+      "bloc": {
+        "noeud": 1997,
+        "traitements": {
+          "brut": {
+            "clauses": 379,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1997,
+              "pivot": 5,
+              "positive": [
+                -66,
+                5,
+                48
+              ],
+              "negative": [
+                -5,
+                19,
+                54
+              ],
+              "resolvante": [
+                -66,
+                19,
+                48,
+                54
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 379,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1997,
+              "pivot": 5,
+              "positive": [
+                -66,
+                5,
+                48
+              ],
+              "negative": [
+                -5,
+                19,
+                54
+              ],
+              "resolvante": [
+                -66,
+                19,
+                48,
+                54
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 379,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 1997,
+              "pivot": 5,
+              "positive": [
+                -66,
+                5,
+                48
+              ],
+              "negative": [
+                -5,
+                19,
+                54
+              ],
+              "resolvante": [
+                -66,
+                19,
+                48,
+                54
+              ]
+            }
+          }
+        }
+      },
+      "racine": {
+        "noeud": 2162,
+        "traitements": {
+          "brut": {
+            "clauses": 1082,
+            "certificats": [],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 2162,
+              "pivot": 1,
+              "positive": [
+                -66,
+                1,
+                18
+              ],
+              "negative": [
+                -27,
+                -1,
+                33
+              ],
+              "resolvante": [
+                -66,
+                -27,
+                18,
+                33
+              ]
+            }
+          },
+          "paires": {
+            "clauses": 369,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  2,
+                  54
+                ],
+                "vrais": [
+                  2,
+                  54
+                ],
+                "retraits": 93
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  8
+                ],
+                "vrais": [
+                  3,
+                  8
+                ],
+                "retraits": 69
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  9,
+                  11
+                ],
+                "vrais": [
+                  9,
+                  11
+                ],
+                "retraits": 65
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  12,
+                  13
+                ],
+                "vrais": [
+                  12,
+                  13
+                ],
+                "retraits": 61
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  14,
+                  15
+                ],
+                "vrais": [
+                  14,
+                  15
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  17,
+                  20
+                ],
+                "vrais": [
+                  17,
+                  20
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  22,
+                  24
+                ],
+                "vrais": [
+                  22,
+                  24
+                ],
+                "retraits": 49
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  26
+                ],
+                "vrais": [
+                  25,
+                  26
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  28,
+                  29
+                ],
+                "vrais": [
+                  28,
+                  29
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  37
+                ],
+                "vrais": [
+                  35,
+                  37
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  38,
+                  39
+                ],
+                "vrais": [
+                  38,
+                  39
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  40,
+                  41
+                ],
+                "vrais": [
+                  40,
+                  41
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  43,
+                  45
+                ],
+                "vrais": [
+                  43,
+                  45
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  47,
+                  49
+                ],
+                "vrais": [
+                  47,
+                  49
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  57,
+                  59
+                ],
+                "vrais": [
+                  57,
+                  59
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  60,
+                  67
+                ],
+                "vrais": [
+                  60,
+                  67
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  69
+                ],
+                "vrais": [
+                  69
+                ],
+                "retraits": 5
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 2162,
+              "pivot": 1,
+              "positive": [
+                -66,
+                1,
+                18
+              ],
+              "negative": [
+                -27,
+                -1,
+                33
+              ],
+              "resolvante": [
+                -66,
+                -27,
+                18,
+                33
+              ]
+            }
+          },
+          "elargi": {
+            "clauses": 369,
+            "certificats": [
+              {
+                "methode": "petit",
+                "domaine": [
+                  2,
+                  54
+                ],
+                "vrais": [
+                  2,
+                  54
+                ],
+                "retraits": 93
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  3,
+                  8
+                ],
+                "vrais": [
+                  3,
+                  8
+                ],
+                "retraits": 69
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  9,
+                  11
+                ],
+                "vrais": [
+                  9,
+                  11
+                ],
+                "retraits": 65
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  12,
+                  13
+                ],
+                "vrais": [
+                  12,
+                  13
+                ],
+                "retraits": 61
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  14,
+                  15
+                ],
+                "vrais": [
+                  14,
+                  15
+                ],
+                "retraits": 57
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  17,
+                  20
+                ],
+                "vrais": [
+                  17,
+                  20
+                ],
+                "retraits": 53
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  22,
+                  24
+                ],
+                "vrais": [
+                  22,
+                  24
+                ],
+                "retraits": 49
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  25,
+                  26
+                ],
+                "vrais": [
+                  25,
+                  26
+                ],
+                "retraits": 45
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  28,
+                  29
+                ],
+                "vrais": [
+                  28,
+                  29
+                ],
+                "retraits": 41
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  35,
+                  37
+                ],
+                "vrais": [
+                  35,
+                  37
+                ],
+                "retraits": 37
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  38,
+                  39
+                ],
+                "vrais": [
+                  38,
+                  39
+                ],
+                "retraits": 33
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  40,
+                  41
+                ],
+                "vrais": [
+                  40,
+                  41
+                ],
+                "retraits": 29
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  43,
+                  45
+                ],
+                "vrais": [
+                  43,
+                  45
+                ],
+                "retraits": 25
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  47,
+                  49
+                ],
+                "vrais": [
+                  47,
+                  49
+                ],
+                "retraits": 21
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  57,
+                  59
+                ],
+                "vrais": [
+                  57,
+                  59
+                ],
+                "retraits": 17
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  60,
+                  67
+                ],
+                "vrais": [
+                  60,
+                  67
+                ],
+                "retraits": 13
+              },
+              {
+                "methode": "petit",
+                "domaine": [
+                  69
+                ],
+                "vrais": [
+                  69
+                ],
+                "retraits": 5
+              }
+            ],
+            "statut": "refus",
+            "tables": 0,
+            "parites_retenues": 0,
+            "resolution": {
+              "noeud": 2162,
+              "pivot": 1,
+              "positive": [
+                -66,
+                1,
+                18
+              ],
+              "negative": [
+                -27,
+                -1,
+                33
+              ],
+              "resolvante": [
+                -66,
+                -27,
+                18,
+                33
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

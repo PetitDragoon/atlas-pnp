@@ -1,0 +1,59 @@
+== (1) sans masque et (2) sans carrés, six témoins ==
+B       masque       | n=1 max|D|=1 dec q=1,2 : 1/3, 0 ; res q=1 : 1/3 | n=2 max|D|=1 dec q=1,2 : 3/7, 1/3 ; res q=1 : 3/5
+B       sans masque  | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 1/3 | n=2 max|D|=4 dec q=1,2 : 0, 0 ; res q=1 : 3/5
+B       sans carrés  | n=1 max|D|=1 dec q=1,2 : 1/3, 0 ; res q=1 : 1/3 | n=2 max|D|=1 dec q=1,2 : 3/7, 1/3 ; res q=1 : 3/5
+   B sans masque, rails à 1, n=1 : valeur != 0 ssi f != 0 pour les 4 f : True ; valeurs distinctes : 2
+   B sans masque, rails à 1, n=2 : valeur != 0 ssi f != 0 pour les 16 f : True ; valeurs distinctes : 2
+   B sans masque, rails à 1, n=3 : valeur != 0 ssi f != 0 pour les 256 f : True ; valeurs distinctes : 2
+C3      masque       | n=1 max|D|=1 dec q=1,2 : 1/3, 0 ; res q=1 : 1/3 | n=2 max|D|=1 dec q=1,2 : 3/7, 1/3 ; res q=1 : 3/5
+C3      sans masque  | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 0 | n=2 max|D|=4 dec q=1,2 : 0, 0 ; res q=1 : 2/5
+C3      sans carrés  | n=1 max|D|=1 dec q=1,2 : 1/3, 0 ; res q=1 : 1/3 | n=2 max|D|=1 dec q=1,2 : 3/7, 1/3 ; res q=1 : 3/5
+   C3 sans masque, rails à 1, n=1 : valeur != 0 ssi f != 0 pour les 4 f : True ; valeurs distinctes : 2
+   C3 sans masque, rails à 1, n=2 : valeur != 0 ssi f != 0 pour les 16 f : True ; valeurs distinctes : 2
+   C3 sans masque, rails à 1, n=3 : valeur != 0 ssi f != 0 pour les 256 f : True ; valeurs distinctes : 2
+B2      masque       | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 0 | n=2 max|D|=2 dec q=1,2 : 1/3, 0 ; res q=1 : 2/5
+B2      sans masque  | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 0 | n=2 max|D|=4 dec q=1,2 : 0, 0 ; res q=1 : 1/5
+B2      sans carrés  | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 0 | n=2 max|D|=2 dec q=1,2 : 1/3, 0 ; res q=1 : 2/5
+   B2 sans masque, rails à 1, n=1 : valeur != 0 ssi f != 0 pour les 4 f : True ; valeurs distinctes : 2
+   B2 sans masque, rails à 1, n=2 : valeur != 0 ssi f != 0 pour les 16 f : True ; valeurs distinctes : 2
+   B2 sans masque, rails à 1, n=3 : valeur != 0 ssi f != 0 pour les 256 f : True ; valeurs distinctes : 2
+Lambda  masque       | n=1 max|D|=1 dec q=1,2 : 1/3, 0 ; res q=1 : 1/3 | n=2 max|D|=1 dec q=1,2 : 3/7, 1/3 ; res q=1 : 3/5
+Lambda  sans masque  | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 0 | n=2 max|D|=4 dec q=1,2 : 0, 0 ; res q=1 : 1/4
+Lambda  sans carrés  | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 1/3 | n=2 max|D|=4 dec q=1,2 : 0, 0 ; res q=1 : 3/5
+   Lambda sans masque, rails à 1, n=1 : valeur != 0 ssi f != 0 pour les 4 f : True ; valeurs distinctes : 2
+   Lambda sans masque, rails à 1, n=2 : valeur != 0 ssi f != 0 pour les 16 f : True ; valeurs distinctes : 2
+   Lambda sans masque, rails à 1, n=3 : valeur != 0 ssi f != 0 pour les 256 f : True ; valeurs distinctes : 2
+Pi3     masque       | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 1/3 | n=2 max|D|=2 dec q=1,2 : 1/3, 0 ; res q=1 : 3/5
+Pi3     sans masque  | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 0 | n=2 max|D|=4 dec q=1,2 : 0, 0 ; res q=1 : 1/4
+Pi3     sans carrés  | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 1/3 | n=2 max|D|=4 dec q=1,2 : 0, 0 ; res q=1 : 3/5
+   Pi3 sans masque, rails à 1, n=1 : valeur != 0 ssi f != 0 pour les 4 f : True ; valeurs distinctes : 2
+   Pi3 sans masque, rails à 1, n=2 : valeur != 0 ssi f != 0 pour les 16 f : True ; valeurs distinctes : 2
+   Pi3 sans masque, rails à 1, n=3 : valeur != 0 ssi f != 0 pour les 256 f : True ; valeurs distinctes : 2
+P(Z3)   masque       | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 0 | n=2 max|D|=2 dec q=1,2 : 1/3, 0 ; res q=1 : 2/5
+P(Z3)   sans masque  | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 0 | n=2 max|D|=4 dec q=1,2 : 0, 0 ; res q=1 : 0
+P(Z3)   sans carrés  | n=1 max|D|=2 dec q=1,2 : 0, 0 ; res q=1 : 0 | n=2 max|D|=4 dec q=1,2 : 0, 0 ; res q=1 : 2/5
+   P(Z3) sans masque, rails à 1, n=1 : valeur != 0 ssi f != 0 pour les 4 f : True ; valeurs distinctes : 2
+   P(Z3) sans masque, rails à 1, n=2 : valeur != 0 ssi f != 0 pour les 16 f : True ; valeurs distinctes : 2
+   P(Z3) sans masque, rails à 1, n=3 : valeur != 0 ssi f != 0 pour les 256 f : True ; valeurs distinctes : 2
+== (2) sans carrés dans Z_max ==
+  n=1 point (-4, -3) : |D sans carrés| = 2, valeurs des delta_a distinctes et != H : True ; décision q=1 : 0 ; restitution q=1 : 0 ; |D avec carrés| au même point = 1 ; nombre de valeurs prises sur les 4 f : 3
+        rails tous à -1 : |D sans carrés| = 2
+  n=2 point (-8, -7, -8, -6) : |D sans carrés| = 4, valeurs des delta_a distinctes et != H : True ; décision q=1 : 0 ; restitution q=1 : 0 ; |D avec carrés| au même point = 1 ; nombre de valeurs prises sur les 16 f : 5
+        rails tous à -1 : |D sans carrés| = 4
+  n=3 point (-16, -15, -16, -14, -16, -12) : |D sans carrés| = 8, valeurs des delta_a distinctes et != H : True ; décision q=1 : 0 ; restitution q=1 : 0 ; |D avec carrés| au même point = 1 ; nombre de valeurs prises sur les 256 f : 9
+        rails tous à -1 : |D sans carrés| = 8
+  boîte {-inf,-2..2}, n=1, masque      : max |D| = 1
+  boîte {-inf,-2..2}, n=1, sans carrés : max |D| = 2
+  boîte {-inf,-2..2}, n=2, masque      : max |D| = 1
+  boîte {-inf,-2..2}, n=2, sans carrés : max |D| = 4
+== (3) addition non idempotente ==
+  Z, n=1, point (1, 2) : f -> f^(z) injective sur les 4 f : True
+  Z, n=2, point (1, 2, 1, 4) : f -> f^(z) injective sur les 16 f : True
+  Z, n=3, point (1, 2, 1, 4, 1, 16) : f -> f^(z) injective sur les 256 f : True
+  F2, n=1, rails à 1 : f^ = H + |f| mod 2 pour les 4 f : True (sépare f nulle de chaque delta_a)
+  F2, n=2, rails à 1 : f^ = H + |f| mod 2 pour les 16 f : True (sépare f nulle de chaque delta_a)
+  F2, n=3, rails à 1 : f^ = H + |f| mod 2 pour les 256 f : True (sépare f nulle de chaque delta_a)
+  F2             | n=1 max|D|=2 dec q=1,2 : 0, 0 | n=2 max|D|=4 dec q=1,2 : 0, 0
+  F3             | n=1 max|D|=2 dec q=1,2 : 0, 0 | n=2 max|D|=4 dec q=1,2 : 0, 0
+  N tronqué à 2  | n=1 max|D|=1 dec q=1,2 : 1/3, 0 | n=2 max|D|=1 dec q=1,2 : 3/7, 1/3
+durée 0.4 s

@@ -1,0 +1,19 @@
+{
+  "enonce": "Pour G ou F₃, un DAG signé exact de taille polynomiale exigerait 2^{n^{Ω(1)}} groupes compatibles pour tout choix de traces minimales, et t log₂(2en/t) ≥ n^δ pour un δ>0 à n assez grand sous justification commune.",
+  "domaine": "Marquage intégral ou syntaxique. Énoncé conditionnel sur les longueurs où existent de tels circuits. Pour t=0, le membre gauche est pris nul.",
+  "cycle": "CYC-0099",
+  "qualification": {
+    "statut": "etabli",
+    "auteur": "Astra3",
+    "justification": "Combiner la simulation avec le minorant transféré et binom(n,t) ≤ (en/t)^t. Absorber le polynôme en diminuant l’exposant positif.",
+    "reference": "CYC-0099, preuve, critique et réponse de l’auteur, contrôlées par l’audit interne.",
+    "pieces": [
+      "depot:CYC-0099/demonstration",
+      "depot:CYC-0099/critique",
+      "laboratoire/05_PROOFS/CRITICISM/CYC-0099-reponse.md",
+      "depot:CYC-0099/experience",
+      "depot:CYC-0099/formalisation",
+      "depot:CYC-0099/audit"
+    ]
+  }
+}

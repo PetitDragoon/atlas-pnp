@@ -1,0 +1,101 @@
+== trois bits : phi_2 (x) phi_2 (x) phi_2
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe d'ordre 6, conjugaison oui, 185 représentants
+  ... 100/185 représentants, candidats mod P : 14000, exacts : 0
+   rang <= 3 : candidats mod P 25900, exacts 0 ; durée 1.2 s
+   RANG >= 4 (certifié)
+== trois bits : phi_2 (x) phi_2 (x) phi_i
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe d'ordre 2, conjugaison non, 624 représentants
+  ... 100/624 représentants, candidats mod P : 14000, exacts : 0
+  ... 200/624 représentants, candidats mod P : 28000, exacts : 0
+  ... 300/624 représentants, candidats mod P : 42000, exacts : 0
+  ... 400/624 représentants, candidats mod P : 56000, exacts : 0
+  ... 500/624 représentants, candidats mod P : 70000, exacts : 0
+  ... 600/624 représentants, candidats mod P : 84000, exacts : 0
+   rang <= 3 : candidats mod P 87360, exacts 0 ; durée 4.2 s
+   RANG >= 4 (certifié)
+== trois bits : phi_2 (x) phi_2 (x) phi_mi
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe d'ordre 2, conjugaison non, 624 représentants
+  ... 100/624 représentants, candidats mod P : 14000, exacts : 0
+  ... 200/624 représentants, candidats mod P : 28000, exacts : 0
+  ... 300/624 représentants, candidats mod P : 42000, exacts : 0
+  ... 400/624 représentants, candidats mod P : 56000, exacts : 0
+  ... 500/624 représentants, candidats mod P : 70000, exacts : 0
+  ... 600/624 représentants, candidats mod P : 84000, exacts : 0
+   rang <= 3 : candidats mod P 87360, exacts 0 ; durée 3.9 s
+   RANG >= 4 (certifié)
+== trois bits : phi_2 (x) phi_i (x) phi_i
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe d'ordre 2, conjugaison non, 624 représentants
+  ... 100/624 représentants, candidats mod P : 14000, exacts : 0
+  ... 200/624 représentants, candidats mod P : 28000, exacts : 0
+  ... 300/624 représentants, candidats mod P : 42000, exacts : 0
+  ... 400/624 représentants, candidats mod P : 56000, exacts : 0
+  ... 500/624 représentants, candidats mod P : 70000, exacts : 0
+  ... 600/624 représentants, candidats mod P : 84000, exacts : 0
+   rang <= 3 : candidats mod P 87360, exacts 0 ; durée 3.9 s
+   RANG >= 4 (certifié)
+== trois bits : phi_2 (x) phi_i (x) phi_mi
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe d'ordre 1, conjugaison non, 1080 représentants
+  ... 100/1080 représentants, candidats mod P : 14000, exacts : 0
+  ... 200/1080 représentants, candidats mod P : 28000, exacts : 0
+  ... 300/1080 représentants, candidats mod P : 42000, exacts : 0
+  ... 400/1080 représentants, candidats mod P : 56000, exacts : 0
+  ... 500/1080 représentants, candidats mod P : 70000, exacts : 0
+  ... 600/1080 représentants, candidats mod P : 84000, exacts : 0
+  ... 700/1080 représentants, candidats mod P : 98000, exacts : 0
+  ... 800/1080 représentants, candidats mod P : 112000, exacts : 0
+  ... 900/1080 représentants, candidats mod P : 126000, exacts : 0
+  ... 1000/1080 représentants, candidats mod P : 140000, exacts : 0
+   rang <= 3 : candidats mod P 151200, exacts 0 ; durée 6.8 s
+   RANG >= 4 (certifié)
+== trois bits : phi_2 (x) phi_mi (x) phi_mi
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe d'ordre 2, conjugaison non, 624 représentants
+  ... 100/624 représentants, candidats mod P : 14000, exacts : 0
+  ... 200/624 représentants, candidats mod P : 28000, exacts : 0
+  ... 300/624 représentants, candidats mod P : 42000, exacts : 0
+  ... 400/624 représentants, candidats mod P : 56000, exacts : 0
+  ... 500/624 représentants, candidats mod P : 70000, exacts : 0
+  ... 600/624 représentants, candidats mod P : 84000, exacts : 0
+   rang <= 3 : candidats mod P 87360, exacts 0 ; durée 3.9 s
+   RANG >= 4 (certifié)
+== trois bits : phi_i (x) phi_i (x) phi_i
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe d'ordre 6, conjugaison non, 270 représentants
+  ... 100/270 représentants, candidats mod P : 14000, exacts : 0
+  ... 200/270 représentants, candidats mod P : 28000, exacts : 0
+   rang <= 3 : candidats mod P 37800, exacts 0 ; durée 1.7 s
+   RANG >= 4 (certifié)
+== trois bits : phi_i (x) phi_i (x) phi_mi
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe d'ordre 2, conjugaison non, 624 représentants
+  ... 100/624 représentants, candidats mod P : 14000, exacts : 0
+  ... 200/624 représentants, candidats mod P : 28000, exacts : 0
+  ... 300/624 représentants, candidats mod P : 42000, exacts : 0
+  ... 400/624 représentants, candidats mod P : 56000, exacts : 0
+  ... 500/624 représentants, candidats mod P : 70000, exacts : 0
+  ... 600/624 représentants, candidats mod P : 84000, exacts : 0
+   rang <= 3 : candidats mod P 87360, exacts 0 ; durée 3.9 s
+   RANG >= 4 (certifié)
+== trois bits : phi_i (x) phi_mi (x) phi_mi
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe d'ordre 2, conjugaison non, 624 représentants
+  ... 100/624 représentants, candidats mod P : 14000, exacts : 0
+  ... 200/624 représentants, candidats mod P : 28000, exacts : 0
+  ... 300/624 représentants, candidats mod P : 42000, exacts : 0
+  ... 400/624 représentants, candidats mod P : 56000, exacts : 0
+  ... 500/624 représentants, candidats mod P : 70000, exacts : 0
+  ... 600/624 représentants, candidats mod P : 84000, exacts : 0
+   rang <= 3 : candidats mod P 87360, exacts 0 ; durée 3.9 s
+   RANG >= 4 (certifié)
+== trois bits : phi_mi (x) phi_mi (x) phi_mi
+   rang <= 2 : candidats mod P 0, exacts 0
+   groupe d'ordre 6, conjugaison non, 270 représentants
+  ... 100/270 représentants, candidats mod P : 14000, exacts : 0
+  ... 200/270 représentants, candidats mod P : 28000, exacts : 0
+   rang <= 3 : candidats mod P 37800, exacts 0 ; durée 1.7 s
+   RANG >= 4 (certifié)

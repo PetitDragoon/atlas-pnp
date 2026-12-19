@@ -1,0 +1,2 @@
+75 lignes ; énoncés numérotés couverts 39/39
+ligne 33 (ΣΠΣ circuit) : code MSC 68Q05 inexistant, remplacé par ?

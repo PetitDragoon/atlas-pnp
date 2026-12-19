@@ -1,0 +1,12 @@
+181 lignes ; énoncés numérotés couverts 13/13
+ligne 26 (space-bounded algorithm) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 49 (streaming model) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 72 (advice) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 74 (Theorem 14.11) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 75 ([utilisation d’un groupe non résoluble à cinq lettres]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 76 (reversible) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 77 ([évaluation d’une formule arithmétique avec trois registres]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 84 (deterministic protocol) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 115 (oblivious branching program (OBP)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 120 : 10 cellules, écartée
+ligne 123 (Boolean formula) : code MSC 68Q05 inexistant, remplacé par ?

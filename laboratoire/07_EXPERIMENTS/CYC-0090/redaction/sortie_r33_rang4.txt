@@ -1,0 +1,18 @@
+termes à trois bits : 1080 ; paires non ordonnées : 582660 ; cible Psi = [3, 6, 6, 12, 4, 8, 8, 16]
+blocs : 400 ; déjà faits (reprise) : 0
+  40/400 blocs ; 84 s
+  80/400 blocs ; 171 s
+  120/400 blocs ; 227 s
+  160/400 blocs ; 282 s
+  200/400 blocs ; 338 s
+  240/400 blocs ; 401 s
+  280/400 blocs ; 465 s
+  320/400 blocs ; 531 s
+  360/400 blocs ; 599 s
+  400/400 blocs ; 665 s
+paires traitées : 582660 (attendu 582660)
+paires avec Psi dans vect(g1, g2) : 0
+écritures à 3 termes : 0
+écritures à 4 termes : 0
+=> rang de Psi > 4 : True ; durée 665 s
+python3 -B r33_rang4.py 8  3287.71s user 22.66s system 497% cpu 11:05.61 total

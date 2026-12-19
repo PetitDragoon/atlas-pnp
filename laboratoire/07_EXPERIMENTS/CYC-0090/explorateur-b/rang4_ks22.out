@@ -1,0 +1,26 @@
+cible ks:22 : 36720 etats ; generateurs gardes 9/9 ; conjugaison non
+orbites du premier terme : 4322 (taille max 12)
+test exhaustif rang <= 2 (toutes les paires, sans symetrie) : 0 candidats mod P, 0 ecritures exactes
+  ... 200/4322 representants, 0 succes du filtre, 6 s
+  ... 400/4322 representants, 0 succes du filtre, 10 s
+  ... 600/4322 representants, 0 succes du filtre, 14 s
+  ... 800/4322 representants, 0 succes du filtre, 19 s
+  ... 1000/4322 representants, 0 succes du filtre, 25 s
+  ... 1200/4322 representants, 0 succes du filtre, 29 s
+  ... 1400/4322 representants, 0 succes du filtre, 33 s
+  ... 1600/4322 representants, 0 succes du filtre, 38 s
+  ... 1800/4322 representants, 0 succes du filtre, 43 s
+  ... 2000/4322 representants, 0 succes du filtre, 48 s
+  ... 2200/4322 representants, 0 succes du filtre, 53 s
+  ... 2400/4322 representants, 0 succes du filtre, 58 s
+  ... 2600/4322 representants, 0 succes du filtre, 63 s
+  ... 2800/4322 representants, 0 succes du filtre, 68 s
+  ... 3000/4322 representants, 0 succes du filtre, 75 s
+  ... 3200/4322 representants, 0 succes du filtre, 80 s
+  ... 3400/4322 representants, 0 succes du filtre, 86 s
+  ... 3600/4322 representants, 0 succes du filtre, 91 s
+  ... 3800/4322 representants, 0 succes du filtre, 97 s
+  ... 4000/4322 representants, 0 succes du filtre, 102 s
+  ... 4200/4322 representants, 0 succes du filtre, 107 s
+AUCUNE ecriture a <= 3 termes : R >= 4 (certifie).
+statistiques : {'reps': 4322, 'succes_filtre': 0, 'temps': 110.4} ; temps 111.6 s

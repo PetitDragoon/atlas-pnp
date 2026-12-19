@@ -1,0 +1,436 @@
+{
+ "X001": {
+  "code": "X001",
+  "verdict": "fort",
+  "raison": "Comme d croît en ordre n³, il couvre le coût d’une modification ponctuelle à toute longueur assez grande. Chaque table de E_(m−d) a donc tous ses voisins dans E_m, ce qui donne une prise directe sur θ_n.",
+  "traduction": "Dans le cube des tables, une modification ponctuelle suit une arête et chaque sommet a D = N voisins. Si E_m compte les classes modulo les fonctions affines, on choisit parmi les modifications ponctuelles une base du quotient, ce qui donne D = N−n−1 directions.",
+  "reste": "Appliquer le lemme selon lequel le degré moyen du graphe induit par un ensemble S du cube est au plus log₂|S|. Avec S = E_m, la somme des degrés donne D|E_(m−d)| ≤ |E_m| log₂|E_m|. Le dénombrement des circuits donne log₂|E_m| = O((m+n) log₂(m+n)) = o(D) pour 0 < β < 1. Ainsi θ_n tend vers zéro, y compris pour β = 1/4. La masse totale rejetée et B_n + R_n restent à contrôler."
+ },
+ "X002": {
+  "code": "X002",
+  "verdict": "attendu",
+  "raison": "Pour β = 1/4, le seuil N^(1/3) dépasse m et assure que les tables de E_m sont rares parmi les tables uniformes. Cette rareté ne quantifie ni le rapport |E_(m−d)|/|E_m| ni l’avantage d’un circuit qui observe la table.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X003": {
+  "code": "X003",
+  "verdict": "attendu",
+  "raison": "La borne porte sur la complexité d’une fonction typique. La ligne ne précise même pas l’exposant à comparer à β et ne donne aucune estimation de la croissance de |E_m| sur l’intervalle de tailles considéré.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X004": {
+  "code": "X004",
+  "verdict": "attendu",
+  "raison": "Pour 0 < β < 1, le seuil de Shannon N/n dépasse m et assure que |E_m|/2^N tend vers zéro dans le cube des tables. Cette conclusion seule est compatible avec un rapport |E_(m−d)|/|E_m| proche de un.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X005": {
+  "code": "X005",
+  "verdict": "attendu",
+  "raison": "Le codage d’un test C par 2C−1 exprime son avantage comme la moitié de la valeur absolue d’un écart d’espérances. La définition reformule le contrôle uniforme demandé sans fournir d’estimation de cet écart pour ν, η ou U.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X006": {
+  "code": "X006",
+  "verdict": "faible",
+  "raison": "L’indécidabilité concerne la vérification d’une promesse sur toutes les entrées d’une machine probabiliste. Elle ne donne aucune inégalité sur les lois de tables à longueur fixée.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X007": {
+  "code": "X007",
+  "verdict": "fort",
+  "raison": "Le dénombrement donne la borne quantitative log₂|E_m| = O(2^(βn)). C’est précisément la quantité qui borne le degré moyen interne de E_m dans le cube.",
+  "traduction": "On compte les circuits qui produisent les tables de E_m. Avec les n entrées et au plus m portes binaires, le logarithme du nombre de descriptions est O((n+m) log₂(n+m)), ce qui majore aussi le logarithme du nombre de tables distinctes ou de classes distinctes.",
+  "reste": "Établir D|E_(m−d)| ≤ |E_m| log₂|E_m|, avec D = N pour les tables et D = N−n−1 pour les classes. Il suffit de vérifier que chacune des D modifications ponctuelles choisies coûte au plus d portes, puis de sommer les degrés dans E_m. La borne de comptage donne alors θ_n = O(2^(−(1−β)n)), sous 1/4 à toute longueur assez grande pour 0 < β < 1."
+ },
+ "X008": {
+  "code": "X008",
+  "verdict": "faible",
+  "raison": "La borne concerne le rapport d’approximation de MaxCut par des relaxations linéaires. L’énoncé ne relie ces relaxations ni aux circuits qui distinguent les trois lois ni aux ensembles E_m.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X009": {
+  "code": "X009",
+  "verdict": "attendu",
+  "raison": "Pour β < 1/3, la borne N^(1/3) dépasse b, donc presque toute table est un cas NON. Cette densité ne borne pas la taille d’un circuit qui sépare les cas OUI des cas NON.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X010": {
+  "code": "X010",
+  "verdict": "attendu",
+  "raison": "En notant T_s la fonction décrite au seuil s, les cas OUI forment l’image de T_a et les cas NON le complément de l’image de T_b. Cette reformulation laisse entière la question du coût de séparation des deux ensembles.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X011": {
+  "code": "X011",
+  "verdict": "attendu",
+  "raison": "Le comptage établit que, pour β assez petit, la plupart des tables ont une complexité supérieure à b. Il ne donne aucune borne sur le nombre de portes nécessaires pour reconnaître les cas promis.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X012": {
+  "code": "X012",
+  "verdict": "attendu",
+  "raison": "La densité d’un critère de difficulté ne garantit ni qu’il couvre toutes les tables de complexité supérieure à b, ni que tout séparateur exige plus de N^(1+ε) portes. L’énoncé ne précise pas non plus quelle étape de preuve échouerait en présence de portes-oracles d’arité N^ε.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X013": {
+  "code": "X013",
+  "verdict": "faible",
+  "raison": "Le crible borne le nombre de facteurs premiers de certaines valeurs polynomiales. Aucun lien n’est donné entre cette quantité et la taille d’un circuit séparant les deux cas de Gap-MCSP.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X014": {
+  "code": "X014",
+  "verdict": "faible",
+  "raison": "La méthode certifie une récurrence pour une somme combinatoire. Aucune somme n’est identifiée dont une telle récurrence impliquerait la borne de séparation ou le transfert de magnification recherché.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X015": {
+  "code": "X015",
+  "verdict": "faible",
+  "raison": "La sous-additivité pour ET et OU porte sur les formules de De Morgan. Elle ne relie pas le coefficient t(F) aux tailles minimales des circuits de F et de TF.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X016": {
+  "code": "X016",
+  "verdict": "faible",
+  "raison": "La définition ne fournit aucune correspondance entre les marches du réseau et les fonctions vérifiant les deux conditions de taille.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X017": {
+  "code": "X017",
+  "verdict": "faible",
+  "raison": "Aucun étiquetage des fonctions retenues ne permet, d’après cette construction, de transférer la plus grande étiquette en renversant t tout en préservant les deux tailles. L’involution T elle-même envoie chaque fonction comptée hors de la couche de taille M.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X018": {
+  "code": "X018",
+  "verdict": "faible",
+  "raison": "La définition d’un nœud ne donne aucun lien entre un plongement dans l’espace et le signe des fonctions de la couche étudiée.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X019": {
+  "code": "X019",
+  "verdict": "faible",
+  "raison": "Le degré d’un polynôme réel représentant une DNF par son signe ne renseigne ni sur son coefficient cubique en forme normale algébrique sur 𝔽₂, ni sur la variation de taille minimale du circuit sous T.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X020": {
+  "code": "X020",
+  "verdict": "attendu",
+  "raison": "Cette définition donne exactement le coefficient t(F) et explique pourquoi l’ajout de x₁x₂x₃ le renverse. Elle ne compare pas les effectifs des deux signes parmi les F tels que s(F) = M et s(TF) = M + 1.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X021": {
+  "code": "X021",
+  "verdict": "faible",
+  "raison": "La normalisation porte sur les coefficients entiers d’une contrainte sur des littéraux. Son degré de fausseté ne donne aucune information sur t(F) ou sur les deux tailles de circuit.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X022": {
+  "code": "X022",
+  "verdict": "faible",
+  "raison": "La borne porte sur la largeur d’une clause impliquée par une formule donnée. Elle ne relie cette largeur ni au temps d’une machine ni aux longueurs où celle-ci se trompe.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X023": {
+  "code": "X023",
+  "verdict": "attendu",
+  "raison": "C’est la définition usuelle de la classe qui sert d’oracle dans E^NP. Elle ne fournit aucune séparation entre classes de temps et ne dit rien sur la fréquence des désaccords.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X024": {
+  "code": "X024",
+  "verdict": "faible",
+  "raison": "Le critère concerne les zéros et les pôles d’une fonction rationnelle. Aucun objet du blocage ne joue le rôle d’une telle fonction dont un zéro permettrait de conclure pour toutes les longueurs.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X025": {
+  "code": "X025",
+  "verdict": "attendu",
+  "raison": "La simulation relie la satisfiabilité de circuits à la hiérarchie des temps non déterministes. La contradiction exclut l’inclusion de NEXP dans ACC⁰, mais ne donne aucune garantie sur la répartition des longueurs difficiles.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X026": {
+  "code": "X026",
+  "verdict": "attendu",
+  "raison": "Avec les bornes 2^(6n) et 2^(7n), le théorème donne bien un langage de NE sur lequel chaque machine de temps O(2^(6n)) se trompe à une infinité de longueurs. Cette séparation reste compatible avec une infinité de longueurs où la machine répond correctement sur toutes les entrées.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X027": {
+  "code": "X027",
+  "verdict": "attendu",
+  "raison": "L’inversion finale force une erreur quelque part dans l’intervalle attribué à la machine. Une seule longueur erronée suffit à satisfaire cette conclusion, et l’examen des branches à la première longueur est précisément le coût déjà identifié dans le blocage.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X028": {
+  "code": "X028",
+  "verdict": "faible",
+  "raison": "Le théorème concerne l’erreur maximale, alors que Q_d minimise une somme de carrés. L’unicité d’un approximant ne donne aucune borne sur son erreur qui permettrait de conclure que Q_d < 1.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X029": {
+  "code": "X029",
+  "verdict": "attendu",
+  "raison": "Le lemme garantit la validité d’une réfutation semi-algébrique une fois celle-ci fournie. Il ne garantit ni l’existence d’une réfutation de degré borné pour cette famille ni sa construction à partir des comptes locaux.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X030": {
+  "code": "X030",
+  "verdict": "fort",
+  "raison": "Un programme de branchement qui désigne une clause falsifiée répartit les affectations en paquets disjoints selon la sortie atteinte. L’inégalité borne le nombre de sorties par la taille d’une réfutation par résolution.",
+  "traduction": "Un motif interdit donne une clause, et une contrainte « jamais toutes égales » en donne deux, interdisant respectivement 000 et 111. Chaque affectation atteint une seule sortie du programme, et la clause qui étiquette cette sortie désigne une règle violée par tout le paquet.",
+  "reste": "Montrer que toute formule insatisfiable de la famille admet une telle représentation dont la taille et le coût de vérification des effectifs, à partir des comptes conjoints d’ordre fixé, sont indépendants du nombre de règles violées ensemble. La borne en nombre de nœuds ne fournit pas les effectifs des sorties."
+ },
+ "X031": {
+  "code": "X031",
+  "verdict": "fort",
+  "raison": "DPLL donne une partition explicite en paquets dont les effectifs s’additionnent sans inclusion-exclusion. Si chaque feuille falsifie une clause initiale, cette partition certifie l’insatisfiabilité.",
+  "traduction": "Les atomes testés sont les variables du cercle. Une feuille qui fixe r variables représente exactement 2^(n−r) affectations, toutes en violation de la règle correspondant à la clause falsifiée. Deux feuilles distinctes imposent des valeurs opposées au premier embranchement où leurs chemins divergent.",
+  "reste": "Montrer qu’on peut obtenir et vérifier une telle partition avec les seuls comptes de violations conjointes d’ordre fixé, à un coût indépendant du nombre de règles violées ensemble. Le calcul de 2^(n−r) utilise les variables fixées sur le chemin, information que les comptes de règles ne donnent pas directement."
+ },
+ "X032": {
+  "code": "X032",
+  "verdict": "attendu",
+  "raison": "La définition donne les conditions qu’une fonction monotone doit satisfaire pour certifier l’insatisfiabilité après une scission des variables. Elle ne relie pas les valeurs de cette fonction aux comptes de violations conjointes et ne borne pas sa taille.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X033": {
+  "code": "X033",
+  "verdict": "faible",
+  "raison": "Le résultat porte sur la probabilité d’insatisfiabilité dans un modèle aléatoire. La densité ne certifie pas l’absence de solution d’une formule donnée du cercle.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X034": {
+  "code": "X034",
+  "verdict": "attendu",
+  "raison": "La correction de CDCL explique pourquoi un conflit au niveau zéro vaut pour la formule initiale. Elle ne borne pas le coût nécessaire pour obtenir ce conflit et ne le déduit pas des comptes locaux.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X035": {
+  "code": "X035",
+  "verdict": "faible",
+  "raison": "Le fait décrit les diviseurs communs de deux entiers. Aucune correspondance de l’énoncé ne relie ces diviseurs aux affectations qui violent plusieurs règles.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X036": {
+  "code": "X036",
+  "verdict": "attendu",
+  "raison": "Le théorème permet de conclure à partir d’une borne contre tous les circuits de taille polynomiale. Le passage manquant va des procédés symétriques à ces circuits quelconques et reste entièrement à établir.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X037": {
+  "code": "X037",
+  "verdict": "attendu",
+  "raison": "Une réduction polynomiale préserve les verdicts, mais un procédé sur les entrées cibles peut exploiter leur ordre. Pour lui appliquer la borne acquise, il faudrait prouver que sa composition avec la réduction appartient à la classe de procédés déjà mise en défaut.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X038": {
+  "code": "X038",
+  "verdict": "faible",
+  "raison": "Choisir le comptage modulo 2 et un corps de caractéristique impaire donne une borne sur le degré nécessaire pour réfuter les principes considérés. L’énoncé ne relie pas un test de rang qui séparerait deux entrées à une réfutation de degré borné.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X039": {
+  "code": "X039",
+  "verdict": "faible",
+  "raison": "La définition d’EXP donne un plafond de temps. Elle ne fournit aucune borne inférieure sur le temps nécessaire pour distinguer deux entrées ordonnées.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X040": {
+  "code": "X040",
+  "verdict": "faible",
+  "raison": "L’égalité des degrés des zéros et des pôles concerne les fonctions sur une courbe complète. Elle ne donne aucun critère d’indiscernabilité pour des entrées finies.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X041": {
+  "code": "X041",
+  "verdict": "fort",
+  "raison": "Pour l’objectif général sur des entrées ordonnées, le théorème ramène la recherche d’une paire à une borne quantitative sur la prédiction du bit suivant. Pour les systèmes de Tseitin eux-mêmes, l’élimination de Gauss sépare toujours les verdicts.",
+  "traduction": "Pour un générateur polynomial G de n bits vers m > n bits, prendre comme entrée ordonnée une chaîne y et comme verdict NP la propriété « il existe s tel que G(s) = y ». Toute sortie de G est positive, tandis qu’une chaîne uniforme est positive avec probabilité au plus 2^(n−m). Si un test booléen séparait toutes les paires de verdicts opposés, son avantage de distinction serait donc au moins 1−2^(n−m). L’indiscernabilité à la marge 1/4 impose ainsi une paire que ce test confond.",
+  "reste": "Construire un tel G et prouver, contre les prédicteurs polynomiaux visés, la borne d’avantage 1/(4m) pour le bit suivant au budget de temps doublé, aux longueurs et sous le seuil minimal de temps requis par le théorème."
+ },
+ "X042": {
+  "code": "X042",
+  "verdict": "faible",
+  "raison": "Le degré défini par auto-intersection mesure une propriété géométrique d’une variété abélienne munie d’un fibré. La formule ne relie ce degré à aucune ressource de calcul du blocage.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X043": {
+  "code": "X043",
+  "verdict": "attendu",
+  "raison": "Le seuil sur le nombre de termes en profondeur quatre concerne le calcul exact d’un polynôme fixé. L’établir pour le représentant multilinéaire de f_n laisse ouverte la possibilité qu’un petit circuit calcule un autre représentant modulo J.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X044": {
+  "code": "X044",
+  "verdict": "faible",
+  "raison": "La pseudosurjectivité porte sur l’itération d’une application en présence de connecteurs de De Morgan. La ligne ne relie cette propriété ni aux classes modulo J ni au coût des portes arithmétiques.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X045": {
+  "code": "X045",
+  "verdict": "attendu",
+  "raison": "Le transfert utilise le degré du polynôme formel calculé pour fixer la profondeur à étudier. Or k mises au carré successives de x donnent un polynôme de degré 2^k qui représente toujours x sur le cube, de sorte que ce paramètre varie au sein d’une même classe.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X046": {
+  "code": "X046",
+  "verdict": "attendu",
+  "raison": "La stabilité sous restriction affine ne garantit pas qu’une mesure prenne la même valeur sur x et x². Même avec une mesure invariante modulo J, la conclusion annoncée porte uniquement sur les circuits de profondeur trois.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X047": {
+  "code": "X047",
+  "verdict": "faible",
+  "raison": "La couverture des résidus décrit les sommes réalisables par des indices distincts. Aucune propriété de la cible ni des portes du circuit n’est reliée à ces sommes dans l’énoncé.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X048": {
+  "code": "X048",
+  "verdict": "faible",
+  "raison": "L’erreur d’approximation sur le cube est bien identique pour x et x². La garantie de faible degré repose toutefois sur les hypothèses du circuit booléen à portes modulaires de profondeur constante, et la ligne ne fournit aucun contrôle analogue pour un circuit arithmétique général.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X049": {
+  "code": "X049",
+  "verdict": "faible",
+  "raison": "Distinguer deux restrictions par une affectation commune des variables restantes ne fournit ni sélection de coordonnées compatible avec les mineurs ni borne d’influence après identification.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X050": {
+  "code": "X050",
+  "verdict": "attendu",
+  "raison": "L’obstruction éclaire la difficulté d’une sélection stable par permutations, mais ne conclut ni à la dureté ni à un algorithme. Son hypothèse de symétrie à toute arité échoue ici dès l’arité deux, car 01 et 10 sont à la fois permutés et complémentaires, ce qui impose des sorties égales par symétrie et opposées par pliage.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X051": {
+  "code": "X051",
+  "verdict": "fort",
+  "raison": "Le critère ramène la NP-dureté à une intersection entre deux sélections dans chaque chaîne de mineurs. Les coordonnées sélectionnées peuvent satisfaire cette condition même si leur affectation ne fixe pas la valeur du vote.",
+  "traduction": "À chaque polymorphisme plié et idempotent f de (A, OU₅), d’arité L, on associe un ensemble non vide S(f) ⊆ {1,…,L}. Si g est le mineur défini par g(x) = f(x_{π(1)},…,x_{π(L)}), alors π(S(f)) est l’image de la sélection de f parmi les positions de g.",
+  "reste": "Montrer qu’il existe des constantes b et ℓ et un tel choix S avec |S(f)| ≤ b pour tout f, de sorte que toute chaîne f₀ → ⋯ → f_ℓ contienne deux indices i < j tels que πᵢⱼ(S(fᵢ)) ∩ S(fⱼ) ≠ ∅, où πᵢⱼ est la composée des applications de positions de i à j."
+ },
+ "X052": {
+  "code": "X052",
+  "verdict": "faible",
+  "raison": "L’exemple établit la tractabilité d’une promesse ternaire précise. Sa ligne ne donne ni réduction de (A, OU₅) à cette promesse ni propriété des votes qui permettrait de transférer l’algorithme.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X053": {
+  "code": "X053",
+  "verdict": "attendu",
+  "raison": "Fixer toutes les coordonnées essentielles détermine la sortie. Une borne uniforme sur leur nombre donnerait donc déjà le certificat borné initial et ne couvrirait pas une famille de votes dont la taille minimale de certificat croît avec l’arité.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X054": {
+  "code": "X054",
+  "verdict": "faible",
+  "raison": "La région sans zéro de la fonction zêta ne donne aucune propriété des polymorphismes booléens ou de leurs mineurs.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X055": {
+  "code": "X055",
+  "verdict": "attendu",
+  "raison": "Le théorème PCP fournit un point de départ classique pour une réduction de dureté. Il manque une réduction qui transforme son écart de satisfaction en la promesse précise (A, OU₅).",
+  "traduction": "",
+  "reste": ""
+ },
+ "X056": {
+  "code": "X056",
+  "verdict": "faible",
+  "raison": "L’involution de Fricke agit sur des formes modulaires. La ligne ne relie cette action à aucune identification de variables booléennes.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X057": {
+  "code": "X057",
+  "verdict": "faible",
+  "raison": "La trace est ici une somme de valeurs propres. Sa borne d’évolution ne donne aucun critère pour choisir une branche de calcul acceptante.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X058": {
+  "code": "X058",
+  "verdict": "attendu",
+  "raison": "Le déterminisme garantit une réponse reproductible pour chaque couple (x, i). La définition ne garantit pas que les réponses à deux indices distincts décrivent le même calcul acceptant.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X059": {
+  "code": "X059",
+  "verdict": "attendu",
+  "raison": "Un parcours dans un ordre fixé permet de retenir la première branche acceptante et d’en lire les bits de façon cohérente. Pour une machine binaire effectuant T choix, il peut examiner 2^T branches, soit un coût doublement exponentiel lorsque T = 2^{Θ(n)}.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X060": {
+  "code": "X060",
+  "verdict": "faible",
+  "raison": "La définition porte sur le nombre de puissances nécessaires pour représenter un polynôme. Elle ne relie cette représentation ni aux branches acceptantes de la machine ni au calcul de leurs bits.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X061": {
+  "code": "X061",
+  "verdict": "attendu",
+  "raison": "Sur une entrée positive, une suite de choix de transition mène à l’acceptation dans le délai prescrit. C’est précisément la garantie de départ, et la définition ne fournit aucune règle déterministe pour sélectionner cette suite.",
+  "traduction": "",
+  "reste": ""
+ },
+ "X062": {
+  "code": "X062",
+  "verdict": "attendu",
+  "raison": "Cette mesure sémantique garantit l’existence d’un chemin acceptant court, propriété déjà acquise puisque la borne du blocage vaut sur toutes les branches. Elle ne donne aucun moyen de retrouver les bits d’un tel chemin.",
+  "traduction": "",
+  "reste": ""
+ }
+}

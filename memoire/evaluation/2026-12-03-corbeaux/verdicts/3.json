@@ -1,0 +1,54 @@
+{
+  "blocage": "3-somme signée",
+  "verdicts": [
+    {
+      "code": "X015",
+      "verdict": "faible",
+      "raison": "La sous-additivité pour ET et OU porte sur les formules de De Morgan. Elle ne relie pas le coefficient t(F) aux tailles minimales des circuits de F et de TF.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X016",
+      "verdict": "faible",
+      "raison": "La définition ne fournit aucune correspondance entre les marches du réseau et les fonctions vérifiant les deux conditions de taille.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X017",
+      "verdict": "faible",
+      "raison": "Aucun étiquetage des fonctions retenues ne permet, d’après cette construction, de transférer la plus grande étiquette en renversant t tout en préservant les deux tailles. L’involution T elle-même envoie chaque fonction comptée hors de la couche de taille M.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X018",
+      "verdict": "faible",
+      "raison": "La définition d’un nœud ne donne aucun lien entre un plongement dans l’espace et le signe des fonctions de la couche étudiée.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X019",
+      "verdict": "faible",
+      "raison": "Le degré d’un polynôme réel représentant une DNF par son signe ne renseigne ni sur son coefficient cubique en forme normale algébrique sur 𝔽₂, ni sur la variation de taille minimale du circuit sous T.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X020",
+      "verdict": "attendu",
+      "raison": "Cette définition donne exactement le coefficient t(F) et explique pourquoi l’ajout de x₁x₂x₃ le renverse. Elle ne compare pas les effectifs des deux signes parmi les F tels que s(F) = M et s(TF) = M + 1.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X021",
+      "verdict": "faible",
+      "raison": "La normalisation porte sur les coefficients entiers d’une contrainte sur des littéraux. Son degré de fausseté ne donne aucune information sur t(F) ou sur les deux tailles de circuit.",
+      "traduction": "",
+      "reste": ""
+    }
+  ]
+}

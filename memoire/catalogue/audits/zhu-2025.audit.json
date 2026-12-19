@@ -1,0 +1,241 @@
+{
+ "source": "Zhu 2025",
+ "fichier": "bibliotheque/07-formes-automorphes-et-theta/Lectures on local theta correspondence (2025).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "lignes": [
+  {
+   "Outil": "[polarisation et paraboliques du double relèvement]",
+   "Page": "43",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : V_ṡ = (V^Δ ⊕ X_s0) ⊕ (V^∇ ⊕ Y_s0), paraboliques de Siegel P_ṡ et P_s0, parabolique P_{s'',s0} stabilisateur de X_s0 servant à l'induction p. 44."
+  },
+  {
+   "Outil": "[transversalité des parties symétriques]",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (1.2.9) : p'_C est un supplémentaire de m'^(2,0) et de m'^(0,2) dans leur somme, et de même pour p_C."
+  },
+  {
+   "Outil": "metaplectic group",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : unique extension centrale topologique par {±1}, non scindée sauf W = 0 ou F ≅ C ; corps local de caractéristique 0 posé p. 2."
+  },
+  {
+   "Outil": "[réalisation du relèvement trivial dans une série principale dégénérée]",
+   "Page": "43",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : rang déployé |s'|-1, |s'|+1 ou |s'| selon le type, Ω(1) dans une série principale dégénérée induite d'un caractère unitaire de P_ṡ."
+  },
+  {
+   "Outil": "smooth representation",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la convention de lisse (localement constante ou Fréchet à croissance modérée), étendue aux groupes de Jacobi."
+  },
+  {
+   "Outil": "quasi-split",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à (2.2.3) : indice de Witt ≥ (dim V - 2)/2."
+  },
+  {
+   "Outil": "[caractère d’ordre quatre et caractères du parabolique]",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : χ(m_a,ε) = ε·(1 ou i), d'ordre 4, χ_s^α = |det a|^s χ^α, trivial sur U."
+  },
+  {
+   "Outil": "quasisimple",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : U(E)^E agit par scalaires."
+  },
+  {
+   "Outil": "Remark 3.5.4",
+   "Page": "30",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la remarque 3.5.4 : descente pure de toute orbite en rang stable, corollaire 3.5.2 à l'orbite nulle, Θ(π) ≠ 0."
+  },
+  {
+   "Outil": "[stabilisateur réductif du triplet]",
+   "Page": "18",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : M_X = G_γ, stabilisateur du triplet, donc réductif."
+  },
+  {
+   "Outil": "Proposition 1.2.10",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la proposition 1.2.10 et à (1.2.11)."
+  },
+  {
+   "Outil": "Theorem 5.3.5",
+   "Page": "41",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au théorème 5.3.5 : |s'| ≥ ν_s⁺, π surconvergent et unitarisable ⇒ Θ̄(π) unitarisable."
+  },
+  {
+   "Outil": "local theta correspondence or Howe correspondence",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : π et π' des théorèmes 1.2.2 et 1.2.5 appelés correspondance thêta locale ; « theta lift » p. 7, vérifié dans le texte extrait."
+  },
+  {
+   "Outil": "Remark 4.2.2",
+   "Page": "33",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la remarque 4.2.2 : Θ̌(Π) ≅ Θ(π^∨)^alg."
+  },
+  {
+   "Outil": "Corollary 3.5.2",
+   "Page": "29",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au corollaire 3.5.2 : Wh_{O,Θ(τ')^∨}(π^∨) ≠ 0 pour un τ' ⇒ Θ(π) ≠ 0."
+  },
+  {
+   "Outil": "[reconstruction du relèvement depuis les plus hauts poids]",
+   "Page": "21",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : T sur V^{γ,t_j} déterminé par sa restriction au plus haut poids, isométrie établie p. 22."
+  },
+  {
+   "Outil": "[surjections entre les trois relèvements]",
+   "Page": "44",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : chaîne de surjections Θ̌(π^alg) → Θ(π)^alg → Θ̄(π)^alg et inégalités de cycles, majoration par le relèvement géométrique."
+  },
+  {
+   "Outil": "[homomorphisme entre les stabilisateurs]",
+   "Page": "23",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : α_T(m') = T^{-1}m'T sur T*(V'), identité sur Ker(T), noyau L', surjectif en descente pure."
+  },
+  {
+   "Outil": "pure descent (4.3.2)",
+   "Page": "35",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : descente pure s'il existe φ dans la fibre avec φ* surjective, ou φ injective."
+  },
+  {
+   "Outil": "Remark 4.4.6",
+   "Page": "37",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la remarque 4.4.6 (égalité en rang stable, G plus petit membre, due à Loke et Ma)."
+  }
+ ],
+ "compte": {
+  "juste": 20,
+  "imprécise": 0,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

@@ -1,0 +1,6 @@
+Heawood : n=7, identité B^T B : True ; coupe pour toutes les parties (gamma=7) : True ; lemme 8 (|Y| >= 0.803) : True, plus petite Y admissible : 7 ; proposition 9 (s <= 3, rho <= 3, sans perte) : True
+Petersen double : n=10, identité B^T B : True ; coupe pour toutes les parties (gamma=5) : True ; lemme 8 (|Y| >= 0.847) : True, plus petite Y admissible : 7 ; proposition 9 (s <= 4, rho <= 3, sans perte) : True
+[flottant] lambda0 = 2 sqrt 2 + 0,01 : gamma = 0.94333, c = 0.017169, sqrt(c/2) = 0.09265, cn >= 2 dès n >= 117
+[flottant] Heawood : c = 0.11475, sqrt(c/2) = 0.23954
+[flottant] Petersen double : c = 0.08475, sqrt(c/2) = 0.20585
+C2 : SUCCES

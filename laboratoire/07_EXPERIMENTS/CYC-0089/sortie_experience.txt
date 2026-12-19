@@ -1,0 +1,213 @@
+
+==============================================================================
+C1. Multiplicités de W0, commutation des Pi_s, V0 = (-1)^{W0} [exact]
+==============================================================================
+  (r,Q)=(2,1) D=4 : multiplicités = [3, 1], V0 = (-1)^W0 vérifié
+  (r,Q)=(2,2) D=16 : multiplicités = [9, 6, 1], V0 = (-1)^W0 vérifié
+  (r,Q)=(3,1) D=9 : multiplicités = [6, 3], V0 = (-1)^W0 vérifié
+  (r,Q)=(2,3) D=64 : multiplicités = [27, 27, 9, 1], V0 = (-1)^W0 vérifié
+  (r,Q)=(3,2) D=81 : multiplicités = [36, 36, 9], V0 = (-1)^W0 vérifié
+
+==============================================================================
+C2. Admissibilité et rang exact de V0 f(W0) (proposition 10) [exact]
+==============================================================================
+  (2,2,1) D=16 : 7 polynômes, admissibles, rangs [6, 10] = formule spectrale
+  (2,2,2) D=16 : 6 polynômes, admissibles, rangs [1, 6, 9, 10] = formule spectrale
+  (3,1,1) D=9 : 6 polynômes, admissibles, rangs [3, 6] = formule spectrale
+  (2,3,1) D=64 : 8 polynômes, admissibles, rangs [28, 36] = formule spectrale
+  (2,3,2) D=64 : 7 polynômes, admissibles, rangs [10, 28, 36, 54] = formule spectrale
+  (2,3,3) D=64 : 6 polynômes, admissibles, rangs [1, 27, 28, 36] = formule spectrale
+  (3,2,1) D=81 : 7 polynômes, admissibles, rangs [36, 45] = formule spectrale
+  (3,2,2) D=81 : 6 polynômes, admissibles, rangs [9, 36, 45] = formule spectrale
+  meilleur V0 f(W0) pour (2,3,2) : rang 10, ensemble d'accord [0, 1]
+  meilleur V0 f(W0) pour (2,4,3) : rang 13, ensemble d'accord [0, 1, 2]
+  meilleur V0 f(W0) pour (3,2,2) : rang 9, ensemble d'accord [0, 1]
+  meilleur V0 f(W0) pour (2,4,2) : rang 67, ensemble d'accord [0, 1]
+  meilleur V0 f(W0) pour (2,2,1) : rang 6, ensemble d'accord [0, 2]
+  meilleur V0 f(W0) pour (3,2,1) : rang 36, ensemble d'accord [0, 2]
+  rang 10 du meilleur f pour (2,3,2) vérifié sur la matrice 64 x 64
+
+==============================================================================
+C3. Réduction au minrang sur B' (théorème 1) [exact]
+==============================================================================
+  (2,2,1) : |B'| = 12 = formule ; prolongement de rang égal (3 essais)
+  (2,2,2) : |B'| = 4 = formule ; prolongement de rang égal (3 essais)
+  (2,3,2) : |B'| = 32 = formule ; prolongement de rang égal (3 essais)
+  (3,2,2) : |B'| = 36 = formule ; prolongement de rang égal (3 essais)
+  (2,4,3) : |B'| = 80 = formule ; prolongement de rang égal (3 essais)
+
+==============================================================================
+C4. Ensemble du potentiel : inclus dans B', acyclique, |S_H| = D rho (théorème 3) [exact]
+==============================================================================
+  28 cas : S_H inclus dans B', H(a) strictement croissant le long des arcs, |S_H| = D rho
+  5 cas : sous-matrice de I - M sur S_H de rang plein pour M admissible aléatoire
+
+==============================================================================
+C5. R = 1 : c(r,Q,1) = (D - sqrt D)/2 (théorème 7) [exact]
+==============================================================================
+  (2,1,1) : ensemble acyclique 1 et rang(I - V0) = 1
+  (2,2,1) : ensemble acyclique 6 et rang(I - V0) = 6
+  (3,1,1) : ensemble acyclique 3 et rang(I - V0) = 3
+  (2,3,1) : ensemble acyclique 28 et rang(I - V0) = 28
+  (3,2,1) : ensemble acyclique 36 et rang(I - V0) = 36
+  (4,1,1) : ensemble acyclique 6 et rang(I - V0) = 6
+  (4,2,1) : ensemble acyclique 120 et rang(I - V0) = 120
+  (5,1,1) : ensemble acyclique 10 et rang(I - V0) = 10
+
+==============================================================================
+C6. Certificats de valeurs exactes (proposition 8, théorème 9) [exact]
+==============================================================================
+  c(2,3,2) = 8 : partition en 8 cliques, rang exact 8 ; ensemble triangulaire de taille 8 ; plus grand acyclique (exhaustif) = 8
+     ordre triangulaire : ['000|110', '001|110', '011|110', '101|110', '000|101', '011|101', '000|011', '000|111']
+     potentiel seul : 7 ; meilleur V0 f(W0) : 10
+  c(2,4,3) = 10 : partition en 10 cliques, rang exact 10 ; ensemble triangulaire de taille 10 ; plus grand acyclique (exhaustif) = 10
+     ordre triangulaire : ['0000|1110', '0001|1110', '0011|1110', '0101|1110', '1001|1110', '0000|1101', '0011|1101', '0000|0111', '0000|1011', '0000|1111']
+     potentiel seul : 9 ; meilleur V0 f(W0) : 13
+  8 <= c(3,2,2) <= 9 : acyclique 8 (= plus grand, exhaustif), partition en 9 cliques de rang 9 (partition minimale : True)
+     blocs : [['00|11', '01|10', '10|01', '11|00'], ['00|12', '02|10', '10|02', '12|00'], ['00|21', '01|20', '20|01', '21|00'], ['00|22', '02|20', '20|02', '22|00'], ['01|12', '02|11', '11|02', '12|01'], ['01|22', '02|21', '21|02', '22|01'], ['10|21', '11|20', '20|11', '21|10'], ['10|22', '12|20', '20|12', '22|10'], ['11|22', '12|21', '21|12', '22|11']]
+  c(2,Q,Q) = 1 pour Q = 1..6 : une clique, rang 1 ; potentiel = 1
+  borne de la proposition 8 (codes de distance <= 2) sur r = 2 :
+     (2,3,2) : partition 8, potentiel 7, fenêtre 10
+     (2,4,3) : partition 10, potentiel 9, fenêtre 13
+     (2,5,4) : partition 12, potentiel 11, fenêtre 16
+     (2,6,5) : partition 14, potentiel 13, fenêtre 19
+
+==============================================================================
+C7. Inégalités finies des preuves, sur grilles
+==============================================================================
+  (i) C(2Q,Q) >= 4^Q/(2 sqrt Q) pour Q = 1..3000 [exact, entiers]
+  (ii) ln(1-y) >= -y/(1-y) et 1 - cos t >= 2t^2/pi^2 sur une grille de 10^4 points [flottants]
+  (iii) forme r pair (théorème 4 b) : 45150 couples (Q,R), Q <= 300 [entiers exacts, log flottant]
+  (iv) forme petit R : 2158 triplets, r = 2..9, Q <= 80 [exact puis flottant]
+  (v) théorème 6, lemme G (m = 1 et m = ceil sqrt Q) : 77816 cas, r dans 2..9, 16, 17, 100, 101, Q <= 90
+  (v bis) delta = e^(-64/9)/2, (1/2)e^(-8x) (r pair), e^(-16.3)/16 et e^(-67.5x)/16 (tout r) : 84596 cas
+  (vi) mode floor((Q+1)p_H) et b(k0) >= 1/(4 sqrt Q) : 3000 couples (r,Q) [exact, entiers]
+  (vii) fenêtre <= forme KL <= 2 exp(-R^2/(2Q)) ; D rho <= min(fenêtre, |B'|/2, (D - sqrt D)/2) : 58080 cas
+  (viii) C(n,q) >= (n/q)^q pour n <= 60, et somme 2^s C(n,s) = 3^n [exact]
+  (ix) (2,3,1) : max |A||Delta| = 16 <= D e^(-R^2/Q) = 45.86 ; potentiel 22
+  (ix) (2,3,2) : max |A||Delta| = 4 <= D e^(-R^2/Q) = 16.87 ; potentiel 7
+  (ix) (2,3,3) : max |A||Delta| = 1 <= D e^(-R^2/Q) = 3.19 ; potentiel 1
+  (ix) (2,4,1) : max |A||Delta| = 64 <= D e^(-R^2/Q) = 199.37 ; potentiel 93
+  (ix) (2,4,2) : max |A||Delta| = 25 <= D e^(-R^2/Q) = 94.18 ; potentiel 37
+  (ix) (2,4,3) : max |A||Delta| = 5 <= D e^(-R^2/Q) = 26.98 ; potentiel 9
+  (ix) (2,4,4) : max |A||Delta| = 1 <= D e^(-R^2/Q) = 4.69 ; potentiel 1
+  (ix) (3,2,1) : max |A||Delta| = 20 <= D e^(-R^2/Q) = 49.13 ; potentiel 24
+  (ix) (3,2,2) : max |A||Delta| = 4 <= D e^(-R^2/Q) = 10.96 ; potentiel 4
+
+==============================================================================
+C8. Constantes numériques du plancher (théorème 14)
+==============================================================================
+  h(24) = 0.4821 > 0
+  p_H >= 0.495, s >= 0.249975 (r >= 100) ; alpha < 0.013479 ; K <= 1.007 ;
+  (R+2)^2 <= 1.1 R^2 + 44 ; 1.007*44/Q <= 0.29562 ; ln(log2(100)/8) >= -0.18575 ;
+  8/(1.1077 ln 2) >= 10.419 ; 3 sqrt(10.419) >= 9.6835 ; (9.6835-0.0038)/ln 2 >= 13.95 ;
+  h(lambda) > 0 pour lambda >= 24 ; lambda^2/(4 sqrt l) <= 1/50 pour lambda >= 27
+  contrôle de cohérence : 14064 points admissibles tirés au hasard, minorant ponctuel >= min(1/50, eps0(l))
+
+==============================================================================
+C9. Encadrement de c(r,Q,R) sur une grille [exact pour les entiers, log flottant]
+==============================================================================
+  x = R^2/Q. bas = D rho (théorème 3, exact) ; G = lemme G, m = ceil sqrt Q ;
+  haut = min(fenêtre exacte, |B'|/2, (D - sqrt D)/2) ; colonnes : ln(D/c)/x pour chaque borne.
+  r    Q    R      x   ln(D/bas)/x  ln(D/G)/x  ln(D/haut)/x  ln(D/haut)/ln(D/bas)
+  2    16   1      0.062      13.503     153.120       11.091       0.821
+  2    16   2      0.250       4.839      38.280        2.774       0.573
+  2    16   4      1.000       2.229      14.873        1.374       0.616
+  2    16   8      4.000       1.414      11.674        1.011       0.715
+  2    16   12     9.000       1.283           -        1.131       0.881
+  2    64   1      0.016      49.033     507.312       44.361       0.905
+  2    64   4      0.250       5.265      37.486        2.773       0.527
+  2    64   8      1.000       2.382      12.974        1.388       0.583
+  2    64   16     4.000       1.455       5.968        0.975       0.670
+  2    64   24     9.000       1.247       4.735        0.863       0.692
+  2    256  1      0.004     186.631    1870.617      177.446       0.951
+  2    256  8      0.250       5.486      36.800        2.773       0.505
+  2    256  16     1.000       2.461      12.301        1.392       0.566
+  2    256  32     4.000       1.483       5.167        0.969       0.653
+  2    256  48     9.000       1.252       3.594        0.844       0.674
+  2    256  64    16.000       1.162       3.001        0.792       0.681
+  3    16   1      0.062      13.667     230.714       11.090       0.811
+  3    16   2      0.250       4.996      57.679        2.773       0.555
+  3    16   4      1.000       2.365      40.493        1.229       0.520
+  3    16   8      4.000       1.539           -        0.880       0.572
+  3    16   12     9.000       1.404           -        0.793       0.565
+  3    64   1      0.016      49.330     589.831       44.361       0.899
+  3    64   4      0.250       5.454      44.868        2.773       0.508
+  3    64   8      1.000       2.530      16.623        1.239       0.490
+  3    64   16     4.000       1.586       9.520        0.854       0.538
+  3    64   24     9.000       1.373      13.645        0.740       0.539
+  3    256  1      0.004     187.200    2069.028      177.446       0.948
+  3    256  8      0.250       5.692      41.498        2.773       0.487
+  3    256  16     1.000       2.617      14.212        1.241       0.474
+  3    256  32     4.000       1.616       6.267        0.848       0.525
+  3    256  48     9.000       1.380       4.611        0.729       0.528
+  3    256  64    16.000       1.288       4.143        0.677       0.525
+  4    16   1      0.062      13.503     153.120       11.090       0.821
+  4    16   2      0.250       4.839      38.280        2.773       0.573
+  4    16   4      1.000       2.229      14.873        1.165       0.523
+  4    16   8      4.000       1.414      11.674        0.803       0.568
+  4    16   12     9.000       1.283           -        0.768       0.599
+  4    64   1      0.016      49.033     507.312       44.361       0.905
+  4    64   4      0.250       5.265      37.486        2.773       0.527
+  4    64   8      1.000       2.382      12.974        1.190       0.499
+  4    64   16     4.000       1.455       5.968        0.810       0.556
+  4    64   24     9.000       1.247       4.735        0.707       0.567
+  4    256  1      0.004     186.631    1870.617      177.446       0.951
+  4    256  8      0.250       5.486      36.800        2.773       0.505
+  4    256  16     1.000       2.461      12.301        1.196       0.486
+  4    256  32     4.000       1.483       5.167        0.811       0.547
+  4    256  48     9.000       1.252       3.594        0.697       0.556
+  4    256  64    16.000       1.162       3.001        0.646       0.556
+  8    16   1      0.062      13.503     153.120       11.090       0.821
+  8    16   2      0.250       4.839      38.280        2.773       0.573
+  8    16   4      1.000       2.229      14.873        1.121       0.503
+  8    16   8      4.000       1.414      11.674        0.766       0.542
+  8    16   12     9.000       1.283           -        0.706       0.550
+  8    64   1      0.016      49.033     507.312       44.361       0.905
+  8    64   4      0.250       5.265      37.486        2.773       0.527
+  8    64   8      1.000       2.382      12.974        1.150       0.483
+  8    64   16     4.000       1.455       5.968        0.778       0.535
+  8    64   24     9.000       1.247       4.735        0.674       0.540
+  8    256  1      0.004     186.631    1870.617      177.446       0.951
+  8    256  8      0.250       5.486      36.800        2.773       0.505
+  8    256  16     1.000       2.461      12.301        1.157       0.470
+  8    256  32     4.000       1.483       5.167        0.781       0.527
+  8    256  48     9.000       1.252       3.594        0.668       0.533
+  8    256  64    16.000       1.162       3.001        0.618       0.532
+
+==============================================================================
+C10. Encadrement numérique de E*(n)/n (flottants)
+==============================================================================
+  eps0 : plancher démontré (théorème 14), rigoureux pour n >= 2^16 (au min(1/50, .) près).
+  bas_grille : minimum sur une GRILLE du minorant ponctuel (rigoureux point par point,
+               pas un minimum certifié : la grille ne couvre pas tous les (r,Q,R)).
+  haut : minimum sur la grille du coût de la construction (fenêtre, majorant KL ; C_q <= 3^n) ;
+         chaque point est une borne supérieure de E*(n)/n, donc le minimum aussi.
+  psi = lambda^2/sqrt(l), l = log2 n, lambda = log2 l.
+        l     psi      eps0   bas_grille     haut   eps0/psi  bas/psi  haut/psi
+     2^10   3.1250   0.02000    1.05751    1.60614     0.006    0.338    0.514
+     2^12   2.2500   0.02000    1.00367    1.58501     0.009    0.446    0.704
+     2^16   1.0000   0.02000    0.60878    1.31635     0.020    0.609    1.316
+     2^20   0.3906   0.02000    0.27333    0.60273     0.051    0.700    1.543
+     2^24   0.1406   0.02000    0.11646    0.24050     0.142    0.828    1.710
+     2^30   0.0275   0.00929    0.02476    0.05216     0.338    0.901    1.899
+     2^40   0.0015   0.00070    0.00187    0.00345     0.459    1.229    2.264
+
+==============================================================================
+C11. Étiquettes partielles K x K (théorème 16 à proposition 18, théorème 19) [exact]
+==============================================================================
+  code ternaire de distance 2, R = 2 : c_X = 36 = |K|(|K|-1)/2 (acyclique 36, échange de rang 36)
+  grappes r=4, Q=5, R=3 : K équilibré, |X| = 144, c_X = 36 = |K|^2 (1 - somme w_i^2)/2
+  r = 2, boule de rayon floor((R-1)/2), (Q,R) = (3,3),(4,3),(5,5),(6,5) : équilibrée, c_X = 0 < c(2,Q,R)
+  r = 3, tranche {1,2}^Q avec Q/3 lettres 2, Q = 3, 6, 9 : équilibrée, diamètre 2Q/3, c_X = 0 pour R > 2Q/3
+  r = 4, code pair {000,110,101,011}, R = 3 : équilibré, diamètre 2, c_X = 0
+  r = 4, tranche de poids 2 de {0,1}^4, R = 3 : c_X = 1, c_X/|X| = 1/36 < 9/256 <= c(4,4,3)/D
+  produit K = {0,1}^3 dans [3]^3, R = 2 : plus grand acyclique 8 = c(2,3,2)
+  théorème 19, r=3, Q=12, R=1, multitranche 4/4/4 (|K| = 34650) : meilleur compte 497051298 >= (1-2/r)|K|^2/(16Q) = 2084414.1
+  théorème 19, r=3, Q=100, R=2, aléatoire équilibré, 400 mots (|K| = 400) : meilleur compte 64934 >= (1-2/r)|K|^2/(16Q) = 33.3
+  théorème 19, r=5, Q=64, R=2, aléatoire équilibré, 400 mots (|K| = 400) : meilleur compte 62652 >= (1-2/r)|K|^2/(16Q) = 93.8
+
+==============================================================================
+Fin
+==============================================================================
+  tous les contrôles passent ; durée 53.6 s ; Python 3.14.8

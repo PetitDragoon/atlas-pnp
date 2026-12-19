@@ -1,0 +1,1 @@
+G_{1,2} : design de degré 4 sur Q, 330 orbites (|H| = 36), rang 312 ; 773 équations réduites et 17620 équations non réduites vérifiées ; ppcm des dénominateurs = 36 = 2 x 2 x 3 x 3 ; numérateur max = 7  [1.6 s]

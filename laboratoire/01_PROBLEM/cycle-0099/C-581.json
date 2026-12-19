@@ -1,0 +1,19 @@
+{
+  "enonce": "Sur les triplets distincts, G et F₃ demandent 2^{n^{Ω(1)}} portes monotones, tandis que G admet un DAG signé polynomial.",
+  "domaine": "n variables binaires, toutes les permissions indépendantes, parité ternaire pour G et motifs ternaires pour F₃. Bornes asymptotiques de taille, sans transfert des traces.",
+  "cycle": "CYC-0099",
+  "qualification": {
+    "statut": "etabli",
+    "auteur": "Astra3",
+    "justification": "Dualité de Göös 2019, théorème 1, avec fusion des permutations et quatre auxiliaires pour les unaires. Identification par parité puis élimination binaire payante pour G.",
+    "reference": "Göös 2019, ITCS, théorème 1, et réduction de CYC-0099 §2.",
+    "pieces": [
+      "depot:CYC-0099/demonstration",
+      "depot:CYC-0099/critique",
+      "laboratoire/05_PROOFS/CRITICISM/CYC-0099-reponse.md",
+      "depot:CYC-0099/experience",
+      "depot:CYC-0099/formalisation",
+      "depot:CYC-0099/audit"
+    ]
+  }
+}

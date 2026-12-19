@@ -1,0 +1,8 @@
+158 lignes ; énoncés numérotés couverts 0/0
+ligne 51 ([répartition des octets sur un disque]) : code MSC local-global inexistant, remplacé par ?
+ligne 109 (iddir) : code MSC 91B30 inexistant, remplacé par ?
+ligne 138 (insurance) : code MSC 91B30 inexistant, remplacé par ?
+ligne 139 (riskier) : code MSC 91B30 inexistant, remplacé par ?
+ligne 141 ([équivalent certain et coût du risque]) : code MSC 91B30 inexistant, remplacé par ?
+ligne 143 ([mutualisation par partage égal des productions]) : code MSC 91B30 inexistant, remplacé par ?
+ligne 151 ([diversification des cultures]) : code MSC 91B30 inexistant, remplacé par ?

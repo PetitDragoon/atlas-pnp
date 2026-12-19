@@ -1,0 +1,10 @@
+récurrence de H conforme : True  portes par n : {0: 0, 1: 1, 2: 9, 3: 16, 4: 23, 5: 30}  7n-5 : {2: 9, 3: 16, 4: 23, 5: 30}
+préfixes = D : True  compte exact 1 + 2 sum_k |pi_k(D)| : True
+  B : critère = injectivité partout : True ; points non déterminants (n=1,2) : 0 / 20
+  C3 : critère = injectivité partout : True ; points non déterminants (n=1,2) : 0 / 90
+  B^2 : critère = injectivité partout : True ; points non déterminants (n=1,2) : 0 / 272
+  Lambda : critère = injectivité partout : True ; points non déterminants (n=1,2) : 0 / 272
+  Pi3 : critère = injectivité partout : True ; points non déterminants (n=1,2) : 78 / 650
+  P(Z3) : critère = injectivité partout : True ; points non déterminants (n=1,2) : 78 / 4160
+  B^3 : critère = injectivité partout : True ; points non déterminants (n=1,2) : 0 / 4160
+Pi3 z=({0},{1}) : D = [(0,), (1,)]  H = [1]  G_0 = [0, 1, 2]  G_1 = [0, 1, 2]

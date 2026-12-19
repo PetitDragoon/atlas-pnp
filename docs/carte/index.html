@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Carte des explorations · Observatoire P / NP</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="donnees.js"></script>
+  <script defer src="carte.js"></script>
+<link rel="alternate" hreflang="en" href="../en/carte/">
+<link rel="stylesheet" href="../lang.css">
+<script defer src="../lang.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Aller aux cycles</a>
+  <header class="top"><div class="top-inner">
+    <a class="brand" href="../" aria-label="Retour au second cerveau">
+      <svg viewBox="0 0 42 42" width="39" height="39" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.45"><ellipse cx="21" cy="21" rx="18" ry="8" transform="rotate(-38 21 21)"/><ellipse cx="21" cy="21" rx="15" ry="12" transform="rotate(-61 21 21)"/></g><circle cx="21" cy="21" r="3.3" fill="currentColor"/><circle cx="33" cy="10" r="2.4" fill="#fff3d1"/></svg>
+      <span>Atlas P contre NP</span><span class="brand-tag">← Second cerveau</span>
+    </a>
+    <nav aria-label="Navigation principale"><button id="nav-map" type="button" aria-current="page">Carte</button><button id="nav-index" type="button">Index des cycles</button><a class="lang" href="../en/carte/" hreflang="en" lang="en" aria-label="Read in English" title="Read in English"><span class="on">FR</span><span class="off">EN</span></a></nav>
+  </div></header>
+  <main>
+    <div class="intro">
+      <div><h1>Carte des <em>explorations</em></h1>
+        <p>Suivez les questions que les cycles se transmettent et les outils qu’ils reprennent.</p></div>
+      <div class="metrics" aria-label="État du registre">
+        <div><strong id="total">—</strong><span>cycles</span></div>
+        <div><strong id="axes-count">—</strong><span>thèmes</span></div>
+        <div><strong id="active-count">—</strong><span><i class="live-dot"></i> en cours</span></div>
+      </div>
+    </div>
+    <section class="filter-bar" aria-label="Filtrer les cycles">
+      <div class="filter-row" role="group" aria-labelledby="theme-label"><span class="filter-label" id="theme-label">Thème</span><div class="filter-options" id="filters"></div></div>
+      <div class="filter-row" role="group" aria-labelledby="direction-label"><span class="filter-label" id="direction-label">Direction de recherche</span><div class="filter-options" id="direction-filters"></div></div>
+    </section>
+    <div id="workspace" class="workspace">
+      <section class="board" aria-labelledby="board-title">
+        <header class="panel-header"><div class="caption"><span class="map-mark" aria-hidden="true">✧</span><h2 id="board-title">Parcours des cycles</h2></div>
+          <div id="zoom" class="zoom" aria-label="Taille de la carte"><button type="button" id="zoom-out" aria-label="Réduire la carte">−</button><button type="button" id="zoom-reset" title="Ajuster la carte" aria-label="Ajuster la carte">100 %</button><button type="button" id="zoom-in" aria-label="Agrandir la carte">+</button></div>
+        </header>
+        <div id="map-pane">
+          <div class="link-key"><span><i class="line-key" aria-hidden="true"></i> Poursuite d’une piste</span><span><i class="line-key methode" aria-hidden="true"></i> Reprise d’un outil ou d’une méthode</span><span id="unknown-key" hidden><i class="line-key inconnue" aria-hidden="true"></i> Lien à préciser</span></div>
+          <div id="map-count" class="view-count"></div>
+          <div id="map-empty" class="empty" hidden>Aucun cycle ne correspond à ces filtres. <button type="button" data-clear>Effacer les filtres</button></div>
+          <div class="map-stage" id="map-stage"><div id="map-frame"><svg id="map" aria-label="Graphe interactif des filiations entre cycles" role="group"></svg></div></div>
+          <div class="map-legend"><span><b class="normal-symbol"></b> Cycle</span><span><b class="fork-symbol"></b> Plusieurs cycles liés en aval</span><span><b class="terminal-symbol"></b> Cycle clos sans prolongement relié</span><span><b class="live-symbol"></b> En cours</span><span class="swipe-help">Faites défiler la carte horizontalement.</span></div>
+          <div class="reading"><span class="reading-icon" aria-hidden="true">⌁</span><div><strong>Comment lire la carte</strong><p>Les numéros suivent l’ordre des cycles, de gauche à droite. La couleur indique le thème. Le signe près du numéro indique la direction de recherche.</p><p><b>P = NP</b> vise un algorithme qui résout toutes les instances de SAT en temps polynomial. <b>P ≠ NP</b> vise à démontrer qu’un tel algorithme ne peut pas exister. Une <b>exploration transversale</b> étudie une question commune ou un problème connexe.</p><p>Sélectionnez un point pour lire ce qu’il reprend des cycles antérieurs et ce que les cycles suivants en retiennent.</p></div></div>
+        </div>
+        <div id="index-pane" hidden><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="Rechercher un cycle, un thème, une question…" aria-label="Rechercher dans les cycles"></label><div id="index-count"></div><div id="index-list"></div></div>
+      </section>
+      <aside id="detail" class="detail" aria-label="Détail du cycle sélectionné"></aside>
+    </div>
+    <footer><span><i class="footer-mark"></i> <a href="../">Second cerveau</a> · <a href="../3d/">Atelier 3D</a> · <a href="https://github.com/PetitDragoon/atlas-pnp">GitHub</a></span><span id="fresh"></span></footer>
+    <div id="announce" class="sr-only" role="status" aria-live="polite"></div>
+    <noscript>Activez JavaScript pour explorer les cycles et leurs liens.</noscript>
+  </main>
+</body>
+</html>

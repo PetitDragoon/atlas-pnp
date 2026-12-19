@@ -1,0 +1,8 @@
+aléatoire F_2 [3, 3] : 150 tirages, accord critère/solveur 150, certificats de degré 2d : 50
+aléatoire F_2 [2, 2, 2] : 150 tirages, accord critère/solveur 150, certificats de degré 2d : 32
+aléatoire F_2 [2, 2, 3] : 150 tirages, accord critère/solveur 150, certificats de degré 2d : 110
+aléatoire F_2 [2, 3, 3] : 150 tirages, accord critère/solveur 150, certificats de degré 2d : 145
+aléatoire F_3 [3, 3] : 150 tirages, accord critère/solveur 150, certificats de degré 2d : 0
+aléatoire F_3 [2, 2, 2] : 150 tirages, accord critère/solveur 150, certificats de degré 2d : 0
+aléatoire F_3 [2, 2, 3] : 150 tirages, accord critère/solveur 150, certificats de degré 2d : 0
+aléatoire F_3 [2, 3, 3] : 150 tirages, accord critère/solveur 150, certificats de degré 2d : 0

@@ -1,0 +1,20 @@
+{
+ "cycle": "CYC-0090",
+ "domaine": "Termes élémentaires 1_A·i^ℓ·(−1)^q sur 𝔽₂ⁿ (A sous-espace affine, ℓ forme linéaire, q de degré au plus deux), coefficients complexes ; R est le plus petit nombre de termes d'une écriture exacte, R_ℝ sa version à termes et coefficients réels ; C_k est l'indicatrice d'une clause de k littéraux. Rang exact, pas approché. Clauses sans variable commune.",
+ "enonce": "Pour deux clauses sans variable commune, de largeurs j, k ≥ 2 dont l'une au moins vaut 3 ou plus, R(C_j ⊗ C_k) = R_ℝ(C_j ⊗ C_k) = 4 ; en particulier R(3, 2) = 4 : deux clauses à trois littéraux ne s'écrivent pas en trois termes élémentaires.",
+ "qualification": {
+  "statut": "candidat",
+  "auteur": "direction-cyc90",
+  "justification": "Deux preuves qui ne partagent que l'énumération des termes. Preuve principale : R(2, 2) ≥ 3 par les supports, à la main ; classification des écritures à trois termes de C₂ ⊗ C₂ (exactement deux), certifiée par quatre programmes écrits séparément ; argument des rôles, dont le cœur est contrôlé par Lean. Seconde preuve : lemme de contraction démontré, puis certificat exhaustif sur les 1 080 termes à trois bits, cinq programmes. Texte validé par l'audit : la version déposée complétée par la phrase O1 de la version corrigée (SHA-256 95bc0fdf…6b68). Niveau 3. Aucune priorité revendiquée : la littérature lue ne contient pas l'énoncé, mais une même famille de modèles a produit toutes les pièces.",
+  "pieces": [
+   "depot:CYC-0090/demonstration",
+   "depot:CYC-0090/experience",
+   "depot:CYC-0090/critique",
+   "depot:CYC-0090/formalisation",
+   "depot:CYC-0090/audit",
+   "laboratoire/05_PROOFS/DRAFTS/CYC-0090-v2.md",
+   "laboratoire/05_PROOFS/CRITICISM/CYC-0090-reponse.md"
+  ],
+  "resume": "Deux clauses sans variable commune dont l'une a trois littéraux ou plus exigent exactement quatre termes élémentaires : aucun gain sur l'inclusion-exclusion par paires."
+ }
+}

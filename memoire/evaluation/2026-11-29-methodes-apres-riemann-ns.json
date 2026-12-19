@@ -1,0 +1,1461 @@
+{
+ "moment": "apres-riemann-ns",
+ "releve_paris": "2026-12-01T22:38:19.384920+01:00",
+ "index_mots_sens": true,
+ "series": {
+  "a": {
+   "resultats": [
+    {
+     "id": "A01",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "veille-hirahara-2018/README",
+       "27-gap-mcsp-portes-non-affines",
+       "03-preuves-naturelles",
+       "openai-math-017/README",
+       "openai-math-037/README",
+       "38-quotient-et-tests-tables-masquees",
+       "veille-liu-pass-2020/README",
+       "07-magnification",
+       "DominicBreuker-p_versus_np/README",
+       "openai-math-084/README"
+      ],
+      "P-sens": [
+       "03-preuves-naturelles",
+       "01-probleme",
+       "05-circuits",
+       "06-williams",
+       "07-magnification",
+       "08-comptage-bornes",
+       "09-complexite-preuves",
+       "10-parites",
+       "12-vp-vnp",
+       "13-decouverte-ia"
+      ],
+      "S-mots+sens": [
+       "03-preuves-naturelles",
+       "veille-hirahara-2018/README",
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "27-gap-mcsp-portes-non-affines",
+       "Transporter un résultat entre deux problèmes",
+       "DominicBreuker-p_versus_np/README",
+       "07-magnification",
+       "38-quotient-et-tests-tables-masquees",
+       "36-distinction-tables-masquees-gap-mcsp",
+       "veille-liu-pass-2020/README"
+      ]
+     }
+    },
+    {
+     "id": "A02",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "12-vp-vnp",
+       "2026-11-29-prouver-une-absence",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+       "2026-11-29-blocage-borne-a-toute-longueur",
+       "2026-11-29-blocage-partie-multilineaire",
+       "02-relativisation",
+       "openai-math-006/README"
+      ],
+      "P-sens": [
+       "16-coupures-affines",
+       "2026-11-29-resolution-cap-set-par-le-rang",
+       "23-largeur-clique-privee",
+       "39-detection-parite-masquee",
+       "openai-math-010/README",
+       "openai-math-078/README",
+       "openai-math-079/README",
+       "openai-math-089/README",
+       "openai-math-111/README",
+       "openai-math-117/README"
+      ],
+      "S-mots+sens": [
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "2026-11-29-blocage-partie-multilineaire",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "06-williams",
+       "2026-12-01-methode-magnification",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+       "2026-11-29-methode-polynomiale",
+       "2026-11-29-formes-de-p-contre-np",
+       "Transporter un résultat entre deux problèmes"
+      ]
+     }
+    },
+    {
+     "id": "A03",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-11-29-blocage-borne-a-toute-longueur",
+       "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "openai-math-013/README",
+       "openai-math-146/README",
+       "openai-math-253/README",
+       "2026-11-29-blocage-partie-multilineaire",
+       "2026-11-29-resolution-sensibilite-par-le-spectre",
+       "veille-liu-pass-2020/README",
+       "openai-math-016/README"
+      ],
+      "P-sens": [
+       "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee",
+       "01-probleme",
+       "03-preuves-naturelles",
+       "2026-11-29-blocage-borne-a-toute-longueur",
+       "2026-11-29-detecteur-unilateral-boules-et-circuits",
+       "32-choisir-arbre-et-supports",
+       "DominicBreuker-p_versus_np/README",
+       "khanukov-p-np2/README",
+       "openai-math-003/README",
+       "openai-math-011/README"
+      ],
+      "S-mots+sens": [
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-11-29-blocage-borne-a-toute-longueur",
+       "2026-12-01-methode-magnification",
+       "openai-math-198/README",
+       "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee",
+       "openai-math-005/README",
+       "openai-math-028/README",
+       "openai-math-110/README",
+       "Borner les ressources nécessaires",
+       "DominicBreuker-p_versus_np/README"
+      ]
+     }
+    },
+    {
+     "id": "A04",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique"
+      ],
+      "P-sens": [
+       "2026-11-29-blocage-partie-multilineaire",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits",
+       "openai-math-017/README",
+       "06-williams",
+       "12-vp-vnp",
+       "01-probleme",
+       "03-preuves-naturelles",
+       "05-circuits",
+       "07-magnification"
+      ],
+      "S-mots+sens": [
+       "2026-11-29-blocage-partie-multilineaire",
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "2026-11-29-formes-de-p-contre-np",
+       "2026-12-01-methode-magnification",
+       "06-williams",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "Borner les ressources nécessaires",
+       "08-comptage-bornes",
+       "openai-math-017/README",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne"
+      ]
+     }
+    },
+    {
+     "id": "A05",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "24-comptage-clique-privee",
+       "2026-11-29-blocage-certificat-qui-paie-les-recouvrements",
+       "openai-math-242/README",
+       "22-fusion-clauses-parites",
+       "08-comptage-bornes",
+       "2026-11-29-resolution-eth-par-deformation-et-interpolation",
+       "67-selection-deterministe-des-controles",
+       "openai-math-378/README",
+       "openai-math-133/README",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne"
+      ],
+      "P-sens": [
+       "2026-11-28-quatre-regles-et-deux-lampes-communes",
+       "2026-11-28-blocs-disjoints-trouver-et-compter",
+       "2026-11-29-blocage-certificat-qui-paie-les-recouvrements",
+       "03-preuves-naturelles",
+       "08-comptage-bornes",
+       "11-sat-sous-exponentiel",
+       "12-vp-vnp",
+       "14-limites-compression",
+       "15-controles-representation",
+       "16-coupures-affines"
+      ],
+      "S-mots+sens": [
+       "2026-11-29-resolution-eth-par-deformation-et-interpolation",
+       "24-comptage-clique-privee",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "Compter les solutions",
+       "22-fusion-clauses-parites",
+       "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits",
+       "2026-11-28-cercle-cache-paire-signee",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "2026-11-28-blocs-disjoints-trouver-et-compter"
+      ]
+     }
+    },
+    {
+     "id": "A06",
+     "type": "contenu",
+     "classements": {
+      "P-mots": [
+       "2026-12-01-methode-geometrie-de-la-complexite"
+      ],
+      "P-sens": [
+       "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-11-29-blocage-partie-multilineaire",
+       "12-vp-vnp"
+      ],
+      "S-mots+sens": [
+       "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+       "18-audit-formel",
+       "12-vp-vnp",
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-11-29-blocage-partie-multilineaire",
+       "2026-11-29-formes-de-p-contre-np",
+       "2026-11-29-prouver-une-absence",
+       "Contrôler un témoin ou une preuve",
+       "2026-11-28-panorama-p-contre-np"
+      ]
+     }
+    },
+    {
+     "id": "A07",
+     "type": "contenu",
+     "classements": {
+      "P-mots": [
+       "openai-math-379/README"
+      ],
+      "P-sens": [
+       "12-vp-vnp",
+       "openai-math-108/README",
+       "01-probleme",
+       "03-preuves-naturelles",
+       "05-circuits",
+       "06-williams",
+       "07-magnification",
+       "08-comptage-bornes",
+       "09-complexite-preuves",
+       "10-parites"
+      ],
+      "S-mots+sens": [
+       "openai-math-108/README",
+       "12-vp-vnp",
+       "2026-11-29-prouver-une-absence",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-11-29-formes-de-p-contre-np",
+       "2026-11-28-glace-borne-quadratique-sites-ternaires",
+       "openai-math-379/README",
+       "2026-11-28-glace-ponderee-seuil-trois-etats",
+       "Borner les ressources nécessaires",
+       "Reconnaître une limite de méthode"
+      ]
+     }
+    },
+    {
+     "id": "A08",
+     "type": "contenu",
+     "classements": {
+      "P-mots": [
+       "2026-11-29-la-forme-logique-sur-les-cercles",
+       "2026-11-29-blocage-indiscernables-seulement-sans-noms",
+       "openai-math-324/README",
+       "2026-11-29-les-grilles-de-parites-et-la-forme-logique",
+       "2026-11-29-formes-de-p-contre-np",
+       "19-comptage-structure",
+       "2026-11-29-symetries-des-contraintes-du-carnet",
+       "2026-11-29-methode-polynomiale",
+       "2026-12-01-resolution-riemann-par-releves-theta-iteres",
+       "openai-math-243/README"
+      ],
+      "P-sens": [
+       "2026-11-29-symetries-des-contraintes-du-carnet"
+      ],
+      "S-mots+sens": [
+       "2026-11-29-blocage-indiscernables-seulement-sans-noms",
+       "2026-11-29-la-forme-logique-sur-les-cercles",
+       "19-comptage-structure",
+       "2026-11-29-les-grilles-de-parites-et-la-forme-logique",
+       "2026-12-01-resolution-riemann-par-releves-theta-iteres",
+       "openai-math-243/README",
+       "openai-math-324/README",
+       "45ck-p-np-research/README",
+       "2026-11-29-methode-polynomiale",
+       "openai-math-168/README"
+      ]
+     }
+    },
+    {
+     "id": "A09",
+     "type": "limite",
+     "classements": {
+      "P-mots": [
+       "openai-math-308/README",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-11-29-blocage-partie-multilineaire",
+       "openai-math-355/README",
+       "24-comptage-clique-privee",
+       "2026-11-29-blocage-certificat-qui-paie-les-recouvrements",
+       "openai-math-280/README",
+       "2026-11-29-blocage-point-d-appui-qui-grandit",
+       "2026-11-29-methode-polynomiale",
+       "openai-math-201/README"
+      ],
+      "P-sens": [
+       "openai-math-170/README",
+       "2026-11-29-blocage-partie-multilineaire",
+       "openai-math-143/README",
+       "veille-barriere-localite/README",
+       "03-preuves-naturelles",
+       "08-comptage-bornes",
+       "12-vp-vnp",
+       "16-coupures-affines",
+       "2026-11-28-blocage-somme-signee-sans-annulation",
+       "2026-11-28-glace-borne-quadratique-sites-ternaires"
+      ],
+      "S-mots+sens": [
+       "2026-11-29-blocage-partie-multilineaire",
+       "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits",
+       "2026-11-29-le-degre-du-certificat-croit-avec-le-cercle",
+       "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+       "06-williams",
+       "08-comptage-bornes",
+       "2026-12-01-methode-magnification",
+       "Borner les ressources nécessaires",
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "openai-math-024/README"
+      ]
+     }
+    }
+   ],
+   "bilan": {
+    "P-mots": {
+     "blocage": {
+      "n": 5,
+      "rappel5": 0.2,
+      "reussite5": 0.4,
+      "mrr": 0.292
+     },
+     "contenu": {
+      "n": 3,
+      "rappel5": 0.333,
+      "reussite5": 0.333,
+      "mrr": 0.333
+     },
+     "limite": {
+      "n": 1,
+      "rappel5": 0.5,
+      "reussite5": 1.0,
+      "mrr": 0.333
+     }
+    },
+    "P-sens": {
+     "blocage": {
+      "n": 5,
+      "rappel5": 0.167,
+      "reussite5": 0.4,
+      "mrr": 0.283
+     },
+     "contenu": {
+      "n": 3,
+      "rappel5": 0.444,
+      "reussite5": 0.667,
+      "mrr": 0.667
+     },
+     "limite": {
+      "n": 1,
+      "rappel5": 0.5,
+      "reussite5": 1.0,
+      "mrr": 0.5
+     }
+    },
+    "S-mots+sens": {
+     "blocage": {
+      "n": 5,
+      "rappel5": 0.167,
+      "reussite5": 0.4,
+      "mrr": 0.351
+     },
+     "contenu": {
+      "n": 3,
+      "rappel5": 0.778,
+      "reussite5": 1.0,
+      "mrr": 1.0
+     },
+     "limite": {
+      "n": 1,
+      "rappel5": 1.0,
+      "reussite5": 1.0,
+      "mrr": 1.0
+     }
+    }
+   }
+  },
+  "b": {
+   "resultats": [
+    {
+     "id": "B01",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-11-29-methode-polynomiale",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-11-29-resolution-kakeya-sur-les-corps-finis",
+       "openai-math-277/README",
+       "veille-liu-pass-2020/README",
+       "2026-11-29-blocage-partie-multilineaire",
+       "2026-11-28-blocage-somme-signee-sans-annulation",
+       "openai-math-107/README",
+       "2026-11-29-resolution-cap-set-par-le-rang",
+       "openai-math-109/README"
+      ],
+      "P-sens": [
+       "03-preuves-naturelles",
+       "08-comptage-bornes",
+       "12-vp-vnp",
+       "16-coupures-affines",
+       "2026-11-28-blocage-somme-signee-sans-annulation",
+       "2026-11-28-glace-borne-quadratique-sites-ternaires",
+       "2026-11-28-glace-ponderee-seuil-trois-etats",
+       "2026-11-29-blocage-certificat-qui-paie-les-recouvrements",
+       "2026-11-29-compter-sur-le-cercle-est-difficile",
+       "2026-11-29-compter-sur-le-cercle-sans-croisement"
+      ],
+      "S-mots+sens": [
+       "2026-11-29-resolution-kakeya-sur-les-corps-finis",
+       "2026-11-29-methode-polynomiale",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-formes-de-p-contre-np",
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "Transporter un résultat entre deux problèmes",
+       "Borner les ressources nécessaires",
+       "2026-11-28-blocage-somme-signee-sans-annulation",
+       "2026-11-29-blocage-partie-multilineaire"
+      ]
+     }
+    },
+    {
+     "id": "B02",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art",
+       "03-preuves-naturelles",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-12-01-methode-magnification",
+       "2026-11-29-la-forme-logique-sur-les-cercles",
+       "2026-11-29-compter-sur-le-cercle-sans-croisement",
+       "2026-11-28-blocs-disjoints-trouver-et-compter",
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "veille-liu-pass-2020/README",
+       "2026-11-29-le-degre-du-certificat-croit-avec-le-cercle"
+      ],
+      "P-sens": [
+       "05-circuits",
+       "13-decouverte-ia",
+       "15-controles-representation",
+       "17-clauses-mixtes",
+       "18-audit-formel",
+       "19-comptage-structure",
+       "20-recette-laboratoire",
+       "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee",
+       "2026-11-28-panorama-p-contre-np",
+       "2026-11-28-partage-interne-et-deductions-quaternaires"
+      ],
+      "S-mots+sens": [
+       "45ck-p-np-research/README",
+       "2026-11-29-resolution-eth-par-deformation-et-interpolation",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-formes-de-p-contre-np",
+       "veille-liu-pass-2020/README",
+       "2026-11-28-quatre-regles-et-deux-lampes-communes",
+       "28-supports-sat-par-resolution",
+       "Passer de tailles finies à un algorithme uniforme",
+       "Transporter un résultat entre deux problèmes",
+       "2026-11-29-blocage-borne-a-toute-longueur"
+      ]
+     }
+    },
+    {
+     "id": "B03",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-11-29-blocage-partie-multilineaire",
+       "2026-11-29-methode-polynomiale",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "openai-math-274/README",
+       "2026-11-29-bibliotheque-transversale-des-methodes",
+       "03-preuves-naturelles",
+       "openai-math-002/README",
+       "2026-11-28-blocage-somme-signee-sans-annulation",
+       "openai-math-078/README",
+       "veille-pequalnp-a167/README"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "03-preuves-naturelles",
+       "2026-11-29-blocage-partie-multilineaire",
+       "DominicBreuker-p_versus_np/README",
+       "2026-11-29-resolution-sensibilite-par-le-spectre",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "05-circuits",
+       "openai-math-274/README",
+       "veille-hirahara-2018/README",
+       "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne"
+      ]
+     }
+    },
+    {
+     "id": "B04",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-12-01-resolution-ip-pspace-par-l-arithmetisation",
+       "openai-math-131/README",
+       "openai-math-103/README",
+       "veille-cikp-2008/README",
+       "03-preuves-naturelles",
+       "2026-11-29-blocage-certificat-qui-paie-les-recouvrements",
+       "2026-11-29-formes-de-p-contre-np",
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "veille-liu-pass-2020/README",
+       "2026-11-29-blocage-temoin-choisi-par-oracle"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "openai-math-103/README",
+       "2026-12-01-resolution-ip-pspace-par-l-arithmetisation",
+       "2026-11-29-formes-de-p-contre-np",
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "veille-liu-pass-2020/README",
+       "openai-math-277/README",
+       "2026-11-28-garantie-decoupage-et-quota",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "26-recurrence-tests-et-largeur",
+       "openai-math-111/README"
+      ]
+     }
+    },
+    {
+     "id": "B05",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-11-28-glace-quatrieme-coupe",
+       "openai-math-151/README",
+       "openai-math-302/README",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "openai-math-267/README",
+       "openai-math-127/README",
+       "veille-liu-pass-2020/README",
+       "2026-11-28-blocage-somme-signee-sans-annulation",
+       "openai-math-228/README",
+       "openai-math-204/README"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "Choisir le modèle de calcul",
+       "2026-11-28-intervalle-collectif-par-restrictions",
+       "openai-math-026/README",
+       "2026-11-28-orientations-49-50",
+       "openai-math-337/README",
+       "openai-math-302/README",
+       "Étudier la difficulté de mesurer la complexité",
+       "2026-11-29-prouver-une-absence",
+       "2026-11-28-couplage-par-masques-cubiques",
+       "openai-math-380/README"
+      ]
+     }
+    },
+    {
+     "id": "B06",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "veille-barriere-localite/README",
+       "12-vp-vnp",
+       "openai-math-254/README",
+       "16-coupures-affines",
+       "2026-11-29-bibliotheque-transversale-des-methodes",
+       "openai-math-220/README",
+       "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee",
+       "27-gap-mcsp-portes-non-affines",
+       "openai-math-190/README",
+       "2026-11-29-methode-polynomiale"
+      ],
+      "P-sens": [
+       "16-coupures-affines",
+       "2026-11-29-resolution-cap-set-par-le-rang",
+       "23-largeur-clique-privee",
+       "39-detection-parite-masquee",
+       "openai-math-010/README",
+       "openai-math-078/README",
+       "openai-math-079/README",
+       "openai-math-089/README",
+       "openai-math-111/README",
+       "openai-math-117/README"
+      ],
+      "S-mots+sens": [
+       "2026-12-01-methode-magnification",
+       "16-coupures-affines",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-blocage-partie-multilineaire",
+       "Étudier la difficulté de mesurer la complexité",
+       "2026-11-29-bibliotheque-transversale-des-methodes",
+       "openai-math-319/README",
+       "Transporter un résultat entre deux problèmes",
+       "Borner les ressources nécessaires",
+       "2026-12-01-resolution-riemann-par-releves-theta-iteres"
+      ]
+     }
+    },
+    {
+     "id": "B07",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-11-29-blocage-borne-a-toute-longueur",
+       "veille-liu-pass-2020/README",
+       "03-preuves-naturelles",
+       "openai-math-112/README",
+       "openai-math-360/README",
+       "DominicBreuker-p_versus_np/README",
+       "2026-11-29-blocage-temoin-choisi-par-oracle",
+       "openai-math-240/README",
+       "2026-11-29-formes-de-p-contre-np",
+       "veille-hirahara-2018/README"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "2026-11-29-blocage-borne-a-toute-longueur",
+       "veille-liu-pass-2020/README",
+       "openai-math-075/README",
+       "2026-11-28-couplage-par-masques-cubiques",
+       "2026-12-01-methode-magnification",
+       "DominicBreuker-p_versus_np/README",
+       "Étudier la difficulté de mesurer la complexité",
+       "03-preuves-naturelles",
+       "50-effectifs-et-frequences-des-profils",
+       "52-collisions-du-profil-cubique"
+      ]
+     }
+    },
+    {
+     "id": "B08",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-12-01-methode-magnification",
+       "2026-11-28-glace-borne-quadratique-sites-ternaires",
+       "openai-math-380/README",
+       "2026-11-29-detecteur-unilateral-boules-et-circuits",
+       "openai-math-126/README",
+       "2026-11-29-resolution-eth-par-deformation-et-interpolation",
+       "veille-liu-pass-2020/README",
+       "openai-math-113/README",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-formes-de-p-contre-np"
+      ],
+      "P-sens": [
+       "01-probleme",
+       "03-preuves-naturelles",
+       "05-circuits",
+       "06-williams",
+       "07-magnification",
+       "08-comptage-bornes",
+       "09-complexite-preuves",
+       "10-parites",
+       "12-vp-vnp",
+       "13-decouverte-ia"
+      ],
+      "S-mots+sens": [
+       "2026-12-01-methode-magnification",
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "2026-11-29-formes-de-p-contre-np",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-resolution-sensibilite-par-le-spectre",
+       "Borner les ressources nécessaires",
+       "Transporter un résultat entre deux problèmes",
+       "08-comptage-bornes",
+       "openai-math-068/README"
+      ]
+     }
+    },
+    {
+     "id": "B09",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "09-complexite-preuves",
+       "openai-math-118/README",
+       "2026-12-01-methode-magnification",
+       "2026-11-28-blocage-somme-signee-sans-annulation",
+       "2026-11-29-formes-de-p-contre-np",
+       "veille-liu-pass-2020/README",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "2026-11-29-blocage-borne-a-toute-longueur",
+       "2026-11-29-blocage-certificat-qui-paie-les-recouvrements"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "09-complexite-preuves",
+       "openai-math-118/README",
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "2026-11-29-prouver-une-absence",
+       "2026-11-29-blocage-certificat-qui-paie-les-recouvrements",
+       "2026-11-29-formes-de-p-contre-np",
+       "Compter les solutions",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-12-01-resolution-ip-pspace-par-l-arithmetisation",
+       "2026-11-29-resolution-cap-set-par-le-rang"
+      ]
+     }
+    },
+    {
+     "id": "B10",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-12-01-resolution-navier-stokes-explosion-avec-force-lisse",
+       "openai-math-376/README",
+       "openai-math-137/README",
+       "openai-math-362/README",
+       "openai-math-371/README",
+       "openai-math-112/README",
+       "2026-12-01-methode-verification-locale",
+       "openai-math-048/README",
+       "openai-math-037/README",
+       "openai-math-334/README"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "2026-12-01-resolution-navier-stokes-explosion-avec-force-lisse",
+       "openai-math-376/README",
+       "Choisir le modèle de calcul",
+       "Transporter un résultat entre deux problèmes",
+       "2026-12-01-methode-verification-locale",
+       "openai-math-371/README",
+       "openai-math-256/README",
+       "openai-math-137/README",
+       "openai-math-351/README",
+       "openai-math-362/README"
+      ]
+     }
+    },
+    {
+     "id": "B11",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "21-benchmark-certificats",
+       "openai-math-016/README",
+       "2026-11-29-formes-de-p-contre-np",
+       "openai-math-339/README",
+       "openai-math-307/README",
+       "2026-11-28-deux-lampes-equilibrees",
+       "openai-math-352/README",
+       "openai-math-380/README",
+       "openai-math-333/README",
+       "openai-math-344/README"
+      ],
+      "P-sens": [
+       "01-probleme",
+       "06-williams",
+       "09-complexite-preuves",
+       "11-sat-sous-exponentiel",
+       "2026-11-28-blocs-disjoints-trouver-et-compter",
+       "2026-11-28-cercle-cache-et-regles-transversales",
+       "2026-11-28-cercle-et-trio-de-regles",
+       "2026-11-28-deux-lampes-equilibrees",
+       "2026-11-28-deux-minima-sur-base-2cnf-minimale",
+       "2026-11-28-deux-voisins-apres-coupure"
+      ],
+      "S-mots+sens": [
+       "Contrôler un témoin ou une preuve",
+       "Borner les ressources nécessaires",
+       "2026-12-01-resolution-ip-pspace-par-l-arithmetisation",
+       "Reconnaître une limite de méthode",
+       "Transporter un résultat entre deux problèmes",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-formes-de-p-contre-np",
+       "21-benchmark-certificats",
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "2026-11-29-prouver-une-absence"
+      ]
+     }
+    },
+    {
+     "id": "B12",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "12-vp-vnp",
+       "veille-liu-pass-2020/README",
+       "2026-11-29-methode-polynomiale",
+       "2026-11-29-resolution-cap-set-par-le-rang",
+       "09-complexite-preuves",
+       "2026-11-29-blocage-point-d-appui-qui-grandit",
+       "2026-11-29-resolution-kakeya-sur-les-corps-finis",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-11-29-compter-sur-le-cercle-sans-croisement"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "2026-11-29-methode-polynomiale",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "2026-11-29-un-couple-a-promesse-classe-difficile",
+       "2026-11-29-la-forme-logique-sur-les-cercles",
+       "12-vp-vnp",
+       "openai-math-253/README",
+       "Transporter un résultat entre deux problèmes",
+       "Compter les solutions",
+       "openai-math-127/README"
+      ]
+     }
+    },
+    {
+     "id": "B13",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "03-preuves-naturelles",
+       "veille-liu-pass-2020/README",
+       "openai-math-327/README",
+       "openai-math-040/README",
+       "openai-math-211/README",
+       "openai-math-176/README",
+       "45-reperer-le-bloc-cache",
+       "veille-hirahara-2018/README",
+       "openai-math-157/README",
+       "openai-math-178/README"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "openai-math-176/README",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "openai-math-157/README",
+       "2026-11-29-formes-de-p-contre-np",
+       "03-preuves-naturelles",
+       "2026-11-29-methode-polynomiale",
+       "veille-hirahara-2018/README",
+       "13-decouverte-ia",
+       "2026-11-29-un-couple-a-promesse-classe-difficile"
+      ]
+     }
+    },
+    {
+     "id": "B14",
+     "type": "blocage",
+     "classements": {
+      "P-mots": [
+       "openai-math-028/README",
+       "veille-hirahara-2018/README",
+       "openai-math-022/README",
+       "veille-liu-pass-2020/README",
+       "2026-11-29-resolution-kakeya-sur-les-corps-finis",
+       "openai-math-222/README",
+       "2026-11-29-blocage-borne-a-toute-longueur",
+       "openai-math-281/README",
+       "openai-math-017/README",
+       "openai-math-142/README"
+      ],
+      "P-sens": [
+       "03-preuves-naturelles",
+       "08-comptage-bornes",
+       "11-sat-sous-exponentiel",
+       "12-vp-vnp",
+       "14-limites-compression",
+       "15-controles-representation",
+       "16-coupures-affines",
+       "17-clauses-mixtes",
+       "19-comptage-structure",
+       "20-recette-laboratoire"
+      ],
+      "S-mots+sens": [
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-methode-polynomiale",
+       "openai-math-003/README",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "14-limites-compression",
+       "Passer de tailles finies à un algorithme uniforme",
+       "2026-11-29-blocage-borne-a-toute-longueur",
+       "openai-math-380/README",
+       "openai-math-300/README",
+       "openai-math-127/README"
+      ]
+     }
+    },
+    {
+     "id": "B15",
+     "type": "contenu",
+     "classements": {
+      "P-mots": [
+       "openai-math-159/README",
+       "openai-math-048/README",
+       "openai-math-264/README",
+       "openai-math-225/README",
+       "2026-11-29-bibliotheque-transversale-des-methodes",
+       "openai-math-291/README",
+       "openai-math-080/README",
+       "2026-12-01-methode-verification-locale",
+       "2026-12-01-resolution-navier-stokes-explosion-avec-force-lisse",
+       "2026-11-29-resolution-sensibilite-par-le-spectre"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "openai-math-175/README",
+       "openai-math-219/README",
+       "openai-math-165/README",
+       "openai-math-353/README",
+       "openai-math-160/README",
+       "openai-math-170/README",
+       "openai-math-106/README",
+       "openai-math-211/README",
+       "openai-math-176/README",
+       "openai-math-133/README"
+      ]
+     }
+    },
+    {
+     "id": "B16",
+     "type": "contenu",
+     "classements": {
+      "P-mots": [
+       "2026-11-29-resolution-cap-set-par-le-rang",
+       "openai-math-107/README",
+       "2026-11-29-bibliotheque-transversale-des-methodes",
+       "2026-11-29-methode-polynomiale",
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "2026-11-29-formes-de-p-contre-np",
+       "openai-math-325/README",
+       "openai-math-160/README",
+       "openai-math-379/README",
+       "openai-math-159/README"
+      ],
+      "P-sens": [
+       "2026-11-29-resolution-cap-set-par-le-rang",
+       "2026-11-29-bibliotheque-transversale-des-methodes"
+      ],
+      "S-mots+sens": [
+       "2026-11-29-resolution-cap-set-par-le-rang",
+       "Compter les solutions",
+       "2026-12-01-resolution-ip-pspace-par-l-arithmetisation",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-resolution-vp-vnp-par-la-geometrie-metrique",
+       "Reconnaître une limite de méthode",
+       "2026-11-29-methode-polynomiale",
+       "2026-12-01-resolution-riemann-par-releves-theta-iteres",
+       "Transporter un résultat entre deux problèmes",
+       "2026-11-29-resolution-kakeya-sur-les-corps-finis"
+      ]
+     }
+    },
+    {
+     "id": "B17",
+     "type": "contenu",
+     "classements": {
+      "P-mots": [
+       "2026-11-29-formes-de-p-contre-np",
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "2026-11-29-blocage-point-d-appui-qui-grandit",
+       "2026-11-29-methode-polynomiale",
+       "veille-liu-pass-2020/README",
+       "openai-math-138/README",
+       "2026-12-01-resolution-ip-pspace-par-l-arithmetisation",
+       "2026-12-01-methode-verification-locale",
+       "2026-11-29-blocage-temoin-choisi-par-oracle",
+       "2026-11-29-un-couple-a-promesse-classe-difficile"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "veille-hirahara-2018/README",
+       "2026-12-01-methode-geometrie-de-la-complexite",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-methode-polynomiale",
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "03-preuves-naturelles",
+       "2026-12-01-methode-verification-locale",
+       "2026-11-29-un-couple-a-promesse-classe-difficile",
+       "2026-12-01-resolution-ip-pspace-par-l-arithmetisation",
+       "Transporter un résultat entre deux problèmes"
+      ]
+     }
+    },
+    {
+     "id": "B18",
+     "type": "contenu",
+     "classements": {
+      "P-mots": [
+       "2026-11-29-prouver-une-absence",
+       "2026-11-29-formes-de-p-contre-np",
+       "2026-11-29-la-forme-logique-sur-les-cercles",
+       "openai-math-096/README",
+       "2026-11-29-methode-polynomiale",
+       "openai-math-102/README",
+       "2026-11-29-blocage-indiscernables-seulement-sans-noms",
+       "2026-12-01-methode-verification-locale",
+       "03-preuves-naturelles",
+       "openai-math-277/README"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "45ck-p-np-research/README",
+       "openai-math-040/README",
+       "openai-math-208/README",
+       "2026-11-29-bibliotheque-transversale-des-methodes",
+       "2026-11-29-les-grilles-de-parites-et-la-forme-logique",
+       "openai-math-105/README",
+       "openai-math-240/README",
+       "2026-11-29-symetries-des-contraintes-du-carnet",
+       "2026-11-29-quatre-pistes-de-transformation-etat-de-l-art",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne"
+      ]
+     }
+    },
+    {
+     "id": "B19",
+     "type": "contenu",
+     "classements": {
+      "P-mots": [
+       "openai-math-127/README",
+       "openai-math-357/README",
+       "openai-math-035/README",
+       "openai-math-159/README",
+       "openai-math-068/README",
+       "2026-11-28-masse-relative-et-somme-signee",
+       "openai-math-186/README",
+       "2026-11-29-resolution-sensibilite-par-le-spectre",
+       "openai-math-369/README",
+       "openai-math-041/README"
+      ],
+      "P-sens": [
+       "openai-math-357/README"
+      ],
+      "S-mots+sens": [
+       "2026-11-29-resolution-sensibilite-par-le-spectre",
+       "openai-math-159/README",
+       "openai-math-171/README",
+       "openai-math-058/README",
+       "openai-math-086/README",
+       "openai-math-369/README",
+       "openai-math-127/README",
+       "openai-math-036/README",
+       "openai-math-139/README",
+       "openai-math-257/README"
+      ]
+     }
+    },
+    {
+     "id": "B20",
+     "type": "contenu",
+     "classements": {
+      "P-mots": [
+       "openai-math-148/README",
+       "openai-math-298/README",
+       "openai-math-151/README",
+       "DominicBreuker-p_versus_np/README",
+       "openai-math-113/README",
+       "openai-math-273/README",
+       "openai-math-078/README",
+       "openai-math-329/README",
+       "openai-math-093/README",
+       "openai-math-276/README"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "openai-math-298/README",
+       "openai-math-148/README",
+       "DominicBreuker-p_versus_np/README",
+       "openai-math-273/README",
+       "45ck-p-np-research/README",
+       "openai-math-093/README",
+       "2026-11-29-methode-polynomiale",
+       "Transporter un résultat entre deux problèmes",
+       "openai-math-329/README",
+       "Borner les ressources nécessaires"
+      ]
+     }
+    },
+    {
+     "id": "B21",
+     "type": "contenu",
+     "classements": {
+      "P-mots": [
+       "openai-math-003/README",
+       "openai-math-031/README",
+       "2026-12-01-resolution-riemann-par-releves-theta-iteres",
+       "openai-math-209/README",
+       "openai-math-075/README",
+       "openai-math-009/README",
+       "openai-math-097/README",
+       "openai-math-028/README",
+       "openai-math-027/README",
+       "openai-math-182/README"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "openai-math-075/README",
+       "openai-math-153/README",
+       "openai-math-125/README",
+       "openai-math-283/README",
+       "openai-math-103/README",
+       "openai-math-130/README",
+       "openai-math-063/README",
+       "openai-math-308/README",
+       "openai-math-379/README",
+       "2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee"
+      ]
+     }
+    },
+    {
+     "id": "B22",
+     "type": "contenu",
+     "classements": {
+      "P-mots": [
+       "openai-math-106/README",
+       "openai-math-251/README",
+       "openai-math-160/README",
+       "openai-math-156/README",
+       "openai-math-157/README",
+       "2026-11-29-prouver-une-absence",
+       "openai-math-175/README",
+       "openai-math-158/README",
+       "52-collisions-du-profil-cubique",
+       "openai-math-161/README"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "Transporter un résultat entre deux problèmes",
+       "openai-math-106/README",
+       "Compter les solutions",
+       "Restreindre les entrées ou les opérations",
+       "openai-math-157/README",
+       "openai-math-169/README",
+       "openai-math-184/README",
+       "Borner les ressources nécessaires",
+       "openai-math-160/README",
+       "2026-11-29-resolution-sensibilite-par-le-spectre"
+      ]
+     }
+    },
+    {
+     "id": "B23",
+     "type": "limite",
+     "classements": {
+      "P-mots": [
+       "openai-math-028/README",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-methode-polynomiale",
+       "openai-math-076/README",
+       "openai-math-274/README",
+       "openai-math-280/README",
+       "12-vp-vnp",
+       "openai-math-220/README",
+       "openai-math-017/README",
+       "openai-math-139/README"
+      ],
+      "P-sens": [
+       "10-parites",
+       "15-controles-representation",
+       "16-coupures-affines",
+       "17-clauses-mixtes",
+       "19-comptage-structure",
+       "2026-11-28-parite-deux-clauses-impliquees",
+       "2026-11-28-pequalnp-circuits-coupures-et-parites",
+       "39-detection-parite-masquee",
+       "41-substituer-les-copies-avant-parite",
+       "43-cristallographie-tomographie-et-sat"
+      ],
+      "S-mots+sens": [
+       "2026-11-29-methode-polynomiale",
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "openai-math-028/README",
+       "openai-math-274/README",
+       "openai-math-182/README",
+       "openai-math-020/README",
+       "2026-11-29-blocage-partie-multilineaire",
+       "openai-math-013/README",
+       "openai-math-279/README",
+       "openai-math-142/README"
+      ]
+     }
+    },
+    {
+     "id": "B24",
+     "type": "limite",
+     "classements": {
+      "P-mots": [
+       "openai-math-066/README",
+       "2026-11-29-detecteur-unilateral-boules-et-circuits",
+       "openai-math-056/README",
+       "openai-math-038/README",
+       "openai-math-124/README",
+       "2026-11-29-prouver-une-absence",
+       "12-vp-vnp",
+       "openai-math-004/README",
+       "60-decision-du-bord-et-cout-du-retrait",
+       "44-tomographie-parite-et-mot-manquant"
+      ],
+      "P-sens": [
+       "openai-math-121/README",
+       "01-probleme",
+       "06-williams",
+       "09-complexite-preuves",
+       "2026-11-28-deux-minima-sur-base-2cnf-minimale",
+       "2026-11-28-lean-deux-minima-quaternaires",
+       "2026-11-28-partage-interne-et-deductions-quaternaires",
+       "2026-11-28-quigley-minimum-largeur-quatre",
+       "2026-11-29-blocage-point-d-appui-qui-grandit",
+       "2026-11-29-le-degre-du-certificat-croit-avec-le-cercle"
+      ],
+      "S-mots+sens": [
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "2026-11-29-formes-de-p-contre-np",
+       "08-comptage-bornes",
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "2026-11-29-methode-polynomiale",
+       "07-magnification",
+       "06-williams",
+       "2026-11-29-blocage-partie-multilineaire",
+       "Reconnaître une limite de méthode",
+       "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits"
+      ]
+     }
+    },
+    {
+     "id": "B25",
+     "type": "limite",
+     "classements": {
+      "P-mots": [
+       "2026-12-01-resolution-williams-un-algorithme-donne-une-borne",
+       "39-detection-parite-masquee",
+       "17-clauses-mixtes",
+       "16-coupures-affines",
+       "2026-11-29-les-grilles-de-parites-et-la-forme-logique",
+       "openai-math-023/README",
+       "2026-12-01-resolution-maexp-hors-de-ppoly",
+       "19-comptage-structure",
+       "openai-math-245/README",
+       "2026-11-29-resolution-eth-par-deformation-et-interpolation"
+      ],
+      "P-sens": [
+       "17-clauses-mixtes",
+       "10-parites",
+       "15-controles-representation",
+       "16-coupures-affines",
+       "19-comptage-structure",
+       "2026-11-28-parite-deux-clauses-impliquees",
+       "2026-11-28-pequalnp-circuits-coupures-et-parites",
+       "39-detection-parite-masquee",
+       "41-substituer-les-copies-avant-parite",
+       "43-cristallographie-tomographie-et-sat"
+      ],
+      "S-mots+sens": [
+       "16-coupures-affines",
+       "Compter les solutions",
+       "41-substituer-les-copies-avant-parite",
+       "2026-11-29-les-grilles-de-parites-et-la-forme-logique",
+       "Reconnaître des équations linéaires cachées",
+       "openai-math-023/README",
+       "17-clauses-mixtes",
+       "Borner les ressources nécessaires",
+       "openai-math-274/README",
+       "39-detection-parite-masquee"
+      ]
+     }
+    },
+    {
+     "id": "B26",
+     "type": "sans réponse",
+     "classements": {
+      "P-mots": [
+       "openai-math-189/README",
+       "13-decouverte-ia",
+       "openai-math-172/README",
+       "openai-math-171/README",
+       "openai-math-170/README",
+       "openai-math-216/README",
+       "openai-math-126/README",
+       "2026-11-28-masse-des-sources-a-controles-multiples",
+       "openai-math-265/README",
+       "2026-11-28-contre-audit-du-budget-de-c238"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "openai-math-172/README",
+       "openai-math-170/README",
+       "13-decouverte-ia",
+       "openai-math-171/README",
+       "openai-math-105/README",
+       "openai-math-189/README",
+       "openai-math-216/README",
+       "openai-math-125/README",
+       "openai-math-146/README",
+       "2026-11-28-solde-du-passage-au-rayon-prescrit"
+      ]
+     }
+    },
+    {
+     "id": "B27",
+     "type": "sans réponse",
+     "classements": {
+      "P-mots": [
+       "2026-12-01-methode-magnification",
+       "openai-math-022/README",
+       "2026-11-29-blocage-temoin-choisi-par-oracle",
+       "openai-math-076/README",
+       "openai-math-102/README",
+       "openai-math-277/README",
+       "openai-math-202/README",
+       "openai-math-017/README",
+       "openai-math-212/README",
+       "openai-math-329/README"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "openai-math-022/README",
+       "openai-math-326/README",
+       "veille-hirahara-2018/README",
+       "31-partage-certificats-gap-mcsp",
+       "openai-math-325/README",
+       "openai-math-039/README",
+       "openai-math-347/README",
+       "openai-math-212/README",
+       "openai-math-051/README",
+       "openai-math-330/README"
+      ]
+     }
+    },
+    {
+     "id": "B28",
+     "type": "sans réponse",
+     "classements": {
+      "P-mots": [
+       "openai-math-376/README",
+       "2026-12-01-resolution-navier-stokes-explosion-avec-force-lisse",
+       "openai-math-082/README",
+       "openai-math-084/README",
+       "openai-math-044/README",
+       "openai-math-098/README",
+       "2026-11-29-bibliotheque-transversale-des-methodes",
+       "openai-math-344/README",
+       "2026-11-29-glace-couverture-des-720-profils",
+       "2026-11-28-glace-connexite-globale-au-plafond-huit"
+      ],
+      "P-sens": [],
+      "S-mots+sens": [
+       "2026-12-01-resolution-navier-stokes-explosion-avec-force-lisse",
+       "openai-math-337/README",
+       "openai-math-376/README",
+       "openai-math-215/README",
+       "openai-math-362/README",
+       "openai-math-084/README",
+       "openai-math-082/README",
+       "06-williams",
+       "Transporter un résultat entre deux problèmes",
+       "Compter les solutions"
+      ]
+     }
+    },
+    {
+     "id": "B29",
+     "type": "sans réponse",
+     "classements": {
+      "P-mots": [
+       "2026-11-28-quatre-regles-et-deux-lampes-communes",
+       "openai-math-133/README",
+       "openai-math-059/README",
+       "openai-math-334/README",
+       "openai-math-221/README",
+       "openai-math-202/README",
+       "openai-math-206/README",
+       "openai-math-074/README",
+       "openai-math-009/README",
+       "openai-math-286/README"
+      ],
+      "P-sens": [
+       "2026-11-28-quatre-regles-et-deux-lampes-communes"
+      ],
+      "S-mots+sens": [
+       "2026-11-28-quatre-regles-et-deux-lampes-communes",
+       "openai-math-018/README",
+       "openai-math-247/README",
+       "openai-math-253/README",
+       "openai-math-133/README",
+       "Compter les solutions",
+       "openai-math-221/README",
+       "openai-math-286/README",
+       "openai-math-022/README",
+       "openai-math-351/README"
+      ]
+     }
+    },
+    {
+     "id": "B30",
+     "type": "sans réponse",
+     "classements": {
+      "P-mots": [
+       "openai-math-013/README",
+       "2026-11-29-blocage-partie-multilineaire",
+       "openai-math-325/README",
+       "openai-math-169/README",
+       "2026-11-29-pequalnp-organisation-du-travail-et-memoire",
+       "openai-math-269/README",
+       "openai-math-125/README",
+       "openai-math-022/README",
+       "openai-math-017/README",
+       "openai-math-377/README"
+      ],
+      "P-sens": [
+       "01-probleme",
+       "03-preuves-naturelles",
+       "05-circuits",
+       "06-williams",
+       "07-magnification",
+       "08-comptage-bornes",
+       "09-complexite-preuves",
+       "10-parites",
+       "12-vp-vnp",
+       "13-decouverte-ia"
+      ],
+      "S-mots+sens": [
+       "veille-barriere-localite/README",
+       "openai-math-013/README",
+       "openai-math-017/README",
+       "openai-math-063/README",
+       "openai-math-067/README",
+       "openai-math-072/README",
+       "openai-math-087/README",
+       "Passer de tailles finies à un algorithme uniforme",
+       "openai-math-263/README",
+       "openai-math-365/README"
+      ]
+     }
+    }
+   ],
+   "bilan": {}
+  }
+ }
+}

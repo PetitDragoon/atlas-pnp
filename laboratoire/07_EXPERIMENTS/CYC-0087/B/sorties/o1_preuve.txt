@@ -1,0 +1,20 @@
+(a) classement des arêtes
+    k, r <= 8 : chaque arête est couverte deux fois ; les arêtes opposées sont exactement les arêtes de z et les arêtes croisées des niveaux >= 1 (r >= 2) ; #opp = n(2r-1) ou n, toujours impair : OK
+(b) lemme du chemin u-v-w (sommets 0-1-2)
+    Q : Q dans l'idéal au degré 3 (degré minimal)
+    F_2 : Q dans l'idéal au degré 3 (degré minimal)
+    F_3 : Q dans l'idéal au degré 2 (degré minimal)
+    F_1000003 : Q dans l'idéal au degré 3 (degré minimal)
+    identité S(F) - 2 = Q(u0,u1,u2) + Q(u2,u3,u0) exacte : True
+    s(u,v)+s(v,u)-1 dans l'idéal de l'arête au degré 2
+(c) fonctionnelle universelle de degré 2 (valeurs entières, donc valable sur tout corps)
+    marges de M = (1,0,0) en ligne et en colonne, diagonale nulle : OK ; sum(p) = 1 : OK
+    => lambda(1)=1, lambda(S_v)=0, lambda(x S_v)=0 (deg <= 2), lambda(A)=0, lambda(U)=0 : pas de réfutation de degré 2.
+(d) O2.1 : enroulement du cycle de base W(C_0) dans l'idéal en degré 3
+    G_{1,1} (Q) : W(C_0) dans l'idéal au degré 3
+    G_{2,1} (Q) : W(C_0) dans l'idéal au degré 3
+    G_{3,1} (F_1000003) : W(C_0) dans l'idéal au degré 3
+    G_{2,2} (F_1000003) : W(C_0) dans l'idéal au degré 3
+    G_{3,2} (F_1000003) : W(C_0) dans l'idéal au degré 3
+    G_{2,3} (F_1000003) : W(C_0) dans l'idéal au degré 3
+    G_{2,2} (F_2) : W(C_0) dans l'idéal au degré 3

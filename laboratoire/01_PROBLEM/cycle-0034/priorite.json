@@ -1,0 +1,11 @@
+{
+  "pertinence": "C-238 exige le solde signé du complément entier à la même longueur.",
+  "nouveaute": "Partition exhaustive par degré de basculement et contre-épreuve de la greffe masquant les contrôles directs.",
+  "faisabilite": "Recompte à quatre entrées et encadrement par degrés et populations invariantes.",
+  "verifiabilite": "Deux signes opposés, neuf degrés, coûts et dénominateurs testables.",
+  "progres_attendu": "Borne signée au rayon prescrit et marge explicite sur le reste du complément.",
+  "temoin_de_progres": "Encadrement général validé sur les neuf strates et vraie borne sur une population cumulative.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations puis cinq rôles de rédaction et de contrôle. Deux contre-épreuves indépendantes préalables comptées à part."
+}

@@ -1,0 +1,25 @@
+Question 1 — max |D(z)| exhaustif
+B       |S|=2 largeur=1 beta2=1 floor(log2|S|)=1
+    n=1: max|D|=1 sur 4 points ; témoin (((0, 1),), [(1,)])
+    n=2: max|D|=1 sur 16 points ; témoin (((0, 1), (0, 1)), [(1, 1)])
+C3      |S|=3 largeur=1 beta2=1 floor(log2|S|)=1
+    n=1: max|D|=1 sur 9 points ; témoin (((0, 1),), [(1,)])
+    n=2: max|D|=1 sur 81 points ; témoin (((0, 1), (0, 1)), [(1, 1)])
+B2      |S|=4 largeur=2 beta2=2 floor(log2|S|)=2
+    n=1: max|D|=2 sur 16 points ; témoin ((((0, 1), (1, 0)),), [(0,), (1,)])
+    n=2: max|D|=2 sur 256 points ; témoin ((((0, 0), (1, 1)), ((0, 1), (1, 0))), [(1, 0), (1, 1)])
+Lambda  |S|=4 largeur=2 beta2=1 floor(log2|S|)=2
+    n=1: max|D|=1 sur 16 points ; témoin ((((0, 0), (1, 0)),), [(1,)])
+    n=2: max|D|=1 sur 256 points ; témoin ((((0, 0), (1, 0)), ((0, 0), (1, 0))), [(1, 1)])
+Pi3     |S|=5 largeur=2 beta2=2 floor(log2|S|)=2
+    n=1: max|D|=2 sur 25 points ; témoin (((frozenset({0}), frozenset({1})),), [(0,), (1,)])
+    n=2: max|D|=2 sur 625 points ; témoin (((frozenset(), frozenset({0})), (frozenset({0}), frozenset({1}))), [(1, 0), (1, 1)])
+PZ3     |S|=8 largeur=3 beta2=2 floor(log2|S|)=3
+    n=1: max|D|=2 sur 64 points ; témoin (((frozenset({0}), frozenset({1})),), [(0,), (1,)])
+    n=2: max|D|=2 sur 4096 points ; témoin (((frozenset(), frozenset({0})), (frozenset({0}), frozenset({1}))), [(1, 0), (1, 1)])
+B2+T    |S|=5 largeur=2 beta2=2 floor(log2|S|)=2
+    n=1: max|D|=2 sur 25 points ; témoin ((((0, 1), (1, 0)),), [(0,), (1,)])
+    n=2: max|D|=2 sur 625 points ; témoin ((((0, 0), (1, 1)), ((0, 1), (1, 0))), [(1, 0), (1, 1)])
+Zmax — boîte {-inf,-2,...,2}, n = 1, 2 : D(z) non vide ⟺ ∀i Z_{i,0} ≠ Z_{i,1} ; D = {argmax}
+    n=1: 36 points, caractérisation vérifiée
+    n=2: 1296 points, caractérisation vérifiée

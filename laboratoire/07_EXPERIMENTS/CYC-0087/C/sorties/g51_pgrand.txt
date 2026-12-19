@@ -1,0 +1,7 @@
+G_{5,1}: 23 sommets, 44 aretes ; F_1000003 ; |H| = 132
+  d=1: colonnes (orbites)=4 lignes=23 rang=3 -> refutation de degre 1 : non
+  d=2: colonnes (orbites)=37 lignes=89 rang=21 -> refutation de degre 2 : non
+  d=3: colonnes (orbites)=402 lignes=782 rang=331 -> refutation de degre 3 : non
+  d=4: colonnes (orbites)=4426 lignes=8082 rang=3759 -> refutation de degre 4 : non
+  d=5: colonnes (orbites)=38947 lignes=84538 rang=37142 -> refutation de degre 5 : OUI
+RESULTAT G_{5,1} F_1000003: d_NS = 5

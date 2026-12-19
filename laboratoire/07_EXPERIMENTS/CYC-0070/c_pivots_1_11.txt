@@ -1,0 +1,40 @@
+Cycles cachés de longueurs 6 et 8 : 250 et 653
+Colonne zéro 0, masques en attente (tous poids, poids huit) 4 4
+forme 1 reste 1 1
+forme 2 reste 0 0
+forme 3 reste 0 0
+forme 4 reste 1 1
+forme 6 reste 0 0
+forme 7 reste 2 2
+forme 8 reste 0 0
+forme 9 reste 0 0
+forme 11 reste 1 1
+forme 12 reste 0 0
+forme 13 reste 2 2
+forme 14 reste 1 1
+réparation masque 2034 forme 7 classes restantes 0/180
+réparation masque 2034 forme 13 classes restantes 0/225
+réparation masque 26214 forme 1 classes restantes 0/150
+réparation masque 26214 forme 4 classes restantes 0/180
+réparation masque 50382 forme 7 classes restantes 0/180
+réparation masque 50382 forme 13 classes restantes 0/150
+réparation masque 63234 forme 11 classes restantes 0/180
+réparation masque 63234 forme 14 classes restantes 0/225
+Colonne zéro 1, masques en attente (tous poids, poids huit) 11 7
+forme 1 reste 0 0
+forme 2 reste 1 1
+forme 3 reste 0 0
+forme 4 reste 1 1
+forme 6 reste 0 0
+forme 7 reste 0 0
+forme 8 reste 1 1
+forme 9 reste 0 0
+forme 11 reste 0 0
+forme 12 reste 0 0
+forme 13 reste 1 0
+forme 14 reste 1 1
+réparation masque 255 forme 4 classes restantes 0/90
+réparation masque 267 forme 13 classes restantes 0/18
+réparation masque 13107 forme 2 classes restantes 0/150
+réparation masque 37275 forme 14 classes restantes 0/150
+réparation masque 61455 forme 8 classes restantes 0/90

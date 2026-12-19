@@ -1,0 +1,8 @@
+== A. identités explicites
+S2 (a v b v c)(c v d) = 1 - 1[c=d=0] - 1[a=b=c=0,d=1] : égalité sur 16 points : True ; termes élémentaires : True
+S3 (a v b v c)(b v c v d) = 1 - 1[b=c=0] + 1[a=1,b=c=0,d=1] : égalité sur 16 points : True ; termes élémentaires : True
+S1op (a v b v c)(~c v d v e) = 1 - 1[a=b=c=0] - 1[c=1,d=e=0] : égalité sur 32 points : True ; termes élémentaires : True
+S2op (a v b v c)(~c v d) = 1 - 1[a=b=c=0] - 1[c=1,d=0] : égalité sur 16 points : True ; termes élémentaires : True
+phases cubiques permises : C3 (x) C3 = 1/2 - d(x)d + 1/2 w(x)w, w = (-1)^delta : True
+(a - d)(x)(a - d) sur 2+2 bits = (a^2 - a/2) 1(x)1 + (a/2) v(x)v + (1-2a) d(x)d (5 valeurs de a) : True
+durée totale 0 s

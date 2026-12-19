@@ -1,0 +1,63 @@
+# CYC-0011 · Rapport indépendant de formalisation sur papier
+
+Le témoin à 49 variables établit un dépassement strict à une longueur admissible pour les deux tests appliqués au même ensemble de fonctions. Le candidat, qui exige des longueurs arbitrairement grandes pour chaque couple de paramètres, reste ouvert. La correspondance ci-dessous est une vérification sur papier, complétée par des calculs finis.
+
+## Objets et quantificateurs
+
+Soit X l’ensemble des vecteurs de n bits, N = 2ⁿ et P l’ensemble constitué du vecteur nul et des n vecteurs unitaires. Le type d’une table est X → 𝔽₂. Une représentation de DAG comporte les n sources variables, les deux constantes, une liste topologiquement ordonnée de portes binaires, et une sortie qui peut désigner une source. Les deux prédécesseurs d’une porte peuvent être identiques. Eⱼ est l’image de l’évaluation des DAG à au plus j portes. Ce choix donne une masse égale à chaque fonction distincte, y compris avec plusieurs descriptions ou tailles minimales différentes. Eⱼ est fini et contient les constantes.
+
+Pour une table f, l’interpolant affine est L_f(x) = f(0) + Σᵢ(f(eᵢ) + f(0))xᵢ. Le type d’un syndrome peut être celui des applications de X privé de P vers 𝔽₂. La normalisation f ↦ f + L_f est linéaire, sa restriction Q hors des pivots est surjective et son noyau est l’espace affine au sens des fonctions x ↦ a + ℓ(x). Pour toute famille de bits h indexée par les p = C(n,2) paires non ordonnées, H_h est la somme des hᵢⱼxᵢxⱼ. L’application h ↦ Q(H_h) est injective par lecture en eᵢ + eⱼ. La loi ν est l’image de l’uniforme sur Eₘ, U est l’uniforme sur les 2ʳ syndromes, r = N − n − 1, et η est l’image de l’uniforme sur Eₘ × 𝔽₂ᵖ. Aucune opération d’échantillonnage efficace n’intervient.
+
+À chaque n,m, les deux maxima portent sur le même ensemble fini non vide de DAG à r entrées et au plus nN portes chacun. Les constantes et les sources sont des sorties possibles à zéro porte. Les différences d’acceptation sont des rationnels exacts. La cible papier peut être transcrite sous la forme suivante.
+
+> Pour tous c, β réels avec c ≥ 1 et 0 < β ≤ 1/4, pour tout entier n₀ ≥ 2, il existe des entiers naturels n ≥ n₀ et m ≥ n tels que m + n + 1 = ⌊2^(βn)/(cn)⌋ et, pour tous D₁,D₂ du budget à cette longueur, |ν(D₁) − η(D₁)| + |η(D₂) − U(D₂)| ≤ 1/4.
+
+L’égalité portant sur m préserve la signification de la différence même dans un langage où la soustraction des naturels est tronquée. Le paramètre b = ⌊2^(βn)⌋ intervient dans la conséquence pour la promesse. L’existence de maximisateurs justifie l’équivalence avec Bₙ + Rₙ ≤ 1/4. La négation fixe c, β, n₀ et demande à chaque n ≥ n₀ admissible une paire dépendant de n dont la somme dépasse strictement 1/4. Pour chaque couple fixé, m est asymptotiquement équivalent à 2^(βn)/(cn), donc la restriction m ≥ n écarte seulement un préfixe fini.
+
+## Lois des coefficients et contrôles finis
+
+Prolonger q par zéro aux pivots. Pour |S| ≥ 2, t_S = Σ_{T⊆S} q_T est le coefficient de la forme normale algébrique de f, inchangé par une correction affine. La transformation sur les r coordonnées est triangulaire à diagonale unité. Si u désigne les coefficients quadratiques et v ceux de degré au moins trois, η(u,v) = 2^(−p)ν_V(v). Sous U, les r coefficients sont des bits équitables indépendants. Pour n = 2, v est vide et η = U. Pour les tests des autres longueurs, uᵢⱼ est un fil disponible et tᵢⱼₖ demande trois XOR à partir du quotient.
+
+J’ai réénuméré en mémoire les tables de trois variables en autorisant tous les couples ordonnés d’entrées avec répétition, les seize portes et les sources. Pour la seconde porte, la sortie de la première est également disponible. Après dédoublonnage, j’ai appliqué les huit masques à chaque table et calculé les deux variations totales.
+
+| n, m | Nombre de tables | ν(D₁) | η(D₁) | η(D₂) | U(D₂) | Bₙ + Rₙ |
+|---|---:|---:|---:|---:|---:|---:|
+| 3, 1 | 38 | 1 | 1/2 | 1 | 1/2 | 1 |
+| 3, 2 | 152 | 12/19 | 1/2 | 11/19 | 1/2 | 4/19 |
+
+Le nombre de couples table-masque par valeur de u est 38 puis 0 dans les tranches v = 0,1 à une porte, et 88 puis 64 à deux portes. Le prédicat de poids quadratique au plus un coûte quatre portes, celui de cubicité nulle trois. Le budget est 24. Les signes des différences de masses donnent respectivement les maxima (1/2, 1/2) et (5/38, 3/38).
+
+À 44 variables et m = 1, le comptage par dépendance essentielle donne 9550 tables, dont 1982 au syndrome nul et huit pour chaque arête unitaire. Le second support est W. Les tests de poids et d’appartenance à W atteignent les deux variations 1 − 947/2⁹⁴⁶ et 1 − 2^(946−r). Le premier coûte au plus 3p portes, le second au plus nN/2 + N grâce à la transformation de Möbius. Cette longueur ne vérifie pas m ≥ n.
+
+## Cône à une réutilisation
+
+Supposons les n = 49 variables essentielles et j ≤ 49 portes dans le cône de la sortie. La sortie est alors une porte. Chaque variable est représentée par sa source commune à toutes ses occurrences. Avec t sources constantes distinctes actives, le cône possède j + n + t sommets et 2j occurrences d’arcs. Chaque sommet autre que la sortie émet un arc au moins. La somme de ses degrés sortants diminués de un vaut e = j − n − t + 1, donc e appartient à {0,1}.
+
+- Si e = 0, le cône est un arbre. Après évaluation des constantes et absorption des opérations unaires, chaque variable apparaît au plus une fois. Dans une formule binaire réduite dépendant de toutes les variables, une paire de feuilles sœurs a des variables distinctes.
+- Si e = 1, alors j = 49, t = 0 et un unique sommet émet deux arcs. Si c’est une porte, une porte sans prédécesseur interne dans le sous-cône de cette réutilisation reçoit deux variables distinctes et exclusives. La sortie dépend de celles-ci via un seul bit, y compris si ce bit a deux usages ultérieurs.
+- Si le sommet réutilisé est la source k, la restriction xₖ = 0 donne, après simplification, une formule où chaque variable restante a au plus une occurrence. Une variable restante peut disparaître, y compris si la formule devient constante ou unaire. Sinon il existe deux feuilles sœurs. Une paire d’arcs parallèles compte pour deux occurrences dans l’argument. Une variable déjà absente de la table initiale donne directement une ligne nulle.
+
+Pour des feuilles exclusives i,j, la fonction réduite est h(g(xᵢ,xⱼ),z) = h(0,z) + g(xᵢ,xⱼ)(h(0,z) + h(1,z)). Les lignes de coefficients dont le monôme contient exactement un des deux indices sont proportionnelles à la même ligne. Sur 𝔽₂, elles sont égales ou l’une est nulle. Écarter k conserve les coefficients ne le contenant pas. Cette identité vaut aux degrés deux et trois et couvre les portes constantes, les portes à une entrée effective et la duplication d’un fil.
+
+## Deux tests et quatre probabilités à n = m = 49
+
+Les inégalités entières 4870⁴ < 2⁴⁹ < 4871⁴ donnent b = 4870, a = 99 pour c = 1, β = 1/4. Posons d = 55 272 et M = 1035. Le premier test accepte les graphes quadratiques ayant un sommet de degré au plus deux ou une paire de sommets dont les lignes hors de la paire diffèrent en au plus une position. Le second cherche une paire i,j et un indice k écarté dont les deux lignes cubiques de longueur M sont égales ou présentent une ligne nulle. La propriété du cône force l’acceptation du premier sous ν. Elle force l’acceptation du second sous η car les masques quadratiques fixent les cubiques.
+
+Sous η, les 1176 arêtes du premier test sont indépendantes et équitables. Sous U, les 18 424 cubiques du second le sont aussi. Soit T(P,𝓜) le nombre de vecteurs de P bits appartenant à la réunion des noyaux des systèmes homogènes M ∈ 𝓜. Il est donné exactement par inclusion-exclusion sur les sous-familles indexées I, dont chaque terme non vide est (−1)^(|I|+1)2^(P−rang(M_I)). Pour les deux familles décrites ci-dessus, les quatre probabilités dans l’ordre demandé sont (1, T_B/2¹¹⁷⁶, 1, T_R/2¹⁸⁴²⁴). Les entiers T_B et T_R sont spécifiés par la formule, sans évaluation numérique exhaustive.
+
+Les deux familles de d prédicats du premier DAG coûtent respectivement 45 et 91 portes par prédicat. La réunion coûte 2d − 1 portes, donnant 7 627 535 portes. Pour le second, les cubiques coûtent 3 C(49,3) portes. Les trois prédicats par triplet coûtent (M − 1) + (M − 1) + (2M − 1) portes. La réunion coûte 3d − 1 portes, donnant 228 881 351 portes. Les deux coûts individuels respectent 49·2⁴⁹. En utilisant les degrés binomiaux, les 47 différences indépendantes par paire et les 1035 coefficients indépendants par ligne cubique, on obtient
+B₄₉ + R₄₉ ≥ 2 − 170569·2⁻⁴⁸ − 165816·2⁻¹⁰³⁵. Ce sont deux minorants, et les décideurs de la promesse ne sont pas caractérisés par ces tests.
+
+L’alternative par rang utilise un arbre extrait du cône avec au plus un arc supplémentaire et un sous-arbre ayant entre cinq et huit sources variables. Ses deux fils frontières au plus, quelles que soient leurs directions, rendent la matrice de la fonction somme d’au plus quatre indicatrices de rectangles. L’addition du masque de degré au plus deux accroît la borne de rang d’au plus s + 2 pour une partie de s variables. Le cas d’une variable omise relève des différences cubiques. Les 552 769 350 blocs et les cubes réservent au plus 566 035 839 488 adresses, assez peu pour choisir tous les blocs disjoints hors des pivots. La dernière probabilité est ainsi exactement celle du produit des probabilités de rejet indépendantes, complémenté à un, comme dans la démonstration. L’élimination binaire maintient les pivots occupés, y compris à l’insertion au premier pivot libre ou pour une ligne nulle. La borne de coût par bloc est inférieure à 2¹⁸ et le DAG entier coûte moins de 2⁴⁹ portes. Ce témoin indépendant de l’argument des cubiques établit un autre minorant de R₄₉.
+
+## Régime de croissance et obligations
+
+Pour n ≥ 4, la projection sur k = ⌊(n − 2)/2⌋ paires d’observations quadratique et cubique a sous η la masse 2^(−k)ρ_Y(y), sous U la masse 2^(−2k). Les mintermes sur les 2k bits sont réalisables avec 3k + 2k·2^(2k) ≤ nN portes, prétraitement compris. L’événement vide est constant. Les deux variations projetées minorent simultanément Bₙ et Rₙ. Les fibres de masse nulle ne contribuent pas à la variation conditionnelle moyenne. Les formes linéaires vides ou à un seul terme se réalisent en zéro porte. Ainsi le témoin x₁(L_z + x₂L_y) donne le support plein dès m ≥ n. À 52 variables et au même couple de paramètres, a = 157, m = 104 et les 2⁵⁰ profils sont présents. Cette assertion laisse leurs multiplicités indéterminées. Puisque m/n³ tend vers l’infini, le support de tous les coefficients de degrés deux et trois devient également plein par synthèse directe.
+
+Pour m ≥ 2p, chaque masque H composé de t ≤ p monômes s’ajoute en 2t portes, avec zéro porte pour le masque nul. Le recouvrement de Eₘ et Eₘ + H contient Eₘ₋₂ₚ. Coupler leurs uniformes, prendre l’image par Q et moyenner en H donne Bₙ ≤ 1 − |Eₘ₋₂ₚ|/|Eₘ|. Le rapport de cardinalités est à estimer pour utiliser ce majorant. Par dénombrement des DAG, log₂|Eₘ| = o(N), donc η a un support de taille au plus 2ᵖ|Eₘ| et TV(η,U) tend vers un. La réalisation d’un événement suffisamment discriminant par un DAG de nN portes reste ouverte.
+
+Les deux variations projetées doivent avoir une somme au plus 1/4 à des longueurs arbitrairement grandes communes pour chaque couple si le candidat est vrai. Leur dépassement strict à toutes les longueurs assez grandes d’un couple suffirait à le réfuter. Dans l’autre sens, il faut une majoration valable pour toutes les paires de tests. La réutilisation unique ne s’étend pas au régime où m/n tend vers l’infini. L’inégalité triangulaire et la fixation des pivots affines transféreraient un résultat positif à la loi facile d’origine masquée par une affine. La conséquence conditionnelle exclurait les séparateurs de taille nN = N log₂N aux bonnes longueurs assez grandes. Le seuil de magnification N^(1+ε) pour un même ε > 0 aux petits β reste hors de portée.
+
+## Statut Lean et vérifications
+
+Le paquet spécifie un niveau visé 3. J’ai vérifié sur papier les représentations, les lois, les quantificateurs, les cas de réutilisation et les coûts. J’ai recalculé par programme l’énumération à trois variables, les dénombrements numériques des deux DAG à 49 variables et les tailles des familles de blocs. Un développement Lean demanderait des types finis pour tables, circuits et syndromes, la sémantique topologique, les lois rationnelles d’image, les lemmes du cône et une réalisation accompagnée d’une borne de taille pour chaque prédicat. Je n’ai reçu aucune proposition Lean figée ni exécuté Lean ou son noyau. Aucune certification de niveau 4 n’est établie par cette formalisation.

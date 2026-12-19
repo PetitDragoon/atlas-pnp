@@ -1,0 +1,7 @@
+n=3, r=4, graine 11 : termes plantes (925, 926, 953, 1040), coefficients [(3, 1), (-2, -2), (3, 1), (0, 2)]
+  r=1 : 1080 termes testes, 0 ecriture(s) ; r=2 : 1080 images Q(g), 0 ecriture(s) ; 0.0 s
+  r=3 : 1080 termes g1, 582660 images, 65521 paires candidates (65520 liees, 0 hors du span), jokers nuls 0, replis exacts 0 ; 1 ecriture(s) ; 0.6 s
+  r=4 non lance : la cible a une ecriture a 3 termes
+  ensemble plante retrouve au niveau r=4 : False ; ecritures a r termes trouvees : 0 ; ecritures plus courtes : 1 ; 0.6 s
+VERDICT plante n=3 r=4 graine 11 : NON CONCLUANT (ecriture plus courte)
+python3 -B controles.py plante $n $r $s  2.90s user 0.31s system 514% cpu 0.625 total

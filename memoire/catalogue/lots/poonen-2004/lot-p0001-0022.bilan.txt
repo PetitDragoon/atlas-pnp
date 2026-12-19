@@ -1,0 +1,2 @@
+85 lignes ; énoncés numérotés couverts 36/36
+ligne 12 ([déshomogénéisation sur une carte affine]) : type « transformation » hors liste

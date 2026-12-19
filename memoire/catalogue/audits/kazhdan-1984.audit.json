@@ -1,0 +1,241 @@
+{
+ "source": "Kazhdan 1984",
+ "fichier": "bibliotheque/07-formes-automorphes-et-theta/Kazhdan-Patterson - Metaplectic forms (1984).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "lignes": [
+  {
+   "Outil": "unramified",
+   "Page": "26",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle : ω^n(h) = ω(s(h^n)) et ω non ramifié si ω^n est trivial sur H ∩ GL_r(R_F)."
+  },
+  {
+   "Outil": "[topologie du revêtement local]",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la page 10 (relèvements égaux sur un sous-groupe ouvert, différence par θ : K → μn, groupe séparé, projection homéomorphisme local) ; le rôle déterminant est confirmé p. 16."
+  },
+  {
+   "Outil": "Lemma 0.3.2",
+   "Page": "33",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle : [F× : F×ⁿ] = n²|n|_F⁻¹, cité comme lemme 0.3.2 ; l'usage p. 36 est confirmé dans le texte extrait."
+  },
+  {
+   "Outil": "[coinvariants tordus de la filtration]",
+   "Page": "61",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la définition de N*_k et du caractère e_{k−1} sur les entrées surdiagonales, coinvariants sans facteur de module."
+  },
+  {
+   "Outil": "Theorem 1.4.3",
+   "Page": "54",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au théorème I.4.3 (intégrale sur N*₊ ∩ K* égale à ^{w0}ωμ(h)·v0) ; l'identification du scalaire par le foncteur des coinvariants est confirmée p. 56."
+  },
+  {
+   "Outil": "smooth function",
+   "Page": "19",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la définition des fonctions lisses sur le revêtement adélique (Supp = K̃_w, invariance par K*_w, valeur 1 en I hors de S)."
+  },
+  {
+   "Outil": "[factorisation d’une somme de Gauss après extraction d’une puissance première]",
+   "Page": "99",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la page 99 : factorisation pour c = π^k c0, puis réciprocité qui remplace X0π^l par X0π^{l−2k} dans le facteur en c0."
+  },
+  {
+   "Outil": "V₀(ω′)",
+   "Page": "71",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle : V0(ω') est l'image de V(ω') par I'_{w0} pour ω exceptionnel."
+  },
+  {
+   "Outil": "Lemma I.1.1",
+   "Page": "26",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au lemme I.1.1."
+  },
+  {
+   "Outil": "maximal isotropic",
+   "Page": "20",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle aux définitions d'isotrope et de maximal isotrope, fermeture et sous-groupe abélien maximal."
+  },
+  {
+   "Outil": "[correspondance des quasi-caractères toriques et multiplicatifs]",
+   "Page": "98",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la construction de ω^(1) et à sa réciproque ; le facteur μ_v dans l'évaluation n'est pas repris."
+  },
+  {
+   "Outil": "Θ(g, ω, f₀)",
+   "Page": "80",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la définition θ(g,f0) = lim Π L((ω')ⁿ_α)⁻¹ E(g,ω',f0)."
+  },
+  {
+   "Outil": "[accouplement d’une série test avec une forme résiduelle]",
+   "Page": "84",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à a) de la page 84 et à la multiplication par n⁻²⟨ρ,ρ⟩ sous l'action de Δ."
+  },
+  {
+   "Outil": "Iwasawa decomposition",
+   "Page": "29",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à l'écriture G = N₊HK utilisée pour définir Ω_s(g) = ω_s(h)."
+  },
+  {
+   "Outil": "exceptional",
+   "Page": "80",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle : ωⁿ_α = ‖ ‖_A pour toute racine simple positive, lieu de la plus grande singularité des séries d'Eisenstein."
+  },
+  {
+   "Outil": "derived representations",
+   "Page": "60",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle sur le principe (dérivées W^(k) de G̃_{r−k}, filtration), mais la forme des quotients W_k/W_{k+1} ≅ ind(W^(k) ⊗ e_{k−1}) depuis G̃_{r−k}·N*_k, lisible, est laissée [à compléter]."
+  },
+  {
+   "Outil": "[somme de Gauss locale sur le corps résiduel]",
+   "Page": "102",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page définit g_v^(J)(π_v) comme la somme de ε((π_v,c)_v)^J fois le conjugué de e_{0,v}(c/π_v) ; la ligne omet ε et la conjugaison du caractère additif."
+  },
+  {
+   "Outil": "Theorem 1.4.2",
+   "Page": "54",
+   "verdict": "fausse",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": true,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page donne le facteur μ(h)², avec μ(h) = |h^ρ| (p. 25), soit le facteur modulaire entier, et non sa racine carrée ; la mention du « facteur modulaire » vient de la mémoire et fausse la formule d'un facteur μ(h)."
+  },
+  {
+   "Outil": "[intégrale d’un caractère additif sur une boule]",
+   "Page": "103",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au cas a) du lemme II.3.4 : l'intégrale vaut le volume de la boule quand |𝔄||h1/h2| ≤ |𝔇|⁻¹, avec mesure autoduale, et s'annule sinon."
+  },
+  {
+   "Outil": "[caractère additif à conducteur prescrit hors du niveau]",
+   "Page": "96",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la page 96, sous l'hypothèse (A) des S(𝔄)-entiers principaux ; la trivialité sur k n'est pas écrite mais elle est implicite (c'est elle qui exige l'hypothèse (A)), et les usages pp. 97-98 sont confirmés."
+  }
+ ],
+ "compte": {
+  "juste": 17,
+  "imprécise": 2,
+  "fausse": 1,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 1,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

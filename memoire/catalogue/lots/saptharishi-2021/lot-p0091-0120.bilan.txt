@@ -1,0 +1,7 @@
+75 lignes ; énoncés numérotés couverts 28/28
+ligne 26 ([ circuits et formules arithmétiques non commutatifs ]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 27 (non-commutative ABP) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 35 (Definition 11.5 (Read-once oblivious algebraic branching programs (ROABP) [FS13])) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 36 ([représentation par un produit de matrices univariées]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 49 (Definition 12.5 (A (mod 3)-homogeneous circuit)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 56 (Definition 13.1 (Multilinear circuits)) : code MSC 68Q05 inexistant, remplacé par ?

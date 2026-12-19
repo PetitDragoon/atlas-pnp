@@ -1,0 +1,9 @@
+DESIGN de degré 5 sur F_5 : 1434269 équations revérifiées, 0 fausses ; lambda(vide) = 1
+RÉSULTAT : d_NS >= 6 sur F_5 (certificat : design invariant vérifié)
+[12.2 s]
+DESIGN de degré 5 sur F_7 : 1434269 équations revérifiées, 0 fausses ; lambda(vide) = 1
+RÉSULTAT : d_NS >= 6 sur F_7 (certificat : design invariant vérifié)
+[12.6 s]
+DESIGN de degré 5 sur F_999983 : 1434269 équations revérifiées, 0 fausses ; lambda(vide) = 1
+RÉSULTAT : d_NS >= 6 sur F_999983 (certificat : design invariant vérifié)
+[14.9 s]

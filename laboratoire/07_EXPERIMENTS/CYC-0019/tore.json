@@ -1,0 +1,258 @@
+[
+  {
+    "n": 3,
+    "p": 5,
+    "renomme": false,
+    "fichier": 899,
+    "bloc": 269,
+    "noeud": 1643,
+    "bord": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "domaines_testes": 188,
+    "taille_domaine_fourni": 25,
+    "retirees": 250,
+    "residu": 19,
+    "admis": 12,
+    "mots": 16,
+    "certifie_par_ancre": false,
+    "compilateur": "refus",
+    "branches_apres_domaine_fourni": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            4
+          ],
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "n": 3,
+    "p": 5,
+    "renomme": true,
+    "fichier": 899,
+    "bloc": 269,
+    "noeud": 1399,
+    "bord": [
+      56,
+      7,
+      52,
+      67
+    ],
+    "domaines_testes": 188,
+    "taille_domaine_fourni": 25,
+    "retirees": 250,
+    "residu": 19,
+    "admis": 12,
+    "mots": 16,
+    "certifie_par_ancre": false,
+    "compilateur": "refus",
+    "branches_apres_domaine_fourni": [
+      [
+        [
+          [
+            7,
+            52,
+            56
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            67
+          ],
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "n": 4,
+    "p": 5,
+    "renomme": false,
+    "fichier": 1158,
+    "bloc": 378,
+    "noeud": 2137,
+    "bord": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "domaines_testes": 268,
+    "taille_domaine_fourni": 25,
+    "retirees": 350,
+    "residu": 28,
+    "admis": 24,
+    "mots": 32,
+    "certifie_par_ancre": false,
+    "compilateur": "refus",
+    "branches_apres_domaine_fourni": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            5
+          ],
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "n": 4,
+    "p": 5,
+    "renomme": true,
+    "fichier": 1158,
+    "bloc": 378,
+    "noeud": 1862,
+    "bord": [
+      24,
+      47,
+      7,
+      22,
+      72
+    ],
+    "domaines_testes": 268,
+    "taille_domaine_fourni": 25,
+    "retirees": 350,
+    "residu": 28,
+    "admis": 24,
+    "mots": 32,
+    "certifie_par_ancre": false,
+    "compilateur": "refus",
+    "branches_apres_domaine_fourni": [
+      [
+        [
+          [
+            7,
+            22,
+            24,
+            47
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            72
+          ],
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "n": 3,
+    "p": 7,
+    "renomme": false,
+    "fichier": 2279,
+    "bloc": 509,
+    "noeud": 4259,
+    "bord": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "domaines_testes": 337,
+    "taille_domaine_fourni": 49,
+    "retirees": 490,
+    "residu": 19,
+    "admis": 12,
+    "mots": 16,
+    "certifie_par_ancre": false,
+    "compilateur": "refus",
+    "branches_apres_domaine_fourni": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            4
+          ],
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "n": 3,
+    "p": 7,
+    "renomme": true,
+    "fichier": 2279,
+    "bloc": 509,
+    "noeud": 3824,
+    "bord": [
+      59,
+      28,
+      33,
+      11
+    ],
+    "domaines_testes": 337,
+    "taille_domaine_fourni": 49,
+    "retirees": 490,
+    "residu": 19,
+    "admis": 12,
+    "mots": 16,
+    "certifie_par_ancre": false,
+    "compilateur": "refus",
+    "branches_apres_domaine_fourni": [
+      [
+        [
+          [
+            11
+          ],
+          1
+        ]
+      ],
+      [
+        [
+          [
+            28,
+            33,
+            59
+          ],
+          0
+        ]
+      ]
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+  n=4 niveau 1: etats lus 1, normales de cout 1: 24, etats suivants 1, 0.0s
+  n=4 niveau 2: etats lus 1, normales de cout 2: 128, etats suivants 7, 0.0s
+  n=4 niveau 3: etats lus 7, normales de cout 3: 470, etats suivants 56, 0.0s
+  n=4 niveau 4: etats lus 56, normales de cout 4: 1168, etats suivants 680, 0.1s
+  n=4 niveau 5: etats lus 680, normales de cout 5: 3232, etats suivants 10526, 1.3s
+  n=4 niveau 6: etats lus 10526, normales de cout 6: 5308, etats suivants 195539, 24.8s
+  n=4 niveau 7: etats lus 195539, normales de cout 7: 9492, etats suivants 0, 3.6s
+etats : [1, 1, 7, 56, 680, 10526, 195539]  (29.8s)
+n=4 k=2: orbites 2, normales 128, |E=_k| = 256  (0.1s)
+n=4 k=3: orbites 7, normales 470, |E=_k| = 940  (0.0s)
+n=4 k=4: orbites 9, normales 1168, |E=_k| = 2336  (0.0s)
+n=4 k=5: orbites 24, normales 3232, |E=_k| = 6464  (0.1s)
+n=4 k=6: orbites 30, normales 5308, |E=_k| = 10616  (0.1s)
+n=4 k=7: orbites 61, normales 9492, |E=_k| = 18984  (0.5s)
+n=4 k=8: orbites 45, normales 8840, |E=_k| = 17680  (4.9s)
+total 35.6s

@@ -1,0 +1,99 @@
+{
+ "gel_paris": "2026-11-29T22:47:19.495577+01:00",
+ "serie": "a",
+ "origine": "ratés réels du 29 novembre 2026, écrites par la direction après lecture des fiches (biais déclaré : favorise la recherche par mots)",
+ "questions": [
+  {
+   "id": "A01",
+   "type": "blocage",
+   "question": "Comment montrer qu'aucun petit circuit ne distingue deux lois de probabilité sur des tables de vérité ?",
+   "fiches_attendues": [
+    "36-distinction-tables-masquees-gap-mcsp"
+   ],
+   "sha256_utf8": "cb25f04185725151347a1e0acaca9085342d10f60ac7ff70d6658691d0456e6c"
+  },
+  {
+   "id": "A02",
+   "type": "blocage",
+   "question": "Peut-on obtenir une borne inférieure de circuits arithmétiques en combinant un argument de rang et une diagonalisation ?",
+   "fiches_attendues": [
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+    "12-vp-vnp"
+   ],
+   "sha256_utf8": "10da75a0cbc3b64c52e2a5dd08a5f6e0dfe72f4efdefc8155b2d8a9c708c3f0e"
+  },
+  {
+   "id": "A03",
+   "type": "blocage",
+   "question": "Comment garantir qu'une borne inférieure vaut à toute taille assez grande, et pas seulement pour une infinité de tailles ?",
+   "fiches_attendues": [
+    "2026-11-29-blocage-borne-a-toute-longueur",
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode"
+   ],
+   "sha256_utf8": "ad5569916f733ca88c3a291648f53d068c5c0dd8dd9214712122799b28bfda15"
+  },
+  {
+   "id": "A04",
+   "type": "blocage",
+   "question": "Pourquoi une borne inférieure pour des circuits arithmétiques ne donne-t-elle pas une borne pour des circuits booléens ?",
+   "fiches_attendues": [
+    "2026-11-29-blocage-partie-multilineaire",
+    "12-vp-vnp",
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode"
+   ],
+   "sha256_utf8": "26da375832d1380e017d933b140f9ed15b204fe9483b383eacc12286278f333e"
+  },
+  {
+   "id": "A05",
+   "type": "blocage",
+   "question": "Comment compter toutes les solutions d'une formule plus vite qu'en essayant chaque affectation ?",
+   "fiches_attendues": [
+    "openai-math-378/README",
+    "11-sat-sous-exponentiel"
+   ],
+   "sha256_utf8": "9c5f77b934fdadb3d5943d7861d0584d976ce221fc54f2900b53b3657b1c197b"
+  },
+  {
+   "id": "A06",
+   "type": "contenu",
+   "question": "Que démontrent les preuves annoncées de VP ≠ VNP, et par quelle méthode ?",
+   "fiches_attendues": [
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode",
+    "12-vp-vnp",
+    "openai-math-379/README"
+   ],
+   "sha256_utf8": "28bfad270e60261f6d9f15e87db52d1388f005b496efda5193e2ec7d82f68738"
+  },
+  {
+   "id": "A07",
+   "type": "contenu",
+   "question": "Quelles bornes connaît-on sur la taille d'un déterminant qui représente le permanent ?",
+   "fiches_attendues": [
+    "12-vp-vnp",
+    "openai-math-108/README",
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode"
+   ],
+   "sha256_utf8": "7e12cac5d241fcb2bac8a85728a6e5c8c49a1f3bc5cc3cb1fbf48b494bf0a16c"
+  },
+  {
+   "id": "A08",
+   "type": "contenu",
+   "question": "Que dit le théorème d'Immerman et Vardi sur les structures munies d'un ordre ?",
+   "fiches_attendues": [
+    "2026-11-29-la-forme-logique-sur-les-cercles",
+    "2026-11-29-blocage-indiscernables-seulement-sans-noms"
+   ],
+   "sha256_utf8": "55b5e9caa16df8dccab44952199bd6cd62eff27facf19faa6c33763951a2c48a"
+  },
+  {
+   "id": "A09",
+   "type": "limite",
+   "question": "Quand le degré d'un circuit cesse-t-il de compter pour une borne inférieure, et quand compte-t-il encore ?",
+   "fiches_attendues": [
+    "2026-11-29-blocage-partie-multilineaire",
+    "2026-11-29-deux-preuves-de-vp-vnp-par-la-methode"
+   ],
+   "sha256_utf8": "8fb01796fe4a10cc11e3a95da5ea6a91baa8111fea1727a7dbeba094bfe0893f"
+  }
+ ]
+}

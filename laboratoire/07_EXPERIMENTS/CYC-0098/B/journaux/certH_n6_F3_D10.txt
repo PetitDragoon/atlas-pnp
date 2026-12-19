@@ -1,0 +1,4 @@
+  200000 représentants de couples (sur 16126119 couples), 302832 inconnues, 191093 pivots, 151 s
+n=6 p=3 D=10 |H|=112 : 17650256 couples, 373345 représentants, 385027 inconnues, 288124 pivots, 587 s
+certificat H-équivariant : 74957 représentants à coefficient non nul -> sorties/H_n6_p3_D10.lam
+timeout 2700 ./bin/certificat_H 6 $p 10 sorties/H_n6_p${p}_D10.lam  578.61s user 9.14s system 98% cpu 9:55.71 total

@@ -1,0 +1,40 @@
+# Famille 271 · Travaux antérieurs employés
+
+Liste établie d’après les bibliographies et les passages d’emploi des manuscrits [M1 (références p. 37)](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Blochs-Law-for-Finite-Range-Heisenberg-Ferromagnets-in-Three-Dimensions-October-5-2026/bloch-law-heisenberg.pdf#page=37), [M2 (références p. 36)](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-first-lattice-correction-to-Blochs-law-October-5-2026/first-lattice-correction-bloch-law.pdf#page=36), [M3 (références p. 46)](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-spherical-magnetization-law-for-the-three-dimensional-quantum-Heisenberg-ferromagnet-October-5-2026/spherical-magnetization.pdf#page=46), [M4 (références p. 52)](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Spontaneous-magnetization-in-the-quantum-Heisenberg-ferromagnet-September-24-2026/paper.pdf#page=52).
+
+La [fiche de la famille 271](../../fiches/openai-math-271/README.md) présente les résultats et leurs conditions.
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| Jakob E. Björnberg, Jürg Fröhlich et Daniel Ueltschi, *Quantum spins and random loops on the complete graph* | 2020 | Permutations d’extrémités et expression de la transformée de l’aimantation. M4, p. 6 (réf. 2). | à verser |
+| Julius Borcea, Petter Brändén et Thomas M. Liggett, *Negative dependence and the geometry of polynomials* | 2009 | Symétrisation partielle qui préserve la stabilité du polynôme générateur. M4, p. 12 (réf. 4). Voir aussi M1, p. 8 et M3, p. 6. | à verser |
+| Michał Dereziński, Feynman Liang et Michael W. Mahoney, *Exact expressions for double descent and implicit regularization via surrogate random design* | 2020 | Identité déterminantale des mineurs pour un produit de permutations indépendantes. M4, p. 19 (réf. 8). | à verser |
+| Persi Diaconis et Laurent Saloff-Coste, *Comparison theorems for reversible Markov chains* | 1993 | Comparaison de formes d’énergie en acheminant les chemins parmi les sites disponibles. M4, p. 29 (réf. 9). | à verser |
+| Persi Diaconis et Laurent Saloff-Coste, *Nash inequalities for finite Markov chains* | 1996 | Contrôle de la diffusion par la dissipation de l’énergie du noyau. M4, p. 38 (réf. 10). | à verser |
+| Peter G. Doyle et J. Laurie Snell, *Random Walks and Electric Networks* | 1984 | Contrôle d’un flot par son énergie dans le réseau. M4, p. 31 (réf. 11). | à verser |
+| Freeman J. Dyson, Elliott H. Lieb et Barry Simon, *Phase transitions in quantum spin systems with isotropic and nonisotropic interactions* | 1978 | Lien entre distribution en champ nul et aimantation sélectionnée par un champ. M4, p. 47 (réf. 14). | à verser |
+| Robert B. Griffiths, *Spontaneous magnetization in idealized ferromagnets* | 1966 | Sélection par un champ évanescent à partir de la loi en champ nul. M4, p. 47 (réf. 16). | à verser |
+| Günter Last et Mathew Penrose, *Lectures on the Poisson Process* | 2017 | Formule factorielle pour intégrer des insertions multiples. M4, p. 10 (réf. 21). | à verser |
+| Thomas M. Liggett, *Distributional limits for the symmetric exclusion process* | 2009 | Preuve par sections à deux variables de la symétrisation partielle. M4, p. 12 (réf. 24). | à verser |
+| Takeo Matsubara et Hirotsugu Matsuda, *A lattice model of liquid helium, I* | 1956 | Correspondance entre spins et bosons pour le corollaire sur l’ordre à longue distance. M4, p. 5 (réf. 25). | à verser |
+| Josef Mecke, *Stationäre zufällige maße auf lokalkompakten abelschen gruppen* | 1967 | Formule d’insertion dans le processus ponctuel. M4, p. 10 (réf. 26). | à verser |
+| Bruno Nachtergaele, *Quasi-state decompositions for quantum spin systems* | 1994 | Représentation d’un spin quelconque par des emplacements symétrisés. M4, p. 6 (réf. 28). Voir aussi M1, p. 5, M2, p. 4 et M3, p. 5. | à verser |
+| Bruno Nachtergaele, *A stochastic geometric approach to quantum spin systems* | 1994 | Formulation géométrique de la représentation des spins. M4, p. 6 (réf. 29). | à verser |
+| Bruno Nachtergaele, Yoshiko Ogata et Robert Sims, *Propagation of correlations in quantum lattice systems* | 2006 | Existence de la dynamique infinie après vérification des hypothèses. M4, p. 49 (réf. 30). | à verser |
+| John Nash, *Continuity of solutions of parabolic and elliptic equations* | 1958 | Contrôle de la diffusion à partir d’une inégalité entre norme et énergie. M4, p. 29 (réf. 31). Voir aussi M1, p. 16 et M2, p. 14. | à verser |
+| Robert T. Powers, *Heisenberg model and a random walk on the permutation group* | 1976 | Représentation du modèle isotrope par une marche sur les permutations. M4, p. 6 (réf. 32). | à verser |
+| Alain-Sol Sznitman, *Decoupling inequalities and interlacement percolation on G×Z* | 2012 | Organisation des témoins à plusieurs échelles en arbre binaire. M4, p. 27 (réf. 34). | à verser |
+| Ádám Timár, *Boundary-connectivity via graph theory* | 2013 | Connexité de la frontière extérieure pour détourner les chemins. M4, p. 31 (réf. 35). | à verser |
+| Bálint Tóth, *Improved lower bound on the thermodynamic pressure of the spin 1/2 Heisenberg ferromagnet* | 1993 | Représentation du spin un demi par cycles d’échange. M4, p. 6 (réf. 36). Voir aussi M1, p. 5, M2, p. 4 et M3, p. 5. | à verser |
+| OpenAI, *Spontaneous magnetization in the quantum Heisenberg ferromagnet* | 2026 | Loi des cycles et estimations de diffusion sous obstacles reprises pour le terme dominant. M1, p. 5–8, 16–24 (réf. 15). Voir aussi M2, p. 5 et M3, p. 6–14. | [fiche de la famille 271](../../fiches/openai-math-271/README.md#ce-que-disent-les-quatre-manuscrits) |
+| A. Gaudillière et C. Landim, *A Dirichlet principle for nonreversible Markov chains and some recurrence theorems* | 2014 | Comparaison du potentiel d’atteinte avec l’énergie pour une évolution non réversible. M2, p. 7 (réf. 7). | à verser |
+| OpenAI, *Bloch’s Law for Finite-Range Heisenberg Ferromagnets in Three Dimensions* | 2026 | Identités à une marque et estimations d’exposition utilisées dans la première correction. M2, p. 5–10 (réf. 12). Voir aussi M3, p. 7–14. | [fiche de la famille 271](../../fiches/openai-math-271/README.md#ce-que-disent-les-quatre-manuscrits) |
+| Taro Asano, *Theorems on the partition functions of the Heisenberg ferromagnets* | 1970 | Contraction des paires de variables en préservant l’absence de zéros. M3, p. 10 (réf. 1). | à verser |
+| Sidney Golden, *Lower bounds for the Helmholtz function* | 1965 | Inégalité de trace exponentielle pour borner les observables d’un état. M3, p. 37 (réf. 8). | à verser |
+| Daniel Kastler et Derek W. Robinson, *Invariant states in statistical mechanics* | 1966 | Concentration des moyennes spatiales dans un état extrémal invariant. M3, p. 35 (réf. 9). | à verser |
+| Oscar E. Lanford, III et Derek W. Robinson, *Mean entropy of states in quantum-statistical mechanics* | 1968 | Existence et affinité de l’entropie moyenne. M3, p. 34 (réf. 10). | à verser |
+| Oscar E. Lanford, III et Derek W. Robinson, *Statistical mechanics of quantum spin systems. III* | 1968 | Principe variationnel reliant la pression aux états d’équilibre. M3, p. 34 (réf. 11). | à verser |
+| R. E. A. C. Paley et Antoni Zygmund, *On some series of functions, (3)* | 1932 | Minoration d’une probabilité à partir des deux premiers moments. M3, p. 42 (réf. 16). | à verser |
+| David Ruelle, *Extension of the Lee–Yang circle theorem* | 1971 | Contraction complexe qui préserve une région sans zéros. M3, p. 10 (réf. 18). | à verser |
+| Colin J. Thompson, *Inequality with applications in statistical mechanics* | 1965 | Inégalité de trace appliquée avec le principe variationnel. M3, p. 37 (réf. 20). | à verser |
+| Hale F. Trotter, *On the product of semi-groups of operators* | 1959 | Limite du produit de petits pas pour les exponentielles d’opérateurs. M3, p. 41 (réf. 22). | à verser |

@@ -1,0 +1,15 @@
+contraction F_2^3 -> F_2^2 : 19440 contractions, 0 hors des termes elementaires
+contraction F_2^4 -> F_2^3 : 881280 contractions, 0 hors des termes elementaires
+cible plantee 0 : 1 ecriture(s) retrouvee(s) avec g1 = s3
+cible plantee 1 : 1 ecriture(s) retrouvee(s) avec g1 = s3
+cible plantee 2 : 1 ecriture(s) retrouvee(s) avec g1 = s3
+cible plantee 3 : 1 ecriture(s) retrouvee(s) avec g1 = s3
+cible plantee 4 : 1 ecriture(s) retrouvee(s) avec g1 = s3
+cible plantee 5 : 1 ecriture(s) retrouvee(s) avec g1 = s3
+cibles plantees retrouvees : 6/6
+ecriture de (2-d)(x)(2-d) : ['3', '-3', '1'] [(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1), (0, 2, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)]
+  image par (3, 2) (3, 2) : ecriture valide : True
+  image par (2, 1) (3, 1) : ecriture valide : True
+  image par (2, 1) (3, 2) : ecriture valide : True
+  image par (2, 1) (3, 2) : ecriture valide : True
+  image par (1, 2) (3, 2) : ecriture valide : True

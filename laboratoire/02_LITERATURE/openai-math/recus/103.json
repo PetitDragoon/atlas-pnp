@@ -1,0 +1,18 @@
+{
+  "famille": "103",
+  "modele_demande": "gpt-6.2-astra",
+  "effort_demande": "ultra",
+  "etat": "fiche déposée",
+  "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "consigne_sha256": "04003780732ef74f41c862f4a4f8b7d378ea32e9a8188179871a374c97c09318",
+  "session": "session-anonyme",
+  "usage": {
+    "input_tokens": 803445,
+    "cached_input_tokens": 716416,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8394,
+    "reasoning_output_tokens": 1732
+  },
+  "duree_s": 209.82,
+  "fiche_sha256": "1a692dff57de3ea5bdb60385b37689afa19f432a5303e189f5eba758f7b08d7c"
+}

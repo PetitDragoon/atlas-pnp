@@ -1,0 +1,180 @@
+{
+ "source": "Chevalley 1952",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Weil - Hypothese de Riemann pour les corps de fonctions II (Bourbaki 1).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine",
+ "lignes": [
+  {
+   "Outil": "diviseurs équivalents",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Diviseurs équivalents : différence dans le sous-groupe des diviseurs de fonctions, conforme."
+  },
+  {
+   "Outil": "composantes d’un cycle",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Conforme, mais simple vocabulaire (composantes d'un cycle)."
+  },
+  {
+   "Outil": "cycle X × X′",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Produit de cycles par linéarité : conforme."
+  },
+  {
+   "Outil": "corps Kᵣ",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Conforme (K_r de degré r sur K) ; simple notation."
+  },
+  {
+   "Outil": "correspondance C′",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Correspondance transposée C′ : conforme."
+  },
+  {
+   "Outil": "termes mixtes de la composition avec la correspondance identique",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "σ(J_r∘Δ′) = σ(Δ∘J_r′) = 1+q^r−c_r : conforme."
+  },
+  {
+   "Outil": "diviseurs de V",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Diviseurs = cycles de dimension n−1 : conforme."
+  },
+  {
+   "Outil": "I(Jᵣ.Δ)",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "I(J_r·Δ) = c_r, coefficients 1 : conforme."
+  },
+  {
+   "Outil": "cycle d’intersection de deux cycles quelconques",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Cycle d'intersection étendu par linéarité, défini si toutes les intersections de composantes le sont : conforme."
+  },
+  {
+   "Outil": "I(Δ.Δ)",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "La ligne signale à juste titre l'ordre douteux des termes de I(Δ·Δ) et conclut k = 2g comme le texte."
+  },
+  {
+   "Outil": "composée de Jᵣ avec Jᵣ′",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "J_r∘J_r′ = q^r Δ : conforme."
+  },
+  {
+   "Outil": "combinaison de Jᵣ et de la correspondance identique",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "X = xJ_r + yΔ et σ(X∘X′) ≥ 0 : conforme."
+  },
+  {
+   "Outil": "correspondance X₀",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Retrait des composantes M×Γ : conforme."
+  },
+  {
+   "Outil": "X(M)",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "X(M) comme diviseur induit sur la fibre : conforme."
+  },
+  {
+   "Outil": "variété V × V′",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Variété produit V×V′ : conforme."
+  },
+  {
+   "Outil": "résultat de A. Weil",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "σ(X∘X′) ≥ 0 attribué à Weil : conforme."
+  },
+  {
+   "Outil": "courbe Γ sans singularités",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Courbe Γ et équations à coefficients dans K : conforme."
+  },
+  {
+   "Outil": "d′(X)",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "d′(X) = d(X′) : conforme."
+  },
+  {
+   "Outil": "σ(X)",
+   "Page": "4",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "La formule générale σ(X) = d(X)+d′(X)−I(X·Δ), lisible en une ligne, est marquée [à compléter]."
+  },
+  {
+   "Outil": "échange des deux facteurs de Γ × Γ",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "σ(Y′) = σ(Y) par l'échange des facteurs : conforme."
+  }
+ ],
+ "compte": {
+  "juste": 19,
+  "imprécise": 1,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 2,
+  "total": 20,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

@@ -1,0 +1,2 @@
+orbite de alpha = 4/3 : 24 valeurs ; rangs obtenus {4: 24} ; attendu : tous 4
+orbite de alpha = 2 : 24 valeurs ; rangs obtenus {3: 24} ; attendu : tous 3

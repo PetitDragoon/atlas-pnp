@@ -1,0 +1,33 @@
+# Lire et contrôler la cible de CYC-0002
+
+Le [terme Lean](cible.lean.txt) affirme l’existence d’une seule machine déterministe qui lit l’instance, écrit le compte exact et, si les parités sont compatibles, écrit toutes les tables de l’arbre. Son temps est majoré par `C · 4^w · (N + 1)^e`. La machine, son nombre de rubans, ses états et les constantes C et e sont choisis avant la quantification sur les entrées. L’élaboration de ce terme établit qu’il définit une proposition. La preuve de cette proposition constitue un travail distinct.
+
+## Entrée et taille
+
+Un entier unaire est une suite de bits 1 terminée par 0. Le mot d’entrée contient successivement le nombre unaire n de variables, le nombre unaire de lignes de H, les lignes de n bits avec leur second membre, le nombre unaire de feuilles, puis les feuilles. Une feuille contient la longueur unaire de son chemin, le chemin binaire, la longueur unaire de sa clause et ses littéraux. Un littéral associe un indice unaire de 0 à n−1 à la valeur attendue, 1 pour un littéral positif et 0 pour un littéral négatif. Une clause contient entre zéro et trois occurrences. Les signes opposés et les répétitions sont admis. N est la longueur en bits de ce mot.
+
+Les feuilles ont des chemins distincts et sans relation de préfixe stricte. Tout préfixe propre possède ses deux enfants parmi les chemins de nœuds. Une feuille de chemin vide représente l’arbre réduit à la racine. La liste vide représente la conjonction vide. Donner les chemins peut coûter quadratiquement plus de bits qu’une liste d’arêtes, et écrire les indices en unaire peut coûter O(n) par occurrence. Ces conversions conservent une taille polynomiale pour le modèle de variables explicites de la confrontation. L’écriture unaire de n assure en particulier que la longueur du compte des variables invisibles reste polynomiale en N.
+
+## Largeur et invariant sémantique
+
+Soit E le noyau de H. Pour un ensemble de feuilles A, α envoie y dans E sur la liste des coordonnées de y mentionnées par A, dans l’ordre des occurrences. Le rang de α est le logarithme en base deux du nombre d’images distinctes. Ce rang est aussi la dimension de l’espace engendré dans E* par les parties linéaires des littéraux de A. Le passage à une base de E redonne le paramétrage injectif de l’énoncé. Pour le complément B et sa projection β, le rang joint est celui de toutes les occurrences, dont l’ordre ne change pas le rang. Ainsi `rank A + rank B − rank tout` est exactement la dimension de l’intersection recherchée. La racine apporte zéro au maximum. L’arbre vide a largeur zéro. Sur un système incompatible, la cible demande un temps polynomial et le compte zéro.
+
+Pour un nœud, deux vecteurs y et z du noyau ont la même valeur au bord exactement lorsqu’il existe h dans E avec α(h) = α(y) et β(h) = β(z). En effet, cette condition équivaut à y−z appartenant à ker(α)+ker(β), en décomposant y−z en (y−h)+(h−z). On obtient une relation d’équivalence dont les classes sont les fibres de restriction à l’interface. Le quotient de E par cette somme a dimension rang(α)+rang(β)−rang(α,β). Il y a donc exactement deux à la puissance de la largeur locale classes, y compris une seule classe à la racine.
+
+La clé d’une classe est son plus petit vecteur de n bits pour l’ordre lexicographique 0 < 1. Les mots de `words` suivent cet ordre. Le `find?` rencontre le représentant de chaque classe, puisque y est compatible avec lui-même. Les équations de `List.eraseDupsBy.loop` dans Lean 4.24.0 conservent la première occurrence de chaque élément puis inversent l’accumulateur. Il en résulte que les clés sont triées par ordre croissant. Les nœuds suivent, pour chaque feuille en ordre d’entrée, ses préfixes du plus court au plus long, en conservant chacun à sa première apparition.
+
+Le représentant affine x₀ est le plus petit mot vérifiant les parités. Dans la case de clé z, on compte les valeurs distinctes α(y) de la classe de z pour lesquelles x₀+y satisfait **toutes les clauses intérieures**. Une case nulle est écrite. Chaque enregistrement occupe n bits pour la clé et n+1 bits pour le compteur, bit de poids faible d’abord pour ce dernier. Avant tous les enregistrements, la machine écrit sur n+1 bits le compte des solutions globales. À la racine, il s’obtient en multipliant l’unique compteur local par 2 à la puissance dim(E)−rang(tout). Sur la conjonction vide, le compte global couvre directement toute la fibre affine. Ces conventions suffisent pour retrouver les limites des tables à partir de l’entrée et des largeurs locales.
+
+L’énumération exhaustive dans `expected` définit la valeur mathématique de référence. Une implémentation peut calculer les clés en parcourant les 2^b valeurs d’une base du bord de dimension b. Pour chacune, résoudre les équations correspondantes dans E détermine une classe affine. Fixer successivement chaque coordonnée à 0 lorsque le système reste compatible, ou à 1 sinon, donne son représentant lexicographique par élimination de Gauss. La même procédure donne x₀. Un tri des représentants prend 2^b fois un polynôme en N, car les clés ont n bits et b ≤ n. Ce calcul explique comment l’ordre de sortie s’accorde avec la borne demandée, même lorsque dim(E) est beaucoup plus grande que w.
+
+## Machine et vérification locale
+
+Une transition observe une case sur chacun des k+1 rubans. Chaque symbole est blanc ou l’un des deux bits. La table de transition associe à l’état et aux symboles lus soit l’arrêt, soit un état suivant et, sur chaque ruban, un symbole à écrire et un mouvement d’au plus une case. Son domaine et son codomaine sont finis. Le ruban zéro reçoit le mot d’entrée, les autres commencent blancs. Après l’arrêt, la sortie se lit à partir de la tête du ruban zéro, jusqu’au premier blanc. Le temps compte les transitions de cette machine sur l’entrée. L’arrêt étant absorbant, l’existence d’une configuration arrêtée avant la borne majore aussi le premier instant d’arrêt.
+
+Depuis la racine du projet, exécuter la commande suivante avant le gel.
+
+```sh
+python3 -B laboratoire/06_LEAN/CYC-0002/verifier_cible.py
+```
+
+Le [vérificateur local](verifier_cible.py) appelle le binaire Lean 4.24.0 livré dans `.outils`. Il soumet le terme entier au parseur et à l’élaborateur dans le contexte de `correspondance_lean`, puis contrôle douze valeurs finies. Parmi elles figurent un véritable arbre binaire admissible, le rejet d’une branche unique, un système incompatible de dimension ambiante nulle, la clause vide, le décalage affine avec signe négatif et chacune des cinq cases du témoin de largeur un. Son code de retour vaut zéro si les vérifications réussissent. Il utilise un dossier temporaire et n’accède pas au registre SQLite.

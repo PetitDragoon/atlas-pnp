@@ -1,0 +1,238 @@
+{
+ "gele_le": "2026-12-02",
+ "source": "memoire/relations.json",
+ "sha256_source": "58546b51ee1d9c96c75aa37abe50bc2baf2589358525f5b9b22727b9fc9fe6c3",
+ "regle": "relation de type « résout » : la fiche A obtient ce qui manquait ou bloquait dans B ; A doit fournir ce qui manque à B",
+ "paires": [
+  {
+   "fournit": "2026-11-29-glace-decagones-et-connexite-de-la-fibre",
+   "manque": "2026-11-28-glace-connexite-globale-au-plafond-huit",
+   "libelle": "établit la connexité de la fibre étiquetée étudiée dans"
+  },
+  {
+   "fournit": "2026-11-28-glace-raccord-du-profil-0401",
+   "manque": "2026-11-28-glace-barriere-du-desaccord",
+   "libelle": "résout la question de couverture du profil de poids huit laissée par"
+  },
+  {
+   "fournit": "30-certificats-affines-gap-mcsp",
+   "manque": "27-gap-mcsp-portes-non-affines",
+   "libelle": "établit la minoration proposée dans"
+  },
+  {
+   "fournit": "34-gain-partage-simplexe-gap-mcsp",
+   "manque": "33-partitions-affines-tables-oui",
+   "libelle": "démontre le lemme de partage soumis dans"
+  },
+  {
+   "fournit": "28-supports-sat-par-resolution",
+   "manque": "45ck-p-np-research/README",
+   "libelle": "retrouve par conditionnement le rôle des ensembles de variables traitables étudiés dans"
+  },
+  {
+   "fournit": "32-choisir-arbre-et-supports",
+   "manque": "29-fusion-projection-diagrammes-sat",
+   "libelle": "retrouve un ordre certifié en partant des seules clauses du compteur étudié dans"
+  },
+  {
+   "fournit": "39-detection-parite-masquee",
+   "manque": "35-compression-non-constante-aux-fusions",
+   "libelle": "compile directement la parité gardée qui bloquait"
+  },
+  {
+   "fournit": "41-substituer-les-copies-avant-parite",
+   "manque": "39-detection-parite-masquee",
+   "libelle": "retrouve les portes de parité en substituant les copies qui bloquaient"
+  },
+  {
+   "fournit": "39-detection-parite-masquee",
+   "manque": "22-fusion-clauses-parites",
+   "libelle": "retrouve des équations de parité à partir de clauses avant la projection de"
+  },
+  {
+   "fournit": "44-tomographie-parite-et-mot-manquant",
+   "manque": "41-substituer-les-copies-avant-parite",
+   "libelle": "retrouve la garde du bloc dont les portes OU et ET faisaient refuser le détecteur de"
+  },
+  {
+   "fournit": "47-localiser-le-compteur-par-ses-quatre-fils",
+   "manque": "46-recabler-le-compteur-de-parite",
+   "libelle": "retrouve par coupure et projection le témoin perdu dans"
+  },
+  {
+   "fournit": "49-parite-par-groupes-de-portes",
+   "manque": "41-substituer-les-copies-avant-parite",
+   "libelle": "reconnaît les étages du contre-exemple OU/ET de"
+  },
+  {
+   "fournit": "49-parite-par-groupes-de-portes",
+   "manque": "46-recabler-le-compteur-de-parite",
+   "libelle": "retrouve les étages sans orienter les fils du montage de"
+  },
+  {
+   "fournit": "2026-11-28-plusieurs-fils-du-compteur",
+   "manque": "2026-11-28-un-fil-du-compteur-sert-au-decor",
+   "libelle": "retrouve le compteur avec deux dérivations qui mettait en échec la recherche de"
+  },
+  {
+   "fournit": "2026-11-28-parite-deux-clauses-impliquees",
+   "manque": "2026-11-28-plusieurs-fils-du-compteur",
+   "libelle": "retrouve le bloc entier dans les deux variantes par le localiseur de"
+  },
+  {
+   "fournit": "53-autarcies-privees-et-parite",
+   "manque": "49-parite-par-groupes-de-portes",
+   "libelle": "retire les deux privés qui masquent la chaîne dans"
+  },
+  {
+   "fournit": "53-autarcies-privees-et-parite",
+   "manque": "2026-11-28-parite-deux-clauses-impliquees",
+   "libelle": "explique le refus par autarcies et retrouve un chemin de redondance dans"
+  },
+  {
+   "fournit": "2026-11-28-deux-voisins-apres-coupure",
+   "manque": "2026-11-28-solveur-quotas-et-branchements",
+   "libelle": "décide par élimination le cercle qui dépassait le budget de"
+  },
+  {
+   "fournit": "2026-11-28-cercle-cache-et-regles-transversales",
+   "manque": "2026-11-28-deux-voisins-apres-coupure",
+   "libelle": "décide le cercle à corde signée et explique la difficulté des transversales arbitraires du témoin de"
+  },
+  {
+   "fournit": "2026-11-28-autarcies-par-occurrences-binaires",
+   "manque": "53-autarcies-privees-et-parite",
+   "libelle": "retrouve depuis les DIMACS entiers les domaines des deux témoins de"
+  },
+  {
+   "fournit": "55-masquer-les-binaires-du-tore",
+   "manque": "53-autarcies-privees-et-parite",
+   "libelle": "masque puis retrouve le domaine du tore construit dans"
+  },
+  {
+   "fournit": "2026-11-28-glace-quatrieme-coupe",
+   "manque": "2026-11-28-glace-apres-propagation",
+   "libelle": "démontre la minimalité en période deux et classifie les erreurs du filtre de"
+  },
+  {
+   "fournit": "56-autarcie-du-tore-sous-clauses-impliquees",
+   "manque": "55-masquer-les-binaires-du-tore",
+   "libelle": "récupère les deux supports distincts qui bloquaient"
+  },
+  {
+   "fournit": "57-sondes-binaires-et-gardes-fraiches",
+   "manque": "56-autarcie-du-tore-sous-clauses-impliquees",
+   "libelle": "retrouve le domaine du témoin à 1 597 clauses conservé dans"
+  },
+  {
+   "fournit": "2026-11-28-quatre-regles-et-deux-lampes-communes",
+   "manque": "2026-11-28-garantie-decoupage-et-quota",
+   "libelle": "reconnaît un quota de deux lampes en complément de"
+  },
+  {
+   "fournit": "2026-11-28-solde-du-complement-par-degre",
+   "manque": "2026-11-28-orientations-49-50",
+   "libelle": "retrouve le solde des noyaux et en sépare les signes par degré dans"
+  },
+  {
+   "fournit": "openai-math-379/README",
+   "manque": "24-comptage-clique-privee",
+   "libelle": "retrouve par contraction le compte de la clique et teste le remplacement des clauses en tournesol de"
+  },
+  {
+   "fournit": "openai-math-006/README",
+   "manque": "44-tomographie-parite-et-mot-manquant",
+   "libelle": "retrouve par la parité des marges le mot manquant étudié dans"
+  },
+  {
+   "fournit": "openai-math-007/README",
+   "manque": "2026-11-28-quatre-regles-et-deux-lampes-communes",
+   "libelle": "explique par les intersections de fixations les 220 termes de fusion du témoin de"
+  },
+  {
+   "fournit": "openai-math-107/README",
+   "manque": "openai-math-379/README",
+   "libelle": "établit le majorant complexe cité par le sixième manuscrit de"
+  },
+  {
+   "fournit": "openai-math-284/README",
+   "manque": "openai-math-122/README",
+   "libelle": "retrouve la borne de décision classique et précise ce que permet un oracle quantique pour le mot manquant de"
+  },
+  {
+   "fournit": "openai-math-265/README",
+   "manque": "2026-11-28-blocs-disjoints-trouver-et-compter",
+   "libelle": "explique par un minorant de rang le changement d’ordre des bandes de"
+  },
+  {
+   "fournit": "openai-math-254/README",
+   "manque": "55-masquer-les-binaires-du-tore",
+   "libelle": "retrouve les 25 variables du noyau et teste la perte de ce signal sous une clause redondante dans"
+  },
+  {
+   "fournit": "openai-math-069/README",
+   "manque": "38-quotient-et-tests-tables-masquees",
+   "libelle": "explique par la moyenne des caractères la survie des tests de parité du"
+  },
+  {
+   "fournit": "2026-11-28-surcout-et-composantes-xor-des-pivots",
+   "manque": "2026-11-28-masse-et-compensation-des-classes-fortes",
+   "libelle": "établit le coût des 96 partenaires et généralise les noyaux de"
+  },
+  {
+   "fournit": "2026-11-28-glace-borne-quadratique-sites-ternaires",
+   "manque": "2026-11-28-glace-ponderee-seuil-trois-etats",
+   "libelle": "résout la question de la croissance du nombre de sites ternaires laissée ouverte dans"
+  },
+  {
+   "fournit": "2026-11-28-glace-minimum-huit-periode-quatre",
+   "manque": "2026-11-28-glace-huit-lectures-toutes-periodes",
+   "libelle": "résout la question de minimalité en période quatre laissée ouverte dans"
+  },
+  {
+   "fournit": "2026-11-28-glace-seuil-cycles-deux-orientations",
+   "manque": "openai-math-131/README",
+   "libelle": "établit le seuil de longueur des cycles entre les deux orientations de"
+  },
+  {
+   "fournit": "2026-11-29-symetries-des-contraintes-du-carnet",
+   "manque": "17-clauses-mixtes",
+   "libelle": "explique par la structure, et non par le langage, le comptage sur peu de clauses hors parités de"
+  },
+  {
+   "fournit": "2026-11-29-symetries-des-contraintes-du-carnet",
+   "manque": "28-supports-sat-par-resolution",
+   "libelle": "explique par la fixation de quelques variables vers des 2-CNF les projections de"
+  },
+  {
+   "fournit": "2026-11-29-compter-sur-le-cercle-est-difficile",
+   "manque": "2026-11-28-blocs-disjoints-trouver-et-compter",
+   "libelle": "résout la question du comptage pour tout câblage disjoint laissée ouverte par"
+  },
+  {
+   "fournit": "2026-11-29-compter-sur-le-cercle-sans-croisement",
+   "manque": "2026-11-29-compter-sur-le-cercle-est-difficile",
+   "libelle": "résout le cas des incidences planaires laissé ouvert par"
+  },
+  {
+   "fournit": "2026-11-29-un-couple-a-promesse-classe-difficile",
+   "manque": "2026-11-29-problemes-a-promesse-booleens-etat-de-l-art",
+   "libelle": "résout pour un couple précis la question des petits cas indécis recensés dans"
+  },
+  {
+   "fournit": "2026-11-29-le-degre-du-certificat-croit-avec-le-cercle",
+   "manque": "2026-11-29-prouver-une-absence",
+   "libelle": "résout la question du degré de certificat posée par le pont des certificats duaux de"
+  },
+  {
+   "fournit": "2026-11-29-la-forme-logique-sur-les-cercles",
+   "manque": "2026-11-29-prouver-une-absence",
+   "libelle": "résout la question d’invariance posée par le pont de la forme logique de"
+  },
+  {
+   "fournit": "2026-11-29-les-grilles-de-parites-et-la-forme-logique",
+   "manque": "2026-11-29-formes-de-p-contre-np",
+   "libelle": "établit un premier résultat audité pour la forme logique recensée dans"
+  }
+ ]
+}

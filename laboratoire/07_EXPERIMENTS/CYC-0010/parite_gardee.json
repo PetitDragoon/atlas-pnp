@@ -1,0 +1,360 @@
+{
+  "gardee": [
+    {
+      "n": 3,
+      "renomme": false,
+      "clauses": 37,
+      "noeud": 55,
+      "feuilles": 9,
+      "bord": 4,
+      "ancien_arret": 55,
+      "travail": {
+        "clauses_lues": 9,
+        "paquets": 2,
+        "xor_lignes": 2,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 12
+    },
+    {
+      "n": 3,
+      "renomme": true,
+      "clauses": 37,
+      "noeud": 55,
+      "feuilles": 9,
+      "bord": 4,
+      "ancien_arret": 55,
+      "travail": {
+        "clauses_lues": 9,
+        "paquets": 2,
+        "xor_lignes": 2,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 12
+    },
+    {
+      "n": 4,
+      "renomme": false,
+      "clauses": 58,
+      "noeud": 89,
+      "feuilles": 13,
+      "bord": 5,
+      "ancien_arret": 88,
+      "travail": {
+        "clauses_lues": 13,
+        "paquets": 3,
+        "xor_lignes": 3,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 24
+    },
+    {
+      "n": 4,
+      "renomme": true,
+      "clauses": 58,
+      "noeud": 89,
+      "feuilles": 13,
+      "bord": 5,
+      "ancien_arret": 86,
+      "travail": {
+        "clauses_lues": 13,
+        "paquets": 3,
+        "xor_lignes": 3,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 24
+    },
+    {
+      "n": 5,
+      "renomme": false,
+      "clauses": 83,
+      "noeud": 131,
+      "feuilles": 17,
+      "bord": 6,
+      "ancien_arret": 113,
+      "travail": {
+        "clauses_lues": 17,
+        "paquets": 4,
+        "xor_lignes": 4,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 48
+    },
+    {
+      "n": 5,
+      "renomme": true,
+      "clauses": 83,
+      "noeud": 131,
+      "feuilles": 17,
+      "bord": 6,
+      "ancien_arret": 127,
+      "travail": {
+        "clauses_lues": 17,
+        "paquets": 4,
+        "xor_lignes": 4,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 48
+    },
+    {
+      "n": 6,
+      "renomme": false,
+      "clauses": 112,
+      "noeud": 181,
+      "feuilles": 21,
+      "bord": 7,
+      "ancien_arret": 155,
+      "travail": {
+        "clauses_lues": 21,
+        "paquets": 5,
+        "xor_lignes": 5,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 96
+    },
+    {
+      "n": 6,
+      "renomme": true,
+      "clauses": 112,
+      "noeud": 181,
+      "feuilles": 21,
+      "bord": 7,
+      "ancien_arret": 157,
+      "travail": {
+        "clauses_lues": 21,
+        "paquets": 5,
+        "xor_lignes": 5,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 96
+    },
+    {
+      "n": 7,
+      "renomme": false,
+      "clauses": 145,
+      "noeud": 239,
+      "feuilles": 25,
+      "bord": 8,
+      "ancien_arret": 207,
+      "travail": {
+        "clauses_lues": 25,
+        "paquets": 6,
+        "xor_lignes": 6,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 192
+    },
+    {
+      "n": 7,
+      "renomme": true,
+      "clauses": 145,
+      "noeud": 214,
+      "feuilles": 25,
+      "bord": 8,
+      "ancien_arret": 180,
+      "travail": {
+        "clauses_lues": 25,
+        "paquets": 6,
+        "xor_lignes": 6,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 192
+    },
+    {
+      "n": 8,
+      "renomme": false,
+      "clauses": 182,
+      "noeud": 303,
+      "feuilles": 29,
+      "bord": 9,
+      "ancien_arret": 270,
+      "travail": {
+        "clauses_lues": 29,
+        "paquets": 7,
+        "xor_lignes": 7,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 384
+    },
+    {
+      "n": 8,
+      "renomme": true,
+      "clauses": 182,
+      "noeud": 303,
+      "feuilles": 29,
+      "bord": 9,
+      "ancien_arret": 270,
+      "travail": {
+        "clauses_lues": 29,
+        "paquets": 7,
+        "xor_lignes": 7,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": 384
+    },
+    {
+      "n": 16,
+      "renomme": false,
+      "clauses": 622,
+      "noeud": 1101,
+      "feuilles": 61,
+      "bord": 17,
+      "ancien_arret": 1004,
+      "travail": {
+        "clauses_lues": 61,
+        "paquets": 15,
+        "xor_lignes": 15,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": null
+    },
+    {
+      "n": 16,
+      "renomme": true,
+      "clauses": 622,
+      "noeud": 1042,
+      "feuilles": 61,
+      "bord": 17,
+      "ancien_arret": 943,
+      "travail": {
+        "clauses_lues": 61,
+        "paquets": 15,
+        "xor_lignes": 15,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": null
+    },
+    {
+      "n": 32,
+      "renomme": false,
+      "clauses": 2270,
+      "noeud": 4203,
+      "feuilles": 125,
+      "bord": 33,
+      "ancien_arret": 3978,
+      "travail": {
+        "clauses_lues": 125,
+        "paquets": 31,
+        "xor_lignes": 31,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": null
+    },
+    {
+      "n": 32,
+      "renomme": true,
+      "clauses": 2270,
+      "noeud": 4203,
+      "feuilles": 125,
+      "bord": 33,
+      "ancien_arret": 3974,
+      "travail": {
+        "clauses_lues": 125,
+        "paquets": 31,
+        "xor_lignes": 31,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": null
+    },
+    {
+      "n": 64,
+      "renomme": false,
+      "clauses": 8638,
+      "noeud": 16489,
+      "feuilles": 253,
+      "bord": 65,
+      "ancien_arret": 16008,
+      "travail": {
+        "clauses_lues": 253,
+        "paquets": 63,
+        "xor_lignes": 63,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": null
+    },
+    {
+      "n": 64,
+      "renomme": true,
+      "clauses": 8638,
+      "noeud": 16240,
+      "feuilles": 253,
+      "bord": 65,
+      "ancien_arret": 15755,
+      "travail": {
+        "clauses_lues": 253,
+        "paquets": 63,
+        "xor_lignes": 63,
+        "clauses_mixtes": 1,
+        "variables_pures": 0,
+        "paires_resolution": 0
+      },
+      "racine": "affine",
+      "cles_admises": null
+    }
+  ],
+  "parcours": {
+    "affine": 313,
+    "noeuds_oracle": 311,
+    "cles_oracle": 3775,
+    "refus": 40
+  },
+  "controles": {
+    "projections_ternaires": 2048,
+    "cles_ternaires": 6912,
+    "formules_affine": 114,
+    "cles_aleatoires": 2536,
+    "formules_refus": 79,
+    "formules_cnf": 47
+  }
+}

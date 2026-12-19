@@ -1,0 +1,36 @@
+Tailles exactes sur quatre entrées (coût,effectif) : [(0, 6), (1, 64), (2, 456), (3, 2474), (4, 10624), (5, 24184), (6, 25008), (7, 2720)]
+Inconnues après le coût 6 : 2720. Constructions à 7 : 2720. Comptabilité : 65536 tables distinctes ; coût maximal 7.
+h=1 : N=80, K=4, C=0, |ρ|=1/2, a=1/4. (b,j) non nuls=[(104, 1), (105, 1), (150, 1), (151, 1)], tous vers adresse 7.
+5→6, 254 types, 65 024 positions, quatre polarités. Mesures par copie, avec le signe − affiché en valeur absolue.
+catégorie | signe de y | types | N | poids + | poids − | somme a | somme y
+forte | 1 | 108 | 9648 | 3176 | 1060 | 4236 | 2116
+forte | 0 | 120 | 12576 | 1221 | 1221 | 2442 | 0
+forte | -1 | 0 | 0 | 0 | 0 | 0 | 0
+faible positive | 0 | 8 | 640 | 1 | 1 | 2 | 0
+nulle | 0 | 18 | 1296 | 0 | 0 | 0 | 0
+228 fortes, N=22 224, somme a=6678, somme y=2116. Toutes catégories : N=24 160, somme a=6680. Les huit faibles à rayon positif ont h=[1, 2, 4, 8, 16, 32, 64, 128].
+4→5, huit mintermes : N=120, K=336, C=0, 168 incidences par parité. Nombres de sources de degré 1,2,3,4 par parité : 6,12,30,12. Pour |ρ|=1/128, a=21/64.
+Décodage miniature : 2880 orbites distinctes, six h (pairs et impairs), dix paires, trois choix de fictive, quatre polarités de q et quatre du fond. Les dérivées retrouvent la paire, h et le coin ; la section retrouve le fond.
+Grand bloc : douze sources=[2, 3, 4, 5, 16, 17, 238, 239, 250, 251, 252, 253], douze cibles=[110, 111, 122, 123, 124, 125, 130, 131, 132, 133, 144, 145] ; coût local 3→4, adresse 7, section du partenaire dans les 48 orientations de b★.
+s=15, sur 32768 adresses, poids q+=4095 et q−=16385, respectivement 3 et 1 coordonnées canalisantes. ρ+=12289/16384, ρ−=-1/16384 ; bloc de 18 coordonnées. Le témoin établit K≥12 et 12≤N≤244 (douze cibles hors couche).
+e43=21925879356371545204470561197831816567262324342126414588613960400896 ; e43 admis (moins de 20 feuilles à la racine)=21925879356371545204470561026310854100711579136778590989589179586104.
+L=35131755474954437960438759269420882941207795570388396745575742336296899136183200645120 ; e26=29730054390033099477714382005796864 ; Λ=1020995678561128555245263695120562256462203140989517824.
+2^50 e49=61427667512177619871531199855167821851024234526016425074621094906552499763156160154588374106112 ≤ V ≤ B(49,49)=5021681388309344611068631538566133132881884355571227610316800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000.
+Tous les montants suivants sont divisés par V. Encadrement par arrondis dirigés à six chiffres significatifs. δ± sont les gains garantis par K≥12.
+  (L)/V ∈ [6.99601E-174, 5.71921E-10]
+  (24160 L (sources))/V ∈ [1.69023E-169, 1.38177E-5]
+  (2116 L (centre fort))/V ∈ [1.48035E-170, 1.21019E-6]
+  (6678 L (rayon fort))/V ∈ [4.67193E-170, 3.81929E-6]
+  (8794 L (borne basse, fortes))/V ∈ [6.15229E-170, 5.02948E-6]
+  (4562 L (borne haute, fortes))/V ∈ [3.19158E-170, 2.60911E-6]
+  (2 L (faibles positives, chaque borne))/V ∈ [1.39920E-173, 1.14385E-9]
+  (Λ)/V ∈ [2.03317E-205, 1.66212E-41]
+  (δ+ V)/V ∈ [2.28750E-205, 1.87003E-41]
+  (δ− V)/V ∈ [1.86142E-209, 1.52171E-45]
+  (8794 L + δ+ V (basse Z))/V ∈ [6.15229E-170, 5.02948E-6]
+  (4562 L + δ+ V (haute Z))/V ∈ [3.19158E-170, 2.60911E-6]
+  (8796 L + (δ+ + δ−) V (basse entière))/V ∈ [6.15369E-170, 5.03062E-6]
+  (4564 L + (δ+ + δ−) V (haute entière))/V ∈ [3.19298E-170, 2.61025E-6]
+  (640η − 0) L/V ∈ [1.94502E-173, 1.59005E-9]
+  (640η − 2) L/V ∈ [5.45823E-174, 4.46209E-10]
+Faibles positives : déplacer la capacité 2L/V ne change aucune borne entière. Depuis un budget individualisé 640η L/V, la capacité exacte économise (640η−2)L/V ; le calcul signé économise ensuite 2L/V par borne.

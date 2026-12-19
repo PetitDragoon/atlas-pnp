@@ -1,0 +1,3 @@
+# Obligations et moyens de réfutation
+
+Retrouver sur les extrémités numérotées l’ensemble des cycles simples cachés de longueur au plus huit. Pour un candidat isolé, contrôler tous ses mouvements dans les deux sens, les quotas, la lecture et un autre état. Pour un candidat à composante fermée, conserver chaque successeur de chaque état de cette composante. Pour un argument positif, prouver que la procédure de réduction peut partir de toute orientation et atteint un même état compatible. Vérifier la préservation de la lecture sous tout changement d’étiquettes. Un test de rang sur les supports ou l’absence de chemin dans un échantillon ne prouve pas la connexité.

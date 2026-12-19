@@ -1,0 +1,8 @@
+n=1 : paramétrage 6 termes ; rédacteur 6 ; ensembles égaux : True ; points (support 1) : 2 ; 0.0 s
+n=2 : paramétrage 60 termes ; rédacteur 60 ; ensembles égaux : True ; points (support 1) : 4 ; 0.0 s
+n=3 : paramétrage 1080 termes ; rédacteur 1080 ; ensembles égaux : True ; points (support 1) : 8 ; 0.0 s
+n=4 : paramétrage 36720 termes ; rédacteur 36720 ; ensembles égaux : True ; points (support 1) : 16 ; 4.9 s
+Psi = C2 (x) (3,4) : [0, 3, 3, 3, 0, 4, 4, 4] ; rang 1 : 0 ; écritures à 2 termes : 0 ; triplets : 0 (revérifiés en exact : 0) ; 6.3 s
+(1,2)^(x)3 : [1, 2, 2, 4, 2, 4, 4, 8] ; rang 1 : 0 ; écritures à 2 termes : 0 ; triplets : 0 (revérifiés en exact : 0) ; 6.5 s
+témoin C2 (x) (1,2) : [0, 1, 1, 1, 0, 2, 2, 2] ; rang 1 : 0 ; écritures à 2 termes : 0 ; triplets : 2 (revérifiés en exact : 2) ; 6.4 s
+témoin C2 (x) (3,-1) : [0, 3, 3, 3, 0, -1, -1, -1] ; rang 1 : 0 ; écritures à 2 termes : 0 ; triplets : 2 (revérifiés en exact : 2) ; 6.3 s

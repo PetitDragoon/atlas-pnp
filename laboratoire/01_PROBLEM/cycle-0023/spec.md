@@ -1,0 +1,3 @@
+# Seuil des erreurs du filtre de glace en période deux
+
+Sur le réseau numéroté de CYC-0020 en période 2, considérer chaque ensemble non ordonné de k liaisons distinctes, chacune orientée vers l'un de ses deux bouts. Pour k de zéro à cinq, comparer l'existence d'une orientation équilibrée complète à la propagation jusqu'à stabilisation suivie du bilan des six tranches x, y, k du programme. Vérifier le minimum de cinq lectures annoncé pour une incompatibilité manquée, le nombre 112 et la couverture par une seule coupe fixe. La coupe proposée est celle de la région {1,2,4,7,8,11,13,14}. Vérifier l'isomorphisme au graphe Q4 et l'interprétation de cette région comme moitié coordonnée. Le bilan des 75 cas antérieurs est acquis. Limiter le résultat au domaine vérifié.

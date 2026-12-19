@@ -1,0 +1,12 @@
+G_{4,3} : 37 sommets, p = 1000003, |H| = 108 (premier, ordre premier à p : décision exacte)
+d=1 : orbites de taille d = 5, inconnues = 6, lignes ajoutées = 37, rang = 5, arène = 5, réfutation = non  [0.0 s]
+d=2 : orbites de taille d = 95, inconnues = 101, lignes ajoutées = 180, rang = 55, arène = 100, réfutation = non  [0.0 s]
+d=3 : orbites de taille d = 2025, inconnues = 2126, lignes ajoutées = 3325, rang = 1739, arène = 3570, réfutation = non  [0.0 s]
+d=4 : orbites de taille d = 41269, inconnues = 43395, lignes ajoutées = 68850, rang = 35938, arène = 112702, réfutation = non  [0.2 s]
+d=5 : orbites de taille d = 681376, inconnues = 724771, lignes ajoutées = 1361877, rang = 675044, arène = 2588054, réfutation = non  [5.7 s]
+DESIGN de degré 5 sur F_1000003 : 1434269 équations revérifiées, 0 fausses ; lambda(vide) = 1
+RÉSULTAT : d_NS >= 6 sur F_1000003 (certificat : design invariant vérifié)
+[10.6 s]
+       10.58 real         8.75 user         0.11 sys
+            76890112  maximum resident set size
+            81019360  peak memory footprint

@@ -1,0 +1,25 @@
+B n=1 q=1 C=1 dec=1/3 M=1 M'=2 rest=1/3 (non adapt. 1/3) | q=2 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0) | q=3 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0)
+B n=2 q=1 C=1 dec=3/7 M=1 M'=2 rest=3/5 (non adapt. 3/5) | q=2 C=2 dec=1/3 M=2 M'=3 rest=2/5 (non adapt. 2/5) | q=3 C=3 dec=1/5 M=3 M'=4 rest=1/5 (non adapt. 1/5)
+C3 n=1 q=1 C=1 dec=1/3 M=1 M'=2 rest=1/3 (non adapt. 1/3) | q=2 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0) | q=3 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0)
+C3 n=2 q=1 C=1 dec=3/7 M=1 M'=2 rest=3/5 (non adapt. 3/5) | q=2 C=2 dec=1/3 M=2 M'=3 rest=2/5 (non adapt. 2/5) | q=3 C=3 dec=1/5 M=3 M'=4 rest=1/5 (non adapt. 1/5)
+B^2 n=1 q=1 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0) | q=2 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0) | q=3 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0)
+B^2 n=2 q=1 C=2 dec=1/3 M=2 M'=3 rest=2/5 (non adapt. 2/5) | q=2 C=4 dec=0 M=4 M'=4 rest=0 (non adapt. 0) | q=3 C=4 dec=0 M=4 M'=4 rest=0 (non adapt. 0)
+Lambda n=1 q=1 C=1 dec=1/3 M=1 M'=2 rest=1/3 (non adapt. 1/3) | q=2 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0) | q=3 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0)
+Lambda n=2 q=1 C=1 dec=3/7 M=1 M'=2 rest=3/5 (non adapt. 3/5) | q=2 C=2 dec=1/3 M=2 M'=3 rest=2/5 (non adapt. 2/5) | q=3 C=3 dec=1/5 M=3 M'=4 rest=1/5 (non adapt. 1/5)
+Pi3 n=1 q=1 C=2 dec=0 M=1 M'=2 rest=1/3 (non adapt. 1/3) | q=2 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0) | q=3 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0)
+Pi3 n=2 q=1 C=2 dec=1/3 M=1 M'=2 rest=3/5 (non adapt. 3/5) | q=2 C=4 dec=0 M=3 M'=4 rest=1/5 (non adapt. 1/5) | q=3 C=4 dec=0 M=4 M'=4 rest=0 (non adapt. 0)
+P(Z3) n=1 q=1 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0) | q=2 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0) | q=3 C=2 dec=0 M=2 M'=2 rest=0 (non adapt. 0)
+P(Z3) n=2 q=1 C=2 dec=1/3 M=2 M'=3 rest=2/5 (non adapt. 2/5) | q=2 C=4 dec=0 M=4 M'=4 rest=0 (non adapt. 0) | q=3 C=4 dec=0 M=4 M'=4 rest=0 (non adapt. 0)
+Pi3 z_pair, translatés + cohérents  D = [[1], [1, 2], [2], [3], [3, 4], [4]]
+   q=1 C=2 dec=1/3 adapt: M=1 M'=2 err=3/5 ; non adapt: M=1 M'=2 err=3/5
+   q=2 C=4 dec=0 adapt: M=3 M'=4 err=1/5 ; non adapt: M=2 M'=3 err=2/5
+   q=3 C=4 dec=0 adapt: M=4 M'=4 err=0 ; non adapt: M=3 M'=4 err=1/5
+Pi3 z_pair, translatés seuls  D = [[1, 2], [3, 4]]
+   q=1 C=2 dec=1/3 adapt: M=1 M'=2 err=3/5 ; non adapt: M=1 M'=2 err=3/5
+   q=2 C=4 dec=0 adapt: M=2 M'=2 err=1/2 ; non adapt: M=2 M'=2 err=1/2
+   q=3 C=4 dec=0 adapt: M=2 M'=2 err=1/2 ; non adapt: M=2 M'=2 err=1/2
+Fano q=1 : primal min couverture, dual max poids = (Fraction(3, 10), Fraction(3, 10))
+Fano q=2 : primal, dual = (Fraction(5, 9), Fraction(5, 9))  erreur = 4/13
+triples q=1 : primal min couverture, dual max poids = (Fraction(3, 10), Fraction(3, 10))
+triples q=2 : primal, dual = (Fraction(3, 5), Fraction(3, 5))  erreur = 2/7
+B^3, n=3 : toute partie de taille <= 3 réalisée : True

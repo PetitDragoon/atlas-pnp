@@ -1,0 +1,17 @@
+CYC-0086 · test H · expérimentateur 1 · journal (6-7 décembre 2026, heure de Paris)
+
+23:33  shasum -a 256 protocole.md = e5b1374e90c14487039e63ebe7a7b4935131cbfaab9755c5edd2a7a566318bbc (conforme). Lecture : protocole, spec, v2 (théorème 18, corollaires 20, 20′, 20″, lemme 22, H), § 4 de CYC-0086-experience.md, tables du rédacteur, bias_proxy.py de C (lu, non repris).
+23:37  exact.c écrit et compilé. Contrôle n = 4 (k ≤ 7, 14,8 s) et n = 5 (k ≤ 5) : accord avec le § 4 à toutes les lignes.
+23:38  n = 6, k ≤ 4 (0,4 s) ; n = 5, k ≤ 6 (4,4 s, |E⁼₆| = 8 430 800, accord) ; n = 6, k ≤ 5 (11,1 s).
+23:39  Lancement n = 6, k = 6 en une passe (tables de 4 Go) : saturation de la mémoire de la machine (16 Go, partagée), compression et 66 % de temps système. Arrêt du calcul (pkill) au niveau 6, sans résultat.
+23:44  exact.c : dernier niveau réparti en passes (filtre par empreinte) ; contrôle n = 5, k = 6 en 4 passes : résultat identique.
+23:45  n = 6, k ≤ 6 en 16 passes : 2 min 29 s, |E⁼₆| = 115 960 560. (Message « ensemble trop plein » en fin de calcul : contrôle de capacité appliqué à tort au dernier niveau, sans effet sur les résultats ; corrigé ensuite dans exact.c.)
+23:46  proxy.c écrit. Pilote (graine 7, 400 tirages par k, k ≤ 200 à 1 000 selon n) : la taille réduite moyenne de P1 croît sans plateau ; p_0,1 sous P0 reste vers 0,8 à tous les n. Grille fixée : k = 2 … ⌈6·2ⁿ/n⌉, 20 000 tirages par k, graine 20261206.
+23:49  Proxys n = 5 (0,2 s) et n = 6 (0,9 s), avec enregistrements par tirage. Calibration : P0, P1 hors seuil ; P2 à +0,1006 à (6, 6).
+23:50  diagnostic_r.py : part des tirages minimaux, corrélation log r̂ / log r, estimateur oracle (n = 5 : 11 s).
+23:51  Proxys n = 7 (1,8 s), 8 (6,8 s), 9 (33 s), 10 (3 min 8 s).
+23:56  Exact n = 4 relancé vers sorties/exact_n4.txt (29,5 s).
+23:57  Exact n = 5, k = 7 en 2 passes : 7 min 23 s, |E⁼₇| = 63 401 728.
+00:05  analyse.py → sorties/tables.md. Gros binaires (tables exactes n = 5 et 6, enregistrements par tirage) déplacés hors du projet ; cellules compressées (gzip).
+       Verdict selon les règles figées : aucun proxy retenu → indécis.
+Temps de calcul total : environ 25 minutes de temps réel (12 fils), tentative avortée comprise.

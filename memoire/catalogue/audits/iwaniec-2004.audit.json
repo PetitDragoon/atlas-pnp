@@ -1,0 +1,241 @@
+{
+ "source": "Iwaniec 2004",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Analytic Number Theory (Henryk Iwaniec , Emmanuel Kowalski).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "Lemma 5.5",
+   "Page": "114",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "L'appartenance des zéros de Λ à la bande 0 ≤ σ ≤ 1 est juste, mais la seconde conclusion, la convergence de la somme des |ρ|^(-1-ε), est laissée en « [à compléter] » alors qu'elle figure en clair sur la page ; le renvoi à la page 116 est exact."
+  },
+  {
+   "Outil": "[estimations affinées de Tchebyshev] (2.13)",
+   "Page": "46",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Encadrement (2.13) αx + O(log x) < ψ(x) < (6/5)αx + O(log x), avec α ≈ 0,9212 formé de log 2, log 3, log 5 et log 30, conforme à la page."
+  },
+  {
+   "Outil": "Proposition 5.54 (The Perron formula)",
+   "Page": "164",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Formule de Perron tronquée (5.111) conforme : erreur O(x^c/(T|log x|)), x > 0, T > 0, 0 < c ≤ 2, constante absolue, facteur |log x| omis en x = 1."
+  },
+  {
+   "Outil": "Theorem 11.39",
+   "Page": "320",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La conclusion (σ_c(F_p) ≤ C dépendant seulement de U, f, g, page 321) est juste, mais l'hypothèse « fonction multiplicative inversible » déforme l'énoncé : f est une simple fonction inversible sur U, c'est le caractère χ qui est multiplicatif."
+  },
+  {
+   "Outil": "complete sums",
+   "Page": "282",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "La page présente « complete sums » comme un nom employé parfois pour des sommes vues comme sommes sur un corps fini ; la clause sur les exclusions imposées par l'expression sommée est une extrapolation absente du texte."
+  },
+  {
+   "Outil": "Corollary 11.38",
+   "Page": "320",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Corollaire 11.38 conforme : |S_n| ≪ q^(w/2+δ) avec δ ∈ [0, 1/2[ entraîne d(F) ≤ w puis |S_n| ≪ q^(w/2) ; d(F) est bien le plus grand degré de cohomologie non nul (défini page 319)."
+  },
+  {
+   "Outil": "[quotient par la racine du discriminant]",
+   "Page": "75",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Isomorphisme (3.93) O/(√D) → Z/|D|Z induit par Z ⊂ O, pour D < -3 et D ≡ 1 mod 4, conforme."
+  },
+  {
+   "Outil": "[séparation de la diagonale et de son voisinage]",
+   "Page": "567",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Séparation de la diagonale am = bn (paramétrée par m = bℓ, n = aℓ grâce à la coprimalité), intégration donnant S(T2) - S(T1), puis isolement des termes proches de la diagonale : conforme à (24.36)-(24.40)."
+  },
+  {
+   "Outil": "[action sur les coefficients de Fourier (14.47)]",
+   "Page": "383",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Formule (14.47) conforme : coefficient de T(n)f au rang m = somme sur d | (n, m) de χ(d) d^(k-1) a_f(nm/d²), valable pour toute fonction 1-périodique."
+  },
+  {
+   "Outil": "Theorem 5.12",
+   "Page": "122",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Formule explicite (5.45) conforme : g(0) log q(f), terme du pôle r h(i/4π), intégrale des facteurs gamma et somme soustraite des h(γ/2π) sur les zéros de la bande 0 ≤ σ ≤ 1 comptés avec multiplicité."
+  },
+  {
+   "Outil": "[majoration du nombre de représentations en somme de carrés]",
+   "Page": "84",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Borne r_2k(m) ≪ m^(k-1+ε) juste, constante dépendant de ε et k ; mais la condition qui permet de supprimer ε (k ≥ 2, donc dimension au moins quatre) est laissée en « [à compléter] » alors qu'elle est sur la page."
+  },
+  {
+   "Outil": "[courbe isogène et paramétrage explicite de degré deux]",
+   "Page": "558",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Contenu conforme (E ≃ F/μ3, mêmes fonctions L, X0(37) et paramétrage modulaire de degré deux), mais il s'agit d'une remarque de calcul explicite et non d'un outil ; le conducteur 37 est déduit de X0(37)."
+  },
+  {
+   "Outil": "[factorisation de la série doublement mollifiée et tordue] (18.28)–(18.30)",
+   "Page": "444",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Factorisation K(s,χ) = L(s,χ) M(s,χ) avec coefficients de M groupés selon [b, d] = m, conforme à (18.28)-(18.30) ; l'annulation aux zéros de L est notée sur la page."
+  },
+  {
+   "Outil": "Theorem 20.1",
+   "Page": "464",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Série de Rademacher (20.4) conforme : somme sur c de c^(1/2) A_c(n) fois la dérivée de sinh(Bλ_n/c)/λ_n, λ_n = (n - 1/24)^(1/2), n ≥ 1, convergence absolue notée."
+  },
+  {
+   "Outil": "“angle” characters",
+   "Page": "143",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Caractères d'angle ξ_k pour k ≡ 0 mod 4 : Hecke primitifs de conducteur (1), fonction L de conducteur 4, équation autoduale, k = 0 donnant ζ(s)L(s,χ4) : conforme."
+  },
+  {
+   "Outil": "Principle 2 (The log-free zero-density estimate)",
+   "Page": "441",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Principe 2 (18.9) N_q(α,T) ≤ c1 (qT)^(c2(1-α)) pour 1/2 ≤ α ≤ 1, T ≥ 1, conforme ; la valeur c2 = 47 est annoncée page 442 et atteinte dans la preuve vers la page 447."
+  },
+  {
+   "Outil": "Corollary 11.36",
+   "Page": "318",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Corollaire 11.36 conforme : Z(F) = produit des P_i impairs sur produit des P_i pairs, et S_n = somme alternée des α_ij^n."
+  },
+  {
+   "Outil": "[conséquence conjecturale pour les zéros simples]",
+   "Page": "582",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Sous (25.39), la fonction α^-1 + α/3 de (25.36) devient 1 + 1/(3α²), d'où, α → ∞, presque tous les zéros simples ; l'hypothèse de Riemann est rappelée page 581."
+  },
+  {
+   "Outil": "density conjecture",
+   "Page": "278",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conjecture de densité c = 2 donnant θ = 1/2 + ε, avec (10.97) requise sur tout le segment 1/2 ≤ α ≤ 1 : conforme."
+  },
+  {
+   "Outil": "Theorem 25.7 (Iwaniec-Luo-Sarnak)",
+   "Page": "588",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 25.7 conforme : W+ = 1 + sin 2πx/2πx, W- = 1 - sin 2πx/2πx + δ0, transformée du test à support dans ]-2, 2[ ; GRH indiquée page 587."
+  }
+ ],
+ "compte": {
+  "juste": 16,
+  "imprécise": 4,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 1,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

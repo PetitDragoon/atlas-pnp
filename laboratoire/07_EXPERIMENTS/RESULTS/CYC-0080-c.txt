@@ -1,0 +1,56 @@
+## run.py
+Fait elementaire par enumeration (graphe connexe) : soluble <=> somme des charges paire
+  anneau5 toutes charges verifiees : True
+  grille3 toutes charges verifiees : True
+  K4 toutes charges verifiees : True
+  arbre7 toutes charges verifiees : True
+  anneau4, solution lue sur la structure B : c=0 -> True ; c=1_v -> False ; c=1_u+1_w -> True
+  grille3 : deux charges unite, isomorphisme par echange sur un chemin : True
+Codage B (aux=True) : premier niveau separant les jumeaux P(G,0) / P(G,1_v)
+  chemin4 (arbre)        tw=1  |elements|= 12  1-WL:separe(tour 3, 0.0s)
+  etoile3 (arbre)        tw=1  |elements|= 13  1-WL:separe(tour 2, 0.0s)
+  arbre7                 tw=1  |elements|= 25  1-WL:separe(tour 5, 0.0s)
+  anneau3                tw=2  |elements|= 12  1-WL:confond(tour 0, 0.0s)  2-WL:separe(tour 2, 0.0s)
+  anneau4 = grille 2x2   tw=2  |elements|= 16  1-WL:confond(tour 0, 0.0s)  2-WL:separe(tour 2, 0.0s)
+  anneau6                tw=2  |elements|= 24  1-WL:confond(tour 0, 0.0s)  2-WL:separe(tour 3, 0.0s)
+  anneau9                tw=2  |elements|= 36  1-WL:confond(tour 0, 0.0s)  2-WL:separe(tour 4, 0.0s)
+  grille3                tw=3  |elements|= 56  1-WL:confond(tour 1, 0.0s)  2-WL:confond(tour 3, 0.1s)  3-WL:separe(tour 3, 7.5s)
+  K4 (cubique)           tw=3  |elements|= 28  1-WL:confond(tour 0, 0.0s)  2-WL:confond(tour 1, 0.0s)  3-WL:separe(tour 2, 0.3s)
+  K33 (cubique)          tw=3  |elements|= 42  1-WL:confond(tour 0, 0.0s)  2-WL:confond(tour 2, 0.0s)  3-WL:separe(tour 2, 1.6s)
+  cube Q3 (cubique)      tw=3  |elements|= 56  1-WL:confond(tour 0, 0.0s)  2-WL:confond(tour 2, 0.1s)  3-WL:separe(tour 3, 7.4s)
+  grille4                tw=4  |elements|=120  1-WL:confond(tour 1, 0.0s)  2-WL:confond(tour 4, 1.9s)
+  tore3                  tw=5  |elements|=108  1-WL:confond(tour 0, 0.0s)  2-WL:confond(tour 3, 1.1s)
+  petersen (cubique)     tw=4  |elements|= 70  1-WL:confond(tour 0, 0.0s)  2-WL:confond(tour 2, 0.2s)
+Codages A et C
+  A anneau6    [(1, ('separe', 0), 0.0)]
+  C anneau6    [(1, ('separe', 1), 0.0)]
+  A grille3    [(1, ('separe', 0), 0.0)]
+  A tore3      [(1, ('separe', 0), 0.0)]
+  A K4         [(1, ('separe', 0), 0.0)]
+  C K4         [(1, ('separe', 1), 0.0)]
+  A petersen   [(1, ('separe', 0), 0.0)]
+  C petersen   [(1, ('separe', 1), 0.0)]
+  A grille3, c=0 contre c=1_u+1_w (deux solubles) : ('separe', 0)
+R5 : cercle ajoute au codage B
+  anneau6  cercle=inconnues 1-WL:confond(tour 0)  2-WL:separe(tour 3)
+  anneau6  cercle=valeurs   1-WL:confond(tour 0)  2-WL:separe(tour 1)
+  anneau4  cercle=inconnues 1-WL:confond(tour 0)  2-WL:separe(tour 2)
+  anneau4  cercle=valeurs   1-WL:confond(tour 0)  2-WL:separe(tour 1)
+  grille3  cercle=inconnues 1-WL:confond(tour 3)  2-WL:confond(tour 3)  3-WL:separe(tour 3)
+  grille3  cercle=valeurs   1-WL:confond(tour 3)  2-WL:separe(tour 2)
+  K4       cercle=inconnues 1-WL:confond(tour 0)  2-WL:confond(tour 3)  3-WL:separe(tour 2)
+  K4       cercle=valeurs   1-WL:confond(tour 0)  2-WL:separe(tour 2)
+Graphe non connexe : anneau4 + anneau4 (somme paire, deux charges dans deux composantes)
+  soluble par enumeration : False ; somme des charges paire : True
+  1-WL ('confond', 0)  2-WL ('separe', 2)
+  anneau4 + anneau3, charge dans anneau3 : 1-WL ('confond', 0)  2-WL ('separe', 2)
+## extra.py
+petersen 3-WL ('confond', 3) 24 s
+tore4 tw = 6 1 s
+tore4 2-WL ('confond', 3) 5 s
+## complements.py
+C' (litteraux sans signe) anneau6 [('1-WL', ('confond', 0)), ('2-WL', ('separe', 3))]
+C' (litteraux sans signe) K4 [('1-WL', ('confond', 0)), ('2-WL', ('confond', 1)), ('3-WL', ('separe', 2))]
+C' (litteraux sans signe) K33 [('1-WL', ('confond', 0)), ('2-WL', ('confond', 2)), ('3-WL', ('separe', 2))]
+sucette, charge en 5 : 1-WL ('confond', 4)  2-WL ('separe', 3)
+sucette, charge en 2 : 1-WL ('confond', 4)  2-WL ('separe', 3)

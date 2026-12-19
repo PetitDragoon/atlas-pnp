@@ -1,0 +1,24 @@
+(1)-(2) l = log2 n ; lam = log2 l ; unite u = lam^2/sqrt(l)
+lam=12: min_grille E_low/n=1.022 (128, 146, 48)  borne annoncee min(1/50,eps0)=0.02  OK=True  E_up/n=2.767 (2, 1022, 176)  E_low/u=0.454 E_up/u=1.23 eps0/u=0.136
+lam=14: min_grille E_low/n=0.9254 (16, 1023, 92)  borne annoncee min(1/50,eps0)=0.02  OK=True  E_up/n=1.951 (8, 1364, 218)  E_low/u=0.604 E_up/u=1.27 eps0/u=0.151
+lam=16: min_grille E_low/n=0.6706 (32, 3276, 167)  borne annoncee min(1/50,eps0)=0.02  OK=True  E_up/n=1.38 (8, 5460, 457)  E_low/u=0.671 E_up/u=1.38 eps0/u=0.17
+lam=20: min_grille E_low/n=0.2961 (64, 43690, 694)  borne annoncee min(1/50,eps0)=0.02  OK=True  E_up/n=0.606 (32, 52428, 1584)  E_low/u=0.758 E_up/u=1.55 eps0/u=0.214
+lam=24: min_grille E_low/n=0.1224 (128, 599186, 2626)  borne annoncee min(1/50,eps0)=0.02  OK=True  E_up/n=0.2587 (128, 599186, 6593)  E_low/u=0.87 E_up/u=1.84 eps0/u=0.263
+lam=27: min_grille E_low/n=0.05641 (512, 3728270, 7749)  borne annoncee min(1/50,eps0)=0.0189  OK=True  E_up/n=0.1223 (256, 4194303, 18426)  E_low/u=0.896 E_up/u=1.94 eps0/u=0.3
+lam=30: min_grille E_low/n=0.0283 (2048, 24403223, 23559)  borne annoncee min(1/50,eps0)=0.009287  OK=True  E_up/n=0.0533 (1024, 26843545, 45579)  E_low/u=1.03 E_up/u=1.94 eps0/u=0.338
+lam=40: min_grille E_low/n=0.001742 (32768, 18325193796, 732149)  borne annoncee min(1/50,eps0)=0.0006996  OK=True  E_up/n=0.004257 (16384, 19634136210, 1907576)  E_low/u=1.14 E_up/u=2.79 eps0/u=0.459
+lam=50: min_grille E_low/n=0.0001274 (524288, 14814472458455, 33581987)  borne annoncee min(1/50,eps0)=4.206e-05  OK=True  E_up/n=0.0002484 (262144, 15637498706147, 67150367)  E_low/u=1.71 E_up/u=3.33 eps0/u=0.565
+lam=60: min_grille E_low/n=4.355e-06 (16777216, 12009599006321322, 724683480)  borne annoncee min(1/50,eps0)=2.197e-06  OK=True  E_up/n=1.089e-05 (8388608, 12531755484857032, 1891561318)  E_low/u=1.3 E_up/u=3.25 eps0/u=0.655
+(3) parametres de la reference (logarithmes naturels puis base 2) : 4 Q log2 r compare a l - 2
+lam=16 ln: r=1.85 < 2
+lam=16 log2: r=1 < 2
+lam=20 ln: r=4.68 Q=5.385e+04 4Q log2 r=4.796e+05  l-2=1.049e+06  rapport=0.457  contrainte 12D^2<=M respectee
+lam=20 log2: r=2.56 Q=5.243e+04 4Q log2 r=2.844e+05  l-2=1.049e+06  rapport=0.271  contrainte 12D^2<=M respectee
+lam=30 ln: r=65.38 Q=3.643e+07 4Q log2 r=8.789e+08  l-2=1.074e+09  rapport=0.819  contrainte 12D^2<=M respectee
+lam=30 log2: r=36.41 Q=3.579e+07 4Q log2 r=7.425e+08  l-2=1.074e+09  rapport=0.691  contrainte 12D^2<=M respectee
+lam=40 ln: r=1166 Q=2.786e+10 4Q log2 r=1.135e+12  l-2=1.1e+12  rapport=1.032  contrainte 12D^2<=M VIOLEE
+lam=40 log2: r=655.4 Q=2.749e+10 4Q log2 r=1.029e+12  l-2=1.1e+12  rapport=0.936  contrainte 12D^2<=M respectee
+lam=60 ln: r=5.261e+05 Q=1.939e+16 4Q log2 r=1.474e+18  l-2=1.153e+18  rapport=1.278  contrainte 12D^2<=M VIOLEE
+lam=60 log2: r=2.983e+05 Q=1.922e+16 4Q log2 r=1.398e+18  l-2=1.153e+18  rapport=1.212  contrainte 12D^2<=M VIOLEE
+lam=100 ln: r=1.972e+11 Q=1.274e+28 4Q log2 r=1.913e+30  l-2=1.268e+30  rapport=1.509  contrainte 12D^2<=M VIOLEE
+lam=100 log2: r=1.126e+11 Q=1.268e+28 4Q log2 r=1.862e+30  l-2=1.268e+30  rapport=1.468  contrainte 12D^2<=M VIOLEE

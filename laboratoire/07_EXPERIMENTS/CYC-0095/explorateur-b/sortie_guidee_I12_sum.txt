@@ -1,0 +1,5 @@
+I12 K4, r=2, Q=4, R=1, clauses au hasard (recherche guidée, objectif sum, 300 départs, 15.3 s) : ρ_t = [2, 1, 1, 2], max 2, Σ 6 ; violations de (3) = 0, P(0)=e_v et degré ≤ R : True ; familles contrôlées 255, échecs L1/L3'/L4 = 0/0/0
+  t = 1 : g0 (dim 1) = Vect[['1', '-2/3']] ; g1 (dim 1) = Vect[['0', '1']]
+  t = 2 : g0 (dim 1) = Vect[['1', '2']] ; g1 (dim 0) = Vect[]
+  t = 3 : g0 (dim 1) = Vect[['1', '12']] ; g1 (dim 0) = Vect[]
+  t = 4 : g0 (dim 0) = Vect[] ; g1 (dim 2) = Vect[['1', '0'], ['0', '1']]

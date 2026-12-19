@@ -1,0 +1,20 @@
+n=3 k=2 brut: fonctions brute 114 / moteur 114 ; accords 114, desaccords 0
+n=4 k=2 brut: fonctions brute 456 / moteur 456 ; accords 456, desaccords 0
+n=3 k=3 brut: fonctions brute 80 / moteur 80 ; accords 80, desaccords 0
+n=3 k=3 elague: fonctions brute 80 / moteur 80 ; accords 80, desaccords 0
+n=3 k=4 elague: fonctions brute 24 / moteur 24 ; accords 24, desaccords 0
+n=4 k=3 elague: fonctions brute 2474 / moteur 2474 ; accords 2474, desaccords 0
+[base ET] n=3 k=2 brut: fonctions brute 64 / moteur 64 ; accords 64, desaccords 0
+[base ET] n=3 k=3 elague: fonctions brute 30 / moteur 30 ; accords 30, desaccords 0
+[base ET] n=3 k=4 elague: fonctions brute 104 / moteur 104 ; accords 104, desaccords 0
+n=3 k=2 : 114 fonctions normales et non normales ; P(delta != 0 | ref) = 0.4082 ; dim D : 0: 0.4386, 3: 0.5614
+n=3 k=3 : 80 fonctions normales et non normales ; P(delta != 0 | ref) = 0.5143 ; dim D : 0: 0.3000, 3: 0.6000, 4: 0.1000
+n=3 k=4 : 24 fonctions normales et non normales ; P(delta != 0 | ref) = 0.6021 ; dim D : 0: 0.1765, 3: 0.6667, 4: 0.1569
+n=4 k=2 : 456 fonctions normales et non normales ; P(delta != 0 | ref) = 0.4082 ; dim D : 0: 0.4386, 3: 0.5614
+n=4 k=3 : 2474 fonctions normales et non normales ; P(delta != 0 | ref) = 0.6445 ; dim D : 0: 0.1593, 3: 0.4915, 4: 0.0129, 5: 0.2690, 6: 0.0673
+Profil : 900 controles, translations et vue locale OK
+n=4 k=1 mode=brut: fonctions 64, degeneres 104, automorphismes non triviaux 8
+n=5 k=1 mode=brut: fonctions 105, degeneres 140, automorphismes non triviaux 10
+n=3 k=2 mode=brut: fonctions 114, degeneres 0, automorphismes non triviaux 0
+n=4 k=2 mode=brut: fonctions 456, degeneres 0, automorphismes non triviaux 0
+n=3 k=3 mode=brut: fonctions 80, degeneres 0, automorphismes non triviaux 0

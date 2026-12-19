@@ -1,0 +1,39 @@
+{
+ "graine": 20261129,
+ "quotas": {
+  "fond": 4,
+  "labo": 6,
+  "veille_oai": 8,
+  "veille_ext": 2
+ },
+ "tirage": {
+  "fond": [
+   "03-preuves-naturelles",
+   "21-benchmark-certificats",
+   "39-detection-parite-masquee",
+   "57-sondes-binaires-et-gardes-fraiches"
+  ],
+  "labo": [
+   "2026-11-28-blocs-disjoints-trouver-et-compter",
+   "2026-11-28-cercle-cache-paire-signee",
+   "2026-11-28-glace-fleche-forcee",
+   "2026-11-28-glace-quatrieme-coupe",
+   "2026-11-28-quatre-regles-et-deux-lampes-communes",
+   "2026-11-29-compter-sur-le-cercle-sans-croisement"
+  ],
+  "veille_oai": [
+   "openai-math-028/README",
+   "openai-math-041/README",
+   "openai-math-078/README",
+   "openai-math-127/README",
+   "openai-math-199/README",
+   "openai-math-253/README",
+   "openai-math-269/README",
+   "openai-math-277/README"
+  ],
+  "veille_ext": [
+   "DominicBreuker-p_versus_np/README",
+   "veille-liu-pass-2020/README"
+  ]
+ }
+}

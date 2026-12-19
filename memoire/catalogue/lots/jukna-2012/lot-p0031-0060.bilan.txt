@@ -1,0 +1,24 @@
+133 lignes ; énoncés numérotés couverts 4/5
+ligne 5 (parity branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 6 (switching network (contact scheme)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 7 (parallel-serial network (π-scheme)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 8 (Proposition 1.10) : code MSC 2010 94C10 remplacé par 94C11
+ligne 9 ([Coût du seuil deux dans les réseaux de contacts]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 11 (deterministic branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 12 (decision tree) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 13 (oblivious read-once branching programs (OBDD)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 31 (Lupanov’s circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 55 ([Dénombrement des réseaux étiquetés]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 57 ([Encadrement de Shannon pour les réseaux de contacts]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 58 ([Encadrement affiné pour les réseaux de contacts]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 68 ([Programme à deux arbres de décision]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 123 (DeMorgan circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 124 (monotone circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 127 (disjunctive complexity) : code MSC 2010 94C10 remplacé par 94C11
+ligne 128 (Transposition Principle) : code MSC 2010 94C10 remplacé par 94C11
+ligne 129 ([Comptage des portes par les fils et les sommets]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 130 ([Caractérisation d’un coefficient par un chemin]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 131 (Corollary 1.35) : code MSC 2010 94C10 remplacé par 94C11
+ligne 132 ([Calcul simultané de toutes les disjonctions d’un bloc]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 133 ([Borne optimale pour une matrice ayant peu de lignes]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 134 ([Autre borne uniforme de complexité disjonctive]) : code MSC 2010 94C10 remplacé par 94C11

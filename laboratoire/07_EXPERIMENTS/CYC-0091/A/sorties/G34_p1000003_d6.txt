@@ -1,0 +1,7 @@
+G_{3,4} : 36 sommets ; p=1000003 ; |G_V|=14 |G_C|=6 |H|=84 ; mode=dual ; p ne divise pas |H| : exact
+d=1 : colonnes=7 (niveau d : 6), lignes ajoutées=36, rang=6, réfutation=non  [0.0 s]
+d=2 : colonnes=121 (niveau d : 114), lignes ajoutées=210, rang=66, réfutation=non  [0.0 s]
+d=3 : colonnes=2515 (niveau d : 2394), lignes ajoutées=3876, rang=2061, réfutation=non  [0.0 s]
+d=4 : colonnes=49572 (niveau d : 47057), lignes ajoutées=79002, rang=41150, réfutation=non  [0.2 s]
+d=5 : colonnes=798560 (niveau d : 748988), lignes ajoutées=1505824, rang=745158, réfutation=OUI  [3.5 s]
+timeout 900 ./ns_groupes 3 4 1000003 6  3.40s user 0.05s system 96% cpu 3.571 total

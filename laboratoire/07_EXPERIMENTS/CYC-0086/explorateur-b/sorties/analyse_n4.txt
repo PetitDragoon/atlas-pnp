@@ -1,0 +1,123 @@
+=== n=4 k=1 : 64 orbites, |E=_k| = 64
+r      N=      64 min=         1 max=          14 moy=          1.81 CV=1.736 Lambda=0.4203 (1/2 sd/moy=0.868) Var ln r=0.408
+r_ord  N=      64 min=         2 max=          26 moy=          3.50 CV=1.660 Lambda=0.4018 (1/2 sd/moy=0.830) Var ln r=0.385
+   Lambda exact (r) = 195/464
+=== n=4 k=2 : 5 orbites, |E=_k| = 456
+r      N=     456 min=         2 max=           6 moy=          2.63 CV=0.554 Lambda=0.2021 (1/2 sd/moy=0.277) Var ln r=0.160
+r_ord  N=     456 min=         8 max=          24 moy=         10.53 CV=0.554 Lambda=0.2021 (1/2 sd/moy=0.277) Var ln r=0.160
+   Lambda exact (r) = 96/475
+NT     N=     456 min=         1 max=           3 moy=          1.32 CV=0.554 Lambda=0.2021 (1/2 sd/moy=0.277) Var ln r=0.160
+NW     N=     456 min=         1 max=           3 moy=          1.32 CV=0.554 Lambda=0.2021 (1/2 sd/moy=0.277) Var ln r=0.160
+   Var ln r = 0.160 = Var ln NT 0.160 + Var ln(NW/NT) 0.000 + Var ln(r'/NW) 0.000 + 2 cov 0.000
+   P(Gamma a une porte ET) = 0.9825 ; portes ET par circuit = 1.544 / 2
+   P(delta != 0 | tirage de reference) = 0.4082
+   sortie : P(sortie ET) = 0.7719, P(delta != 0 | v = sortie) = 0.4156
+   internes : P(une porte interne ET) = 0.7719, P(delta != 0 | v interne) = 0.6234
+   parts brutes des triplets : toutes 0.5195, sortie 0.4156, internes 0.6234
+   rejet (C(F_v,theta) < k) : tirage de reference 0.0000 ; triplets 0.0000 ; sortie 0.0000
+   par distance a la sortie (portes ET) : d=0: P(delta!=0)=0.416, densite(dF)=1.000; d=1: P(delta!=0)=0.623, densite(dF)=0.636
+   loi de dim D : 0: 0.4386, 3: 0.5614  (moyenne 1.684)
+   loi de dim D_sortie : 0: 0.4386, 1: 0.5614  (moyenne 0.561)
+   loi de dim D_internes : 0: 0.4386, 2: 0.5614  (moyenne 1.123)
+   P(dim D = p + t = 10) = 0.0000
+   tranche O4 (ess = k+1) : part 1 = 1.0000 ; lecture unique True ; r' = prod (2b-3)!! True
+   r|O4   N=     456 min=         2 max=           6 moy=          2.63 CV=0.554 Lambda=0.2021 (1/2 sd/moy=0.277) Var ln r=0.160
+   variables essentielles : {3: 456}
+=== n=4 k=3 : 20 orbites, |E=_k| = 2474
+r      N=    2474 min=         4 max=          60 moy=          8.39 CV=0.967 Lambda=0.3300 (1/2 sd/moy=0.483) Var ln r=0.436
+r_ord  N=    2474 min=        32 max=         576 moy=         88.01 CV=1.030 Lambda=0.3554 (1/2 sd/moy=0.515) Var ln r=0.598
+   Lambda exact (r) = 70616/214001
+NT     N=    2474 min=         1 max=          15 moy=          2.02 CV=0.947 Lambda=0.3184 (1/2 sd/moy=0.473) Var ln r=0.400
+NW     N=    2474 min=         1 max=          15 moy=          2.02 CV=0.947 Lambda=0.3184 (1/2 sd/moy=0.473) Var ln r=0.400
+   Var ln r = 0.436 = Var ln NT 0.400 + Var ln(NW/NT) 0.000 + Var ln(r'/NW) 0.006 + 2 cov 0.029
+   P(Gamma a une porte ET) = 0.9992 ; portes ET par circuit = 2.241 / 3
+   P(delta != 0 | tirage de reference) = 0.6445
+   sortie : P(sortie ET) = 0.7340, P(delta != 0 | v = sortie) = 0.5750
+   internes : P(une porte interne ET) = 0.9636, P(delta != 0 | v interne) = 0.7567
+   parts brutes des triplets : toutes 0.7055, sortie 0.5750, internes 0.7691
+   rejet (C(F_v,theta) < k) : tirage de reference 0.0629 ; triplets 0.0610 ; sortie 0.0453
+   par distance a la sortie (portes ET) : d=0: P(delta!=0)=0.575, densite(dF)=1.000; d=1: P(delta!=0)=0.685, densite(dF)=0.690; d=2: P(delta!=0)=0.904, densite(dF)=0.395
+   loi de dim D : 0: 0.1593, 3: 0.4915, 4: 0.0129, 5: 0.2690, 6: 0.0673  (moyenne 3.275)
+   loi de dim D_sortie : 0: 0.3015, 1: 0.6183, 2: 0.0802  (moyenne 0.779)
+   loi de dim D_internes : 0: 0.1593, 2: 0.3492, 3: 0.1423, 4: 0.2820, 6: 0.0673  (moyenne 2.657)
+   P(dim D = p + t = 10) = 0.0000
+   tranche O4 (ess = k+1) : part 1077/1237 = 0.8707 ; lecture unique True ; r' = prod (2b-3)!! True
+   r|O4   N=    2154 min=         4 max=          60 moy=          6.96 CV=1.088 Lambda=0.3082 (1/2 sd/moy=0.544) Var ln r=0.322
+   hors tranche : 320 fonctions, dont 0 à circuits tous de lecture unique
+   variables essentielles : {3: 320, 4: 2154}
+=== n=4 k=4 : 34 orbites, |E=_k| = 10624
+r      N=   10624 min=         8 max=         408 moy=         31.27 CV=1.281 Lambda=0.3807 (1/2 sd/moy=0.640) Var ln r=0.748
+r_ord  N=   10624 min=       128 max=       15360 moy=       1114.99 CV=1.271 Lambda=0.3598 (1/2 sd/moy=0.635) Var ln r=0.839
+   Lambda exact (r) = 21867/57436
+NT     N=   10624 min=         1 max=          30 moy=          3.45 CV=1.008 Lambda=0.3483 (1/2 sd/moy=0.504) Var ln r=0.637
+NW     N=   10624 min=         1 max=          42 moy=          3.56 CV=1.209 Lambda=0.3567 (1/2 sd/moy=0.605) Var ln r=0.655
+   Var ln r = 0.748 = Var ln NT 0.637 + Var ln(NW/NT) 0.001 + Var ln(r'/NW) 0.014 + 2 cov 0.095
+   P(Gamma a une porte ET) = 1.0000 ; portes ET par circuit = 2.815 / 4
+   P(delta != 0 | tirage de reference) = 0.7526
+   sortie : P(sortie ET) = 0.5960, P(delta != 0 | v = sortie) = 0.7317
+   internes : P(une porte interne ET) = 0.9955, P(delta != 0 | v interne) = 0.7996
+   parts brutes des triplets : toutes 0.7861, sortie 0.7317, internes 0.8007
+   rejet (C(F_v,theta) < k) : tirage de reference 0.2861 ; triplets 0.3206 ; sortie 0.4112
+   par distance a la sortie (portes ET) : d=0: P(delta!=0)=0.732, densite(dF)=1.000; d=1: P(delta!=0)=0.717, densite(dF)=0.782; d=2: P(delta!=0)=0.894, densite(dF)=0.513; d=3: P(delta!=0)=0.960, densite(dF)=0.319
+   loi de dim D : 0: 0.0628, 3: 0.3244, 4: 0.0155, 5: 0.3470, 6: 0.1489, 7: 0.1014  (moyenne 4.373)
+   loi de dim D_sortie : 0: 0.4085, 1: 0.2481, 2: 0.3434  (moyenne 0.935)
+   loi de dim D_internes : 0: 0.0628, 2: 0.1121, 3: 0.2213, 4: 0.1262, 5: 0.2340, 6: 0.1421, 7: 0.1014  (moyenne 4.126)
+   P(dim D = p + t = 10) = 0.0000
+   variables essentielles : {3: 96, 4: 10528}
+=== n=4 k=5 : 75 orbites, |E=_k| = 24184
+r      N=   24184 min=        16 max=        1728 moy=        237.32 CV=1.243 Lambda=0.3922 (1/2 sd/moy=0.622) Var ln r=1.396
+r_ord  N=   24184 min=      1536 max=      278528 moy=      29986.30 CV=1.264 Lambda=0.3976 (1/2 sd/moy=0.632) Var ln r=1.476
+   Lambda exact (r) = 2953548/7530293
+NT     N=   24184 min=         1 max=          84 moy=         11.18 CV=1.175 Lambda=0.3796 (1/2 sd/moy=0.588) Var ln r=1.302
+NW     N=   24184 min=         1 max=         108 moy=         13.28 CV=1.219 Lambda=0.3701 (1/2 sd/moy=0.610) Var ln r=1.277
+   Var ln r = 1.396 = Var ln NT 1.302 + Var ln(NW/NT) 0.077 + Var ln(r'/NW) 0.014 + 2 cov 0.002
+   P(Gamma a une porte ET) = 1.0000 ; portes ET par circuit = 3.241 / 5
+   P(delta != 0 | tirage de reference) = 0.8184
+   sortie : P(sortie ET) = 0.5376, P(delta != 0 | v = sortie) = 0.7967
+   internes : P(une porte interne ET) = 1.0000, P(delta != 0 | v interne) = 0.8474
+   parts brutes des triplets : toutes 0.8369, sortie 0.7967, internes 0.8449
+   rejet (C(F_v,theta) < k) : tirage de reference 0.4588 ; triplets 0.4927 ; sortie 0.5381
+   par distance a la sortie (portes ET) : d=0: P(delta!=0)=0.797, densite(dF)=1.000; d=1: P(delta!=0)=0.758, densite(dF)=0.802; d=2: P(delta!=0)=0.919, densite(dF)=0.573; d=3: P(delta!=0)=0.946, densite(dF)=0.404; d=4: P(delta!=0)=0.986, densite(dF)=0.275
+   loi de dim D : 0: 0.0219, 3: 0.1851, 4: 0.0147, 5: 0.3294, 6: 0.2444, 7: 0.1443, 8: 0.0483, 9: 0.0119  (moyenne 5.231)
+   loi de dim D_sortie : 0: 0.4624, 1: 0.1138, 2: 0.4237  (moyenne 0.961)
+   loi de dim D_internes : 0: 0.0219, 2: 0.0363, 3: 0.1535, 4: 0.0668, 5: 0.2762, 6: 0.2423, 7: 0.1429, 8: 0.0481, 9: 0.0119  (moyenne 5.128)
+   P(dim D = p + t = 10) = 0.0000
+   variables essentielles : {4: 24184}
+=== n=4 k=6 : 72 orbites, |E=_k| = 25008
+r      N=   25008 min=        64 max=       48384 moy=       2881.60 CV=1.210 Lambda=0.4083 (1/2 sd/moy=0.605) Var ln r=1.498
+r_ord  N=   25008 min=     34816 max=    17104896 moy=    1385847.40 CV=1.340 Lambda=0.4399 (1/2 sd/moy=0.670) Var ln r=1.594
+   Lambda exact (r) = 7485884/18332427
+NT     N=   25008 min=         2 max=         720 moy=         56.44 CV=1.081 Lambda=0.3830 (1/2 sd/moy=0.540) Var ln r=1.320
+NW     N=   25008 min=         2 max=        1512 moy=         77.61 CV=1.181 Lambda=0.3808 (1/2 sd/moy=0.590) Var ln r=1.352
+   Var ln r = 1.498 = Var ln NT 1.320 + Var ln(NW/NT) 0.050 + Var ln(r'/NW) 0.015 + 2 cov 0.113
+   P(Gamma a une porte ET) = 1.0000 ; portes ET par circuit = 3.628 / 6
+   P(delta != 0 | tirage de reference) = 0.8409
+   sortie : P(sortie ET) = 0.4758, P(delta != 0 | v = sortie) = 0.8307
+   internes : P(une porte interne ET) = 1.0000, P(delta != 0 | v interne) = 0.8601
+   parts brutes des triplets : toutes 0.8508, sortie 0.8307, internes 0.8538
+   rejet (C(F_v,theta) < k) : tirage de reference 0.5923 ; triplets 0.6218 ; sortie 0.6558
+   par distance a la sortie (portes ET) : d=0: P(delta!=0)=0.831, densite(dF)=1.000; d=1: P(delta!=0)=0.766, densite(dF)=0.826; d=2: P(delta!=0)=0.907, densite(dF)=0.599; d=3: P(delta!=0)=0.948, densite(dF)=0.445; d=4: P(delta!=0)=0.971, densite(dF)=0.331; d=5: P(delta!=0)=1.000, densite(dF)=0.250
+   loi de dim D : 0: 0.0013, 3: 0.1256, 4: 0.0129, 5: 0.3157, 6: 0.2257, 7: 0.1816, 8: 0.1016, 9: 0.0297, 10: 0.0061  (moyenne 5.772)
+   loi de dim D_sortie : 0: 0.5242, 1: 0.0440, 2: 0.4318  (moyenne 0.908)
+   loi de dim D_internes : 0: 0.0013, 2: 0.0031, 3: 0.1251, 4: 0.0440, 5: 0.2841, 6: 0.2259, 7: 0.1800, 8: 0.1013, 9: 0.0295, 10: 0.0058  (moyenne 5.727)
+   P(dim D = p + t = 10) = 0.0061
+   variables essentielles : {4: 25008}
+=== n=4 k=7 : 12 orbites, |E=_k| = 2720
+r      N=    2720 min=     24320 max=      473664 moy=      57981.74 CV=1.039 Lambda=0.2407 (1/2 sd/moy=0.520) Var ln r=0.258
+r_ord  N=    2720 min=  34455552 max=  1103265792 moy=  103222669.55 CV=1.293 Lambda=0.2518 (1/2 sd/moy=0.646) Var ln r=0.327
+   Lambda exact (r) = 15002/62339
+NT     N=    2720 min=       257 max=        3003 moy=        511.76 CV=0.664 Lambda=0.1824 (1/2 sd/moy=0.332) Var ln r=0.176
+NW     N=    2720 min=       368 max=        5994 moy=        797.19 CV=0.885 Lambda=0.2175 (1/2 sd/moy=0.442) Var ln r=0.221
+   Var ln r = 0.258 = Var ln NT 0.176 + Var ln(NW/NT) 0.018 + Var ln(r'/NW) 0.003 + 2 cov 0.061
+   P(Gamma a une porte ET) = 1.0000 ; portes ET par circuit = 3.726 / 7
+   P(delta != 0 | tirage de reference) = 0.8054
+   sortie : P(sortie ET) = 0.2413, P(delta != 0 | v = sortie) = 0.8532
+   internes : P(une porte interne ET) = 1.0000, P(delta != 0 | v interne) = 0.8131
+   parts brutes des triplets : toutes 0.8120, sortie 0.8532, internes 0.8092
+   rejet (C(F_v,theta) < k) : tirage de reference 0.7544 ; triplets 0.7807 ; sortie 0.7635
+   par distance a la sortie (portes ET) : d=0: P(delta!=0)=0.853, densite(dF)=1.000; d=1: P(delta!=0)=0.704, densite(dF)=0.883; d=2: P(delta!=0)=0.809, densite(dF)=0.702; d=3: P(delta!=0)=0.928, densite(dF)=0.517; d=4: P(delta!=0)=0.949, densite(dF)=0.430; d=5: P(delta!=0)=0.962, densite(dF)=0.325
+   loi de dim D : 3: 0.1302, 4: 0.0242, 5: 0.3597, 6: 0.1867, 7: 0.1884, 8: 0.0798, 9: 0.0266, 10: 0.0044  (moyenne 5.646)
+   loi de dim D_sortie : 0: 0.7587, 1: 0.0034, 2: 0.2380  (moyenne 0.479)
+   loi de dim D_internes : 2: 0.0010, 3: 0.1302, 4: 0.0235, 5: 0.3603, 6: 0.1862, 7: 0.1896, 8: 0.0783, 9: 0.0265, 10: 0.0044  (moyenne 5.641)
+   P(dim D = p + t = 10) = 0.0044
+   variables essentielles : {4: 2720}

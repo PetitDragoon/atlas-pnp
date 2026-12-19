@@ -1,0 +1,181 @@
+{
+ "source": "Kowalski 2013",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Kowalski - Sieve in discrete groups, especially sparse (2012).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée (après l'audit du premier lot)",
+ "lignes": [
+  {
+   "Outil": "Example 2.5 (2) — affine linear sieve or sieve in orbits",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Ensemble criblé (2.1) et moins de Δ facteurs premiers quand |f(g)| ≤ Q^Δ : conforme."
+  },
+  {
+   "Outil": "[quotients locaux par réduction]",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "π_p composé de φ et de la réduction modulo p, Γ_p défini comme image : conforme."
+  },
+  {
+   "Outil": "Method 2. [Combinatorial balls]",
+   "Page": "7",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Longueur des mots, boules et sphères, cas des générateurs libres : conformes."
+  },
+  {
+   "Outil": "Assumption 4.5 (Expansion)",
+   "Page": "11",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Indépendance hors de T₂(Γ) et borne uniforme ρ < 1 sur le rayon spectral : conforme."
+  },
+  {
+   "Outil": "bounded sieve (4.4)",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Limite (4.4) égale au produit des 1 − |Ω_p|/|Γ_p| pour P fixé : conforme."
+  },
+  {
+   "Outil": "Example 2.4 (1) — Chinese Remainder Theorem",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Restes chinois, π_I identifié à la réduction modulo q_I, aucun premier exceptionnel : conforme."
+  },
+  {
+   "Outil": "Example 5.6 (Homology of Dunfield–Thurston random manifolds)",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Majoration de P(H₁ ≠ 0) conforme ; la ligne signale de façon obscure que la formule 1 − ∏ 1/(1+p^{-j}) de la page 18 tend vers 0, ce qui contredit la minoration par δ_g (coquille probable de la source)."
+  },
+  {
+   "Outil": "[densité locale des zéros d’une hypersurface] (4.8)",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "κ_p/p + O(p^{-3/2}) et sens de κ_p : conformes."
+  },
+  {
+   "Outil": "Example 2.4 (2) — Goursat’s Lemma or Hall’s Lemma",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sous-groupe d'un produit de SL_r(F_p) surjectif sur chaque facteur = produit entier, T₁ = T : conforme."
+  },
+  {
+   "Outil": "[classification de Thurston]",
+   "Page": "21",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Trichotomie conforme, mais la ligne pose un genre supérieur à un alors que la page prend g ≥ 1 : hypothèse venue de la mémoire."
+  },
+  {
+   "Outil": "Lemma 5.5",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "dim W ≤ r² − 1, pas de section rationnelle, proportion ≤ δ < 1 : conforme."
+  },
+  {
+   "Outil": "Theorem 4.12 (Erdős-Kac central limit theorem for affine sieve)",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Normalisation (ω_f − κ log n)/√(κ log n) et convention ω_f = 0 : conformes."
+  },
+  {
+   "Outil": "[troncature du nombre de diviseurs premiers]",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Découpage A₁ + A₂ + A₃ des pages 14-15, A₂ et A₃ bornés : conforme."
+  },
+  {
+   "Outil": "Example 5.14 (Powers in linear groups)",
+   "Page": "22",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Grand crible pour k fixé, autres outils (métriques archimédienne et des mots) pour les grands k : conforme."
+  },
+  {
+   "Outil": "lemma of Jordan",
+   "Page": "23",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Énoncé de la note 5 : conforme."
+  },
+  {
+   "Outil": "[rareté des éléments non pseudo-Anosov dans les sous-groupes]",
+   "Page": "21",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Résultat de Maher et cas de Torelli conformes ; le « [à compléter] » des hypothèses est mal employé, la source elle-même ne précise pas les exceptions."
+  },
+  {
+   "Outil": "[homologie d’un scindement et condition locale de transversalité]",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "H₁(M_φ) comme quotient par ⟨J, φJ⟩ et conditions Ω_p de (2.2) : conformes."
+  },
+  {
+   "Outil": "[premiers dont le translaté de deux est presque premier]",
+   "Page": "23",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Simple rappel de l'état de l'art dans une incise ; l'ordre de grandeur x/(log x)² ne figure pas sur la page (ajout de mémoire)."
+  },
+  {
+   "Outil": "Theorem 5.7 (Large sieve)",
+   "Page": "18",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Hypothèses (1) à (3), (5.3) et conclusion ≪ c^{-n} pour Q = A^n : conformes."
+  },
+  {
+   "Outil": "[majoration d’un ensemble mince par un crible]",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "π_p(X) ⊂ π(W(F_p)) et X ⊂ S(P; Ω) : conformes."
+  }
+ ],
+ "compte": {
+  "juste": 18,
+  "imprécise": 2,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 1,
+  "total": 20,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

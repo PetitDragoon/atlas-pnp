@@ -1,0 +1,30 @@
+== 1. extraction des certificats locaux (Q exact)
+r=1 : degré 3 -> aucune réfutation ; degré 4 -> certificat de 242 termes ; identité exacte True, degré <= 4 True, arêtes True
+r=1 : K^2 - 9 dans I_4(P_loc) : certificat de 229 termes, vérifié (True, True, True), coefficients entiers True (max |c| = 16)
+r=1 : 1 = (1/9) K.K - (1/9)(K^2-9) : 247 termes, vérifié (True, True, True)
+r=2 : degré 3 -> aucune réfutation ; degré 4 -> certificat de 745 termes ; identité exacte True, degré <= 4 True, arêtes True
+r=2 : K^2 - 9 dans I_4(P_loc) : certificat de 414 termes, vérifié (True, True, True), coefficients entiers True (max |c| = 20)
+r=2 : 1 = (1/9) K.K - (1/9)(K^2-9) : 438 termes, vérifié (True, True, True)
+[0.3 s]
+== 2. borne générale D_col(r) <= r + 4 (certificat de la preuve)
+r=1 : 406 termes, identité exacte / degré <= 5 / arêtes : (True, True, True)
+r=2 : 1579 termes, identité exacte / degré <= 6 / arêtes : (True, True, True)
+r=3 : 5818 termes, identité exacte / degré <= 7 / arêtes : (True, True, True)
+r=4 : 20695 termes, identité exacte / degré <= 8 / arêtes : (True, True, True)
+[0.7 s]
+== 3. composition globale, vérifiée par développement complet dans Q[x]
+G_(1,1) : réfutation sur Q de degré <= 5 : 9949 termes ; somme = 1 : True ; degré 5 ; arêtes True  [0.1 s]
+G_(2,1) : réfutation sur Q de degré <= 5 : 16429 termes ; somme = 1 : True ; degré 5 ; arêtes True  [0.2 s]
+G_(3,1) : réfutation sur Q de degré <= 5 : 22909 termes ; somme = 1 : True ; degré 5 ; arêtes True  [0.3 s]
+G_(5,1) : réfutation sur Q de degré <= 5 : 35869 termes ; somme = 1 : True ; degré 5 ; arêtes True  [0.5 s]
+G_(1,2) : réfutation sur Q de degré <= 5 : 19854 termes ; somme = 1 : True ; degré 5 ; arêtes True  [0.3 s]
+G_(2,2) : réfutation sur Q de degré <= 5 : 32814 termes ; somme = 1 : True ; degré 5 ; arêtes True  [0.5 s]
+G_(3,2) : réfutation sur Q de degré <= 5 : 45774 termes ; somme = 1 : True ; degré 5 ; arêtes True  [0.7 s]
+G_(4,2) : réfutation sur Q de degré <= 5 : 58734 termes ; somme = 1 : True ; degré 5 ; arêtes True  [0.9 s]
+G_(2,1) : réfutation sur Q de degré <= 6 : 16588 termes ; somme = 1 : True ; degré 6 ; arêtes True  [0.2 s]
+G_(3,2) : réfutation sur Q de degré <= 7 : 103585 termes ; somme = 1 : True ; degré 7 ; arêtes True  [1.4 s]
+G_(2,3) : réfutation sur Q de degré <= 8 : 297256 termes ; somme = 1 : True ; degré 8 ; arêtes True  [4.5 s]
+G_(4,3) : réfutation sur Q de degré <= 8 : 530536 termes ; somme = 1 : True ; degré 8 ; arêtes True  [8.0 s]
+G_(3,4) : réfutation sur Q de degré <= 9 : 1551109 termes ; somme = 1 : True ; degré 9 ; arêtes True  [30.7 s]
+TOUT VRAI [49.0 s]
+PYTHONPATH=$R python3 -B $R/dcol_certificat.py  47.17s user 1.09s system 97% cpu 49.349 total

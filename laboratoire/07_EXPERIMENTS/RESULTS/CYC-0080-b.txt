@@ -1,0 +1,68 @@
+## tw.py
+chemin P3 tw = 1
+anneau 3 tw = 2
+anneau 4 tw = 2
+anneau 5 tw = 2
+grille 2x2 tw = 2
+grille 3x3 tw = 3
+grille 4x4 tw = 4
+tore 3x3 tw = 5
+tore 4x4 tw = 6
+K4 tw = 3
+K33 tw = 3
+Petersen tw = 4
+## experience.py o2
+O2 : nb de solutions (enumeration) = nb de choix coherents lus dans B ; parite
+  arbre P3                 charges testees    8  desaccords 0
+  anneau 3                 charges testees    8  desaccords 0
+  anneau 4 (= grille 2x2)  charges testees   16  desaccords 0
+  anneau 5                 charges testees   32  desaccords 0
+  K4 (cubique)             charges testees   16  desaccords 0
+  K33 (cubique)            charges testees   64  desaccords 0
+  grille 3x3               charges testees   74  desaccords 0
+  deux triangles           64 charges, condition par composante, desaccords 0
+## experience.py o3
+O3 : B(G,c) iso B(G,c') <=> meme parite (recherche exhaustive d'isomorphisme)
+  arbre P3                 charges   8  desaccords 0
+  anneau 3                 charges   8  desaccords 0
+  anneau 4 (= grille 2x2)  charges  16  desaccords 0
+  anneau 5                 charges  32  desaccords 0
+  grille 3x3, charges unite en (0,0) et (2,2) : phi_F isomorphisme = True  charge obtenue : [(0, 0), (2, 2)]
+## experience.py wl
+Premier niveau separant (k-WL folklore, k = 1, 2, 3) ; verdict par k : tour
+  arbre P3               tw=1  codage A  n=  5  k=1: separe (tour 0, 0s)
+  arbre P3               tw=1  codage B  n=  8  k=1: separe (tour 2, 0s)
+  arbre P3               tw=1  codage C  n=  6  k=1: separe (tour 1, 0s)
+  anneau 3               tw=2  codage A  n=  6  k=1: separe (tour 0, 0s)
+  anneau 3               tw=2  codage B  n= 12  k=1: confond (tour 1, 0s) ; k=2: separe (tour 2, 0s)
+  anneau 3               tw=2  codage C  n=  9  k=1: separe (tour 1, 0s)
+  anneau 4 (= grille 2x2) tw=2  codage A  n=  8  k=1: separe (tour 0, 0s)
+  anneau 4 (= grille 2x2) tw=2  codage B  n= 16  k=1: confond (tour 1, 0s) ; k=2: separe (tour 2, 0s)
+  anneau 4 (= grille 2x2) tw=2  codage C  n= 12  k=1: separe (tour 1, 0s)
+  anneau 5               tw=2  codage A  n= 10  k=1: separe (tour 0, 0s)
+  anneau 5               tw=2  codage B  n= 20  k=1: confond (tour 1, 0s) ; k=2: separe (tour 3, 0s)
+  anneau 5               tw=2  codage C  n= 15  k=1: separe (tour 1, 0s)
+  K4 (cubique)           tw=3  codage A  n= 10  k=1: separe (tour 0, 0s)
+  K4 (cubique)           tw=3  codage B  n= 28  k=1: confond (tour 1, 0s) ; k=2: confond (tour 3, 0s) ; k=3: separe (tour 2, 1s)
+  K4 (cubique)           tw=3  codage C  n= 22  k=1: separe (tour 1, 0s)
+  K33 (cubique)          tw=3  codage A  n= 15  k=1: separe (tour 0, 0s)
+  K33 (cubique)          tw=3  codage B  n= 42  k=1: confond (tour 1, 0s) ; k=2: confond (tour 3, 0s) ; k=3: separe (tour 2, 3s)
+  K33 (cubique)          tw=3  codage C  n= 33  k=1: separe (tour 1, 0s)
+  grille 3x3             tw=3  codage A  n= 21  k=1: separe (tour 0, 0s)
+  grille 3x3             tw=3  codage B  n= 56  k=1: confond (tour 2, 0s) ; k=2: confond (tour 4, 0s) ; k=3: separe (tour 3, 12s)
+  Petersen (cubique)     tw=4  codage A  n= 25  k=1: separe (tour 0, 0s)
+  Petersen (cubique)     tw=4  codage B  n= 70  k=1: confond (tour 1, 0s) ; k=2: confond (tour 3, 0s) ; k=3: confond (tour 4, 37s)
+  Petersen (cubique)     tw=4  codage C  n= 55  k=1: separe (tour 1, 0s)
+  tore 3x3               tw=5  codage A  n= 27  k=1: separe (tour 0, 0s)
+  tore 3x3               tw=5  codage B  n=108  k=1: confond (tour 1, 0s) ; k=2: confond (tour 4, 2s) ; k=3: non calcule
+## experience.py cercle
+O10 : grille 3x3 et anneau 5, codage B muni d'un cercle
+  anneau 5   cercle=inc   n= 25  k=1: confond (tour 1, 0s) ; k=2: separe (tour 3, 0s)
+  anneau 5   cercle=pairs n= 20  k=1: confond (tour 1, 0s) ; k=2: separe (tour 3, 0s)
+  anneau 5   cercle=all   n= 20  k=1: separe (tour 1, 0s)
+  grille 3x3 cercle=inc   n= 68  k=1: confond (tour 7, 0s) ; k=2: confond (tour 5, 0s) ; k=3: separe (tour 3, 24s)
+  grille 3x3 cercle=pairs n= 56  k=1: confond (tour 5, 0s) ; k=2: confond (tour 4, 0s) ; k=3: separe (tour 3, 11s)
+  grille 3x3 cercle=all   n= 56  k=1: separe (tour 2, 0s)
+  grille 3x3 B colore (noms des sommets et aretes) k=1 : ('confond', 1)
+  grille 3x3 B colore (noms des sommets et aretes) k=2 : ('confond', 3)
+  grille 3x3 B colore (noms des sommets et aretes) k=3 : ('separe', 3)

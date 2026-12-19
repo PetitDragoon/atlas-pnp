@@ -1,0 +1,30 @@
+p=0 n=1 N=2 K=2 : Psi a 4 monômes (0.0 s)
+  multiplicateurs : 3 termes (0.0 s)
+  sum g f = -1 (mod 0) ; normalisé par -1 (0.0 s)
+  écrit sorties/DET_n1.json (3 termes)
+        0.04 real         0.02 user         0.00 sys
+{"fichier": "sorties/DET_n1.json", "p": 0, "n": 1, "N": 2, "D": 4, "termes": 3, "deg_max_gf": 4, "somme_vaut_1": true, "ok": true}
+p=0 n=2 N=3 K=3 : Psi a 15 monômes (0.0 s)
+  multiplicateurs : 17 termes (0.0 s)
+  sum g f = -1 (mod 0) ; normalisé par -1 (0.0 s)
+  écrit sorties/DET_n2.json (17 termes)
+        0.04 real         0.02 user         0.01 sys
+{"fichier": "sorties/DET_n2.json", "p": 0, "n": 2, "N": 3, "D": 6, "termes": 17, "deg_max_gf": 6, "somme_vaut_1": true, "ok": true}
+p=0 n=3 N=4 K=4 : Psi a 64 monômes (0.0 s)
+  multiplicateurs : 187 termes (0.0 s)
+  sum g f = -1 (mod 0) ; normalisé par -1 (0.0 s)
+  écrit sorties/DET_n3.json (187 termes)
+        0.04 real         0.02 user         0.01 sys
+{"fichier": "sorties/DET_n3.json", "p": 0, "n": 3, "N": 4, "D": 8, "termes": 187, "deg_max_gf": 8, "somme_vaut_1": true, "ok": true}
+p=0 n=4 N=5 K=5 : Psi a 325 monômes (0.0 s)
+  multiplicateurs : 3537 termes (0.0 s)
+  sum g f = -1 (mod 0) ; normalisé par -1 (0.0 s)
+  écrit sorties/DET_n4.json (3537 termes)
+        0.10 real         0.08 user         0.01 sys
+{"fichier": "sorties/DET_n4.json", "p": 0, "n": 4, "N": 5, "D": 10, "termes": 3537, "deg_max_gf": 10, "somme_vaut_1": true, "ok": true}
+p=0 n=5 N=6 K=6 : Psi a 1956 monômes (0.0 s)
+  multiplicateurs : 102371 termes (2.6 s)
+  sum g f = -1 (mod 0) ; normalisé par -1 (3.0 s)
+  écrit sorties/DET_n5.json (102371 termes)
+        3.95 real         3.45 user         0.16 sys
+{"fichier": "sorties/DET_n5.json", "p": 0, "n": 5, "N": 6, "D": 12, "termes": 102371, "deg_max_gf": 12, "somme_vaut_1": true, "ok": true}

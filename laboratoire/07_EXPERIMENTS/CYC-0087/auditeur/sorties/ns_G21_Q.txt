@@ -1,0 +1,2 @@
+G_{2,1} sur Q (fractions exactes, sans symétrie), degré 4 : réfutation False (colonnes 15424, rang 14701, 713.7 s)
+degré 5 : arrêté volontairement par l'auditeur après le degré 4 (la réfutation de degré 5 est déjà vérifiée par développement d'un certificat explicite de 16 429 termes, et par les rangs de B et C).

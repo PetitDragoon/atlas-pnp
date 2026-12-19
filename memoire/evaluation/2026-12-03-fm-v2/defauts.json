@@ -1,0 +1,69 @@
+{
+ "defectueuses": [
+  {
+   "fiche": "fiches/16-coupures-affines.md",
+   "champ": "Fournit",
+   "texte": "- **Fournit** — objet : rang minimal des matrices de satisfaction d’un système homogène binaire sur les coupures équilibrées de ses variables ; propriété : pour tout m assez grand, il existe une matrice H telle que ce minimum soit au moins \\(2^{m-O(\\sqrt m)}\\) sur tout corps, alors que les solutions de Hx = 0 se comptent en temps polynomial ; cadre : H a m lignes et 2m colonnes, et chaque coupure partage les variables d’origine en deux groupes de m ; MSC : 15A — ancrage : « Cela donne, à toute taille suffisamment grande, un minimum de rang d’au moins 2^{m−O(√m)}. »",
+   "defauts": [
+    "noms propres : Hx"
+   ]
+  },
+  {
+   "fiche": "fiches/2026-11-28-solde-du-complement-par-degre.md",
+   "champ": "Fournit",
+   "texte": "- **Fournit** — objet : déséquilibre maximal entre les sommes des degrés de basculement des corrections paires et impaires d’une classe résiduelle ; propriété : à histogramme fixé, le maximum de la valeur absolue de ce déséquilibre vaut K=∑ₜ₌₁⁸ min(Hₜ,256−Hₜ), d’où une contribution signée de module au plus |ρ|K/(8V_M) ; cadre : triple fixé, 128 corrections de chaque parité, Hₜ nombre de corrections de degré au moins t vers la couche M+1, ρ poids moyen des faces et V_M volume de la boule entière ; MSC : 05A — ancrage : « Si Hₜ compte les octets de degré au moins t, la somme des min(Hₜ,256−Hₜ) pour t de 1 à 8 donne l’écart maximal compatible avec cette seule information. »",
+   "defauts": [
+    "noms propres : Hₜ"
+   ]
+  },
+  {
+   "fiche": "fiches/2026-11-29-resolution-kakeya-sur-les-corps-finis.md",
+   "champ": "Fournit",
+   "texte": "- **Fournit** — objet : ensemble K contenant une droite affine entière dans chaque direction ; propriété : son cardinal est au moins Cₙqⁿ pour une constante positive Cₙ qui dépend seulement de la dimension ; cadre : espace vectoriel de dimension n sur un corps fini à q éléments, sans restriction sur les recouvrements des droites ; MSC : 52C — ancrage : « À dimension fixée, la proportion est minorée par une constante positive indépendante de la taille du corps. »",
+   "defauts": [
+    "noms propres : Cₙqⁿ, Cₙ"
+   ]
+  },
+  {
+   "fiche": "fiches/openai-math-112/README.md",
+   "champ": "Fournit",
+   "texte": "- **Fournit** — objet : langage décidable en temps polynomial à grande complexité de circuit en profondeur trois ; propriété : pour chaque constante $A>0$ et toute longueur $n$ assez grande, tout circuit exact reconnaissant ce langage à cette longueur a strictement plus de $2^{A\\sqrt n}$ portes ; cadre : un même langage pour tous les $A$, circuits OU–ET–OU d’arité arbitraire, toutes les portes comptées, y compris les disjonctions du bas et la sortie ; MSC : 68Q — ancrage : « Un même langage $L$ se décide en temps polynomial et demande, pour chaque constante $A>0$, plus de $2^{A\\sqrt n}$ portes OU–ET–OU à **toute longueur $n$ assez grande**. »",
+   "defauts": [
+    "noms propres : OU"
+   ]
+  },
+  {
+   "fiche": "fiches/openai-math-209/README.md",
+   "champ": "Fournit",
+   "texte": "- **Fournit** — objet : noyau de l’application de K-théorie algébrique entière $K_n(A)\\to K_n(\\operatorname{Frac}A)$ ; propriété : en chacun des degrés $n=3$ et $n=5$, il existe un anneau $A$ pour lequel ce noyau contient une classe non nulle ; cadre : deux anneaux locaux réguliers intègres de dimension deux, à corps des fractions de caractéristique zéro et à corps résiduel de caractéristique cinq ; MSC : 19D — ancrage : « Une classe non nulle dans l’anneau local régulier devient nulle dans son corps des fractions, ce qui fait échouer l’injectivité de la première flèche. »",
+   "defauts": [
+    "noms propres : K-théorie"
+   ]
+  },
+  {
+   "fiche": "fiches/openai-math-235/README.md",
+   "champ": null,
+   "texte": "- **Fournit** — objet : seuil de satisfaisabilité $\\alpha_k$ d’une conjonction aléatoire de clauses de largeur $k$ ; propriété : ce seuil est strictement positif et fini, et la probabilité de satisfaisabilité tend vers un pour $c<\\alpha_k$ et vers zéro pour $c>\\alpha_k$ ; cadre : $k\\ge3$ fixé, $\\lfloor cn\\rfloor$ clauses indépendantes tirées avec remise sur $n$ variables, chaque clause portant sur $k$ variables distinctes choisies uniformément avec des signes indépendants et équiprobables — MSC : 60C — ancrage : « À densité fixe $c$, la probabilité de satisfaisabilité tend vers un si $c<\\alpha_k$ et vers zéro si $c>\\alpha_k$. »",
+   "defauts": [
+    "format"
+   ]
+  },
+  {
+   "fiche": "fiches/openai-math-296/README.md",
+   "champ": "Fournit",
+   "texte": "- **Fournit** — objet : générateur d’un facteur de type II₁ ; propriété : un seul opérateur borné engendre le facteur par les opérations algébriques, le passage à l’adjoint et la fermeture en topologie faible d’opérateurs ; cadre : tout facteur de type II₁ à prédual séparable ; MSC : 46L — ancrage : « pour tout facteur de type II₁ à prédual séparable, il existe un opérateur borné $x$ tel que $M=W^*(x)$. »",
+   "defauts": [
+    "noms propres : II₁, II₁"
+   ]
+  },
+  {
+   "fiche": "fiches/veille-pequalnp-a167/README.md",
+   "champ": "Fournit",
+   "texte": "- **Fournit** — objet : circuit de permissions à une prise par fil ; propriété : chaque prise décide s’il existe une affectation autorisée qui rend son fil vrai, avec au plus $13\\,2^w|D|$ portes au total et une profondeur d’au plus $(4w+1)h+2w$ par prise ; cadre : circuit acyclique $D$ de profondeur $h$ à littéraux signés et à portes ET/OU d’arité au plus deux, muni de sacs de variables légaux de largeur au plus $w$ pour les conflits de polarité, avec au moins une valeur permise par variable ; MSC : 68Q — ancrage : « Cette prise indique s’il existe un $X$ autorisé qui rende $j$ vrai sur les littéraux cohérents de $X$. »",
+   "defauts": [
+    "noms propres : ET"
+   ]
+  }
+ ],
+ "manquantes": []
+}

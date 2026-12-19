@@ -1,0 +1,9 @@
+G_{1,3} : 13 sommets ; p=3 ; |G_V|=2 |G_C|=2 |H|=4 ; mode=dual ; p ne divise pas |H| : exact
+d=1 : colonnes=19 (niveau d : 18), lignes ajoutées=13, rang=9, réfutation=non  [0.0 s]
+d=2 : colonnes=219 (niveau d : 200), lignes ajoutées=216, rang=143, réfutation=non  [0.0 s]
+d=3 : colonnes=1727 (niveau d : 1508), lignes ajoutées=2200, rang=1391, réfutation=non  [0.0 s]
+d=4 : colonnes=9303 (niveau d : 7576), lignes ajoutées=15080, rang=8707, réfutation=OUI  [0.0 s]
+
+real	0m0.023s
+user	0m0.011s
+sys	0m0.006s

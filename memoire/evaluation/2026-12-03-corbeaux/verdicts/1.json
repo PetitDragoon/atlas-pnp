@@ -1,0 +1,61 @@
+{
+  "blocage": "1-longueur 49",
+  "verdicts": [
+    {
+      "code": "X001",
+      "verdict": "fort",
+      "raison": "Comme d croît en ordre n³, il couvre le coût d’une modification ponctuelle à toute longueur assez grande. Chaque table de E_(m−d) a donc tous ses voisins dans E_m, ce qui donne une prise directe sur θ_n.",
+      "traduction": "Dans le cube des tables, une modification ponctuelle suit une arête et chaque sommet a D = N voisins. Si E_m compte les classes modulo les fonctions affines, on choisit parmi les modifications ponctuelles une base du quotient, ce qui donne D = N−n−1 directions.",
+      "reste": "Appliquer le lemme selon lequel le degré moyen du graphe induit par un ensemble S du cube est au plus log₂|S|. Avec S = E_m, la somme des degrés donne D|E_(m−d)| ≤ |E_m| log₂|E_m|. Le dénombrement des circuits donne log₂|E_m| = O((m+n) log₂(m+n)) = o(D) pour 0 < β < 1. Ainsi θ_n tend vers zéro, y compris pour β = 1/4. La masse totale rejetée et B_n + R_n restent à contrôler."
+    },
+    {
+      "code": "X002",
+      "verdict": "attendu",
+      "raison": "Pour β = 1/4, le seuil N^(1/3) dépasse m et assure que les tables de E_m sont rares parmi les tables uniformes. Cette rareté ne quantifie ni le rapport |E_(m−d)|/|E_m| ni l’avantage d’un circuit qui observe la table.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X003",
+      "verdict": "attendu",
+      "raison": "La borne porte sur la complexité d’une fonction typique. La ligne ne précise même pas l’exposant à comparer à β et ne donne aucune estimation de la croissance de |E_m| sur l’intervalle de tailles considéré.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X004",
+      "verdict": "attendu",
+      "raison": "Pour 0 < β < 1, le seuil de Shannon N/n dépasse m et assure que |E_m|/2^N tend vers zéro dans le cube des tables. Cette conclusion seule est compatible avec un rapport |E_(m−d)|/|E_m| proche de un.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X005",
+      "verdict": "attendu",
+      "raison": "Le codage d’un test C par 2C−1 exprime son avantage comme la moitié de la valeur absolue d’un écart d’espérances. La définition reformule le contrôle uniforme demandé sans fournir d’estimation de cet écart pour ν, η ou U.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X006",
+      "verdict": "faible",
+      "raison": "L’indécidabilité concerne la vérification d’une promesse sur toutes les entrées d’une machine probabiliste. Elle ne donne aucune inégalité sur les lois de tables à longueur fixée.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X007",
+      "verdict": "fort",
+      "raison": "Le dénombrement donne la borne quantitative log₂|E_m| = O(2^(βn)). C’est précisément la quantité qui borne le degré moyen interne de E_m dans le cube.",
+      "traduction": "On compte les circuits qui produisent les tables de E_m. Avec les n entrées et au plus m portes binaires, le logarithme du nombre de descriptions est O((n+m) log₂(n+m)), ce qui majore aussi le logarithme du nombre de tables distinctes ou de classes distinctes.",
+      "reste": "Établir D|E_(m−d)| ≤ |E_m| log₂|E_m|, avec D = N pour les tables et D = N−n−1 pour les classes. Il suffit de vérifier que chacune des D modifications ponctuelles choisies coûte au plus d portes, puis de sommer les degrés dans E_m. La borne de comptage donne alors θ_n = O(2^(−(1−β)n)), sous 1/4 à toute longueur assez grande pour 0 < β < 1."
+    },
+    {
+      "code": "X008",
+      "verdict": "faible",
+      "raison": "La borne concerne le rapport d’approximation de MaxCut par des relaxations linéaires. L’énoncé ne relie ces relaxations ni aux circuits qui distinguent les trois lois ni aux ensembles E_m.",
+      "traduction": "",
+      "reste": ""
+    }
+  ]
+}

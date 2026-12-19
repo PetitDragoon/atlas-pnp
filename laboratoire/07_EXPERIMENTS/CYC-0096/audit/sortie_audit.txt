@@ -1,0 +1,49 @@
+2026-12-12 01:01:45 CET
+$ python3 -I -B laboratoire/07_EXPERIMENTS/CYC-0096/audit/audit96.py tout
+== Certificats recopiés dans la v2 ( laboratoire/05_PROOFS/DRAFTS/CYC-0096-v2.md )
+  blocs trouvés : [('I3', 'F2', 4), ('W', 'F2', 6), ('W', 'Z', 9)]
+  OK    bloc W Z 9 sur Z : somme = 1 : True ; degré max des g_J·f_J = 9 (attendu 9) ; 28 termes ; multiplicateurs équilibrés : True
+  OK    bloc W Z 9 sur F3 : somme = 1 : True ; degré max des g_J·f_J = 9 (attendu 9) ; 28 termes ; multiplicateurs équilibrés : True
+  OK    bloc W Z 9 sur F5 : somme = 1 : True ; degré max des g_J·f_J = 9 (attendu 9) ; 28 termes ; multiplicateurs équilibrés : True
+  OK    bloc W Z 9 sur F7 : somme = 1 : True ; degré max des g_J·f_J = 9 (attendu 9) ; 28 termes ; multiplicateurs équilibrés : True
+  OK    bloc W Z 9 sur F1000003 : somme = 1 : True ; degré max des g_J·f_J = 9 (attendu 9) ; 28 termes ; multiplicateurs équilibrés : True
+  OK    bloc W Z 9 réduit mod 2 sur F2 : somme = 1 : True ; degré max des g_J·f_J = 6 (attendu 6) ; 13 termes ; multiplicateurs équilibrés : True
+  OK    bloc W F2 6 sur F2 : somme = 1 : True ; degré max des g_J·f_J = 6 (attendu 6) ; 13 termes ; multiplicateurs équilibrés : True
+  OK    bloc I3 F2 4 sur F2 : somme = 1 : True ; degré max des g_J·f_J = 4 (attendu 4) ; 13 termes ; multiplicateurs équilibrés : True
+  OK    contrôle négatif : bloc W Z 9 avec −2 au lieu de −4 dans g[2,2,2] → somme ≠ 1 (2 monômes non nuls hors de 1)
+  OK    contrôle négatif : bloc W F2 6 lu sur ℤ → somme ≠ 1 (coefficient constant -1)
+  OK    contrôle négatif : x1*y1*z1 → x1²*y1*z1 dans g[1,2,2] du bloc F2 (égal comme fonction sur 𝔽₂) → somme ≠ 1 dans 𝔽₂[V]
+== Comparaison avec les fichiers JSON de l'explorateur C
+  OK    bloc W Z 9 = C/certificats/W_p0_K2.json, multiplicateur par multiplicateur, sur ℤ
+  OK    bloc W F2 6 = C/certificats/W_p2_K1.json, modulo 2
+  OK    bloc I3 F2 4 = C/certificats/I3_p2_K1.json, modulo 2
+== Comparaison avec Degre.lean ( laboratoire/06_LEAN/CYC-0096/Degre.lean )
+  OK    gW9 : termes Lean = bloc de la v2, sur ℤ (coefficients entiers recopiés)
+  OK    gW9 : commentaires Lean = lignes de la v2, caractère pour caractère
+  OK    gW6 : termes Lean = bloc de la v2, sur ℤ (coefficients entiers recopiés)
+  OK    gW6 : commentaires Lean = lignes de la v2, caractère pour caractère
+  OK    gI4 : termes Lean = bloc de la v2, sur ℤ (coefficients entiers recopiés)
+  OK    gI4 : commentaires Lean = lignes de la v2, caractère pour caractère
+== Témoin T/2 sur ℚ, sans graduation, tous monômes de degré ≤ 2d − 1
+  OK    I3 (d = 2) : 4095 couples (m, J) avec deg m ≤ 3, 0 violation ; L(1) = 1 ; dénominateur 2 ; exclut tout certificat de degré ≤ 5
+  OK    I3 : au degré deg m ≤ 4, 27 violations (le témoin ne va pas plus loin)
+  OK    I3 : même témoin réduit dans 𝔽₃ (1/2 = 2) : 0 violation
+  OK    W (d = 3) : 49504 couples (m, J) avec deg m ≤ 5, 0 violation ; L(1) = 1 ; dénominateur 2 ; exclut tout certificat de degré ≤ 8
+  OK    W : au degré deg m ≤ 6, 27 violations (le témoin ne va pas plus loin)
+  OK    W : même témoin réduit dans 𝔽₃ (1/2 = 2) : 0 violation
+== Construction du lemme 7.1 sur des tenseurs 2⁴ tirés au hasard (graine 20261212)
+  Q : orbite W4 → W : 40, orbite W5 → W : 8, orbite W⊗e1 → W : 40, plongé 3×2×3×2 → W : 40, rang 2 aléatoire → rang<=2 : 40, tangent aléatoire → W : 32, tangent aléatoire → rang<=2 : 7 ; R0 de taille 0 : 112, max |R| avec γ_R ≠ 0 : 1 : 112, mode de dimension 1 : 86, étape 2 (T'' de rang ≤ 2) : 25
+  F2 : orbite W4 → W : 40, orbite W5 → W : 8, orbite W⊗e1 → W : 40, plongé 3×2×3×2 → W : 40, rang 2 aléatoire → rang<=2 : 14, tangent aléatoire → W : 2, tangent aléatoire → rang<=2 : 15 ; R0 de taille 0 : 88, max |R| avec γ_R ≠ 0 : 1 : 88, mode de dimension 1 : 97, étape 2 (T'' de rang ≤ 2) : 1
+  F3 : orbite W4 → W : 40, orbite W5 → W : 8, orbite W⊗e1 → W : 40, plongé 3×2×3×2 → W : 40, rang 2 aléatoire → rang<=2 : 38, tangent aléatoire → W : 13, tangent aléatoire → rang<=2 : 21 ; R0 de taille 0 : 94, max |R| avec γ_R ≠ 0 : 1 : 94, mode de dimension 1 : 143, étape 2 (T'' de rang ≤ 2) : 9
+  F5 : orbite W4 → W : 40, orbite W5 → W : 8, orbite W⊗e1 → W : 40, plongé 3×2×3×2 → W : 40, rang 2 aléatoire → rang<=2 : 38, tangent aléatoire → W : 32, tangent aléatoire → rang<=2 : 7 ; R0 de taille 0 : 102, max |R| avec γ_R ≠ 0 : 1 : 102, mode de dimension 1 : 111, étape 2 (T'' de rang ≤ 2) : 15
+  F7 : orbite W4 → W : 40, orbite W5 → W : 8, orbite W⊗e1 → W : 40, plongé 3×2×3×2 → W : 40, rang 2 aléatoire → rang<=2 : 40, tangent aléatoire → W : 36, tangent aléatoire → rang<=2 : 4 ; R0 de taille 0 : 109, max |R| avec γ_R ≠ 0 : 1 : 109, mode de dimension 1 : 103, étape 2 (T'' de rang ≤ 2) : 12
+  F1000003 : orbite W4 → W : 40, orbite W5 → W : 8, orbite W⊗e1 → W : 40, plongé 3×2×3×2 → W : 40, rang 2 aléatoire → rang<=2 : 40, tangent aléatoire → W : 40 ; R0 de taille 0 : 128, max |R| avec γ_R ≠ 0 : 1 : 128, mode de dimension 1 : 40, étape 2 (T'' de rang ≤ 2) : 40
+  OK    923 contractions Φ(T) = W vérifiées exactement sur le tenseur d'origine, 0 échec
+== Parcours des 2¹⁶ tenseurs 2⁴ de 𝔽₂
+  1876 tenseurs de rang ≤ 1 sur 𝔽₄ ; 2518 tenseurs de 𝔽₂ somme de deux d'entre eux
+  tous les aplatissements ≤ 2 : 3328 ; contraction Φ(T) = W : 810 ; « rang ≤ 2 » : 2518 (dont le tenseur nul) ; échecs : 0
+  OK    dichotomie sur 𝔽₂ : chaque issue « rang ≤ 2 » a une décomposition en deux termes sur 𝔽₄ (0 sans décomposition) ; chaque issue W est vérifiée
+  OK    effectifs : 3328 / 810 / 2518, à comparer à 3 328 / 810 / 2 518 (v2 §7, expérience)
+   R0 de taille 0 : 162, max |R| avec γ_R ≠ 0 : 1 : 162, mode de dimension 1 : 2898, étape 2 (T'' de rang ≤ 2) : 672
+VERDICT : OK
+        5.03 real         4.98 user         0.03 sys

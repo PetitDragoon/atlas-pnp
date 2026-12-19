@@ -1,0 +1,21 @@
+p=2 n=2 N=3 booleen A=[[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+  D=2: aucun certificat (generateurs 9, pivots 9, 0.0 s)
+  D=3: aucun certificat (generateurs 117, pivots 117, 0.0 s)
+  D=4: CERTIFICAT (generateurs 390, pivots 365, 0.0 s)
+p=3 n=2 N=3 booleen A=[[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+  D=2: aucun certificat (generateurs 9, pivots 9, 0.0 s)
+  D=3: aucun certificat (generateurs 117, pivots 117, 0.0 s)
+  D=4: CERTIFICAT (generateurs 517, pivots 461, 0.0 s)
+p=5 n=2 N=3 booleen A=[[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+  D=2: aucun certificat (generateurs 9, pivots 9, 0.0 s)
+  D=3: aucun certificat (generateurs 117, pivots 117, 0.0 s)
+  D=4: CERTIFICAT (generateurs 517, pivots 461, 0.0 s)
+p=7 n=2 N=3 booleen A=[[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+  D=2: aucun certificat (generateurs 9, pivots 9, 0.0 s)
+  D=3: aucun certificat (generateurs 117, pivots 117, 0.0 s)
+  D=4: CERTIFICAT (generateurs 517, pivots 461, 0.0 s)
+p=2 n=3 N=4 booleen A=[[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+  D=2: aucun certificat (generateurs 16, pivots 16, 0.0 s)
+  D=3: aucun certificat (generateurs 400, pivots 400, 0.0 s)
+  D=4: aucun certificat (generateurs 4816, pivots 4680, 0.0 s)
+  D=5: CERTIFICAT (generateurs 21988, pivots 20723, 0.1 s)

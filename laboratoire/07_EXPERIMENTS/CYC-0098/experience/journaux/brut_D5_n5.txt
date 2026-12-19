@@ -1,0 +1,6 @@
+{"fichier": "pieces/A_p5_n5_D10_temoin.txt", "n": 5, "N": 6, "p": 5, "Dp": 8, "support": 6480, "L(1)": 4, "monomes_m": 90858768, "produits": 16354578240, "echecs": 0, "verdict": "VERIFIE"}
+      341.79 real       334.59 user         1.80 sys
+{"fichier": "pieces/B_p5_n5_D10_temoin.txt", "n": 5, "N": 6, "p": 5, "Dp": 8, "support": 41905, "L(1)": 1, "monomes_m": 90858768, "produits": 16354578240, "echecs": 0, "verdict": "VERIFIE"}
+      338.46 real       332.55 user         2.13 sys
+{"fichier": "pieces/C_p5_n5_D10_temoin.txt", "n": 5, "N": 6, "p": 5, "Dp": 8, "support": 2401, "L(1)": 4, "monomes_m": 90858768, "produits": 16354578240, "echecs": 0, "verdict": "VERIFIE"}
+      320.21 real       312.64 user         3.18 sys

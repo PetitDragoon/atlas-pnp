@@ -1,0 +1,20 @@
+(a) spectres exacts : σ2² = K4 (n=4) : 1, Fano (n=7) : 2, Petersen (n=10) : 4
+(b) coupe à groupes de taille ≤ s, K4 (n=4) : 15 partitions, clause affectée à son meilleur groupe, violations de nf ≤ 3s + σ2·n : 0
+(b) coupe à groupes de taille ≤ s, Fano (n=7) : 877 partitions, clause affectée à son meilleur groupe, violations de nf ≤ 3s + σ2·n : 0
+(b) coupe à groupes de taille ≤ s, Petersen (n=10) : 115975 partitions, clause affectée à son meilleur groupe, violations de nf ≤ 3s + σ2·n : 0
+(c) K4 (n=4) : largeur d'arbre exacte du graphe primal tw = 3 ; tw + 1 = 4 ≥ γ0·n/(12 + γ0) = 8/5 (1.600) : True
+(c) Fano (n=7) : largeur d'arbre exacte du graphe primal tw = 6 ; tw + 1 = 7 ≥ γ0·n/(12 + γ0) = 49/19 (2.579) : True
+(c) Petersen (n=10) : largeur d'arbre exacte du graphe primal tw = 7 ; tw + 1 = 8 ≥ γ0·n/(12 + γ0) = 50/17 (2.941) : True
+(d) 400 sommes exactes de Bernoulli centrées signées : échecs de E|W|² (1 + 3σ²) ≥ σ⁴ : 0 ; échecs de E Z_+ ≥ EZ/2 + E|Z − EZ|/4 : 0
+(e) chute moyenne exacte d'une famille aléatoire contre ¼ Σ_h MAD_h − ρ_t/2 : 24 conceptions (K4, Fano), échecs = 0
+(f) planchers (flottant) : θ = 1 − λ0/3 ; L9 : √(γ0 n /(2(12+γ0))) − 1 ; L10 simple : √(2θn/3) − 1 ; T10 : θ n^{2/3}/29.1 − 1
+   λ0 = 2√2+0,01, n = 10^3 : L9 ≈ 5.037, L10 ≈ 4.992, T10 ≈ -0.8149
+   λ0 = 2√2+0,01, n = 10^6 : L9 ≈ 189.9, L10 ≈ 188.5, T10 ≈ 17.51
+   λ0 = 2√2+0,01, n = 10^9 : L9 ≈ 6036, L10 ≈ 5991, T10 ≈ 1850
+   λ0 = 2√2+0,01, n = 10^12 : L9 ≈ 1.909e+05, L10 ≈ 1.895e+05, T10 ≈ 1.851e+05
+   λ0 = 2√2+0,01, n = 10^18 : L9 ≈ 1.909e+08, L10 ≈ 1.895e+08, T10 ≈ 1.851e+09
+   λ0 = √2 (Fano), n = 10^3 : L9 ≈ 12.57, L10 ≈ 17.77, T10 ≈ 0.8165
+   λ0 = √2 (Fano), n = 10^6 : L9 ≈ 428.2, L10 ≈ 592.6, T10 ≈ 180.6
+   λ0 = √2 (Fano), n = 10^9 : L9 ≈ 1.357e+04, L10 ≈ 1.877e+04, T10 ≈ 1.816e+04
+   λ0 = √2 (Fano), n = 10^12 : L9 ≈ 4.292e+05, L10 ≈ 5.936e+05, T10 ≈ 1.816e+06
+   λ0 = √2 (Fano), n = 10^18 : L9 ≈ 4.292e+08, L10 ≈ 5.936e+08, T10 ≈ 1.816e+10

@@ -1,0 +1,108 @@
+== 1. Seuils du d-calcul (théorème B : seuil = tête de N en base p)
+p=2 n=1 N=2 : d-calcul compatible jusqu'au cran 1
+p=2 n=2 N=3 : certificat au cran K=2 (degré 2K=4), 2 relations, constante 1
+p=2 n=3 N=4 : d-calcul compatible jusqu'au cran 3
+p=2 n=4 N=5 : certificat au cran K=4 (degré 2K=8), 2 relations, constante 1
+p=2 n=5 N=6 : certificat au cran K=4 (degré 2K=8), 4 relations, constante 1
+p=2 n=6 N=7 : certificat au cran K=4 (degré 2K=8), 8 relations, constante 1
+p=2 n=7 N=8 : d-calcul compatible jusqu'au cran 7
+p=2 n=8 N=9 : certificat au cran K=8 (degré 2K=16), 2 relations, constante 1
+p=2 n=9 N=10 : certificat au cran K=8 (degré 2K=16), 4 relations, constante 1
+p=3 n=1 N=2 : d-calcul compatible jusqu'au cran 1
+p=3 n=2 N=3 : d-calcul compatible jusqu'au cran 2
+p=3 n=3 N=4 : certificat au cran K=3 (degré 2K=6), 2 relations, constante 1
+p=3 n=4 N=5 : certificat au cran K=3 (degré 2K=6), 4 relations, constante 1
+p=3 n=5 N=6 : d-calcul compatible jusqu'au cran 5
+p=3 n=6 N=7 : certificat au cran K=6 (degré 2K=12), 2 relations, constante 1
+p=3 n=7 N=8 : certificat au cran K=6 (degré 2K=12), 4 relations, constante 1
+p=3 n=8 N=9 : d-calcul compatible jusqu'au cran 8
+p=3 n=9 N=10 : certificat au cran K=9 (degré 2K=18), 2 relations, constante 1
+p=5 n=1 N=2 : d-calcul compatible jusqu'au cran 1
+p=5 n=2 N=3 : d-calcul compatible jusqu'au cran 2
+p=5 n=3 N=4 : d-calcul compatible jusqu'au cran 3
+p=5 n=4 N=5 : d-calcul compatible jusqu'au cran 4
+p=5 n=5 N=6 : certificat au cran K=5 (degré 2K=10), 2 relations, constante 1
+p=5 n=6 N=7 : certificat au cran K=5 (degré 2K=10), 4 relations, constante 1
+p=5 n=7 N=8 : certificat au cran K=5 (degré 2K=10), 8 relations, constante 1
+p=5 n=8 N=9 : certificat au cran K=5 (degré 2K=10), 16 relations, constante 1
+p=5 n=9 N=10 : d-calcul compatible jusqu'au cran 9
+p=7 n=1 N=2 : d-calcul compatible jusqu'au cran 1
+p=7 n=2 N=3 : d-calcul compatible jusqu'au cran 2
+p=7 n=3 N=4 : d-calcul compatible jusqu'au cran 3
+p=7 n=4 N=5 : d-calcul compatible jusqu'au cran 4
+p=7 n=5 N=6 : d-calcul compatible jusqu'au cran 5
+p=7 n=6 N=7 : d-calcul compatible jusqu'au cran 6
+p=7 n=7 N=8 : certificat au cran K=7 (degré 2K=14), 2 relations, constante 1
+p=7 n=8 N=9 : certificat au cran K=7 (degré 2K=14), 4 relations, constante 1
+p=7 n=9 N=10 : certificat au cran K=7 (degré 2K=14), 8 relations, constante 1
+== 2. Calculs symétriques plus fins (compatibles quand p | N)
+p=2 n=3 N=4 : Q-calcul compatible jusqu'au cran 3
+p=2 n=3 N=4 : w-calcul compatible jusqu'au cran 3
+p=3 n=5 N=6 : Q-calcul compatible jusqu'au cran 5
+p=3 n=5 N=6 : w-calcul compatible jusqu'au cran 5
+== 3. Certificats explicites (théorème B sur F_p ; déterminant sur Z)
+{"fichier": "sorties/B_p2_n2.json", "p": 2, "n": 2, "N": 3, "D": 4, "termes": 13, "deg_max_gf": 4, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/B_p2_n4.json", "p": 2, "n": 4, "N": 5, "D": 8, "termes": 1653, "deg_max_gf": 8, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/B_p2_n5.json", "p": 2, "n": 5, "N": 6, "D": 8, "termes": 9467, "deg_max_gf": 8, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/B_p2_n6.json", "p": 2, "n": 6, "N": 7, "D": 8, "termes": 42205, "deg_max_gf": 8, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/B_p3_n3.json", "p": 3, "n": 3, "N": 4, "D": 6, "termes": 119, "deg_max_gf": 6, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/B_p3_n4.json", "p": 3, "n": 4, "N": 5, "D": 6, "termes": 521, "deg_max_gf": 6, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/B_p5_n5.json", "p": 5, "n": 5, "N": 6, "D": 10, "termes": 40603, "deg_max_gf": 10, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/B_p5_n6.json", "p": 5, "n": 6, "N": 7, "D": 10, "termes": 273137, "deg_max_gf": 10, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/DET_n1.json", "p": 0, "n": 1, "N": 2, "D": 4, "termes": 3, "deg_max_gf": 4, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/DET_n2.json", "p": 0, "n": 2, "N": 3, "D": 6, "termes": 17, "deg_max_gf": 6, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/DET_n3.json", "p": 0, "n": 3, "N": 4, "D": 8, "termes": 187, "deg_max_gf": 8, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/DET_n4.json", "p": 0, "n": 4, "N": 5, "D": 10, "termes": 3537, "deg_max_gf": 10, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/DET_n5.json", "p": 0, "n": 5, "N": 6, "D": 12, "termes": 102371, "deg_max_gf": 12, "somme_vaut_1": true, "ok": true}
+== 4. Recherche directe (graduation double) : D_2(3) et D_3(5)
+  primal D=6 : 1120 colonnes, 971 monômes (0.0 s)
+  certificat : 115 termes (0.0 s)
+{"fichier": "sorties/D2_n3_cert6.json", "p": 2, "n": 3, "N": 4, "D": 6, "termes": 115, "deg_max_gf": 6, "somme_vaut_1": true, "ok": true}
+  dual D=4 : 88 contraintes, 127 inconnues (0.0 s)
+  témoin : support 27 (0.0 s)
+  dual D=6 : 4155 contraintes, 4771 inconnues (0.1 s)
+  témoin : support 448 (0.1 s)
+  dual D=6 : 11826 contraintes, 17156 inconnues (0.3 s)
+  témoin : support 1194 (0.6 s)
+== 5. Témoins de Kunisky-Yu (forme L_q entière), relevés par la substitution de monotonicité
+{"fichier": "sorties/K_p0_q1_n1_D2.json", "p": 0, "n": 1, "N": 2, "degre_exclu": 2, "support": 3, "L(1)": 1, "couples_controles": 2, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p0_q2_n2_D4.json", "p": 0, "n": 2, "N": 3, "degre_exclu": 4, "support": 16, "L(1)": 2, "couples_controles": 21, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p0_q3_n3_D6.json", "p": 0, "n": 3, "N": 4, "degre_exclu": 6, "support": 125, "L(1)": 6, "couples_controles": 244, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p0_q4_n4_D8.json", "p": 0, "n": 4, "N": 5, "degre_exclu": 8, "support": 1296, "L(1)": 24, "couples_controles": 3355, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p2_q1_n1_D2.json", "p": 2, "n": 1, "N": 2, "degre_exclu": 2, "support": 3, "L(1)": 1, "couples_controles": 2, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p2_q1_n2_D2.json", "p": 2, "n": 2, "N": 3, "degre_exclu": 2, "support": 8, "L(1)": 1, "couples_controles": 3, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p3_q2_n2_D4.json", "p": 3, "n": 2, "N": 3, "degre_exclu": 4, "support": 16, "L(1)": 2, "couples_controles": 21, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p3_q2_n3_D4.json", "p": 3, "n": 3, "N": 4, "degre_exclu": 4, "support": 60, "L(1)": 2, "couples_controles": 48, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p3_q2_n4_D4.json", "p": 3, "n": 4, "N": 5, "degre_exclu": 4, "support": 169, "L(1)": 2, "couples_controles": 105, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p5_q2_n2_D4.json", "p": 5, "n": 2, "N": 3, "degre_exclu": 4, "support": 16, "L(1)": 2, "couples_controles": 21, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p5_q3_n3_D6.json", "p": 5, "n": 3, "N": 4, "degre_exclu": 6, "support": 125, "L(1)": 1, "couples_controles": 244, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p5_q4_n4_D8.json", "p": 5, "n": 4, "N": 5, "degre_exclu": 8, "support": 1296, "L(1)": 4, "couples_controles": 3355, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p5_q4_n5_D8.json", "p": 5, "n": 5, "N": 6, "degre_exclu": 8, "support": 6480, "L(1)": 4, "couples_controles": 10368, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p5_q4_n6_D8.json", "p": 5, "n": 6, "N": 7, "degre_exclu": 8, "support": 23320, "L(1)": 4, "couples_controles": 30520, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p7_q2_n2_D4.json", "p": 7, "n": 2, "N": 3, "degre_exclu": 4, "support": 16, "L(1)": 2, "couples_controles": 21, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p7_q3_n3_D6.json", "p": 7, "n": 3, "N": 4, "degre_exclu": 6, "support": 125, "L(1)": 6, "couples_controles": 244, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p7_q4_n4_D8.json", "p": 7, "n": 4, "N": 5, "degre_exclu": 8, "support": 1296, "L(1)": 3, "couples_controles": 3355, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p7_q5_n5_D10.json", "p": 7, "n": 5, "N": 6, "degre_exclu": 10, "support": 16807, "L(1)": 1, "couples_controles": 54186, "echecs": 0, "ok": true}
+{"fichier": "sorties/K_p7_q6_n6_D12.json", "p": 7, "n": 6, "N": 7, "degre_exclu": 12, "support": 262144, "L(1)": 6, "couples_controles": 1011465, "echecs": 0, "ok": true}
+== 6. Témoins calculés, relevés, et contrôle brut sur tous les monômes
+relevé : n=5, support 780
+relevé : n=6, support 1660
+relevé : n=6, support 1560
+{"fichier": "sorties/D2_n3_temoin4.json", "p": 2, "n": 3, "N": 4, "degre_exclu": 4, "support": 27, "L(1)": 1, "couples_controles": 32, "echecs": 0, "ok": true}
+{"fichier": "sorties/D2_n4_temoin6.json", "p": 2, "n": 4, "N": 5, "degre_exclu": 6, "support": 448, "L(1)": 1, "couples_controles": 863, "echecs": 0, "ok": true}
+{"fichier": "sorties/D2_n5_temoin6.json", "p": 2, "n": 5, "N": 6, "degre_exclu": 6, "support": 780, "L(1)": 1, "couples_controles": 1310, "echecs": 0, "ok": true}
+{"fichier": "sorties/D2_n6_temoin6.json", "p": 2, "n": 6, "N": 7, "degre_exclu": 6, "support": 1660, "L(1)": 1, "couples_controles": 2390, "echecs": 0, "ok": true}
+{"fichier": "sorties/D3_n5_temoin6.json", "p": 3, "n": 5, "N": 6, "degre_exclu": 6, "support": 1194, "L(1)": 1, "couples_controles": 2068, "echecs": 0, "ok": true}
+{"fichier": "sorties/D3_n6_temoin6.json", "p": 3, "n": 6, "N": 7, "degre_exclu": 6, "support": 1560, "L(1)": 1, "couples_controles": 2584, "echecs": 0, "ok": true}
+{"L(1)": 1, "monomes": 325, "produits": 15600, "echecs": 0, "ok": true}
+{"L(1)": 1, "monomes": 135751, "produits": 13575100, "echecs": 0, "ok": true}
+{"L(1)": 1, "monomes": 635376, "produits": 114367680, "echecs": 0, "ok": true}
+   contrôle négatif (une valeur faussée) : doit échouer
+{"L(1)": 1, "monomes": 635376, "produits": 114367680, "echecs": 5, "ok": false}
+== 7. Question 4 : XY = I_{2n}
+  dual D=6 : 18600 contraintes, 20321 inconnues (0.6 s)
+  témoin : support 1663 (0.9 s)
+{"fichier": "sorties/Q4_p2_n4_N8_temoin6.json", "p": 2, "n": 4, "N": 8, "degre_exclu": 6, "support": 1663, "L(1)": 1, "couples_controles": 3335, "echecs": 0, "ok": true}
+{"fichier": "sorties/Q4_p2_n4_N8_cert8.json", "p": 2, "n": 4, "N": 8, "D": 8, "termes": 1653, "deg_max_gf": 8, "somme_vaut_1": true, "ok": true}
+== fin
+       94.30 real        77.30 user         4.99 sys

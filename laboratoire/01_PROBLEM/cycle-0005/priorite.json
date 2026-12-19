@@ -1,0 +1,11 @@
+{
+  "pertinence": "Minorer une ressource de chaque DAG général qui sépare la promesse de Gap-MCSP aux seuils du théorème 1.4, y compris s’il utilise librement les portes affines et partage ses calculs.",
+  "nouveaute": "L’élimination de multiplications sous des restrictions affines est connue. Le cycle examine son application ancrée à chaque table OUI et chiffre la distance à la prémisse. Aucune priorité bibliographique revendiquée.",
+  "faisabilite": "La dimension du certificat, la cardinalité des tables de taille bornée et les paramètres du théorème peuvent être examinés séparément.",
+  "verifiabilite": "Équations affines vérifiables par rang et évaluation du DAG, contrôle des ensembles de la promesse par énumération à trois variables. Une violation admissible réfute l’énoncé universel.",
+  "progres_attendu": "Établir ou réfuter une borne quasi linéaire sur le nombre de portes non affines, identifier précisément ce qu’il manque pour obtenir un exposant supérieur à un.",
+  "temoin_de_progres": "Preuve avec certificat ancré et décompte des circuits intérieurs, ou témoin complet de réfutation.",
+  "niveau_vise": 3,
+  "plafond_appels": 7,
+  "motif_plafond": "Trois appels pour les explorations indépendantes de ce jalon. Quatre places prévisionnelles pour rédaction, critique, formalisation et audit si le cycle est poursuivi. La confrontation relève de la direction."
+}

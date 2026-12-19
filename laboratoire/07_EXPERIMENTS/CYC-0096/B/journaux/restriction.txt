@@ -1,0 +1,16 @@
+S_depuis_I3 Q : certificat de I3 (degré 6) transporté vers S : degré 9, 116 termes, vérifié : True ; coefficients entiers : True
+S_depuis_I3 F_2 : certificat de I3 (degré 4) transporté vers S : degré 6, 33 termes, vérifié : True
+S_depuis_I3 F_3 : certificat de I3 (degré 6) transporté vers S : degré 9, 116 termes, vérifié : True
+S_depuis_I3 F_1000003 : certificat de I3 (degré 6) transporté vers S : degré 9, 116 termes, vérifié : True
+U3_depuis_I3 Q : certificat de I3 (degré 6) transporté vers U3 : degré 9, 27 termes, vérifié : True ; coefficients entiers : True
+U3_depuis_I3 F_2 : certificat de I3 (degré 4) transporté vers U3 : degré 6, 15 termes, vérifié : True
+U3_depuis_I3 F_3 : certificat de I3 (degré 6) transporté vers U3 : degré 9, 27 termes, vérifié : True
+U3_depuis_I3 F_1000003 : certificat de I3 (degré 6) transporté vers U3 : degré 9, 27 termes, vérifié : True
+W4_depuis_W Q : certificat de W (degré 9) transporté vers W4 : degré 12, 26 termes, vérifié : True ; coefficients entiers : True
+W4_depuis_W F_2 : certificat de W (degré 6) transporté vers W4 : degré 8, 13 termes, vérifié : True
+W4_depuis_W F_3 : certificat de W (degré 9) transporté vers W4 : degré 12, 25 termes, vérifié : True
+W4_depuis_W F_1000003 : certificat de W (degré 9) transporté vers W4 : degré 12, 26 termes, vérifié : True
+Wc_depuis_W Q : certificat de W (degré 9) transporté vers Wc : degré 9, 26 termes, vérifié : True ; coefficients entiers : True
+Wc_depuis_W F_2 : certificat de W (degré 6) transporté vers Wc : degré 6, 13 termes, vérifié : True
+Wc_depuis_W F_3 : certificat de W (degré 9) transporté vers Wc : degré 9, 25 termes, vérifié : True
+Wc_depuis_W F_1000003 : certificat de W (degré 9) transporté vers Wc : degré 9, 26 termes, vérifié : True

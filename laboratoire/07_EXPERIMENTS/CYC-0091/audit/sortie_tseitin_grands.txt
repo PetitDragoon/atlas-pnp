@@ -1,0 +1,12 @@
+G*_{3,3} : 28 faces, 56 arêtes, seuil t = 14 : atteint ; états de bord <= t stockés : 152006
+  => W = 14, d_NS(Ts2(G*_{3,3})) = 18
+        2.63 real         2.27 user         0.27 sys
+           885080064  maximum resident set size
+G*_{4,2} : 27 faces, 54 arêtes, seuil t = 14 : atteint ; états de bord <= t stockés : 151220
+  => W = 14, d_NS(Ts2(G*_{4,2})) = 18
+        2.50 real         2.01 user         0.35 sys
+           806404096  maximum resident set size
+G*_{4,3} : 36 faces, 72 arêtes, seuil t = 16 : atteint ; états de bord <= t stockés : 1366802
+  => W = 16, d_NS(Ts2(G*_{4,3})) = 20
+      116.70 real        52.15 user        10.19 sys
+           718487552  maximum resident set size

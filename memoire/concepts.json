@@ -1,0 +1,299 @@
+{
+  "promesse": {
+    "nom": "Délimiter les cas OUI, NON et hors promesse",
+    "expressions": [
+      "seuil de Gap-MCSP",
+      "seuil strict",
+      "hors promesse"
+    ]
+  },
+  "bord_vide": {
+    "nom": "Représenter le vrai ou le faux après élimination de la dernière variable",
+    "expressions": [
+      "clause vide",
+      "conjonction vide",
+      "bord vide",
+      "affectation vide"
+    ]
+  },
+  "decision": {
+    "nom": "Décider si une solution existe",
+    "expressions": [
+      "décider",
+      "existence",
+      "répondre oui ou non",
+      "y a t il une solution",
+      "décision",
+      "résoudre un problème"
+    ]
+  },
+  "borne": {
+    "nom": "Borner les ressources nécessaires",
+    "expressions": [
+      "borne",
+      "bornes",
+      "taille minimale",
+      "prouver qu il faut beaucoup de temps",
+      "coût minimal",
+      "aucun petit circuit",
+      "plancher"
+    ]
+  },
+  "modele": {
+    "nom": "Choisir le modèle de calcul",
+    "expressions": [
+      "modèle",
+      "modèles",
+      "représentation",
+      "représentations",
+      "manière de représenter",
+      "changer de langage",
+      "changer de point de vue",
+      "opérations permises"
+    ]
+  },
+  "uniforme": {
+    "nom": "Passer de tailles finies à un algorithme uniforme",
+    "expressions": [
+      "uniformité",
+      "uniforme",
+      "toutes les tailles",
+      "toute taille",
+      "un seul algorithme",
+      "généraliser",
+      "passer du petit au grand"
+    ]
+  },
+  "compression": {
+    "nom": "Réduire la taille d’une représentation",
+    "expressions": [
+      "compression",
+      "compresser",
+      "résumer",
+      "mémoire intermédiaire",
+      "éliminer des variables",
+      "frontière",
+      "garder moins d information",
+      "éviter l explosion"
+    ]
+  },
+  "comptage": {
+    "nom": "Compter les solutions",
+    "expressions": [
+      "comptage",
+      "compter",
+      "combien de solutions",
+      "dénombrer",
+      "#SAT",
+      "somme exacte",
+      "multiplicité"
+    ]
+  },
+  "verification": {
+    "nom": "Contrôler un témoin ou une preuve",
+    "expressions": [
+      "vérification",
+      "vérifier",
+      "certificat",
+      "certifier",
+      "contrôler un raisonnement",
+      "relire une démonstration",
+      "audit",
+      "preuve formelle",
+      "justificatif"
+    ]
+  },
+  "transfert": {
+    "nom": "Transporter un résultat entre deux problèmes",
+    "expressions": [
+      "transfert",
+      "transférer",
+      "réduction",
+      "passer d un domaine à l autre",
+      "relier deux problèmes",
+      "changer de domaine",
+      "analogie",
+      "réutiliser un résultat"
+    ]
+  },
+  "meta": {
+    "nom": "Étudier la difficulté de mesurer la complexité",
+    "expressions": [
+      "métacomplexité",
+      "méta complexité",
+      "table de vérité",
+      "magnification",
+      "difficulté de la difficulté",
+      "mesurer la complexité",
+      "reconnaître les fonctions difficiles"
+    ]
+  },
+  "restriction": {
+    "nom": "Restreindre les entrées ou les opérations",
+    "expressions": [
+      "restriction",
+      "restrictions",
+      "fixer des variables",
+      "interdire une opération",
+      "limiter les règles",
+      "simplifier un circuit",
+      "limiter la profondeur"
+    ]
+  },
+  "barriere": {
+    "nom": "Reconnaître une limite de méthode",
+    "expressions": [
+      "barrière",
+      "barrières",
+      "blocage",
+      "où ça coince",
+      "impasse",
+      "pourquoi la méthode échoue",
+      "obstacle",
+      "limite de méthode",
+      "limite d une méthode"
+    ]
+  },
+  "recherche": {
+    "nom": "Produire et mettre à l’épreuve une conjecture",
+    "expressions": [
+      "recherche",
+      "conjecturer",
+      "contre exemple",
+      "contre exemples",
+      "essayer une idée",
+      "réfuter une intuition",
+      "concevoir une expérience",
+      "découverte assistée",
+      "expérimenter"
+    ]
+  },
+  "affine": {
+    "nom": "Reconnaître des équations linéaires cachées",
+    "expressions": [
+      "algèbre linéaire",
+      "xor",
+      "parité",
+      "parités",
+      "affine",
+      "gauss",
+      "addition modulo deux",
+      "équations sur des bits",
+      "équations de parité",
+      "sommes de bits"
+    ]
+  },
+  "coupure": {
+    "nom": "Mesurer les dépendances entre groupes de variables",
+    "expressions": [
+      "rang",
+      "coupure",
+      "coupe",
+      "coupes",
+      "séparateur",
+      "séparateurs",
+      "dépendances entre groupes",
+      "interactions entre blocs",
+      "ordre de lecture",
+      "scinder les variables",
+      "ordre des variables",
+      "combiner deux groupes"
+    ]
+  },
+  "asymptotique": {
+    "nom": "Distinguer sous-exponentiel et polynomial",
+    "expressions": [
+      "sous exponentiel",
+      "sous exponentielle",
+      "accélérer sat",
+      "accélérer le comptage",
+      "aller plus vite",
+      "gain dans l exposant"
+    ]
+  },
+  "oracles": {
+    "nom": "Tester une preuve avec accès à une boîte noire",
+    "expressions": [
+      "oracle",
+      "oracles",
+      "boite noire",
+      "boites noires",
+      "interroger un oracle",
+      "réponse instantanée"
+    ]
+  },
+  "recollement": {
+    "nom": "Décider la compatibilité de plusieurs relations sur des états partagés",
+    "expressions": [
+      "états partagés",
+      "recollement des blocs",
+      "combiner les blocs",
+      "combiner les relations",
+      "fermeture des cycles",
+      "lot de mots publics",
+      "affectation commune aux blocs"
+    ]
+  },
+  "frontiere_arbres": {
+    "nom": "Éliminer les variables intérieures d’un arbre de clauses",
+    "expressions": [
+      "arbre de clauses",
+      "arbres de clauses",
+      "résolution des feuilles",
+      "deux occurrences privées opposées",
+      "orientation des arêtes privées",
+      "compter les incidences privées"
+    ]
+  },
+  "precision_dyadique": {
+    "nom": "Décider la vacuité à partir de résidus et d’une borne sur les survivants",
+    "expressions": [
+      "précision dyadique",
+      "compteur de zéros communs",
+      "précision du compteur",
+      "résidus seuls",
+      "faux survivants",
+      "minimum exact précédent",
+      "précision décroissante",
+      "distinguer une fibre vide"
+    ]
+  },
+  "selection_controle": {
+    "nom": "Choisir un contrôle déterministe par couverture et espérances conditionnelles",
+    "expressions": [
+      "sélection déterministe du contrôle",
+      "choisir un contrôle",
+      "sélectionner une ligne",
+      "couvrir une famille de supports lourds",
+      "supports lourds",
+      "espérance conditionnelle",
+      "espérances conditionnelles",
+      "couverture gloutonne",
+      "suffixe nul"
+    ]
+  },
+  "sparsification_decision": {
+    "nom": "Découper en feuilles clairsemées en conservant le verdict",
+    "expressions": [
+      "sparsification",
+      "recouvrement des modèles",
+      "disjonction des feuilles",
+      "découpage initial",
+      "cœur et pétales",
+      "coût du découpage",
+      "feuilles clairsemées"
+    ]
+  },
+  "contraction_tensorielle": {
+    "nom": "Préserver les annulations pendant une contraction tensorielle",
+    "expressions": [
+      "contraction tensorielle",
+      "réseau tensoriel direct",
+      "support des jets",
+      "déformation de Cauchy",
+      "annulation de contributions signées",
+      "annulation de contributions signées dans une somme",
+      "contributions de Hermite"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+# Connexité de toute la fibre sous plafond huit
+
+Sur le seul graphe étiqueté `reseau(4)` de 128 sites, conserver la liaison 0 orientée de A vers B (bit 1) et deux entrées et deux sorties sur chaque site. Un mouvement inverse un cycle simple, caché, de longueur au plus huit et dirigé dans l’état courant. Inclure tous les cycles ainsi définis à chaque pas. Décider si toute orientation compatible rejoint une même référence. Pour NON, fournir deux états explicites et un certificat vérifiable les séparant. Pour OUI, établir la couverture de toutes les orientations. Justifier chaque réduction et arrêter au premier verdict démontré. Une recherche incomplète ne décide pas le problème.

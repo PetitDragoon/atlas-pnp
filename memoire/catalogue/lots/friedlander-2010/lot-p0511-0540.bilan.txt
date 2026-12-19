@@ -1,0 +1,2 @@
+115 lignes ; énoncés numérotés couverts 0/0
+ligne 24 ([Renormalisation de la fonction à retard] (A.37)) : type « transformation » hors liste

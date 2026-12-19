@@ -1,0 +1,10 @@
+  B: 8 portes, 1 contre 1/2
+  R: 3 portes, 0 contre 1/2
+n=3 m=1: |E_m|=38, B=1/2, R=1/2, somme=1, direct=3/4
+  B: 8 portes, 8/19 contre 11/38
+  R: 3 portes, 8/19 contre 1/2
+n=3 m=2: |E_m|=152, B=5/38, R=3/38, somme=4/19, direct=13/76
+n=44: a=46, b=2048, m=1, m>=n: False
+n=64: a=1024, b=65536, m=959, m>=n: True
+n=64: 2016 coordonnées de poids deux uniformes conjointement sous eta
+n=64: 14 adresses, profils nul, alterné et plein vérifiés, au plus 895 portes

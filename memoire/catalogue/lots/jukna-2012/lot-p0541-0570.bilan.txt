@@ -1,0 +1,3 @@
+132 lignes ; énoncés numérotés couverts 10/11
+ligne 8 (threshold decision tree) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 10 ([arbre de décision par examen successif des axiomes]) : code MSC 68Q05 inexistant, remplacé par ?

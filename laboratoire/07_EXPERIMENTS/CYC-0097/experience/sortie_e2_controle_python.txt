@@ -1,0 +1,1 @@
+P(Z4), n=3, 16777216 points : histogramme de |D| = {0: 16720936, 1: 34680, 2: 21600} ; max = 2 ; durée 68 s

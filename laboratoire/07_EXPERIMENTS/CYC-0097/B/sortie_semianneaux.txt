@@ -1,0 +1,8 @@
+B        |S|=  2 axiomes : ok
+C3       |S|=  3 axiomes : ok
+B2       |S|=  4 axiomes : ok
+Lambda   |S|=  4 axiomes : ok
+Pi3      |S|=  5 axiomes : ok
+P(Z3)    |S|=  8 axiomes : ok
+C3xC3    |S|=  9 axiomes : ok
+Mat2(B)  |S|= 16 axiomes : ok (produit non commutatif)

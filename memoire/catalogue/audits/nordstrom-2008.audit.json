@@ -1,0 +1,181 @@
+{
+ "source": "Nordström 2008",
+ "fichier": "bibliotheque/03-complexite-des-preuves/Nordström - Proof Complexity and Resolution (these, chapitre 4).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée (après l'audit du premier lot)",
+ "lignes": [
+  {
+   "Outil": "[fermeture de P par complément]",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Énoncé juste, mais la page ne fait que l'invoquer en une incise pour passer au corollaire 4.4 : fait banal sans énoncé propre."
+  },
+  {
+   "Outil": "unsatisfiable or contradictory",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Définition conforme à la liste en tête de page."
+  },
+  {
+   "Outil": "Theorem 4.7",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Théorème 4.7 (EXP = NEXP implique un système p-optimal) : conforme."
+  },
+  {
+   "Outil": "size of the formula",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Taille S(F) en littéraux répétés, et usage du nombre de clauses |F| : conforme."
+  },
+  {
+   "Outil": "clause",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Clause comme ensemble de littéraux, supposée non triviale : conforme."
+  },
+  {
+   "Outil": "[ordonnancement d’une réfutation par cailloux noirs]",
+   "Page": "13",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Passage du jeu de cailloux noirs à une réfutation d'espace Peb(G_π), à cheval sur les pages 47-48 : conforme."
+  },
+  {
+   "Outil": "[caractérisation de NP par les systèmes de preuve]",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "La page dit que NP est exactement l'ensemble des langages à système de preuve polynomialement borné : conforme."
+  },
+  {
+   "Outil": "[longueur polynomiale en espace constant]",
+   "Page": "13",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Corollaire immédiat du théorème 4.22 énoncé dans le texte : conforme, nom descriptif bien formé."
+  },
+  {
+   "Outil": "decision tree construction",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Arbre de décision retourné en réfutation, esquisse de complétude de la page : conforme."
+  },
+  {
+   "Outil": "Theorem 4.24 (Corollary 2.6 restated)",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "k ≥ 6, taille Θ(n), longueur O(n), largeur O(1), espace Ω(n/log n) : conforme."
+  },
+  {
+   "Outil": "Definition 4.2 (Propositional proof system)",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Définition 4.2 et sa reformulation en prédicat polynomial : conformes."
+  },
+  {
+   "Outil": "weakening",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Règle d'affaiblissement conforme ; l'élimination sans coût des affaiblissements, sur la même page, n'est pas reprise."
+  },
+  {
+   "Outil": "Definition 4.16 (Restriction)",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Restriction, ρ-restriction d'une clause et ρ(¬C) : conformes."
+  },
+  {
+   "Outil": "Definition 4.6 (p-equivalence)",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Définition 4.6 conforme."
+  },
+  {
+   "Outil": "DAG representation",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Graphe G_π avec arcs des prémisses vers la résolvante et marques temporelles : conforme."
+  },
+  {
+   "Outil": "Definition 4.11 (Bounded-depth Frege system)",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Profondeur et preuve de profondeur d : conformes ; « le long d'une branche » est une glose sans effet."
+  },
+  {
+   "Outil": "[encadrement de l’espace en variables des formules du théorème 4.18]",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Ω(n) = VarSp = O(n²) pour les formules du théorème 4.18 : conforme."
+  },
+  {
+   "Outil": "Theorem 4.20",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Largeur au plus W(F) + log L_T en résolution arborescente : conforme."
+  },
+  {
+   "Outil": "subclause",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "C sous-clause de D si C ⊆ D : conforme."
+  },
+  {
+   "Outil": "Corollary 4.4",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Corollaire 4.4 conforme ; la marque « Formule à lire = oui » est superflue."
+  }
+ ],
+ "compte": {
+  "juste": 20,
+  "imprécise": 0,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 1,
+  "total": 20,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

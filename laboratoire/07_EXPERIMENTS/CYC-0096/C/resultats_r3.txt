@@ -1,0 +1,14 @@
+M224 r=3 K=2 D=9 Q equations 1661 monomes 1307 TEMOIN DUAL 4.89s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+M224 r=3 K=2 D=9 F_2 equations 1661 monomes 1307 pas de temoin dual 3.90s
+M224 r=3 K=2 D=9 F_3 equations 1661 monomes 1307 pas de temoin dual 3.86s
+M224 r=3 K=2 D=9 F_5 equations 1661 monomes 1307 TEMOIN DUAL 3.92s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+M224 r=3 K=2 D=9 F_1000003 equations 1661 monomes 1307 TEMOIN DUAL 3.94s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+I4 r=3 K=2 D=6 F_1000003 equations 1121 monomes 971 TEMOIN DUAL 3.00s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True

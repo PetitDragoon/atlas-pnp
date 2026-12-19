@@ -1,0 +1,181 @@
+{
+ "source": "Borger 2009",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Borger - Lambda-rings and the field with one element (2009).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée (après l'audit du premier lot)",
+ "lignes": [
+  {
+   "Outil": "[contraction d’un diviseur du tore]",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Égaliseur des deux Λ-morphismes x ↦ x et x ↦ 1 vers Z[x^{±1}]/(f) : conforme."
+  },
+  {
+   "Outil": "Theorem 0.1",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Les trois conclusions (a), (b), (c) du théorème 0.1 : conformes."
+  },
+  {
+   "Outil": "Proposition 3.4",
+   "Page": "11",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Hom_Λ(X, Y) fini sous les hypothèses indiquées : conforme."
+  },
+  {
+   "Outil": "[filtration par un progénérateur]",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Filtration g-stable à quotients de dimension 1, donc G/H-stable : conforme."
+  },
+  {
+   "Outil": "[constructibilité de l’image directe à support propre]",
+   "Page": "16",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Constructible donc lisse hors d'un ensemble fini de premiers : conforme ; « devient constante après une extension finie » ne figure pas sur la page (ajout de mémoire)."
+  },
+  {
+   "Outil": "toric Λ-action (2.2)",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "ψ_p : m ↦ m^p sur Z[M] : conforme."
+  },
+  {
+   "Outil": "Remark 6.3",
+   "Page": "20",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Classe d'extension −1, nulle à coefficients Q_p, obstruction à coefficients Z₂ : conforme."
+  },
+  {
+   "Outil": "[obstruction à un recouvrement par des ouverts affines équivariants]",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Exemple de Wieland et argument par extraction de racines : conformes."
+  },
+  {
+   "Outil": "µₙ (2.2)",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "µ_n = Spec Z[Z/nZ] descend à F₁ comme schéma en groupes : conforme."
+  },
+  {
+   "Outil": "Corollary 6.12",
+   "Page": "23",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Ouvert non vide d'un Λ-schéma propre ayant un Λ-point rationnel : conforme."
+  },
+  {
+   "Outil": "ΛS,E-spaces (7.1)",
+   "Page": "24",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Famille commutative ψ_s relevant le Frobenius d'exposant q_s : conforme."
+  },
+  {
+   "Outil": "[degré d’un endomorphisme de courbe elliptique]",
+   "Page": "11",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "ψ_p(x) = ψ_p(e) + φ(x), degré φφ̄ = p : conforme (pas de la preuve du non-exemple 2.9)."
+  },
+  {
+   "Outil": "[élimination de l’action de la torsion]",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Décomposition V = ⊕ V_ρ et torsion par ρ^{-1} : conformes."
+  },
+  {
+   "Outil": "Nagata’s theorem (Conrad [15], theorem 4.1)",
+   "Page": "16",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Compactification des morphismes séparés de type fini entre schémas noethériens : énoncé sur la page, conforme."
+  },
+  {
+   "Outil": "Proposition 6.9",
+   "Page": "22",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Point F_{p^r} pour p ≫ 0 et p^r ≡ 1 mod N : conforme."
+  },
+  {
+   "Outil": "base-forgetting functor",
+   "Page": "2",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "v_! envoie un espace sur ses grands vecteurs de Witt (page 2), mais « fidèle sans être plein » vient de la page 7 : deux passages fondus sous une seule page."
+  },
+  {
+   "Outil": "Proposition 7.4",
+   "Page": "26",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Image Zariski-dense de W_S(T) → S ×_k T : conforme."
+  },
+  {
+   "Outil": "[adjoint gauche sur le corps des constantes]",
+   "Page": "25",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "f_! comme plus grand quotient où chaque ψ_m agit comme Fr^m, par coégalisateurs : conforme."
+  },
+  {
+   "Outil": "[initialité de l’anneau des entiers]",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Remarque de motivation de l'introduction, sans rôle d'outil dans l'article."
+  },
+  {
+   "Outil": "Zariski’s Main Theorem",
+   "Page": "11",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Énoncé sous la forme utilisée dans la preuve de 3.2 : conforme."
+  }
+ ],
+ "compte": {
+  "juste": 18,
+  "imprécise": 2,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 1,
+  "total": 20,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

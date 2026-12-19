@@ -1,0 +1,2 @@
+75 lignes ; énoncés numérotés couverts 0/0
+ligne 53 (Möbius strip) : code MSC 57N05 inexistant, remplacé par ?

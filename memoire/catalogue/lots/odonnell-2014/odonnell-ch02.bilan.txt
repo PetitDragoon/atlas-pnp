@@ -1,0 +1,2 @@
+85 lignes ; énoncés numérotés couverts 61/61
+ligne 24 (multilinear expansion) : type « transformation » hors liste

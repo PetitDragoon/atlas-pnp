@@ -1,0 +1,7 @@
+G_{2,1}: 11 sommets, 20 aretes ; F_3 ; |H| = 20
+  d=1: colonnes (orbites)=7 lignes=11 rang=3 -> refutation de degre 1 : non
+  d=2: colonnes (orbites)=42 lignes=71 rang=26 -> refutation de degre 2 : non
+  d=3: colonnes (orbites)=222 lignes=386 rang=180 -> refutation de degre 3 : non
+  d=4: colonnes (orbites)=875 lignes=1826 rang=827 -> refutation de degre 4 : non
+  d=5: colonnes (orbites)=2389 lignes=6397 rang=2369 -> refutation de degre 5 : OUI
+RESULTAT G_{2,1} F_3: d_NS = 5

@@ -1,0 +1,28 @@
+test d'élémentarité, n=1 : accepte les 6 termes ; aléatoires : 4817 acceptés, 0 rejetés, tous conformes à l'énumération ; version réelle conforme sur les 6 termes
+test d'élémentarité, n=2 : accepte les 60 termes ; aléatoires : 1917 acceptés, 3069 rejetés, tous conformes à l'énumération ; version réelle conforme sur les 60 termes
+test d'élémentarité, n=3 : accepte les 1080 termes ; aléatoires : 61 acceptés, 4939 rejetés, tous conformes à l'énumération ; version réelle conforme sur les 1080 termes
+test d'élémentarité, n=4 : accepte les 36720 termes ; aléatoires : 0 acceptés, 20000 rejetés, tous conformes à l'énumération ; version réelle conforme sur les 36720 termes
+lemme de contraction F_2^2 -> F_2^1 : 720 contractions (tout terme, toute variable, 6 vecteurs), 72 nulles, toutes les autres multiples d'un terme (réel si terme et vecteur réels)
+lemme de contraction F_2^3 -> F_2^2 : 19440 contractions (tout terme, toute variable, 6 vecteurs), 1080 nulles, toutes les autres multiples d'un terme (réel si terme et vecteur réels)
+lemme de contraction F_2^4 -> F_2^3 : 881280 contractions (tout terme, toute variable, 6 vecteurs), 25920 nulles, toutes les autres multiples d'un terme (réel si terme et vecteur réels)
+termes à trois bits : 1080
+contraction de C3 (x) C3 par 1[x3=0], somme sur y2, y3 : [0, 3, 3, 3, 0, 4, 4, 4] ; égale à C2 (x) (3,4) : True ; égale à la contraction de C2 (x) C3 : True
+contraction de C2^(x)3 (somme de la seconde variable de chaque bloc) : [1, 2, 2, 4, 2, 4, 4, 8] ; égale à (1,2)^(x)3 : True
+contraction de C3^(x)3 (1[x3=0] 1[y3=0], somme sur x2, y2, z2, z3) : [3, 6, 6, 12, 4, 8, 8, 16] ; égale à (1,2) (x) (1,2) (x) (3,4) : True
+
+C2 (x) (3,4) : cible [0, 3, 3, 3, 0, 4, 4, 4] ; rang 1 : 0 ; écritures à 2 termes : 0 ; écritures à 3 termes (vérifiées en exact) : 0 ; 5.2 s
+   => rang > 3 : True
+(1,2)^(x)3 : cible [1, 2, 2, 4, 2, 4, 4, 8] ; rang 1 : 0 ; écritures à 2 termes : 0 ; écritures à 3 termes (vérifiées en exact) : 0 ; 5.7 s
+   => rang > 3 : True
+(1,2) (x) (1,2) (x) (3,4) : cible [3, 6, 6, 12, 4, 8, 8, 16] ; rang 1 : 0 ; écritures à 2 termes : 0 ; écritures à 3 termes (vérifiées en exact) : 0 ; 5.5 s
+   => rang > 3 : True
+témoins positifs :
+C2 (x) (1,2) [contraction de C2 (x) C2, rang 3 attendu] : cible [0, 1, 1, 1, 0, 2, 2, 2] ; rang 1 : 0 ; écritures à 2 termes : 0 ; écritures à 3 termes (vérifiées en exact) : 2 ; 5.6 s
+C2 (x) (3,-1) [rang 3 attendu d'après A] : cible [0, 3, 3, 3, 0, -1, -1, -1] ; rang 1 : 0 ; écritures à 2 termes : 0 ; écritures à 3 termes (vérifiées en exact) : 2 ; 5.4 s
+   écriture plantée 0 (termes [78, 264, 502]) retrouvée : True
+   écriture plantée 1 (termes [249, 381, 431]) retrouvée : True
+   écriture plantée 2 (termes [134, 394, 693]) retrouvée : True
+   écriture plantée 3 (termes [171, 249, 453]) retrouvée : True
+   écriture plantée 4 (termes [236, 566, 1012]) retrouvée : True
+   écriture plantée 5 (termes [356, 373, 486]) retrouvée : True
+python3 -B controles_3bits.py  97.61s user 0.57s system 73% cpu 2:12.79 total

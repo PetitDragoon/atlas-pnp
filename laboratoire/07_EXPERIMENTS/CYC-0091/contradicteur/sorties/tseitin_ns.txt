@@ -1,0 +1,46 @@
+G*_{1,3} (N=12, |E|=24, dual : faces) : W = 6, d_NS(Ts_2) = 10 (min(k,r) = 1 ; minorant 6.4 = 4 ; 2 d_NS = 20) ; 812 états au dernier seuil [0.0 s]
+G*_{2,2} (N=15, |E|=30, dual : faces) : W = 10, d_NS(Ts_2) = 14 (min(k,r) = 2 ; minorant 6.4 = 4 ; 2 d_NS = 28) ; 11616 états au dernier seuil [0.1 s]
+G*_{3,1} (N=14, |E|=28, dual : faces) : W = 10, d_NS(Ts_2) = 14 (min(k,r) = 1 ; minorant 6.4 = 4 ; 2 d_NS = 28) ; 8598 états au dernier seuil [0.0 s]
+G*_{3,2} (N=21, |E|=42, dual : faces) : W = 12, d_NS(Ts_2) = 16 (min(k,r) = 2 ; minorant 6.4 = 4 ; 2 d_NS = 32) ; 142018 états au dernier seuil [1.1 s]
+G*_{2,3} (N=20, |E|=40, dual : faces) : W = 10, d_NS(Ts_2) = 14 (min(k,r) = 2 ; minorant 6.4 = 4 ; 2 d_NS = 28) ; 33028 états au dernier seuil [0.2 s]
+G*_{4,1} (N=18, |E|=36, dual : faces) : W = 10, d_NS(Ts_2) = 14 (min(k,r) = 1 ; minorant 6.4 = 4 ; 2 d_NS = 28) ; 25808 états au dernier seuil [0.2 s]
+G*_{3,3} (N=28, |E|=56, dual : faces) : W = 14, d_NS(Ts_2) = 18 (min(k,r) = 3 ; minorant 6.4 = 4 ; 2 d_NS = 36) ; 1612682 états au dernier seuil [15.9 s]
+       17.55 real        17.46 user         0.05 sys
+           237387776  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               15436  page reclaims
+                  44  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   7  voluntary context switches
+                1393  involuntary context switches
+        264145173429  instructions retired
+         58122037040  cycles elapsed
+           229851736  peak memory footprint
+G*_{2,4} (N=25, |E|=50, dual : faces) : W = 10, d_NS(Ts_2) = 14 (min(k,r) = 2 ; minorant 6.4 = 4 ; 2 d_NS = 28) ; 65185 états au dernier seuil [0.5 s]
+G*_{4,2} (N=27, |E|=54, dual : faces) : W = 14, d_NS(Ts_2) = 18 (min(k,r) = 2 ; minorant 6.4 = 4 ; 2 d_NS = 36) ; 1512506 états au dernier seuil [14.6 s]
+G*_{5,1} (N=22, |E|=44, dual : faces) : W = 10, d_NS(Ts_2) = 14 (min(k,r) = 1 ; minorant 6.4 = 4 ; 2 d_NS = 28) ; 53440 états au dernier seuil [0.4 s]
+       15.60 real        15.51 user         0.06 sys
+           207945728  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               17494  page reclaims
+                  82  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  53  voluntary context switches
+                1447  involuntary context switches
+        232491373060  instructions retired
+         51502512910  cycles elapsed
+           227131992  peak memory footprint

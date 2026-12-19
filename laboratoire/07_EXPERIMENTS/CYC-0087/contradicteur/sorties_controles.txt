@@ -1,0 +1,7 @@
+1. lemme 1.1 (Q, F2, F3, F7 ; 40 graphes aléatoires par corps) : L(1) = 1 et L nulle sur I_2 : True
+2. E1 exacte : True ; E2 exacte : True ; E2 avec u = w : True ; Ch exacte : True
+3. G_(2,1) -> G_(1,1) : identité source True, homomorphisme True, image mod 2 = 1 : True, degré du total 2 (termes de degré <= 3 par construction)
+3. G_(3,2) -> G_(1,2) : identité source True, homomorphisme True, image mod 2 = 1 : True, degré du total 2 (termes de degré <= 3 par construction)
+3. G_(3,2) -> G_(2,2) : identité source True, homomorphisme True, image mod 2 = 1 : True, degré du total 2 (termes de degré <= 3 par construction)
+3. G_(4,3) -> G_(2,3) : identité source True, homomorphisme True, image mod 2 = 1 : True, degré du total 2 (termes de degré <= 3 par construction)
+TOUT VRAI

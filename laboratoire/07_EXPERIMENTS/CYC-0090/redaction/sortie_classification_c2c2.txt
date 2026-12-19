@@ -1,0 +1,28 @@
+termes sur 4 bits : 36720 ; termes non nuls en p0 : 25245
+F = C2 (x) C2, valeurs : [0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1]
+blocs : 200 ; déjà faits (reprise) : 0
+  20/200 blocs, 203 s
+  40/200 blocs, 300 s
+  60/200 blocs, 400 s
+  80/200 blocs, 461 s
+  100/200 blocs, 555 s
+  120/200 blocs, 636 s
+  140/200 blocs, 761 s
+  160/200 blocs, 864 s
+  180/200 blocs, 994 s
+  200/200 blocs, 1104 s
+premiers termes traités : 25245 ; égal à S : True
+écritures à 2 termes (paires g1, j) : 0
+triplets candidats à 3 termes : 2
+écritures à 3 termes vérifiées en exact : 2 triplets, 2 écritures distinctes
+--- triplet [11475, 17119, 30303]
+   coefficient -1   terme (0, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+   coefficient 1/2   terme (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+   coefficient 1/2   terme (0, 2, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+--- triplet [11475, 17505, 30127]
+   coefficient 1   terme (0, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+   coefficient -1/2   terme (0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)
+   coefficient -1/2   terme (0, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 2)
+ensemble des écritures = {K1, K2} : True
+durée totale 1104 s
+python3 -B classification_c2c2.py 8  6095.57s user 70.80s system 558% cpu 18:24.43 total

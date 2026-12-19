@@ -1,0 +1,241 @@
+{
+ "source": "Jukna 2012",
+ "fichier": "bibliotheque/02-fonctions-booleennes-et-circuits/Boolean function complexity (Jukna S.).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "Conjecture 4.27 (Chromatic Number Conjecture)",
+   "Page": "124",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conjecture 4.27 page 124 : il existe c > 0 avec log chr(G) ≤ (log rk(G))^c pour tout graphe G."
+  },
+  {
+   "Outil": "[Ordre du coefficient binomial central]",
+   "Page": "47",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 47 : C(n, n/2) = Θ(2^n/√n), d'où Lim(M) = 1 et σ = 0 pour les fonctions monotones."
+  },
+  {
+   "Outil": "Theorem 1.23",
+   "Page": "177",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 177 : rappel du théorème 1.23, (1−ε)2^n/log n feuilles ; pages 179-180 : c2^r/log r pour une fonction de r variables de formule binaire maximale. Le théorème lui-même est au chapitre 1, la page ne fait que le citer."
+  },
+  {
+   "Outil": "[calcul simultané de tous les seuils avec omissions]",
+   "Page": "310",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 310 : tous les Th_k(x) et Th_k(x − x_i) se calculent par un circuit monotone de taille O(n² log² n) (affirmé sans preuve par l'auteur)."
+  },
+  {
+   "Outil": "Theorem 9.11 (Erdős–Hajnal–Moon 1964)",
+   "Page": "267",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 9.11 page 267 : un graphe τ-critique a au plus C(τ(H)+1, 2) arêtes."
+  },
+  {
+   "Outil": "[report des négations aux entrées]",
+   "Page": "310",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 310 : tout circuit de taille t devient un circuit de taille au plus 2t dont les négations portent sur les entrées."
+  },
+  {
+   "Outil": "[équivalent du coefficient binomial central]",
+   "Page": "81",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 81, preuve du corollaire 2.12 : C(n, n/2) ~ 2^n/√(πn/2)."
+  },
+  {
+   "Outil": "semantic proof",
+   "Page": "525",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 525 : suite de clauses finissant par la clause vide, chaque clause axiome ou obtenue de k clauses au plus par la règle sémantique."
+  },
+  {
+   "Outil": "Lemma 12.1 (Razborov 1995)",
+   "Page": "355",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 12.1 page 355 : pour f t-CNF, |Bad_f(ℓ,s)| ≤ |R^{ℓ−s}|·(2t)^s, avec 1 ≤ s ≤ ℓ ≤ n."
+  },
+  {
+   "Outil": "communication matrix",
+   "Page": "128",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 128 : partition équilibrée de 2n variables, matrice 2^n × 2^n avec M_f[x,y] = f(x,y)."
+  },
+  {
+   "Outil": "Definition 3.1 (Rectangles)",
+   "Page": "95",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition 3.1 page 95 : R = R0 × R1, condition de couper-coller, non nécessairement contigu."
+  },
+  {
+   "Outil": "characteristic polynomial",
+   "Page": "596",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 596 : p_A(z) = det(A − zI), racines = valeurs propres, degré n donc n valeurs propres complexes non nécessairement distinctes."
+  },
+  {
+   "Outil": "[borne arborescente par le score du jeu symétrique]",
+   "Page": "515",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 515 : si le Delayer marque r points, toute réfutation arborescente a au moins 2^r feuilles (Pudlák-Impagliazzo)."
+  },
+  {
+   "Outil": "[borne de densité améliorée pour les circulantes k-free]",
+   "Page": "404",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 404 : Grinchuk-Sergeev, |A| = Ω(n^{2−3/k}/k³), et Ω(n²/log³ n) pour k = Θ(log n)."
+  },
+  {
+   "Outil": "[borne déterministe sur les deux profondeurs non déterministes]",
+   "Page": "424",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 424 : max{C0(f), C1(f)} ≤ D(f), les D(f) bits lus suffisent à fixer f(a)."
+  },
+  {
+   "Outil": "[borne locale sur la taille d’un empilement]",
+   "Page": "151",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 151 avec la définition des B_i page 150 : au plus min{|a_i|, ⌊n/|a_i|⌋} ≤ ⌊√n⌋ ensembles de B_i dans un empilement."
+  },
+  {
+   "Outil": "[nombre d’éléments de norme un]",
+   "Page": "402",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Exemple 13.24 page 402 : N(x) = 1 a (q^t − 1)/(q − 1) solutions, degré de chaque sommet du graphe de normes."
+  },
+  {
+   "Outil": "formula",
+   "Page": "308",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 308 : formule = circuit ET, OU, NON de sortance 1, graphe sous-jacent en arbre."
+  },
+  {
+   "Outil": "depth of a tree",
+   "Page": "541",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 541, remarque 19.6 : profondeur = nombre maximal d'arêtes d'un chemin de la racine à une feuille."
+  },
+  {
+   "Outil": "Theorem 9.8 (Hajnal 1965)",
+   "Page": "265",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 9.8 page 265 : graphe τ-critique sans sommet isolé, tout ensemble indépendant S a au moins |S| voisins."
+  }
+ ],
+ "compte": {
+  "juste": 20,
+  "imprécise": 0,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

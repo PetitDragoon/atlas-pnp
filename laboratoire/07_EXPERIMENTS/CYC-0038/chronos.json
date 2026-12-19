@@ -1,0 +1,307 @@
+{
+  "horloge": "process_time_ns",
+  "repetitions": 5,
+  "protocole": "cinq phases en rotation, même candidat déjà localisé pour les deux projections",
+  "controles": [
+    {
+      "n": 4,
+      "k": 3,
+      "graine": null,
+      "sha256": "138a6446fcefce165a297790d4393bd3ffc009a291822cfab8746d614930364a",
+      "passages_ns": [
+        {
+          "lecture_dimacs": 46000,
+          "decouverte": 36000,
+          "historique": 6000,
+          "fiche28": 78000,
+          "tomographie": 41000
+        },
+        {
+          "decouverte": 34000,
+          "historique": 5000,
+          "fiche28": 73000,
+          "tomographie": 38000,
+          "lecture_dimacs": 41000
+        },
+        {
+          "historique": 4000,
+          "fiche28": 73000,
+          "tomographie": 41000,
+          "lecture_dimacs": 40000,
+          "decouverte": 34000
+        },
+        {
+          "fiche28": 80000,
+          "tomographie": 70000,
+          "lecture_dimacs": 67000,
+          "decouverte": 44000,
+          "historique": 6000
+        },
+        {
+          "tomographie": 44000,
+          "lecture_dimacs": 51000,
+          "decouverte": 58000,
+          "historique": 9000,
+          "fiche28": 96000
+        }
+      ],
+      "medianes_ns": {
+        "lecture_dimacs": 46000,
+        "decouverte": 36000,
+        "historique": 6000,
+        "fiche28": 78000,
+        "tomographie": 41000
+      }
+    },
+    {
+      "n": 4,
+      "k": 3,
+      "graine": 3801,
+      "sha256": "79bb666c779117b2499c6d74ee89c5e9ca3c49bc4101658f9b276b554bbe015a",
+      "passages_ns": [
+        {
+          "lecture_dimacs": 48000,
+          "decouverte": 38000,
+          "historique": 5000,
+          "fiche28": 80000,
+          "tomographie": 46000
+        },
+        {
+          "decouverte": 36000,
+          "historique": 5000,
+          "fiche28": 75000,
+          "tomographie": 43000,
+          "lecture_dimacs": 46000
+        },
+        {
+          "historique": 6000,
+          "fiche28": 70000,
+          "tomographie": 40000,
+          "lecture_dimacs": 42000,
+          "decouverte": 36000
+        },
+        {
+          "fiche28": 71000,
+          "tomographie": 41000,
+          "lecture_dimacs": 42000,
+          "decouverte": 35000,
+          "historique": 5000
+        },
+        {
+          "tomographie": 38000,
+          "lecture_dimacs": 40000,
+          "decouverte": 34000,
+          "historique": 4000,
+          "fiche28": 72000
+        }
+      ],
+      "medianes_ns": {
+        "lecture_dimacs": 42000,
+        "decouverte": 36000,
+        "historique": 5000,
+        "fiche28": 72000,
+        "tomographie": 41000
+      }
+    },
+    {
+      "n": 8,
+      "k": 129,
+      "graine": null,
+      "sha256": "e1ea2491cafee42e96ff13b49b09b841f684d9b450c823401a85ae7a859076d9",
+      "passages_ns": [
+        {
+          "lecture_dimacs": 307000,
+          "decouverte": 387000,
+          "historique": 27000,
+          "fiche28": 15098000,
+          "tomographie": 845000
+        },
+        {
+          "decouverte": 431000,
+          "historique": 34000,
+          "fiche28": 15215000,
+          "tomographie": 772000,
+          "lecture_dimacs": 362000
+        },
+        {
+          "historique": 33000,
+          "fiche28": 14969000,
+          "tomographie": 795000,
+          "lecture_dimacs": 264000,
+          "decouverte": 409000
+        },
+        {
+          "fiche28": 15089000,
+          "tomographie": 752000,
+          "lecture_dimacs": 265000,
+          "decouverte": 385000,
+          "historique": 29000
+        },
+        {
+          "tomographie": 926000,
+          "lecture_dimacs": 305000,
+          "decouverte": 384000,
+          "historique": 24000,
+          "fiche28": 15153000
+        }
+      ],
+      "medianes_ns": {
+        "lecture_dimacs": 305000,
+        "decouverte": 387000,
+        "historique": 29000,
+        "fiche28": 15098000,
+        "tomographie": 795000
+      }
+    },
+    {
+      "n": 8,
+      "k": 129,
+      "graine": 3801,
+      "sha256": "1352be2d70daefc5c36b8e889229263b403785b9c95d6b3c17e8f32a1784c697",
+      "passages_ns": [
+        {
+          "lecture_dimacs": 296000,
+          "decouverte": 448000,
+          "historique": 56000,
+          "fiche28": 14082000,
+          "tomographie": 862000
+        },
+        {
+          "decouverte": 427000,
+          "historique": 47000,
+          "fiche28": 14284000,
+          "tomographie": 906000,
+          "lecture_dimacs": 342000
+        },
+        {
+          "historique": 44000,
+          "fiche28": 14288000,
+          "tomographie": 895000,
+          "lecture_dimacs": 282000,
+          "decouverte": 417000
+        },
+        {
+          "fiche28": 14146000,
+          "tomographie": 954000,
+          "lecture_dimacs": 275000,
+          "decouverte": 420000,
+          "historique": 45000
+        },
+        {
+          "tomographie": 910000,
+          "lecture_dimacs": 238000,
+          "decouverte": 403000,
+          "historique": 42000,
+          "fiche28": 14174000
+        }
+      ],
+      "medianes_ns": {
+        "lecture_dimacs": 282000,
+        "decouverte": 420000,
+        "historique": 45000,
+        "fiche28": 14174000,
+        "tomographie": 906000
+      }
+    },
+    {
+      "n": 12,
+      "k": 289,
+      "graine": null,
+      "sha256": "2da2ca7b4f437b1001f0e587599dd8bb212334cb14008ddc62a436733a225949",
+      "passages_ns": [
+        {
+          "lecture_dimacs": 571000,
+          "decouverte": 853000,
+          "historique": 55000,
+          "fiche28": 71433000,
+          "tomographie": 1741000
+        },
+        {
+          "decouverte": 862000,
+          "historique": 58000,
+          "fiche28": 70288000,
+          "tomographie": 1795000,
+          "lecture_dimacs": 653000
+        },
+        {
+          "historique": 79000,
+          "fiche28": 74240000,
+          "tomographie": 1772000,
+          "lecture_dimacs": 589000,
+          "decouverte": 861000
+        },
+        {
+          "fiche28": 70213000,
+          "tomographie": 1680000,
+          "lecture_dimacs": 763000,
+          "decouverte": 973000,
+          "historique": 62000
+        },
+        {
+          "tomographie": 1780000,
+          "lecture_dimacs": 551000,
+          "decouverte": 839000,
+          "historique": 55000,
+          "fiche28": 69608000
+        }
+      ],
+      "medianes_ns": {
+        "lecture_dimacs": 589000,
+        "decouverte": 861000,
+        "historique": 58000,
+        "fiche28": 70288000,
+        "tomographie": 1772000
+      }
+    },
+    {
+      "n": 12,
+      "k": 289,
+      "graine": 3801,
+      "sha256": "e93fb7bcbc0debf4f2c39506c2af6c65a2c4b48b33a3966bfdd7619a5e9e83e0",
+      "passages_ns": [
+        {
+          "lecture_dimacs": 634000,
+          "decouverte": 1016000,
+          "historique": 146000,
+          "fiche28": 64909000,
+          "tomographie": 2057000
+        },
+        {
+          "decouverte": 1023000,
+          "historique": 162000,
+          "fiche28": 64510000,
+          "tomographie": 1998000,
+          "lecture_dimacs": 523000
+        },
+        {
+          "historique": 140000,
+          "fiche28": 65438000,
+          "tomographie": 2117000,
+          "lecture_dimacs": 634000,
+          "decouverte": 1056000
+        },
+        {
+          "fiche28": 64909000,
+          "tomographie": 1950000,
+          "lecture_dimacs": 522000,
+          "decouverte": 1034000,
+          "historique": 143000
+        },
+        {
+          "tomographie": 2004000,
+          "lecture_dimacs": 500000,
+          "decouverte": 963000,
+          "historique": 181000,
+          "fiche28": 64696000
+        }
+      ],
+      "medianes_ns": {
+        "lecture_dimacs": 523000,
+        "decouverte": 1023000,
+        "historique": 146000,
+        "fiche28": 64909000,
+        "tomographie": 2004000
+      }
+    }
+  ]
+}

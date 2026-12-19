@@ -1,0 +1,241 @@
+{
+ "source": "Rallis 1984",
+ "fichier": "bibliotheque/07-formes-automorphes-et-theta/Rallis - On the Howe duality conjecture (1984).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "lignes": [
+  {
+   "Outil": "constant term",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : intégrale sur U(K)\\U(A) ou Ñ(K)\\Ñ(A) de mesure 1."
+  },
+  {
+   "Outil": "Remarks II.2.2 and II.2.3",
+   "Page": "6",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à l'introduction (« generically » multiplicité un, renvoi aux remarques II.2.2-II.2.3), mais simple annonce, et deux champs restent « [à compléter] » sans contenu."
+  },
+  {
+   "Outil": "Remark 1.2.1",
+   "Page": "20",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la remarque 1.2.1 ; « similar statement » pour Θ̃ dans l'autre sens."
+  },
+  {
+   "Outil": "generalized moment maps",
+   "Page": "33",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : Q(X) = X'QX, A(Y) = Y J Y' (m pair), invariances et équivariances par GL_n et GL_m."
+  },
+  {
+   "Outil": "[relèvements d’une forme anisotrope vers la cinquième strate]",
+   "Page": "29",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : pour Q anisotrope, relèvement dans I5(H4) ssi annulation contre Sp_1 (p. 30) ; image de R_2(Q) dans I5(H4)."
+  },
+  {
+   "Outil": "Schwartz-Bruhat functions",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au § 0 (V) : l-espace, C^∞ à décroissance rapide, produit tensoriel restreint."
+  },
+  {
+   "Outil": "Remark II.4.2",
+   "Page": "56",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la remarque II.4.2 : espace propre de (ω̃1)_U, limite infinie si Re χ > n+i+1, non tendant vers zéro à l'égalité, d'où non unitaire ou trivial."
+  },
+  {
+   "Outil": "[stabilisateurs des représentants du quotient parabolique]",
+   "Page": "40",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Stabilisateur p. 40 conforme, mais p. 42 dit que l'isotropie est la transposée de ce groupe ; la ligne parle d'une « torsion » sans nommer la transposition."
+  },
+  {
+   "Outil": "standard maximal compact subgroups",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au § 0 (XI) : Sp_n(O_k), GL_m(O_k), stabilisateur du réseau de base de Witt (p. 13)."
+  },
+  {
+   "Outil": "[convention cuspidale sur un quotient compact]",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la convention du § 0 (VI) : cas compact, L²_cusp = fonctions orthogonales aux constantes."
+  },
+  {
+   "Outil": "sgn representation",
+   "Page": "66",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : sgn est le caractère non trivial de O_+(Q)\\O(Q), O_+ de déterminant 1 (vérifié à 300 dpi)."
+  },
+  {
+   "Outil": "[partenaire symplectique au seuil de dimension n plus deux]",
+   "Page": "54",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au cas (B) : dim Q = n+2, σ(π) trivial, coinvariants irréductibles (n pair) par la proposition II.3.2, π unique."
+  },
+  {
+   "Outil": "Howe unitary duality conjecture",
+   "Page": "44",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à la reformulation de la conjecture unitaire de Howe."
+  },
+  {
+   "Outil": "[autodualité des représentations orthogonales]",
+   "Page": "45",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : σ équivalente à sa contragrédiente ([N]), d'où λ_σ unique à scalaire près."
+  },
+  {
+   "Outil": "[restriction du signe au stabilisateur d’une orbite]",
+   "Page": "68",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : réciprocité de Frobenius, Hom_{O(Q1)}(trivial, sgn) ≠ 0 seulement si O(Q1) trivial, donc m ≤ n."
+  },
+  {
+   "Outil": "[ouvert dense des matrices à image non dégénérée de rang maximal]",
+   "Page": "68",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme à l'exemple de Z (colonnes engendrant un sous-espace non dégénéré de dimension min(m,n)), ouvert dense O(Q)-stable."
+  },
+  {
+   "Outil": "Theorem 1.1.1",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au théorème 1.1.1 (1) et (2), m pair posé p. 13."
+  },
+  {
+   "Outil": "Theorem II.1.1",
+   "Page": "33",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme au théorème II.1.1 : ρ_Q ≅ V_Q et ω_Q' ≅ W_Q' (définis p. 32), k non archimédien de caractéristique 0."
+  },
+  {
+   "Outil": "[adjonction entre induction parabolique et coinvariants unipotents]",
+   "Page": "56",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : équivalence par le foncteur de Jacquet entre Hom vers ind(...|A⊗B)⊗σ et Hom de S[M]_{U''} vers A⊗B⊗σ."
+  },
+  {
+   "Outil": "[absence de modèle de Whittaker standard]",
+   "Page": "29",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Conforme : sans modèle de Whittaker standard, l'intégrale sur Z s'annule (critère (B) p. 28), d'où I5(H4), qui contient Saito-Kurokawa."
+  }
+ ],
+ "compte": {
+  "juste": 18,
+  "imprécise": 2,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 1,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

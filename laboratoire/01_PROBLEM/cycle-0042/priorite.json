@@ -1,0 +1,10 @@
+{
+  "pertinence": "Trancher le sens de simulation manquant entre la glace et le permanent.",
+  "nouveaute": "Projection sur le réseau Ih précis du dépôt avec six poids indépendants et fermeture du tore.",
+  "faisabilite": "Tables locales de six entrées, mots de bord finis et incidences explicites.",
+  "verifiabilite": "Contrôler symboliquement les petites tailles et vérifier les raccords dans le générateur.",
+  "progres_attendu": "Une projection uniforme ou un obstacle précis.",
+  "temoin_de_progres": "Coordonnées, substitutions et preuve ou contre-exemple reproductible.",
+  "plafond_appels": 18,
+  "niveau_vise": 3
+}

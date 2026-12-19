@@ -1,0 +1,12 @@
+89 lignes ; énoncés numérotés couverts 4/5
+ligne 16 (oblivious TM) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 17 ([simulation à deux rubans et déplacements indépendants de l’entrée]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 18 ([simulation à surcoût logarithmique et déplacements indépendants de l’entrée]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 19 (inputpos, prev) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 20 (snapshot) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 21 ([fonction locale de mise à jour des instantanés]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 60 ([codage des machines par des chaînes]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 61 (universal TM) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 66 ([surcoût spatial de la simulation universelle]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 80 (Definition 3.6 (Oracle Turing Machines)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 84 ([simulation universelle avec le même oracle]) : code MSC 68Q05 inexistant, remplacé par ?

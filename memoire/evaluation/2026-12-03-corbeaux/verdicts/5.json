@@ -1,0 +1,61 @@
+{
+  "blocage": "5-recouvrements",
+  "verdicts": [
+    {
+      "code": "X028",
+      "verdict": "faible",
+      "raison": "Le théorème concerne l’erreur maximale, alors que Q_d minimise une somme de carrés. L’unicité d’un approximant ne donne aucune borne sur son erreur qui permettrait de conclure que Q_d < 1.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X029",
+      "verdict": "attendu",
+      "raison": "Le lemme garantit la validité d’une réfutation semi-algébrique une fois celle-ci fournie. Il ne garantit ni l’existence d’une réfutation de degré borné pour cette famille ni sa construction à partir des comptes locaux.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X030",
+      "verdict": "fort",
+      "raison": "Un programme de branchement qui désigne une clause falsifiée répartit les affectations en paquets disjoints selon la sortie atteinte. L’inégalité borne le nombre de sorties par la taille d’une réfutation par résolution.",
+      "traduction": "Un motif interdit donne une clause, et une contrainte « jamais toutes égales » en donne deux, interdisant respectivement 000 et 111. Chaque affectation atteint une seule sortie du programme, et la clause qui étiquette cette sortie désigne une règle violée par tout le paquet.",
+      "reste": "Montrer que toute formule insatisfiable de la famille admet une telle représentation dont la taille et le coût de vérification des effectifs, à partir des comptes conjoints d’ordre fixé, sont indépendants du nombre de règles violées ensemble. La borne en nombre de nœuds ne fournit pas les effectifs des sorties."
+    },
+    {
+      "code": "X031",
+      "verdict": "fort",
+      "raison": "DPLL donne une partition explicite en paquets dont les effectifs s’additionnent sans inclusion-exclusion. Si chaque feuille falsifie une clause initiale, cette partition certifie l’insatisfiabilité.",
+      "traduction": "Les atomes testés sont les variables du cercle. Une feuille qui fixe r variables représente exactement 2^(n−r) affectations, toutes en violation de la règle correspondant à la clause falsifiée. Deux feuilles distinctes imposent des valeurs opposées au premier embranchement où leurs chemins divergent.",
+      "reste": "Montrer qu’on peut obtenir et vérifier une telle partition avec les seuls comptes de violations conjointes d’ordre fixé, à un coût indépendant du nombre de règles violées ensemble. Le calcul de 2^(n−r) utilise les variables fixées sur le chemin, information que les comptes de règles ne donnent pas directement."
+    },
+    {
+      "code": "X032",
+      "verdict": "attendu",
+      "raison": "La définition donne les conditions qu’une fonction monotone doit satisfaire pour certifier l’insatisfiabilité après une scission des variables. Elle ne relie pas les valeurs de cette fonction aux comptes de violations conjointes et ne borne pas sa taille.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X033",
+      "verdict": "faible",
+      "raison": "Le résultat porte sur la probabilité d’insatisfiabilité dans un modèle aléatoire. La densité ne certifie pas l’absence de solution d’une formule donnée du cercle.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X034",
+      "verdict": "attendu",
+      "raison": "La correction de CDCL explique pourquoi un conflit au niveau zéro vaut pour la formule initiale. Elle ne borne pas le coût nécessaire pour obtenir ce conflit et ne le déduit pas des comptes locaux.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X035",
+      "verdict": "faible",
+      "raison": "Le fait décrit les diviseurs communs de deux entiers. Aucune correspondance de l’énoncé ne relie ces diviseurs aux affectations qui violent plusieurs règles.",
+      "traduction": "",
+      "reste": ""
+    }
+  ]
+}

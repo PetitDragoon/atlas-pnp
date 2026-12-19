@@ -1,0 +1,80 @@
+[
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-certificat-qui-paie-les-recouvrements.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-compter-sur-le-cercle-est-difficile.md",
+  "verdict": "evident",
+  "phrase": "Même objet : le certificat se nourrit de comptes de réglages, et la note montre que compter exactement sur le cercle est déjà difficile. Elle explique pourquoi un degré borné ne peut pas suffire, sans fournir de découpage."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-certificat-qui-paie-les-recouvrements.md",
+  "note": "2 - Constatations du laboratoire/2026-11-29-compter-sur-le-cercle-sans-croisement.md",
+  "verdict": "evident",
+  "phrase": "Même série que la note précédente : la difficulté du comptage survit quand les clauses ne se croisent pas. Aucun outil contre les recouvrements."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-certificat-qui-paie-les-recouvrements.md",
+  "note": "3 - Veille OpenAI Math/openai-math-329.md",
+  "verdict": "faible",
+  "phrase": "Rapprochement de vocabulaire (recouvrir, erreur sous un seuil). La note porte sur l'entropie de recouvrement d'un corps convexe ; elle ne dit rien d'un découpage sans recouvrement."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-certificat-qui-paie-les-recouvrements.md",
+  "note": "3 - Veille OpenAI Math/openai-math-118.md",
+  "verdict": "faible",
+  "phrase": "Analogie de forme : un écart entre la réponse entière et sa relaxation qui dépasse toute constante, comme le degré dépasse toute borne. La note ne fournit pas d'outil pour le certificat."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-certificat-qui-paie-les-recouvrements.md",
+  "note": "3 - Veille OpenAI Math/openai-math-156.md",
+  "verdict": "evident",
+  "phrase": "Même mécanisme que la borne supérieure connue : quand aucun groupe de quatre règles ne peut échouer ensemble, le comptage se tronque. La note l'emploie au cycle 35 ; elle ne traite pas le cas où ces groupes existent."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-indiscernables-seulement-sans-noms.md",
+  "note": "1 - Fiches de fond/36-distinction-tables-masquees-gap-mcsp.md",
+  "verdict": "fort",
+  "phrase": "La note porte l'autre forme d'indiscernabilité, celle qui manque au blocage : deux lois que tout circuit de taille bornée confond, sur des entrées ordonnées. Hypothèse : les deux familles de blocages sont les deux faces d'un même obstacle, l'une démontrable mais limitée aux procédés symétriques, l'autre de la bonne force mais arrêtée par ses propres blocages (critère faux à la longueur calculée, plafond sous le seuil). À lire ensemble : un masque par torsion globale cachée donnerait-il des lois candidates pour la conjecture de distinction ?"
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-indiscernables-seulement-sans-noms.md",
+  "note": "3 - Veille OpenAI Math/openai-math-156.md",
+  "verdict": "faible",
+  "phrase": "La note traite la troncature d'un comptage par des quadruplets interdits. Elle ne concerne pas l'indiscernabilité en présence d'un ordre."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-indiscernables-seulement-sans-noms.md",
+  "note": "3 - Veille OpenAI Math/openai-math-291.md",
+  "verdict": "evident",
+  "phrase": "Même mécanisme que la torsion cachée : des marges qui ne fixent pas la moyenne conjointe. La note l'emploie pour deux lampes du cycle 18 ; aucun outil pour résister à un ordre."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-indiscernables-seulement-sans-noms.md",
+  "note": "3 - Veille OpenAI Math/openai-math-154.md",
+  "verdict": "evident",
+  "phrase": "Même mécanisme : trois signes dont toutes les paires sont uniformes et dont le produit est fixé. C'est la parité globale invisible aux regards locaux, déjà rattachée au cycle 32."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-point-d-appui-qui-grandit.md",
+  "note": "4 - Dépôts extérieurs/veille-liu-pass-2020.md",
+  "verdict": "faible",
+  "phrase": "Rapprochement de vocabulaire sur la taille et la mesure. La note relie une difficulté moyenne aux fonctions à sens unique ; elle ne dit rien d'un petit ensemble d'entrées décisives."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-point-d-appui-qui-grandit.md",
+  "note": "1 - Fiches de fond/50-effectifs-et-frequences-des-profils.md",
+  "verdict": "faible",
+  "phrase": "La note compte des fonctions par profil dans la chaîne des tables masquées. Elle ne porte pas sur des fonctions qui votent ni sur un critère de dureté."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-point-d-appui-qui-grandit.md",
+  "note": "3 - Veille OpenAI Math/openai-math-304.md",
+  "verdict": "faible",
+  "phrase": "Rapprochement de vocabulaire (parts égales). La note porte sur des actions de groupes et un argument de divisibilité ; aucun lien avec les coalitions décisives."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-29-blocage-point-d-appui-qui-grandit.md",
+  "note": "3 - Veille OpenAI Math/openai-math-277.md",
+  "verdict": "faible",
+  "phrase": "La répétition de jeux est l'outil d'amplification derrière les preuves de dureté par étiquetage, mais la note ne fournit pas de critère remplaçant la fixation bornée."
+ }
+]

@@ -1,0 +1,8 @@
+témoin (1,2)^(x)3 : écriture à 4 termes trouvée (0, 73, 248, 868) (11 s)
+   coefficients exacts : [9, 3, 3, 1]
+   plantée 0 (termes [98, 308, 663, 808]) : écritures à 4 termes trouvées avec g1 = 98 : 3 ; dont avec g2 parmi les termes plantés : 3
+   plantée 1 (termes [76, 176, 856, 888]) : écritures à 4 termes trouvées avec g1 = 76 : 11 ; dont avec g2 parmi les termes plantés : 3
+   plantée 2 (termes [101, 126, 457, 812]) : écritures à 4 termes trouvées avec g1 = 101 : 24 ; dont avec g2 parmi les termes plantés : 7
+   plantée 3 (termes [211, 241, 370, 631]) : écritures à 4 termes trouvées avec g1 = 211 : 17 ; dont avec g2 parmi les termes plantés : 3
+   plantée 4 (termes [122, 421, 875, 1016]) : écritures à 4 termes trouvées avec g1 = 122 : 34 ; dont avec g2 parmi les termes plantés : 8
+python3 -B r33_rang4.py controle  34.97s user 0.23s system 47% cpu 1:13.48 total

@@ -1,0 +1,1606 @@
+{
+  "moteur_archive_sha256": "0ef30747c6801aa738e720b7483e102560509638a9dad81b91b51f52b93731ea",
+  "vues": [
+    {
+      "coupure": "2026-11-28T02:25:12.888896+01:00",
+      "effectif": 66,
+      "pieces": {
+        "fiches/01-probleme.md": {
+          "source": "C-009",
+          "instant": "2026-11-27T21:01:43.333282+00:00",
+          "sha256": "121e6ba61ce2e9e743d11904c059e0d2aeb9c883a228a334979dc1294acf1c47"
+        },
+        "fiches/02-relativisation.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.961726+01:00",
+          "sha256": "642c0565de4174886004b81fcad784b93553ac6ac01839dce2e8b7a8813d3722"
+        },
+        "fiches/03-preuves-naturelles.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:39:47.919726+01:00",
+          "sha256": "aaf3c4e2c2fe534309da0fdaf47f3e9d6cb61d9e28850eb27d011825037d2114"
+        },
+        "fiches/04-algebrisation.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.962093+01:00",
+          "sha256": "886bba07348451c69c1645195b828c9336738b1a457843e78c858cab48b65dd5"
+        },
+        "fiches/05-circuits.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:58.246033+01:00",
+          "sha256": "1954842569c6b7d5d1757ee9855bbe30946de01a47198874597cfade2f0c2e7c"
+        },
+        "fiches/06-williams.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:19.746534+01:00",
+          "sha256": "d54b1f3d4d3310aefed53a0dd8d582d0bd837a526d89bb13f63064a994cb0ccf"
+        },
+        "fiches/08-comptage-bornes.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:45:39.122754+01:00",
+          "sha256": "d161f57bfe5d93f89e2e84062caa3f61c6fdd1dd34eccfe1a01773df83bc00c9"
+        },
+        "fiches/09-complexite-preuves.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:39:27.109092+01:00",
+          "sha256": "9b53242d9bf2824c67b5f7acb0e83027b1125e66bfa427289dbff1e17c8d74a5"
+        },
+        "fiches/10-parites.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.957331+01:00",
+          "sha256": "6faf4df7a70e00ed22bc1c31085ceef5e2d447d68a277108a6a06903fe1bcd35"
+        },
+        "fiches/11-sat-sous-exponentiel.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.960944+01:00",
+          "sha256": "acfe2b74d9048407132788372e0d55054757e1db16bc5356e2785fd741c1b030"
+        },
+        "fiches/12-vp-vnp.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:02.381614+01:00",
+          "sha256": "8296993f7ccf3fcf129a3db5cf2589f757ddd202369a7c2af8ec695c63282227"
+        },
+        "fiches/13-decouverte-ia.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:40:27.694557+01:00",
+          "sha256": "76be2ea781b1b6347e5e677a7b2f92bdcf546b43b05502c29006e911adc505f1"
+        },
+        "fiches/14-limites-compression.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.961172+01:00",
+          "sha256": "0adc1a9b1f62befc67bc63857608a9f5f8aade0acbe67a469b99c1dd00f6b2bc"
+        },
+        "fiches/15-controles-representation.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.959541+01:00",
+          "sha256": "fa09085288fde16d6c823dc585f50c1bd312fa22b05d6195ca75fe5378ccaf28"
+        },
+        "fiches/16-coupures-affines.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:46:52.107900+01:00",
+          "sha256": "501513f65d7a7a80ab40150779626ce167b105adb0d879d39e5510c7e4018c77"
+        },
+        "fiches/17-clauses-mixtes.md": {
+          "source": "C-004",
+          "instant": "2026-11-27T20:28:23.221427+00:00",
+          "sha256": "845eb747ab715fa72c2437f27f8e5a943958d3661b7235cb819ee6c60c72c3d0"
+        },
+        "fiches/18-audit-formel.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:02.378378+01:00",
+          "sha256": "29e42ef40fbe4f8a736093711a56b251de9d8c7afc6f7484a5693fb2f70a9b66"
+        },
+        "fiches/19-comptage-structure.md": {
+          "source": "C-005",
+          "instant": "2026-11-27T20:28:23.221565+00:00",
+          "sha256": "9edc15934e7cdc23334cecbdee300dceed6f70f08b042990db4f6240407a50eb"
+        },
+        "fiches/20-recette-laboratoire.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T21:14:38.766890+01:00",
+          "sha256": "3aebce0414ecfe50e27f8825707ddb7081a4d343b05695ea80188a1c3053de8a"
+        },
+        "fiches/2026-11-28-autarcies-par-occurrences-binaires.md": {
+          "source": "C-203",
+          "instant": "2026-11-28T01:06:09.166174+00:00",
+          "sha256": "4eb45fff46994ad122e73adc007d50fb5a0259cff2b058bd79f7676289af6448"
+        },
+        "fiches/2026-11-28-biais-cubique-et-paires.md": {
+          "source": "C-212",
+          "instant": "2026-11-28T01:16:50.773069+00:00",
+          "sha256": "43717586644c005848034993f41fd9d2f531bd0e57629877ef21ac54f7ca02d5"
+        },
+        "fiches/2026-11-28-couplage-par-masques-cubiques.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:25:05.866294+01:00",
+          "sha256": "f5782083dff9cb27c2227014dcce4932d0360abb1a889a03167887e8b1dbe916"
+        },
+        "fiches/2026-11-28-deux-lampes-equilibrees.md": {
+          "source": "C-182",
+          "instant": "2026-11-28T00:43:17.681749+00:00",
+          "sha256": "290545aa5e21c39b6466d087935d97b3fdcec3a416d92b2ab3ef13ed214fca8e"
+        },
+        "fiches/2026-11-28-garantie-decoupage-et-quota.md": {
+          "source": "C-202",
+          "instant": "2026-11-28T01:03:06.116022+00:00",
+          "sha256": "a18ed56bfd939eec44a266609a41ebd53cdce0f84feab0296ba6aeb9c31b6c59"
+        },
+        "fiches/2026-11-28-glace-apres-propagation.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:21:31.420132+01:00",
+          "sha256": "09d7fb1b14e5434209d59987c452e502d456780d49d59a2616bf337083a82f65"
+        },
+        "fiches/2026-11-28-glace-fleche-forcee.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:08:26.235066+01:00",
+          "sha256": "372bf0b4022825c908e63eb0aeaba7c643361786d8e6d4ed47c7e64e2246a590"
+        },
+        "fiches/2026-11-28-glace-quatrieme-coupe.md": {
+          "source": "C-217",
+          "instant": "2026-11-28T01:23:40.753157+00:00",
+          "sha256": "87c1d5418db174cae304caa7437bc4a7ec9713cb3dbbc1626b2d83277f5faaec"
+        },
+        "fiches/2026-11-28-parite-deux-clauses-impliquees.md": {
+          "source": "C-180",
+          "instant": "2026-11-28T00:41:08.555861+00:00",
+          "sha256": "f1a43df5f4478bf9dceab7e58c03a37e574bd6d17951405417e040a7f8aba7f3"
+        },
+        "fiches/2026-11-28-plusieurs-fils-du-compteur.md": {
+          "source": "C-168",
+          "instant": "2026-11-28T00:31:48.511610+00:00",
+          "sha256": "7b5f963c938e85fa4d1d5049d3bb1075725bfbdc4077b6ba1426fa94601ee331"
+        },
+        "fiches/2026-11-28-regles-ternaires-dans-la-nature.md": {
+          "source": "C-151",
+          "instant": "2026-11-28T00:15:20.813363+00:00",
+          "sha256": "bfe77239d024fb31c647760e6b6302aa7f6a22d4ab45ef9742df717ff202952a"
+        },
+        "fiches/2026-11-28-solveur-quotas-et-branchements.md": {
+          "source": "C-207",
+          "instant": "2026-11-28T01:16:42.082469+00:00",
+          "sha256": "fc8e982ef6424c953c3ed501718343552b223231bbceadfdbec0fa090ddad126"
+        },
+        "fiches/2026-11-28-un-fil-du-compteur-sert-au-decor.md": {
+          "source": "C-159",
+          "instant": "2026-11-28T00:22:09.857480+00:00",
+          "sha256": "398359a2fb25b815eca7c732a771f08caed8753f8d97ecde1df7f5e5dfc93ca7"
+        },
+        "fiches/21-benchmark-certificats.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T21:31:41.978786+01:00",
+          "sha256": "323f4647b4db7ef3c88e189950269d18e1d9e988d393f4ab06a44c3f97b4aaab"
+        },
+        "fiches/22-fusion-clauses-parites.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T21:52:50.078486+01:00",
+          "sha256": "5244f63b654132119533ee12973b92d6768172ee83460862d4451d103c29725f"
+        },
+        "fiches/23-largeur-clique-privee.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:07:28.296129+01:00",
+          "sha256": "23930974fb438620fcce7456a9347e8f523e76b6d8454b527b6fcaa14440df75"
+        },
+        "fiches/24-comptage-clique-privee.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:06:52.105986+01:00",
+          "sha256": "df67bdf0bc05e0837d6b30164934063abb52bb0aee245b733b5a1d408e3b3b3b"
+        },
+        "fiches/26-recurrence-tests-et-largeur.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:07:36.530192+01:00",
+          "sha256": "602eb79414bea8681c12de0dc8304db2de2beda129ae706c3c0c177961b8132d"
+        },
+        "fiches/27-gap-mcsp-portes-non-affines.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:21:49.331728+01:00",
+          "sha256": "6a891f4169611cfeb66b896793536608d2a6cc5570cc157c1f68bf5fd1b48c44"
+        },
+        "fiches/29-fusion-projection-diagrammes-sat.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:22:35.043498+01:00",
+          "sha256": "e1d870ea14f0ddae5c9e7cfea005320ec9cecd561f5e47de7425546da1fe744b"
+        },
+        "fiches/30-certificats-affines-gap-mcsp.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:25:33.013413+01:00",
+          "sha256": "3b8ba5ce79b873f80e7fb151874e242cfaa54d868f19a6fa4ae62b19abe81550"
+        },
+        "fiches/31-partage-certificats-gap-mcsp.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:25:33.034252+01:00",
+          "sha256": "45f850638e4500730f3db736e60b274b5ab76aef3adafe890c70284a95d354e2"
+        },
+        "fiches/32-choisir-arbre-et-supports.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:42:07.274359+01:00",
+          "sha256": "1b6e05070e01d5771e60ba347045fb0969f893d9e4dbe5734777b13e1233d3f7"
+        },
+        "fiches/33-partitions-affines-tables-oui.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:44:58.187612+01:00",
+          "sha256": "fe635c6a6b922670f4cbfd887685d0d6352f60bdee6f6e52f032054ee8e8ec9b"
+        },
+        "fiches/34-gain-partage-simplexe-gap-mcsp.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:44:58.162833+01:00",
+          "sha256": "a4b7763a861365884fe9fae952e5991f056cd15dca4f3c5a2674fcb447ba9a51"
+        },
+        "fiches/35-compression-non-constante-aux-fusions.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:54:42.981941+01:00",
+          "sha256": "27144d433e3c3c7958ddc405848856f986d700c57596cdacdc557f6552503b7a"
+        },
+        "fiches/36-distinction-tables-masquees-gap-mcsp.md": {
+          "source": "C-070",
+          "instant": "2026-11-27T21:52:17.058931+00:00",
+          "sha256": "4a308d41cdadee397f57aeb3080eac6da3d1bf684766ae1082568e01422bac83"
+        },
+        "fiches/38-quotient-et-tests-tables-masquees.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T23:05:31.924883+01:00",
+          "sha256": "68032aecf6a489ad25ca6ec25d467d768567acfd53cff80f0baab451cf7708ee"
+        },
+        "fiches/39-detection-parite-masquee.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T23:12:00.201457+01:00",
+          "sha256": "c7cb0f11d93bdc958692257946f2ae7d784b57ce0099b9b9c9b8fc6c6625f9f6"
+        },
+        "fiches/40-masque-quadratique-du-quotient-affine.md": {
+          "source": "C-095",
+          "instant": "2026-11-27T22:39:35.552084+00:00",
+          "sha256": "0ad879fc7904229a65185ed943af6f6b2bde34e1f39a9304a36f8c1c73ec1ace"
+        },
+        "fiches/41-substituer-les-copies-avant-parite.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T23:33:44.899156+01:00",
+          "sha256": "60701fc70add2cdc5d26dfbd46dc8accc1c9254ceaf762187edeacae6827b3fc"
+        },
+        "fiches/42-deux-avantages-au-meme-n.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T23:39:37.484661+01:00",
+          "sha256": "9f67b4df6cc28ee98291df996c3a1b5a336311964cc551482cccddfdb315f3aa"
+        },
+        "fiches/43-cristallographie-tomographie-et-sat.md": {
+          "source": "C-136",
+          "instant": "2026-11-27T23:16:19.217765+00:00",
+          "sha256": "93e185d866069cbbb07e642e6704063b09bea114b40758f31b8b8e966ccf02f9"
+        },
+        "fiches/44-tomographie-parite-et-mot-manquant.md": {
+          "source": "C-140",
+          "instant": "2026-11-27T23:39:08.894456+00:00",
+          "sha256": "23e268560f8c44d21789826460304f21e679806e9840aac41e8d6bce705d2c74"
+        },
+        "fiches/45-reperer-le-bloc-cache.md": {
+          "source": "C-142",
+          "instant": "2026-11-27T23:59:54.147118+00:00",
+          "sha256": "2c42e4a2d29b2006aa393a0a764c1b208572388eb18a55fcc5e2fda031dbec49"
+        },
+        "fiches/45ck-p-np-research/README.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T21:45:47.441067+01:00",
+          "sha256": "7d4e177407ca514564b1e6d65227d4a766c16f014e194d964fe2ac0040e8eafb"
+        },
+        "fiches/46-recabler-le-compteur-de-parite.md": {
+          "source": "C-143",
+          "instant": "2026-11-28T00:05:40.396823+00:00",
+          "sha256": "e4ccb76106e0de9d8547de7548888ba0de0a84bf7be0eff83409978a13df5245"
+        },
+        "fiches/47-localiser-le-compteur-par-ses-quatre-fils.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T01:40:41.925783+01:00",
+          "sha256": "8384e6bb28c75a40b3a1de279cc33d793428b2f455b4c34c860680b7a1e40ebb"
+        },
+        "fiches/48-masses-des-profils-quadratiques-cubiques.md": {
+          "source": "C-147",
+          "instant": "2026-11-28T00:29:48.959246+00:00",
+          "sha256": "bcbc75b97743f55a1baae3d5f278879c77d8b1362a1c98f48e0b730c90ce5fb8"
+        },
+        "fiches/49-parite-par-groupes-de-portes.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T01:40:41.861173+01:00",
+          "sha256": "ede5f386739d719ce355c4e91a51f3f01fc77cbc68bf29424e89e48b258fd630"
+        },
+        "fiches/50-effectifs-et-frequences-des-profils.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T01:30:03.052006+01:00",
+          "sha256": "50dcb73233fcd76121cb125908cb53e1a66e2444d869fa7270f5ad2119de6cc3"
+        },
+        "fiches/52-collisions-du-profil-cubique.md": {
+          "source": "C-174",
+          "instant": "2026-11-28T00:38:16.879939+00:00",
+          "sha256": "8b59aae598847b3d3d2f2513c307c164df0dc1b13b59d8de8601637efcfe1ab5"
+        },
+        "fiches/53-autarcies-privees-et-parite.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:05:47.451596+01:00",
+          "sha256": "be045d9951aff430cb9594f9f09d63f4e72c7a8d4d206e8095d13c693daba3b0"
+        },
+        "fiches/54-loi-du-poids-cubique-dans-la-boule.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T01:53:15.184652+01:00",
+          "sha256": "77fcd2c4565b274a48665070581df82045fbb949e9c4ef64d3178cb7a3d8d243"
+        },
+        "fiches/55-masquer-les-binaires-du-tore.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:19:51.763610+01:00",
+          "sha256": "8066c1e90c0729b7ed707e263136fe23548aca0c7d303e3c4926c1154572d527"
+        },
+        "fiches/DominicBreuker-p_versus_np/README.md": {
+          "source": "C-011",
+          "instant": "2026-11-27T21:01:43.495968+00:00",
+          "sha256": "afe2dbabeee4fe44f994774b2bede7c609cd1145d5b540422085846fbb74d1a4"
+        },
+        "fiches/khanukov-p-np2/README.md": {
+          "source": "C-010",
+          "instant": "2026-11-27T21:01:43.414325+00:00",
+          "sha256": "33c146c38b8dd071ecc50a36c22fcf3fb9fbb40d481567fbd50c18067c7dedf4"
+        }
+      },
+      "questions": {
+        "refus": "Mon programme s’arrête sans verdict sur dix lampes en cercle, avec une clause positive pour chaque groupe de trois lampes consécutives. En ne recevant que les clauses, avec des numéros et des signes quelconques, comment décider si un réglage convient et le vérifier sur le fichier ?",
+        "corde": "Mon programme laisse sans réponse dix lampes en cercle dès qu’une clause supplémentaire relie trois lampes éloignées. Si je ne reçois que la liste des clauses, comment décider si toutes peuvent être satisfaites ensemble, y compris lorsque certains signes changent ?"
+      },
+      "classements": {
+        "refus": {
+          "sens": [],
+          "mots": [],
+          "vecteurs": [
+            [
+              "2026-11-28-plusieurs-fils-du-compteur",
+              0.696585
+            ],
+            [
+              "2026-11-28-solveur-quotas-et-branchements",
+              0.662027
+            ],
+            [
+              "2026-11-28-deux-lampes-equilibrees",
+              0.63943
+            ],
+            [
+              "2026-11-28-un-fil-du-compteur-sert-au-decor",
+              0.635219
+            ],
+            [
+              "45-reperer-le-bloc-cache",
+              0.630102
+            ],
+            [
+              "2026-11-28-garantie-decoupage-et-quota",
+              0.608236
+            ],
+            [
+              "47-localiser-le-compteur-par-ses-quatre-fils",
+              0.59347
+            ],
+            [
+              "2026-11-28-regles-ternaires-dans-la-nature",
+              0.583928
+            ],
+            [
+              "21-benchmark-certificats",
+              0.576223
+            ],
+            [
+              "45ck-p-np-research/README",
+              0.56907
+            ],
+            [
+              "22-fusion-clauses-parites",
+              0.561911
+            ],
+            [
+              "32-choisir-arbre-et-supports",
+              0.560464
+            ],
+            [
+              "19-comptage-structure",
+              0.556559
+            ],
+            [
+              "2026-11-28-parite-deux-clauses-impliquees",
+              0.555256
+            ],
+            [
+              "43-cristallographie-tomographie-et-sat",
+              0.554756
+            ],
+            [
+              "DominicBreuker-p_versus_np/README",
+              0.551856
+            ],
+            [
+              "16-coupures-affines",
+              0.549986
+            ],
+            [
+              "46-recabler-le-compteur-de-parite",
+              0.543153
+            ],
+            [
+              "23-largeur-clique-privee",
+              0.538514
+            ],
+            [
+              "35-compression-non-constante-aux-fusions",
+              0.535462
+            ],
+            [
+              "44-tomographie-parite-et-mot-manquant",
+              0.531771
+            ],
+            [
+              "39-detection-parite-masquee",
+              0.529275
+            ],
+            [
+              "2026-11-28-glace-fleche-forcee",
+              0.526166
+            ],
+            [
+              "49-parite-par-groupes-de-portes",
+              0.525609
+            ],
+            [
+              "khanukov-p-np2/README",
+              0.525024
+            ],
+            [
+              "17-clauses-mixtes",
+              0.523668
+            ],
+            [
+              "53-autarcies-privees-et-parite",
+              0.521409
+            ],
+            [
+              "26-recurrence-tests-et-largeur",
+              0.518528
+            ],
+            [
+              "2026-11-28-glace-quatrieme-coupe",
+              0.518274
+            ],
+            [
+              "2026-11-28-glace-apres-propagation",
+              0.518139
+            ],
+            [
+              "27-gap-mcsp-portes-non-affines",
+              0.516554
+            ],
+            [
+              "2026-11-28-couplage-par-masques-cubiques",
+              0.514947
+            ],
+            [
+              "15-controles-representation",
+              0.514721
+            ],
+            [
+              "50-effectifs-et-frequences-des-profils",
+              0.512733
+            ],
+            [
+              "38-quotient-et-tests-tables-masquees",
+              0.508902
+            ],
+            [
+              "2026-11-28-biais-cubique-et-paires",
+              0.501404
+            ],
+            [
+              "34-gain-partage-simplexe-gap-mcsp",
+              0.501379
+            ],
+            [
+              "01-probleme",
+              0.501287
+            ],
+            [
+              "54-loi-du-poids-cubique-dans-la-boule",
+              0.490959
+            ],
+            [
+              "33-partitions-affines-tables-oui",
+              0.488968
+            ],
+            [
+              "36-distinction-tables-masquees-gap-mcsp",
+              0.486778
+            ],
+            [
+              "31-partage-certificats-gap-mcsp",
+              0.485379
+            ],
+            [
+              "2026-11-28-autarcies-par-occurrences-binaires",
+              0.484613
+            ],
+            [
+              "42-deux-avantages-au-meme-n",
+              0.484116
+            ],
+            [
+              "52-collisions-du-profil-cubique",
+              0.482756
+            ],
+            [
+              "41-substituer-les-copies-avant-parite",
+              0.479133
+            ],
+            [
+              "55-masquer-les-binaires-du-tore",
+              0.478437
+            ],
+            [
+              "30-certificats-affines-gap-mcsp",
+              0.476638
+            ],
+            [
+              "24-comptage-clique-privee",
+              0.472485
+            ],
+            [
+              "20-recette-laboratoire",
+              0.471787
+            ],
+            [
+              "05-circuits",
+              0.471708
+            ],
+            [
+              "48-masses-des-profils-quadratiques-cubiques",
+              0.470919
+            ],
+            [
+              "40-masque-quadratique-du-quotient-affine",
+              0.468251
+            ],
+            [
+              "14-limites-compression",
+              0.462203
+            ],
+            [
+              "12-vp-vnp",
+              0.461725
+            ],
+            [
+              "02-relativisation",
+              0.459477
+            ],
+            [
+              "10-parites",
+              0.459017
+            ],
+            [
+              "13-decouverte-ia",
+              0.455498
+            ],
+            [
+              "29-fusion-projection-diagrammes-sat",
+              0.451057
+            ],
+            [
+              "06-williams",
+              0.450352
+            ],
+            [
+              "08-comptage-bornes",
+              0.450007
+            ],
+            [
+              "18-audit-formel",
+              0.448407
+            ],
+            [
+              "11-sat-sous-exponentiel",
+              0.444408
+            ],
+            [
+              "09-complexite-preuves",
+              0.437024
+            ],
+            [
+              "04-algebrisation",
+              0.42973
+            ],
+            [
+              "03-preuves-naturelles",
+              0.419403
+            ]
+          ]
+        },
+        "corde": {
+          "sens": [],
+          "mots": [],
+          "vecteurs": [
+            [
+              "2026-11-28-plusieurs-fils-du-compteur",
+              0.691766
+            ],
+            [
+              "2026-11-28-deux-lampes-equilibrees",
+              0.633764
+            ],
+            [
+              "2026-11-28-un-fil-du-compteur-sert-au-decor",
+              0.633729
+            ],
+            [
+              "45-reperer-le-bloc-cache",
+              0.63032
+            ],
+            [
+              "2026-11-28-solveur-quotas-et-branchements",
+              0.610982
+            ],
+            [
+              "2026-11-28-regles-ternaires-dans-la-nature",
+              0.593062
+            ],
+            [
+              "2026-11-28-garantie-decoupage-et-quota",
+              0.585684
+            ],
+            [
+              "17-clauses-mixtes",
+              0.564435
+            ],
+            [
+              "2026-11-28-parite-deux-clauses-impliquees",
+              0.562326
+            ],
+            [
+              "22-fusion-clauses-parites",
+              0.56228
+            ],
+            [
+              "47-localiser-le-compteur-par-ses-quatre-fils",
+              0.558712
+            ],
+            [
+              "45ck-p-np-research/README",
+              0.558672
+            ],
+            [
+              "44-tomographie-parite-et-mot-manquant",
+              0.555412
+            ],
+            [
+              "53-autarcies-privees-et-parite",
+              0.551471
+            ],
+            [
+              "39-detection-parite-masquee",
+              0.549225
+            ],
+            [
+              "43-cristallographie-tomographie-et-sat",
+              0.545389
+            ],
+            [
+              "46-recabler-le-compteur-de-parite",
+              0.545098
+            ],
+            [
+              "21-benchmark-certificats",
+              0.541803
+            ],
+            [
+              "32-choisir-arbre-et-supports",
+              0.536316
+            ],
+            [
+              "16-coupures-affines",
+              0.53591
+            ],
+            [
+              "19-comptage-structure",
+              0.532203
+            ],
+            [
+              "50-effectifs-et-frequences-des-profils",
+              0.531494
+            ],
+            [
+              "2026-11-28-glace-quatrieme-coupe",
+              0.529751
+            ],
+            [
+              "49-parite-par-groupes-de-portes",
+              0.526811
+            ],
+            [
+              "2026-11-28-couplage-par-masques-cubiques",
+              0.522695
+            ],
+            [
+              "26-recurrence-tests-et-largeur",
+              0.522538
+            ],
+            [
+              "DominicBreuker-p_versus_np/README",
+              0.520441
+            ],
+            [
+              "27-gap-mcsp-portes-non-affines",
+              0.519103
+            ],
+            [
+              "23-largeur-clique-privee",
+              0.518343
+            ],
+            [
+              "2026-11-28-biais-cubique-et-paires",
+              0.512334
+            ],
+            [
+              "2026-11-28-glace-fleche-forcee",
+              0.506895
+            ],
+            [
+              "15-controles-representation",
+              0.506468
+            ],
+            [
+              "34-gain-partage-simplexe-gap-mcsp",
+              0.505933
+            ],
+            [
+              "41-substituer-les-copies-avant-parite",
+              0.503859
+            ],
+            [
+              "48-masses-des-profils-quadratiques-cubiques",
+              0.50173
+            ],
+            [
+              "36-distinction-tables-masquees-gap-mcsp",
+              0.500273
+            ],
+            [
+              "35-compression-non-constante-aux-fusions",
+              0.499411
+            ],
+            [
+              "52-collisions-du-profil-cubique",
+              0.498582
+            ],
+            [
+              "38-quotient-et-tests-tables-masquees",
+              0.495782
+            ],
+            [
+              "31-partage-certificats-gap-mcsp",
+              0.494437
+            ],
+            [
+              "55-masquer-les-binaires-du-tore",
+              0.492803
+            ],
+            [
+              "24-comptage-clique-privee",
+              0.492565
+            ],
+            [
+              "khanukov-p-np2/README",
+              0.491235
+            ],
+            [
+              "2026-11-28-glace-apres-propagation",
+              0.489536
+            ],
+            [
+              "33-partitions-affines-tables-oui",
+              0.488413
+            ],
+            [
+              "54-loi-du-poids-cubique-dans-la-boule",
+              0.487562
+            ],
+            [
+              "01-probleme",
+              0.475878
+            ],
+            [
+              "42-deux-avantages-au-meme-n",
+              0.475315
+            ],
+            [
+              "02-relativisation",
+              0.469714
+            ],
+            [
+              "40-masque-quadratique-du-quotient-affine",
+              0.469382
+            ],
+            [
+              "06-williams",
+              0.46413
+            ],
+            [
+              "14-limites-compression",
+              0.463968
+            ],
+            [
+              "04-algebrisation",
+              0.463358
+            ],
+            [
+              "2026-11-28-autarcies-par-occurrences-binaires",
+              0.4619
+            ],
+            [
+              "05-circuits",
+              0.460458
+            ],
+            [
+              "30-certificats-affines-gap-mcsp",
+              0.460022
+            ],
+            [
+              "10-parites",
+              0.453752
+            ],
+            [
+              "08-comptage-bornes",
+              0.442396
+            ],
+            [
+              "20-recette-laboratoire",
+              0.441849
+            ],
+            [
+              "29-fusion-projection-diagrammes-sat",
+              0.440791
+            ],
+            [
+              "12-vp-vnp",
+              0.435462
+            ],
+            [
+              "09-complexite-preuves",
+              0.432872
+            ],
+            [
+              "18-audit-formel",
+              0.430687
+            ],
+            [
+              "13-decouverte-ia",
+              0.430614
+            ],
+            [
+              "11-sat-sous-exponentiel",
+              0.427046
+            ],
+            [
+              "03-preuves-naturelles",
+              0.422768
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "coupure": "2026-11-28T11:52:26.777048+01:00",
+      "effectif": 78,
+      "pieces": {
+        "fiches/01-probleme.md": {
+          "source": "C-009",
+          "instant": "2026-11-27T21:01:43.333282+00:00",
+          "sha256": "121e6ba61ce2e9e743d11904c059e0d2aeb9c883a228a334979dc1294acf1c47"
+        },
+        "fiches/02-relativisation.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.961726+01:00",
+          "sha256": "642c0565de4174886004b81fcad784b93553ac6ac01839dce2e8b7a8813d3722"
+        },
+        "fiches/03-preuves-naturelles.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:39:47.919726+01:00",
+          "sha256": "aaf3c4e2c2fe534309da0fdaf47f3e9d6cb61d9e28850eb27d011825037d2114"
+        },
+        "fiches/04-algebrisation.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.962093+01:00",
+          "sha256": "886bba07348451c69c1645195b828c9336738b1a457843e78c858cab48b65dd5"
+        },
+        "fiches/05-circuits.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:58.246033+01:00",
+          "sha256": "1954842569c6b7d5d1757ee9855bbe30946de01a47198874597cfade2f0c2e7c"
+        },
+        "fiches/06-williams.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:19.746534+01:00",
+          "sha256": "d54b1f3d4d3310aefed53a0dd8d582d0bd837a526d89bb13f63064a994cb0ccf"
+        },
+        "fiches/07-magnification.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:57:11.591231+01:00",
+          "sha256": "a4adb2d45ccd1e30872541235a9c40e5c76e10641dc92c06cd8e63123e887eca"
+        },
+        "fiches/08-comptage-bornes.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:45:39.122754+01:00",
+          "sha256": "d161f57bfe5d93f89e2e84062caa3f61c6fdd1dd34eccfe1a01773df83bc00c9"
+        },
+        "fiches/09-complexite-preuves.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:39:27.109092+01:00",
+          "sha256": "9b53242d9bf2824c67b5f7acb0e83027b1125e66bfa427289dbff1e17c8d74a5"
+        },
+        "fiches/10-parites.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.957331+01:00",
+          "sha256": "6faf4df7a70e00ed22bc1c31085ceef5e2d447d68a277108a6a06903fe1bcd35"
+        },
+        "fiches/11-sat-sous-exponentiel.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.960944+01:00",
+          "sha256": "acfe2b74d9048407132788372e0d55054757e1db16bc5356e2785fd741c1b030"
+        },
+        "fiches/12-vp-vnp.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:02.381614+01:00",
+          "sha256": "8296993f7ccf3fcf129a3db5cf2589f757ddd202369a7c2af8ec695c63282227"
+        },
+        "fiches/13-decouverte-ia.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:40:27.694557+01:00",
+          "sha256": "76be2ea781b1b6347e5e677a7b2f92bdcf546b43b05502c29006e911adc505f1"
+        },
+        "fiches/14-limites-compression.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.961172+01:00",
+          "sha256": "0adc1a9b1f62befc67bc63857608a9f5f8aade0acbe67a469b99c1dd00f6b2bc"
+        },
+        "fiches/15-controles-representation.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:44.959541+01:00",
+          "sha256": "fa09085288fde16d6c823dc585f50c1bd312fa22b05d6195ca75fe5378ccaf28"
+        },
+        "fiches/16-coupures-affines.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:46:52.107900+01:00",
+          "sha256": "501513f65d7a7a80ab40150779626ce167b105adb0d879d39e5510c7e4018c77"
+        },
+        "fiches/17-clauses-mixtes.md": {
+          "source": "C-004",
+          "instant": "2026-11-27T20:28:23.221427+00:00",
+          "sha256": "845eb747ab715fa72c2437f27f8e5a943958d3661b7235cb819ee6c60c72c3d0"
+        },
+        "fiches/18-audit-formel.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T20:44:02.378378+01:00",
+          "sha256": "29e42ef40fbe4f8a736093711a56b251de9d8c7afc6f7484a5693fb2f70a9b66"
+        },
+        "fiches/19-comptage-structure.md": {
+          "source": "C-005",
+          "instant": "2026-11-27T20:28:23.221565+00:00",
+          "sha256": "9edc15934e7cdc23334cecbdee300dceed6f70f08b042990db4f6240407a50eb"
+        },
+        "fiches/20-recette-laboratoire.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T21:14:38.766890+01:00",
+          "sha256": "3aebce0414ecfe50e27f8825707ddb7081a4d343b05695ea80188a1c3053de8a"
+        },
+        "fiches/2026-11-28-autarcies-par-occurrences-binaires.md": {
+          "source": "C-203",
+          "instant": "2026-11-28T01:06:09.166174+00:00",
+          "sha256": "4eb45fff46994ad122e73adc007d50fb5a0259cff2b058bd79f7676289af6448"
+        },
+        "fiches/2026-11-28-biais-cubique-et-paires.md": {
+          "source": "C-212",
+          "instant": "2026-11-28T01:46:11.593562+00:00",
+          "sha256": "43717586644c005848034993f41fd9d2f531bd0e57629877ef21ac54f7ca02d5"
+        },
+        "fiches/2026-11-28-cercle-cache-et-regles-transversales.md": {
+          "source": "C-258",
+          "instant": "2026-11-28T10:36:47.537165+00:00",
+          "sha256": "f21804942b0c54c82f13988903f4c5a8ea0483bacf9e4dee36336d38379b21e2"
+        },
+        "fiches/2026-11-28-couplage-par-masques-cubiques.md": {
+          "source": "C-220",
+          "instant": "2026-11-28T01:25:44.585328+00:00",
+          "sha256": "f5782083dff9cb27c2227014dcce4932d0360abb1a889a03167887e8b1dbe916"
+        },
+        "fiches/2026-11-28-deux-lampes-equilibrees.md": {
+          "source": "C-182",
+          "instant": "2026-11-28T00:43:17.681749+00:00",
+          "sha256": "290545aa5e21c39b6466d087935d97b3fdcec3a416d92b2ab3ef13ed214fca8e"
+        },
+        "fiches/2026-11-28-deux-voisins-apres-coupure.md": {
+          "source": "C-222",
+          "instant": "2026-11-28T01:29:04.624246+00:00",
+          "sha256": "f487c8565f768efee45646c8ce1047dac79f87ec66529b2812a9eae3e60577cf"
+        },
+        "fiches/2026-11-28-garantie-decoupage-et-quota.md": {
+          "source": "C-202",
+          "instant": "2026-11-28T01:03:06.116022+00:00",
+          "sha256": "a18ed56bfd939eec44a266609a41ebd53cdce0f84feab0296ba6aeb9c31b6c59"
+        },
+        "fiches/2026-11-28-glace-apres-propagation.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:21:31.420132+01:00",
+          "sha256": "09d7fb1b14e5434209d59987c452e502d456780d49d59a2616bf337083a82f65"
+        },
+        "fiches/2026-11-28-glace-fleche-forcee.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:08:26.235066+01:00",
+          "sha256": "372bf0b4022825c908e63eb0aeaba7c643361786d8e6d4ed47c7e64e2246a590"
+        },
+        "fiches/2026-11-28-glace-huit-lectures-toutes-periodes.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:39:17.926177+01:00",
+          "sha256": "49de7d7d9d91aca2fb51aeb278062c2b73726ebc73dfdd3f85e9ef16d9b9d9b5"
+        },
+        "fiches/2026-11-28-glace-quatrieme-coupe.md": {
+          "source": "C-217",
+          "instant": "2026-11-28T01:23:40.753157+00:00",
+          "sha256": "87c1d5418db174cae304caa7437bc4a7ec9713cb3dbbc1626b2d83277f5faaec"
+        },
+        "fiches/2026-11-28-masse-des-sources-a-controles-multiples.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T11:46:15.057901+01:00",
+          "sha256": "379c7cf307c6dbf08e0b66d536265a304c668391b044842c6a5d32453f21f4f7"
+        },
+        "fiches/2026-11-28-masse-relative-et-somme-signee.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:46:29.609686+01:00",
+          "sha256": "28723a35dfd94119b3f85ce98aaa3a2f244b947df5946a91d528fc6ac35a36f7"
+        },
+        "fiches/2026-11-28-orientations-49-50.md": {
+          "source": "C-251",
+          "instant": "2026-11-28T10:26:22.843117+00:00",
+          "sha256": "df3f34886272da319eaf8a81727bde5f97d87d57254bf0f97cf8a7add5657339"
+        },
+        "fiches/2026-11-28-parite-deux-clauses-impliquees.md": {
+          "source": "C-180",
+          "instant": "2026-11-28T00:41:08.555861+00:00",
+          "sha256": "f1a43df5f4478bf9dceab7e58c03a37e574bd6d17951405417e040a7f8aba7f3"
+        },
+        "fiches/2026-11-28-plusieurs-fils-du-compteur.md": {
+          "source": "C-168",
+          "instant": "2026-11-28T00:31:48.511610+00:00",
+          "sha256": "7b5f963c938e85fa4d1d5049d3bb1075725bfbdc4077b6ba1426fa94601ee331"
+        },
+        "fiches/2026-11-28-regles-ternaires-dans-la-nature.md": {
+          "source": "C-151",
+          "instant": "2026-11-28T00:15:20.813363+00:00",
+          "sha256": "bfe77239d024fb31c647760e6b6302aa7f6a22d4ab45ef9742df717ff202952a"
+        },
+        "fiches/2026-11-28-solde-du-passage-au-rayon-prescrit.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T11:24:29.309388+01:00",
+          "sha256": "8a9355ea84c731d8c77b4d19d0432beb2a9d771a45339c3d2f24948c106976fc"
+        },
+        "fiches/2026-11-28-solveur-quotas-et-branchements.md": {
+          "source": "C-207",
+          "instant": "2026-11-28T01:16:42.082469+00:00",
+          "sha256": "fc8e982ef6424c953c3ed501718343552b223231bbceadfdbec0fa090ddad126"
+        },
+        "fiches/2026-11-28-un-fil-du-compteur-sert-au-decor.md": {
+          "source": "C-159",
+          "instant": "2026-11-28T00:22:09.857480+00:00",
+          "sha256": "398359a2fb25b815eca7c732a771f08caed8753f8d97ecde1df7f5e5dfc93ca7"
+        },
+        "fiches/21-benchmark-certificats.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T21:31:41.978786+01:00",
+          "sha256": "323f4647b4db7ef3c88e189950269d18e1d9e988d393f4ab06a44c3f97b4aaab"
+        },
+        "fiches/22-fusion-clauses-parites.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T21:52:50.078486+01:00",
+          "sha256": "5244f63b654132119533ee12973b92d6768172ee83460862d4451d103c29725f"
+        },
+        "fiches/23-largeur-clique-privee.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:07:28.296129+01:00",
+          "sha256": "23930974fb438620fcce7456a9347e8f523e76b6d8454b527b6fcaa14440df75"
+        },
+        "fiches/24-comptage-clique-privee.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:06:52.105986+01:00",
+          "sha256": "df67bdf0bc05e0837d6b30164934063abb52bb0aee245b733b5a1d408e3b3b3b"
+        },
+        "fiches/25-promesse-magnification.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:57:11.613419+01:00",
+          "sha256": "68d1b7149ecb36b81731b50a294218cf547511afb775c0d03983a24a48c1da11"
+        },
+        "fiches/26-recurrence-tests-et-largeur.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:07:36.530192+01:00",
+          "sha256": "602eb79414bea8681c12de0dc8304db2de2beda129ae706c3c0c177961b8132d"
+        },
+        "fiches/27-gap-mcsp-portes-non-affines.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:21:49.331728+01:00",
+          "sha256": "6a891f4169611cfeb66b896793536608d2a6cc5570cc157c1f68bf5fd1b48c44"
+        },
+        "fiches/28-supports-sat-par-resolution.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:57:11.634915+01:00",
+          "sha256": "3de86975d3cb90094975ef3ba2284a7e3d6165f1323394a339bf12de1f04725a"
+        },
+        "fiches/29-fusion-projection-diagrammes-sat.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:22:35.043498+01:00",
+          "sha256": "e1d870ea14f0ddae5c9e7cfea005320ec9cecd561f5e47de7425546da1fe744b"
+        },
+        "fiches/30-certificats-affines-gap-mcsp.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:25:33.013413+01:00",
+          "sha256": "3b8ba5ce79b873f80e7fb151874e242cfaa54d868f19a6fa4ae62b19abe81550"
+        },
+        "fiches/31-partage-certificats-gap-mcsp.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:25:33.034252+01:00",
+          "sha256": "45f850638e4500730f3db736e60b274b5ab76aef3adafe890c70284a95d354e2"
+        },
+        "fiches/32-choisir-arbre-et-supports.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:42:07.274359+01:00",
+          "sha256": "1b6e05070e01d5771e60ba347045fb0969f893d9e4dbe5734777b13e1233d3f7"
+        },
+        "fiches/33-partitions-affines-tables-oui.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:44:58.187612+01:00",
+          "sha256": "fe635c6a6b922670f4cbfd887685d0d6352f60bdee6f6e52f032054ee8e8ec9b"
+        },
+        "fiches/34-gain-partage-simplexe-gap-mcsp.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:44:58.162833+01:00",
+          "sha256": "a4b7763a861365884fe9fae952e5991f056cd15dca4f3c5a2674fcb447ba9a51"
+        },
+        "fiches/35-compression-non-constante-aux-fusions.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T22:54:42.981941+01:00",
+          "sha256": "27144d433e3c3c7958ddc405848856f986d700c57596cdacdc557f6552503b7a"
+        },
+        "fiches/36-distinction-tables-masquees-gap-mcsp.md": {
+          "source": "C-070",
+          "instant": "2026-11-27T21:52:17.058931+00:00",
+          "sha256": "4a308d41cdadee397f57aeb3080eac6da3d1bf684766ae1082568e01422bac83"
+        },
+        "fiches/38-quotient-et-tests-tables-masquees.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T23:05:31.924883+01:00",
+          "sha256": "68032aecf6a489ad25ca6ec25d467d768567acfd53cff80f0baab451cf7708ee"
+        },
+        "fiches/39-detection-parite-masquee.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T23:12:00.201457+01:00",
+          "sha256": "c7cb0f11d93bdc958692257946f2ae7d784b57ce0099b9b9c9b8fc6c6625f9f6"
+        },
+        "fiches/40-masque-quadratique-du-quotient-affine.md": {
+          "source": "C-095",
+          "instant": "2026-11-27T22:39:35.552084+00:00",
+          "sha256": "0ad879fc7904229a65185ed943af6f6b2bde34e1f39a9304a36f8c1c73ec1ace"
+        },
+        "fiches/41-substituer-les-copies-avant-parite.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T23:33:44.899156+01:00",
+          "sha256": "60701fc70add2cdc5d26dfbd46dc8accc1c9254ceaf762187edeacae6827b3fc"
+        },
+        "fiches/42-deux-avantages-au-meme-n.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T23:39:37.484661+01:00",
+          "sha256": "9f67b4df6cc28ee98291df996c3a1b5a336311964cc551482cccddfdb315f3aa"
+        },
+        "fiches/43-cristallographie-tomographie-et-sat.md": {
+          "source": "C-136",
+          "instant": "2026-11-27T23:16:19.217765+00:00",
+          "sha256": "93e185d866069cbbb07e642e6704063b09bea114b40758f31b8b8e966ccf02f9"
+        },
+        "fiches/44-tomographie-parite-et-mot-manquant.md": {
+          "source": "C-140",
+          "instant": "2026-11-27T23:39:08.894456+00:00",
+          "sha256": "23e268560f8c44d21789826460304f21e679806e9840aac41e8d6bce705d2c74"
+        },
+        "fiches/45-reperer-le-bloc-cache.md": {
+          "source": "C-142",
+          "instant": "2026-11-27T23:59:54.147118+00:00",
+          "sha256": "2c42e4a2d29b2006aa393a0a764c1b208572388eb18a55fcc5e2fda031dbec49"
+        },
+        "fiches/45ck-p-np-research/README.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-27T21:45:47.441067+01:00",
+          "sha256": "7d4e177407ca514564b1e6d65227d4a766c16f014e194d964fe2ac0040e8eafb"
+        },
+        "fiches/46-recabler-le-compteur-de-parite.md": {
+          "source": "C-143",
+          "instant": "2026-11-28T00:05:40.396823+00:00",
+          "sha256": "e4ccb76106e0de9d8547de7548888ba0de0a84bf7be0eff83409978a13df5245"
+        },
+        "fiches/47-localiser-le-compteur-par-ses-quatre-fils.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T01:40:41.925783+01:00",
+          "sha256": "8384e6bb28c75a40b3a1de279cc33d793428b2f455b4c34c860680b7a1e40ebb"
+        },
+        "fiches/48-masses-des-profils-quadratiques-cubiques.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:56:18.293160+01:00",
+          "sha256": "3ccdc8373ead4ee3315a83e30265fab46d48b65149f30937198dc705d858030f"
+        },
+        "fiches/49-parite-par-groupes-de-portes.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T01:40:41.861173+01:00",
+          "sha256": "ede5f386739d719ce355c4e91a51f3f01fc77cbc68bf29424e89e48b258fd630"
+        },
+        "fiches/50-effectifs-et-frequences-des-profils.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T01:30:03.052006+01:00",
+          "sha256": "50dcb73233fcd76121cb125908cb53e1a66e2444d869fa7270f5ad2119de6cc3"
+        },
+        "fiches/52-collisions-du-profil-cubique.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:56:18.321141+01:00",
+          "sha256": "b3f51996fa4a335def2d71bf1376159c228a129ae0acda6ca7f40c795e488d5c"
+        },
+        "fiches/53-autarcies-privees-et-parite.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:05:47.451596+01:00",
+          "sha256": "be045d9951aff430cb9594f9f09d63f4e72c7a8d4d206e8095d13c693daba3b0"
+        },
+        "fiches/54-loi-du-poids-cubique-dans-la-boule.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T01:53:15.184652+01:00",
+          "sha256": "77fcd2c4565b274a48665070581df82045fbb949e9c4ef64d3178cb7a3d8d243"
+        },
+        "fiches/55-masquer-les-binaires-du-tore.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:19:51.763610+01:00",
+          "sha256": "8066c1e90c0729b7ed707e263136fe23548aca0c7d303e3c4926c1154572d527"
+        },
+        "fiches/56-autarcie-du-tore-sous-clauses-impliquees.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T02:58:28.871567+01:00",
+          "sha256": "89fb899670cdbf68b427d24e2f362a6b19530b12cb980841828d7373e41bbe4f"
+        },
+        "fiches/57-sondes-binaires-et-gardes-fraiches.md": {
+          "source": "copie de sauvegarde, mtime conservé",
+          "instant": "2026-11-28T11:13:17.008502+01:00",
+          "sha256": "1a9a71ba0087d64fc2827ae2810e678ce2ea6acb5af3e472f55879820656951f"
+        },
+        "fiches/DominicBreuker-p_versus_np/README.md": {
+          "source": "C-011",
+          "instant": "2026-11-27T21:01:43.495968+00:00",
+          "sha256": "afe2dbabeee4fe44f994774b2bede7c609cd1145d5b540422085846fbb74d1a4"
+        },
+        "fiches/khanukov-p-np2/README.md": {
+          "source": "C-010",
+          "instant": "2026-11-27T21:01:43.414325+00:00",
+          "sha256": "33c146c38b8dd071ecc50a36c22fcf3fb9fbb40d481567fbd50c18067c7dedf4"
+        }
+      },
+      "questions": {
+        "comparateurs": "Plusieurs mots seront imposés aux entrées du même fichier de clauses. Comment savoir, pour chacun, si les variables restantes peuvent prendre des valeurs compatibles, et quel travail peut-on éviter de répéter quand le fichier arrive sans indication sur les variables privées ?"
+      },
+      "classements": {
+        "comparateurs": {
+          "sens": [],
+          "mots": [],
+          "vecteurs": [
+            [
+              "53-autarcies-privees-et-parite",
+              0.618897
+            ],
+            [
+              "45-reperer-le-bloc-cache",
+              0.613983
+            ],
+            [
+              "45ck-p-np-research/README",
+              0.610597
+            ],
+            [
+              "32-choisir-arbre-et-supports",
+              0.609747
+            ],
+            [
+              "2026-11-28-garantie-decoupage-et-quota",
+              0.602314
+            ],
+            [
+              "41-substituer-les-copies-avant-parite",
+              0.5919
+            ],
+            [
+              "2026-11-28-un-fil-du-compteur-sert-au-decor",
+              0.591872
+            ],
+            [
+              "17-clauses-mixtes",
+              0.591017
+            ],
+            [
+              "39-detection-parite-masquee",
+              0.58769
+            ],
+            [
+              "35-compression-non-constante-aux-fusions",
+              0.585036
+            ],
+            [
+              "49-parite-par-groupes-de-portes",
+              0.577675
+            ],
+            [
+              "44-tomographie-parite-et-mot-manquant",
+              0.577353
+            ],
+            [
+              "24-comptage-clique-privee",
+              0.573875
+            ],
+            [
+              "22-fusion-clauses-parites",
+              0.572899
+            ],
+            [
+              "2026-11-28-parite-deux-clauses-impliquees",
+              0.568485
+            ],
+            [
+              "56-autarcie-du-tore-sous-clauses-impliquees",
+              0.567967
+            ],
+            [
+              "19-comptage-structure",
+              0.562506
+            ],
+            [
+              "2026-11-28-regles-ternaires-dans-la-nature",
+              0.560186
+            ],
+            [
+              "2026-11-28-deux-voisins-apres-coupure",
+              0.550447
+            ],
+            [
+              "2026-11-28-plusieurs-fils-du-compteur",
+              0.543164
+            ],
+            [
+              "21-benchmark-certificats",
+              0.54106
+            ],
+            [
+              "14-limites-compression",
+              0.540673
+            ],
+            [
+              "47-localiser-le-compteur-par-ses-quatre-fils",
+              0.538547
+            ],
+            [
+              "52-collisions-du-profil-cubique",
+              0.53432
+            ],
+            [
+              "23-largeur-clique-privee",
+              0.531523
+            ],
+            [
+              "2026-11-28-cercle-cache-et-regles-transversales",
+              0.531306
+            ],
+            [
+              "43-cristallographie-tomographie-et-sat",
+              0.527088
+            ],
+            [
+              "15-controles-representation",
+              0.526263
+            ],
+            [
+              "46-recabler-le-compteur-de-parite",
+              0.524448
+            ],
+            [
+              "2026-11-28-solveur-quotas-et-branchements",
+              0.521779
+            ],
+            [
+              "2026-11-28-deux-lampes-equilibrees",
+              0.521726
+            ],
+            [
+              "2026-11-28-biais-cubique-et-paires",
+              0.521364
+            ],
+            [
+              "20-recette-laboratoire",
+              0.516841
+            ],
+            [
+              "26-recurrence-tests-et-largeur",
+              0.5168
+            ],
+            [
+              "11-sat-sous-exponentiel",
+              0.515228
+            ],
+            [
+              "16-coupures-affines",
+              0.5121
+            ],
+            [
+              "khanukov-p-np2/README",
+              0.511712
+            ],
+            [
+              "50-effectifs-et-frequences-des-profils",
+              0.510894
+            ],
+            [
+              "55-masquer-les-binaires-du-tore",
+              0.509086
+            ],
+            [
+              "57-sondes-binaires-et-gardes-fraiches",
+              0.508898
+            ],
+            [
+              "33-partitions-affines-tables-oui",
+              0.507735
+            ],
+            [
+              "DominicBreuker-p_versus_np/README",
+              0.507226
+            ],
+            [
+              "28-supports-sat-par-resolution",
+              0.505201
+            ],
+            [
+              "10-parites",
+              0.503324
+            ],
+            [
+              "03-preuves-naturelles",
+              0.498924
+            ],
+            [
+              "36-distinction-tables-masquees-gap-mcsp",
+              0.493594
+            ],
+            [
+              "2026-11-28-orientations-49-50",
+              0.492438
+            ],
+            [
+              "05-circuits",
+              0.492153
+            ],
+            [
+              "29-fusion-projection-diagrammes-sat",
+              0.489885
+            ],
+            [
+              "2026-11-28-solde-du-passage-au-rayon-prescrit",
+              0.486811
+            ],
+            [
+              "34-gain-partage-simplexe-gap-mcsp",
+              0.486604
+            ],
+            [
+              "12-vp-vnp",
+              0.485906
+            ],
+            [
+              "54-loi-du-poids-cubique-dans-la-boule",
+              0.485178
+            ],
+            [
+              "2026-11-28-autarcies-par-occurrences-binaires",
+              0.484991
+            ],
+            [
+              "27-gap-mcsp-portes-non-affines",
+              0.484667
+            ],
+            [
+              "08-comptage-bornes",
+              0.48313
+            ],
+            [
+              "2026-11-28-masse-des-sources-a-controles-multiples",
+              0.481143
+            ],
+            [
+              "2026-11-28-couplage-par-masques-cubiques",
+              0.479985
+            ],
+            [
+              "48-masses-des-profils-quadratiques-cubiques",
+              0.479247
+            ],
+            [
+              "01-probleme",
+              0.476912
+            ],
+            [
+              "2026-11-28-masse-relative-et-somme-signee",
+              0.473505
+            ],
+            [
+              "2026-11-28-glace-fleche-forcee",
+              0.465138
+            ],
+            [
+              "09-complexite-preuves",
+              0.465034
+            ],
+            [
+              "04-algebrisation",
+              0.463222
+            ],
+            [
+              "18-audit-formel",
+              0.46142
+            ],
+            [
+              "02-relativisation",
+              0.455472
+            ],
+            [
+              "13-decouverte-ia",
+              0.453511
+            ],
+            [
+              "30-certificats-affines-gap-mcsp",
+              0.452515
+            ],
+            [
+              "2026-11-28-glace-quatrieme-coupe",
+              0.45213
+            ],
+            [
+              "06-williams",
+              0.448286
+            ],
+            [
+              "42-deux-avantages-au-meme-n",
+              0.4451
+            ],
+            [
+              "07-magnification",
+              0.443174
+            ],
+            [
+              "40-masque-quadratique-du-quotient-affine",
+              0.441557
+            ],
+            [
+              "38-quotient-et-tests-tables-masquees",
+              0.431159
+            ],
+            [
+              "31-partage-certificats-gap-mcsp",
+              0.430208
+            ],
+            [
+              "2026-11-28-glace-huit-lectures-toutes-periodes",
+              0.429779
+            ],
+            [
+              "2026-11-28-glace-apres-propagation",
+              0.410298
+            ],
+            [
+              "25-promesse-magnification",
+              0.409032
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+75 lignes ; énoncés numérotés couverts 46/46
+ligne 37 ([paramétrage par la racine carrée du temps rétrograde]) : type « transformation » hors liste

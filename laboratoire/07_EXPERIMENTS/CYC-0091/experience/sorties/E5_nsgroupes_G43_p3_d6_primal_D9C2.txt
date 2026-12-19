@@ -1,0 +1,32 @@
+G_{4,3} : 37 sommets ; p=3 ; |G_V|=18 |G_C|=2 |H|=36 ; mode=primal ; p divise |H| : seul OUI est sûr
+d=1 : colonnes=11 (niveau d : 10), lignes ajoutées=37, rang=5, réfutation=non  [0.0 s]
+d=2 : colonnes=235 (niveau d : 224), lignes ajoutées=360, rang=139, réfutation=non  [0.0 s]
+d=3 : colonnes=5885 (niveau d : 5650), lignes ajoutées=7840, rang=4375, réfutation=non  [0.0 s]
+d=4 : colonnes=127215 (niveau d : 121330), lignes ajoutées=192100, rang=108343, réfutation=non  [0.4 s]
+d=5 : colonnes=2161783 (niveau d : 2034568), lignes ajoutées=4003890, rang=1993587, réfutation=non  [11.9 s]
+d=6 : 65106176 équations réparties par support [28.7 s]
+   ... 20000 groupes, rang global 2028167, rang local 3029676 [62.8 s]
+   ... 40000 groupes, rang global 2035565, rang local 7449003 [129.0 s]
+   ... 60000 groupes, rang global 2048061, rang local 11853518 [236.1 s]
+   ... 80000 groupes, rang global 2065667, rang local 15556380 [357.3 s]
+   ... 100000 groupes, rang global 2078038, rang local 19992096 [696.8 s]
+   ... 120000 groupes, rang global 2094196, rang local 24064192 [1172.9 s]
+d=6 : colonnes de niveau d=26815071 (somme sur 130082 groupes), lignes=65106176, rang=27889927 (global 2103830 + local 25786097), réfutation=non  [1985.9 s]
+     1986.33 real      1557.37 user        51.32 sys
+          1156661248  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2409302  page reclaims
+                  51  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   1  signals received
+              159019  voluntary context switches
+             6689022  involuntary context switches
+            13680597  instructions retired
+            10027231  cycles elapsed
+             1147144  peak memory footprint

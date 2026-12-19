@@ -1,0 +1,62 @@
+=== fiches/openai-math-067/README.md
+
+- **Fournit** — objet : variété projective complexe de dimension six ; propriété : elle est isomorphe à un espace homogène rationnel $G/P$, où $G$ est un groupe algébrique complexe connexe semi-simple et $P$ un sous-groupe parabolique ; cadre : variété lisse et connexe dont le fibré anticanonique est ample et le fibré tangent est nef ; MSC : 14J — ancrage : « La conclusion est un isomorphisme avec un espace homogène rationnel $G/P$, où $G$ est un groupe algébrique complexe connexe semi-simple et $P$ un sous-groupe parabolique. »
+
+=== fiches/openai-math-068/README.md
+
+- **Fournit** — objet : fibré anticanonique $L=\det T_X$ ; propriété : une puissance tensorielle entière positive de $L$ possède une section globale non nulle ; cadre : variété complexe projective lisse et connexe de dimension quelconque, avec une métrique hermitienne lisse à courbure semi-positive sur $L$ ; MSC : 14C — ancrage : « Pour toute variété complexe projective, lisse et connexe dont \(L\) admet une métrique hermitienne lisse à courbure semi-positive, il existe \(m>0\) entier tel que \(H^0(X,L^{\otimes m})\ne0\). »
+- **Manque** — objet : comptage par inclusion-exclusion sur les faces interdites du cube binaire ; propriété : démontrer une diminution, dans le pire cas, du nombre de faces distinctes à traiter ou du temps de calcul de leurs coefficients signés ; cadre : cercle de $n\ge5$ lampes sans triplet consécutif monochrome, avec une liste explicite de clauses signées sur trois lampes distinctes ; MSC : 68Q — ancrage : « Une diminution du nombre maximal de faces ou du temps de calcul sur les entrées générales reste à établir. »
+
+=== fiches/openai-math-069/README.md
+
+- **Fournit** — objet : moyenne du caractère de parité d’un support $S$ sur le groupe des masques affines ; propriété : elle vaut un si $|S|$ est pair et si la somme des adresses de $S$ est nulle modulo deux coordonnée par coordonnée, et zéro dans tous les autres cas ; cadre : $S\subseteq\mathbf F_2^n$ et masque $h(x)=d+a\cdot x$ choisi uniformément parmi les fonctions affines à valeurs dans $\mathbf F_2$ ; MSC : 43A — ancrage : « Elle vaut un exactement lorsque $|S|$ est pair et que la somme binaire des adresses de $S$ est nulle. »
+
+=== fiches/openai-math-071/README.md
+
+- **Fournit** — objet : probabilité de collision de deux profils de coefficients cubiques ; propriété : elle appartient à l’intervalle $[a+r^2/q,\,a+r^2]$, qui donne la valeur exacte dès que $q=1$ ; cadre : deux tirages indépendants et uniformes parmi les fonctions booléennes distinctes à budget de portes fixé, où $a$ est la somme des carrés des probabilités connues et $r$ la masse totale des $q>0$ mots restants ; MSC : 60C — ancrage : « Si a est la somme des carrés des masses connues et r la masse répartie sur q mots inconnus, la collision est comprise entre a+r²/q et a+r². »
+
+=== fiches/openai-math-072/README.md
+
+- **Fournit** — objet : spectre universel des moyennes intégrales de la dérivée à la puissance $-1$ ; propriété : l’exposant de croissance $B_S(-1)$ de la moyenne de $1/|f'|$ est strictement inférieur à $1/4$ ; cadre : moyennes sur les cercles de rayon $r$ tendant vers un, pour les fonctions holomorphes injectives du disque unité normalisées par $f(0)=0$ et $f'(0)=1$ ; MSC : 30C — ancrage : « À la puissance moins un, l’exposant de croissance est strictement inférieur à un quart pour toute la classe des applications holomorphes injectives normalisées. »
+- **Manque** — objet : spectre universel $B_S(t)$ des moyennes intégrales de la dérivée ; propriété : donner un minorant explicite strictement positif de $1/4-B_S(-1)$ et déterminer la valeur de $B_S(1)$ ; cadre : classe des fonctions holomorphes injectives du disque unité normalisées par $f(0)=0$ et $f'(0)=1$ ; MSC : 30C — ancrage : « La preuve ne chiffre pas l’écart et laisse ouverte la valeur en $+1$. »
+
+=== fiches/openai-math-073/README.md
+
+- **Fournit** — objet : ensemble des distances $\Delta(E)=\{\lVert x-y\rVert\mid x,y\in E\}$ ; propriété : sa longueur est strictement positive ; cadre : compact $E\subset\mathbb R^d$ avec $d\ge2$ et $\dim_H E>d/2$, les deux points variant librement dans $E$ ; MSC : 28A — ancrage : « Il donne une longueur positive à l’ensemble des distances d’un compact de dimension supérieure à la moitié de la dimension ambiante. »
+
+=== fiches/openai-math-074/README.md
+
+- **Fournit** — objet : nombre de mots cycliques violant au moins une clause supplémentaire ; propriété : il est au moins égal à $\lceil I^2/J\rceil$, où $I=\sum_w d(w)$ et $J=\sum_w d(w)^2$ se calculent à partir des effectifs des violations simples et doubles ; cadre : mots binaires $w$ de longueur $n\ge5$ sans trois bits consécutifs égaux sur le cercle, $d(w)$ comptant les clauses supplémentaires violées et $I>0$ ; MSC : 05A — ancrage : « Si $I=\sum_w d(w)>0$ et $J=\sum_w d(w)^2$, le nombre de mots couverts est au moins $I^2/J$ »
+
+=== fiches/openai-math-075/README.md
+
+- **Fournit** — objet : probabilité de collision de deux profils cubiques binaires ; propriété : $2^k\Pr(Y=Y')-1$ est égal à la somme des carrés des biais $\mathbb E[(-1)^{s\cdot Y}]$ sur les caractères non constants $s\ne0$ ; cadre : profils $Y,Y'\in\mathbf F_2^k$ issus de deux tirages indépendants et uniformes parmi les fonctions booléennes distinctes réalisables au budget de portes fixé ; MSC : 43A — ancrage : « Par indépendance, la collision est la moyenne des carrés des biais des caractères du profil. »
+- **Manque** — objet : somme des carrés des biais des parités non constantes du profil cubique ; propriété : établir qu’elle est au plus égale à $1/16$ pour des longueurs $n$ arbitrairement grandes, pour chaque couple fixé $c\ge1$ et $0<\beta\le1/4$ ; cadre : profil de $k=\lfloor(n-2)/2\rfloor$ coefficients sous la loi uniforme des fonctions distinctes réalisables avec au plus $m=\lfloor 2^{\beta n}/(cn)\rfloor-n-1$ portes binaires, avec $m\ge n$ ; MSC : 68Q — ancrage : « Il faut majorer la somme des carrés des biais sous la loi des fonctions distinctes de taille de circuit bornée aux longueurs prescrites. »
+
+=== fiches/openai-math-076/README.md
+
+- **Fournit** — objet : polynôme $P_A(z)=\sum_{j=0}^{N-1}a_jz^j$ à coefficients $a_j\in\{-1,1\}$ ; propriété : on peut choisir les signes pour que $(1-\varepsilon)\sqrt N\le |P_A(z)|\le(1+\varepsilon)\sqrt N$ simultanément en tout point du cercle unité ; cadre : pour chaque $0<\varepsilon<1$ et toute longueur entière $N$ suffisamment grande en fonction de $\varepsilon$, avec un choix de signes propre à chaque longueur ; MSC : 30C — ancrage : « Pour tout $0<\varepsilon<1$, il existe $N_0$ tel que, pour **chaque** entier $N\ge N_0$, des signes donnent $(1-\varepsilon)\sqrt N\le|P_A(z)|\le(1+\varepsilon)\sqrt N$ pour **tout** $|z|=1$, y compris $z=\pm1$. »
+
+=== fiches/openai-math-077/README.md
+
+- **Fournit** — objet : opérateur d’extension $E_\Sigma$ des amplitudes portées par une surface $\Sigma$ ; propriété : il est borné de $L^p(\Sigma)$ dans $L^p(\mathbb R^3)$ pour chaque $3<p<\infty$, avec une constante dépendant seulement de $\Sigma$ et de $p$ ; cadre : surface compacte lisse de $\mathbb R^3$, éventuellement à bord lisse, dont la seconde forme fondamentale est définie en tout point ; MSC : 42B — ancrage : « Pour chaque $3<p<\infty$, une constante finie $C_{\Sigma,p}$ convient à toutes les données complexes $f\in L^p(\Sigma)$ dans l’inégalité $\|E_\Sigma f\|_{L^p(\mathbb R^3)}\le C_{\Sigma,p}\|f\|_{L^p(\Sigma)}$. »
+
+=== fiches/openai-math-078/README.md
+
+- **Fournit** — objet : fibre des affectations satisfaisantes d’une formule à bord fixé ; propriété : la restriction au bloc et à son contexte met cette fibre en bijection avec le produit des deux ensembles de prolongements satisfaisants ; cadre : clauses réparties entre le bloc et le contexte, affectation commune fixée sur les ports et tous les états partagés, variables privées disjointes ; MSC : 68Q — ancrage : « Tout choix d’un témoin de chaque côté se recolle en une affectation globale. »
+
+=== fiches/openai-math-079/README.md
+
+- **Fournit** — objet : évolution de la demi-onde en dimension trois ; propriété : sa norme $L^3$ en espace et en temps est majorée par $C_\varepsilon\|(1-\Delta)^{\varepsilon/2}f\|_{L^3(\mathbb R^3)}$ pour tout $\varepsilon>0$ ; cadre : donnée initiale $f$ lisse à décroissance rapide sur $\mathbb R^3$, temps dans $[1,2]$ et constante indépendante de $f$ ; MSC : 35L — ancrage : « En dimension trois, à l’exposant trois, toute perte de régularité strictement positive suffit. »
+
+=== fiches/openai-math-080/README.md
+
+- **Fournit** — objet : excès normalisé de collision $X=2^k\Pr(Y=Y')-1$ d’un profil cubique ; propriété : le bilan quadratique sur l’arbre des préfixes donne $X\ge k(1-2q)^2$, où $q$ est la probabilité qu’un coefficient vaille un ; cadre : deux fonctions tirées indépendamment et uniformément parmi les fonctions booléennes distinctes calculables au budget de portes fixé, les $k$ coefficients ayant la même loi par permutation des variables ; MSC : 60C — ancrage : « Pour k coordonnées de même loi et une probabilité q de valoir un, on obtient X au moins égal à k(1−2q)². »
+
+=== fiches/openai-math-081/README.md
+
+- **Fournit** — objet : différence symétrique entre le support projeté $R$ des solutions et le support attendu $T$ d’une parité gardée ; propriété : si $|T\mathbin{\triangle}R|=1$ et $|T|-|R|=1$, il manque exactement un mot de $T$, que l’on localise en suivant le seul préfixe enfant où subsiste un désaccord ; cadre : mots visibles distincts, avec les effectifs de $T$, de $R$ et de leur intersection disponibles sur chaque préfixe ; MSC : 05A — ancrage : « Avec un désaccord unique, on descend dans le préfixe enfant où ce nombre reste un. »
+
+=== fiches/openai-math-082/README.md
+
+- **Fournit** — objet : projection existentielle $E$ des affectations satisfaisantes d’un bloc de clauses sur trois ports binaires ; propriété : la différence $D(E)$ entre le nombre de mots pairs et le nombre de mots impairs vaut $4$ exactement pour la classe paire entière et $-4$ exactement pour la classe impaire entière ; cadre : chaque mot des trois ports est compté une seule fois dès qu’il admet au moins un prolongement aux variables privées ; MSC : 05A — ancrage : « Ainsi $D(E)=4$ exige les quatre pairs et aucun impair, tandis que $D(E)=-4$ exige les quatre impairs et aucun pair. »

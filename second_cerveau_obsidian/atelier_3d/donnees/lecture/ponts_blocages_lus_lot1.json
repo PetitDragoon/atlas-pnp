@@ -1,0 +1,62 @@
+[
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee.md",
+  "note": "1 - Fiches de fond/03-preuves-naturelles.md",
+  "verdict": "fort",
+  "phrase": "Le critère bloqué affirme que des tables faciles masquées ressemblent à des tables au hasard pour tout petit test : c'est un énoncé de pseudo-aléa, celui que la barrière des preuves naturelles relie aux générateurs difficiles à distinguer. Hypothèse : cette grille dirait sous quelle hypothèse le critère est plausible aux grandes longueurs, et si le défaut à 49 tient au régime dégénéré où le nombre de portes égale le nombre d'entrées."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee.md",
+  "note": "1 - Fiches de fond/21-benchmark-certificats.md",
+  "verdict": "faible",
+  "phrase": "Rapprochement de vocabulaire (verdict juste, certificat faux). La fiche porte sur la notation d'épreuves finies, pas sur le passage d'une taille calculée aux grandes tailles."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-critere-faux-a-la-seule-longueur-calculee.md",
+  "note": "3 - Veille OpenAI Math/openai-math-140.md",
+  "verdict": "faible",
+  "phrase": "La note est déjà rattachée par le laboratoire aux collisions de CYC-0017, dans la même série. Elle n'éclaire pas le sort du critère au-delà de 49."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-plafond-sous-le-seuil-de-magnification.md",
+  "note": "2 - Constatations du laboratoire/2026-11-28-deux-voisins-apres-coupure.md",
+  "verdict": "faible",
+  "phrase": "Rapprochement de vocabulaire (budget dépassé, seuil). La fiche décrit un algorithme SAT sur une classe reconnue, sans rapport avec un amplificateur de bornes."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-plafond-sous-le-seuil-de-magnification.md",
+  "note": "3 - Veille OpenAI Math/openai-math-146.md",
+  "verdict": "faible",
+  "phrase": "Le mot commun est « amplifier ». Le manuscrit borne la probabilité qu'une composition annule presque toute une croissance ; il ne dit rien d'un écart entre une borne obtenue et un seuil exigé."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-plafond-sous-le-seuil-de-magnification.md",
+  "note": "1 - Fiches de fond/04-algebrisation.md",
+  "verdict": "faible",
+  "phrase": "Les deux fiches parlent de limites de méthode, mais la barrière qui s'applique au plafond est celle de localité (fiche 7), pas l'algébrisation."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-somme-signee-sans-annulation.md",
+  "note": "3 - Veille OpenAI Math/openai-math-116.md",
+  "verdict": "faible",
+  "phrase": "La note certifie qu'une différence est exactement nulle par une évaluation. Le blocage demande de borner une différence de comptes qui n'est pas nulle ; le test d'identité ne s'y transporte pas tel quel."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-somme-signee-sans-annulation.md",
+  "note": "3 - Veille OpenAI Math/openai-math-122.md",
+  "verdict": "faible",
+  "phrase": "Reconstruction d'un mot à partir de copies incomplètes : aucun mécanisme d'annulation de signes."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-somme-signee-sans-annulation.md",
+  "note": "3 - Veille OpenAI Math/openai-math-284.md",
+  "verdict": "faible",
+  "phrase": "Complexité en requêtes classique et quantique : aucun mécanisme d'annulation de signes."
+ },
+ {
+  "blocage": "2 - Constatations du laboratoire/2026-11-28-blocage-somme-signee-sans-annulation.md",
+  "note": "3 - Veille OpenAI Math/openai-math-097.md",
+  "verdict": "evident",
+  "phrase": "Pont déjà instruit par le laboratoire pour CYC-0039, avec un verdict négatif : les théorèmes de réarrangement choisissent les signes ou l'ordre, alors que les signes des scores de circuits sont imposés. La voie de la discrépance par choix de signes est donc fermée pour ce blocage."
+ }
+]

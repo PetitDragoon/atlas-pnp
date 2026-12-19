@@ -1,0 +1,61 @@
+{
+  "blocage": "8-point d'appui",
+  "verdicts": [
+    {
+      "code": "X049",
+      "verdict": "faible",
+      "raison": "Distinguer deux restrictions par une affectation commune des variables restantes ne fournit ni sélection de coordonnées compatible avec les mineurs ni borne d’influence après identification.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X050",
+      "verdict": "attendu",
+      "raison": "L’obstruction éclaire la difficulté d’une sélection stable par permutations, mais ne conclut ni à la dureté ni à un algorithme. Son hypothèse de symétrie à toute arité échoue ici dès l’arité deux, car 01 et 10 sont à la fois permutés et complémentaires, ce qui impose des sorties égales par symétrie et opposées par pliage.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X051",
+      "verdict": "fort",
+      "raison": "Le critère ramène la NP-dureté à une intersection entre deux sélections dans chaque chaîne de mineurs. Les coordonnées sélectionnées peuvent satisfaire cette condition même si leur affectation ne fixe pas la valeur du vote.",
+      "traduction": "À chaque polymorphisme plié et idempotent f de (A, OU₅), d’arité L, on associe un ensemble non vide S(f) ⊆ {1,…,L}. Si g est le mineur défini par g(x) = f(x_{π(1)},…,x_{π(L)}), alors π(S(f)) est l’image de la sélection de f parmi les positions de g.",
+      "reste": "Montrer qu’il existe des constantes b et ℓ et un tel choix S avec |S(f)| ≤ b pour tout f, de sorte que toute chaîne f₀ → ⋯ → f_ℓ contienne deux indices i < j tels que πᵢⱼ(S(fᵢ)) ∩ S(fⱼ) ≠ ∅, où πᵢⱼ est la composée des applications de positions de i à j."
+    },
+    {
+      "code": "X052",
+      "verdict": "faible",
+      "raison": "L’exemple établit la tractabilité d’une promesse ternaire précise. Sa ligne ne donne ni réduction de (A, OU₅) à cette promesse ni propriété des votes qui permettrait de transférer l’algorithme.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X053",
+      "verdict": "attendu",
+      "raison": "Fixer toutes les coordonnées essentielles détermine la sortie. Une borne uniforme sur leur nombre donnerait donc déjà le certificat borné initial et ne couvrirait pas une famille de votes dont la taille minimale de certificat croît avec l’arité.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X054",
+      "verdict": "faible",
+      "raison": "La région sans zéro de la fonction zêta ne donne aucune propriété des polymorphismes booléens ou de leurs mineurs.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X055",
+      "verdict": "attendu",
+      "raison": "Le théorème PCP fournit un point de départ classique pour une réduction de dureté. Il manque une réduction qui transforme son écart de satisfaction en la promesse précise (A, OU₅).",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X056",
+      "verdict": "faible",
+      "raison": "L’involution de Fricke agit sur des formes modulaires. La ligne ne relie cette action à aucune identification de variables booléennes.",
+      "traduction": "",
+      "reste": ""
+    }
+  ]
+}

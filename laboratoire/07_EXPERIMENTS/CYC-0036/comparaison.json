@@ -1,0 +1,808 @@
+[
+  {
+    "n": 3,
+    "k": 3,
+    "graine": null,
+    "oui": 4,
+    "non": 4,
+    "sha256": "2f21bebfec3f9fd18132013fc3b6ac98c4baf0c489e8cf70e328d16f52a66a19",
+    "occurrences": 25,
+    "remplacees": 13,
+    "residuelles": 14,
+    "ports": [
+      1,
+      2,
+      3
+    ],
+    "interface": [
+      1,
+      2,
+      3
+    ],
+    "support": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "relation": [
+      [
+        1,
+        2,
+        -3
+      ],
+      [
+        1,
+        -2,
+        3
+      ]
+    ],
+    "huit": {
+      "resolutions": 8,
+      "occurrences_lues": 104,
+      "visites_dfs": 304
+    },
+    "tomographie": {
+      "tranches": 2,
+      "garde": 1,
+      "occurrences_tranches": 26,
+      "implications": 46,
+      "visites_dfs": 92
+    }
+  },
+  {
+    "n": 3,
+    "k": 3,
+    "graine": 3601,
+    "oui": 4,
+    "non": 4,
+    "sha256": "aa572f1b5555232567fed715f9e39b10195294cdc376fd043f9ed8e8dcb38890",
+    "occurrences": 25,
+    "remplacees": 13,
+    "residuelles": 14,
+    "ports": [
+      9,
+      3,
+      6
+    ],
+    "interface": [
+      9,
+      3,
+      6
+    ],
+    "support": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "relation": [
+      [
+        9,
+        -3,
+        -6
+      ],
+      [
+        -9,
+        3,
+        -6
+      ]
+    ],
+    "huit": {
+      "resolutions": 8,
+      "occurrences_lues": 104,
+      "visites_dfs": 304
+    },
+    "tomographie": {
+      "tranches": 2,
+      "garde": 6,
+      "occurrences_tranches": 26,
+      "implications": 46,
+      "visites_dfs": 92
+    }
+  },
+  {
+    "n": 4,
+    "k": 5,
+    "graine": null,
+    "oui": 6,
+    "non": 10,
+    "sha256": "e25bc7d7768836bbd9b7b2438e436649748dfd78bd53a63ebf6c898be93a00d8",
+    "occurrences": 35,
+    "remplacees": 19,
+    "residuelles": 18,
+    "ports": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "interface": [
+      1,
+      2,
+      3
+    ],
+    "support": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "relation": [
+      [
+        1,
+        2,
+        -3
+      ],
+      [
+        1,
+        -2,
+        3
+      ]
+    ],
+    "huit": {
+      "resolutions": 8,
+      "occurrences_lues": 152,
+      "visites_dfs": 464
+    },
+    "tomographie": {
+      "tranches": 2,
+      "garde": 1,
+      "occurrences_tranches": 38,
+      "implications": 66,
+      "visites_dfs": 132
+    }
+  },
+  {
+    "n": 4,
+    "k": 5,
+    "graine": 3601,
+    "oui": 6,
+    "non": 10,
+    "sha256": "7f676185e489d2cc6d661253eff0845e1f8d6ea7339b3701d7a7f3a7c8f4ec76",
+    "occurrences": 35,
+    "remplacees": 19,
+    "residuelles": 18,
+    "ports": [
+      7,
+      11,
+      12,
+      15
+    ],
+    "interface": [
+      11,
+      12,
+      15
+    ],
+    "support": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "relation": [
+      [
+        11,
+        12,
+        -15
+      ],
+      [
+        -11,
+        -12,
+        -15
+      ]
+    ],
+    "huit": {
+      "resolutions": 8,
+      "occurrences_lues": 152,
+      "visites_dfs": 464
+    },
+    "tomographie": {
+      "tranches": 2,
+      "garde": 15,
+      "occurrences_tranches": 38,
+      "implications": 66,
+      "visites_dfs": 132
+    }
+  },
+  {
+    "n": 6,
+    "k": 73,
+    "graine": null,
+    "oui": 24,
+    "non": 40,
+    "sha256": "4f35f07cbb68d4fd812b8994e79dd93c884fec5df2f028c4a9f4611dc41131d9",
+    "occurrences": 247,
+    "remplacees": 223,
+    "residuelles": 26,
+    "ports": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "interface": [
+      1,
+      2,
+      3
+    ],
+    "support": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "relation": [
+      [
+        1,
+        2,
+        -3
+      ],
+      [
+        1,
+        -2,
+        3
+      ]
+    ],
+    "huit": {
+      "resolutions": 8,
+      "occurrences_lues": 1784,
+      "visites_dfs": 5904
+    },
+    "tomographie": {
+      "tranches": 2,
+      "garde": 1,
+      "occurrences_tranches": 446,
+      "implications": 746,
+      "visites_dfs": 1492
+    }
+  },
+  {
+    "n": 6,
+    "k": 73,
+    "graine": 3601,
+    "oui": 24,
+    "non": 40,
+    "sha256": "1e69624b9fbb5021cb922879c9a4fd6aea9e9adcea7df94afe2b32a1269dfef4",
+    "occurrences": 247,
+    "remplacees": 223,
+    "residuelles": 26,
+    "ports": [
+      130,
+      57,
+      36,
+      97,
+      40,
+      92
+    ],
+    "interface": [
+      97,
+      40,
+      92
+    ],
+    "support": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "relation": [
+      [
+        97,
+        -40,
+        -92
+      ],
+      [
+        -97,
+        40,
+        -92
+      ]
+    ],
+    "huit": {
+      "resolutions": 8,
+      "occurrences_lues": 1784,
+      "visites_dfs": 5904
+    },
+    "tomographie": {
+      "tranches": 2,
+      "garde": 92,
+      "occurrences_tranches": 446,
+      "implications": 746,
+      "visites_dfs": 1492
+    }
+  },
+  {
+    "n": 8,
+    "k": 129,
+    "graine": null,
+    "oui": 96,
+    "non": 160,
+    "sha256": "b30c9ae289478d7c41d81ac146d3870eba57ef7f85ecb91ecae55cd673488c28",
+    "occurrences": 423,
+    "remplacees": 391,
+    "residuelles": 34,
+    "ports": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "interface": [
+      1,
+      2,
+      3
+    ],
+    "support": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "relation": [
+      [
+        1,
+        2,
+        -3
+      ],
+      [
+        1,
+        -2,
+        3
+      ]
+    ],
+    "huit": {
+      "resolutions": 8,
+      "occurrences_lues": 3128,
+      "visites_dfs": 10384
+    },
+    "tomographie": {
+      "tranches": 2,
+      "garde": 1,
+      "occurrences_tranches": 782,
+      "implications": 1306,
+      "visites_dfs": 2612
+    }
+  },
+  {
+    "n": 8,
+    "k": 129,
+    "graine": 3601,
+    "oui": 96,
+    "non": 160,
+    "sha256": "e6eb7cf4ad95f6a7eff0fb3e586e4216f509636456541d1b560a9ab071f70c45",
+    "occurrences": 423,
+    "remplacees": 391,
+    "residuelles": 34,
+    "ports": [
+      59,
+      126,
+      141,
+      10,
+      267,
+      208,
+      133,
+      16
+    ],
+    "interface": [
+      208,
+      133,
+      16
+    ],
+    "support": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "relation": [
+      [
+        208,
+        133,
+        16
+      ],
+      [
+        -208,
+        -133,
+        16
+      ]
+    ],
+    "huit": {
+      "resolutions": 8,
+      "occurrences_lues": 3128,
+      "visites_dfs": 10384
+    },
+    "tomographie": {
+      "tranches": 2,
+      "garde": 16,
+      "occurrences_tranches": 782,
+      "implications": 1306,
+      "visites_dfs": 2612
+    }
+  },
+  {
+    "n": 12,
+    "k": 289,
+    "graine": null,
+    "oui": 6,
+    "non": 10,
+    "sha256": "2df0c4a62ac78aca22881d5be022cf8632b3dbee62aac890fa9328a045de1a14",
+    "occurrences": 919,
+    "remplacees": 871,
+    "residuelles": 50,
+    "ports": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "interface": [
+      1,
+      2,
+      3
+    ],
+    "support": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "relation": [
+      [
+        1,
+        2,
+        -3
+      ],
+      [
+        1,
+        -2,
+        3
+      ]
+    ],
+    "huit": {
+      "resolutions": 8,
+      "occurrences_lues": 6968,
+      "visites_dfs": 23184
+    },
+    "tomographie": {
+      "tranches": 2,
+      "garde": 1,
+      "occurrences_tranches": 1742,
+      "implications": 2906,
+      "visites_dfs": 5812
+    }
+  },
+  {
+    "n": 12,
+    "k": 289,
+    "graine": 3601,
+    "oui": 6,
+    "non": 10,
+    "sha256": "5f70f49c3c3fe93be3f6f215a83975d5961f8b4683e8d479fbd593bb8c3da874",
+    "occurrences": 919,
+    "remplacees": 871,
+    "residuelles": 50,
+    "ports": [
+      278,
+      156,
+      38,
+      258,
+      135,
+      308,
+      226,
+      343,
+      345,
+      443,
+      139,
+      593
+    ],
+    "interface": [
+      443,
+      139,
+      593
+    ],
+    "support": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "relation": [
+      [
+        443,
+        -139,
+        -593
+      ],
+      [
+        -443,
+        139,
+        -593
+      ]
+    ],
+    "huit": {
+      "resolutions": 8,
+      "occurrences_lues": 6968,
+      "visites_dfs": 23184
+    },
+    "tomographie": {
+      "tranches": 2,
+      "garde": 593,
+      "occurrences_tranches": 1742,
+      "implications": 2906,
+      "visites_dfs": 5812
+    }
+  }
+]

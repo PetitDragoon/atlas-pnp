@@ -1,0 +1,106 @@
+{
+  "periode": 2,
+  "sites": 16,
+  "liaisons": 32,
+  "orientations_completes": 2970,
+  "region": [
+    1,
+    2,
+    4,
+    7,
+    8,
+    11,
+    13,
+    14
+  ],
+  "bords_par_coordonnee": [
+    [
+      1,
+      5,
+      9,
+      13,
+      17,
+      21,
+      25,
+      29
+    ],
+    [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22,
+      26,
+      30
+    ],
+    [
+      3,
+      7,
+      11,
+      15,
+      19,
+      23,
+      27,
+      31
+    ],
+    [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ]
+  ],
+  "par_cardinal": [
+    {
+      "lectures": 0,
+      "masques": 1,
+      "incompatibles": 0,
+      "manques_six_tranches": 0,
+      "manques_apres_coupe": 0
+    },
+    {
+      "lectures": 1,
+      "masques": 64,
+      "incompatibles": 0,
+      "manques_six_tranches": 0,
+      "manques_apres_coupe": 0
+    },
+    {
+      "lectures": 2,
+      "masques": 1984,
+      "incompatibles": 0,
+      "manques_six_tranches": 0,
+      "manques_apres_coupe": 0
+    },
+    {
+      "lectures": 3,
+      "masques": 39680,
+      "incompatibles": 128,
+      "manques_six_tranches": 0,
+      "manques_apres_coupe": 0
+    },
+    {
+      "lectures": 4,
+      "masques": 575360,
+      "incompatibles": 7904,
+      "manques_six_tranches": 0,
+      "manques_apres_coupe": 0
+    },
+    {
+      "lectures": 5,
+      "masques": 6444032,
+      "incompatibles": 237312,
+      "manques_six_tranches": 112,
+      "manques_apres_coupe": 0
+    }
+  ],
+  "premiere_taille_manquee": 5,
+  "manques_cinq_sortantes": 56,
+  "manques_cinq_entrantes": 56,
+  "famille_des_manques_verifiee": true
+}

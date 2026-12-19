@@ -1,0 +1,11 @@
+  100000 colonnes, 95422 pivots, 311915 monômes, 0.3 s
+  200000 colonnes, 195422 pivots, 575363 monômes, 0.7 s
+  300000 colonnes, 295422 pivots, 800775 monômes, 1.3 s
+  400000 colonnes, 395422 pivots, 943524 monômes, 1.7 s
+  500000 colonnes, 495422 pivots, 1073710 monômes, 2.3 s
+  600000 colonnes, 595422 pivots, 1198355 monômes, 3.0 s
+  700000 colonnes, 661919 pivots, 1249971 monômes, 5.5 s
+  900000 colonnes, 762303 pivots, 1309479 monômes, 14.2 s
+  1000000 colonnes, 802358 pivots, 1337843 monômes, 23.3 s
+pas de certificat ; témoin de support 71002 ; 60.4 s
+timeout 2700 ./bin/elim colonnes/n6_D8_p$p.txt sorties/elim_I7_F${p}_D8.txt  54.40s user 6.08s system 84% cpu 1:11.96 total

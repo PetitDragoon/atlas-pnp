@@ -1,0 +1,5 @@
+# Longueur des mouvements entre les deux états de la fiche 131
+
+Sur le graphe étiqueté de `experiences/reseau_glace.py`, pour chaque période paire n ≥ 2, la seule lecture impose A → B à la liaison 0. L’état P oriente les types 0 et 1 de A vers B, l’état Q les types 0 et 2. Un pas inverse un cycle simple dirigé, entièrement caché, dans l’état courant. Le coût d’un chemin est le maximum des longueurs de ses pas, comptées en liaisons.
+
+En période 4, reconstruire le désaccord depuis le générateur, vérifier le nombre et la longueur des cycles, la cardinalité exacte des états atteints en les retournant au choix et fournir un état compatible extérieur à cette famille. Déterminer le coût minimum de P à Q avec tout détour autorisé. Donner un chemin et une preuve excluant tout plafond inférieur. Pour les périodes paires, arrêter au premier seuil exact démontré pour toute la famille ou au premier contre-exemple reproductible à la généralisation. Distinguer la portée pour la paire et pour tout l’espace compatible.

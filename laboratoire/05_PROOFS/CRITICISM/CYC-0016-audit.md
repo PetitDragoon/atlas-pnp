@@ -1,0 +1,15 @@
+# Audit indépendant de la reprise de CYC-0016
+
+Auteur — glace-comptage-auditeur. Date — 28 novembre 2026.
+
+Source — OK. J’ai relu l’énoncé du cycle, la fiche de l’expérience, la réponse au contradicteur et sa critique. J’ai exécuté `python3 -B experiences/essai_glace.py` et comparé l’intégralité des résultats au JSON archivé. Hors durées, les résultats sont identiques.
+
+Logique — OK. La saturation de l’excédent total est nécessaire et suffisante dans le test par flot. Une fois obtenu un état compatible, les flèches changées entre deux états forment des cycles orientés de liaisons cachées dans le premier état. Le chemin de retour prédit donc exactement quand la flèche désignée peut changer. En cas de refus, la région accessible donne un déficit de deux sur la coupe après la lecture opposée.
+
+Contre-exemple — OK. Sur la période 12, graine 20262337, j’ai régénéré les lectures. Le préfixe de longueur 262 admet un témoin. À la lecture 263, imposer le sens 1 à la liaison 6429 ne laisse aucun prolongement. Imposer le sens 0 sur le même masque fournit un témoin complet vérifié. J’ai recompté directement la frontière des trois sites 2927, 3214 et 3215. Elle comporte cinq sorties observées, zéro entrée observée et trois liaisons libres. Même orientées vers la région, les trois liaisons libres ne peuvent équilibrer cinq sorties. Les projections des sites et des tranches acceptent encore au rang 397. Les deux premiers refus locaux sont au rang 398.
+
+Hypothèses — OK. Sur les 60 trajectoires synthétiques, les sites signalent 41 premières extinctions au bon rang, les sites et les tranches 43. Le sens calculé avant la lecture contredit le bit observé aux 60 premières extinctions. Ce dernier contrôle cible rétrospectivement la liaison où se produit le premier refus. Au milieu du préfixe compatible, les deux sens restent possibles dans 58 cas sur 60, et un seul dans deux cas. Sur le bord de huit liaisons du réseau de 16 sites, diagramme de décision et flot acceptent 66 mots sur 256, sans écart. Les 66 désignent des mots visibles prolongeables. Un mot visible peut admettre plusieurs états complets.
+
+Unicité — OK. Sur chacune des cinq paires dont les liaisons cachées forment un arbre, le témoin fournit l’existence et l’effeuillage impose chaque direction. L’avant-dernier préfixe a alors exactement un prolongement, le dernier zéro. À l’inverse, pour le préfixe aléatoire de longueur 262 ci-dessus, j’ai imposé séparément 0 et 1 à la liaison cachée numéro 0. Deux orientations complètes satisfont les observations et les quotas, et toutes deux portent 0 sur la liaison 6429. L’observation 263 supprime donc au moins deux états dans cet exemple.
+
+Évaluation — Niveau 2. La campagne finie est reproductible et le critère exact concerne les orientations du graphe idéal connu. La mesure porte sur cinq tailles et douze graines par taille. La fréquence des extinctions détectées par les sites et les tranches à d’autres tailles reste ouverte, comme le passage à des mesures physiques avec bruit ou défauts. L’expérience ne fournit ni algorithme pour 3-SAT général ni résultat sur P contre NP.

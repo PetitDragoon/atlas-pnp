@@ -1,0 +1,313 @@
+{
+  "portee": "Feuilles à préfixe initial vide, toutes les lignes binaires distinctes, départage par masque croissant. Les résidus proviennent du relèvement tronqué spécialisé sur le cube. Les scores de référence proviennent des littéraux et sont aussi vérifiés à n+1 bits. Les comptes d’opérations ci-dessous sont des nombres de scores ou de tours des petits tests, hors construction des contrôles et interpolation.",
+  "corpus_2_variables_selon_le_compte": {
+    "0": 81,
+    "1": 68,
+    "2": 58,
+    "3": 12,
+    "4": 1
+  },
+  "mesures_corpus_et_quatre_temoins": {
+    "OUI_decides_avant_la_fin_du_classement": 73,
+    "arrets_NON_U_nul": 82,
+    "arrets_OUI_U_superieur_a_B": 73,
+    "arrets_compte_exact_B_nul": 69,
+    "decisions_NON": 82,
+    "decisions_OUI": 142,
+    "formules": 224,
+    "scores_a_precision_W_plus_faible": 968,
+    "scores_enroules_apres_le_premier_tour": 1115,
+    "scores_parcours_decision": 4492,
+    "scores_parcours_exact": 5727,
+    "scores_reconstruits_par_variante": 4163,
+    "tours_avec_mauvais_minimum_brut": 0,
+    "tours_parcours_exact": 810
+  },
+  "temoins": {
+    "zero": {
+      "n": 3,
+      "clauses": [
+        [
+          1
+        ],
+        [
+          -1
+        ]
+      ],
+      "solutions": 0,
+      "arret_decision": {
+        "apres_tours": 1,
+        "U": 0,
+        "B": 6,
+        "motif": "U=0",
+        "decision": false,
+        "scores_calcules": 4
+      },
+      "premier_tour": {
+        "j_avant_le_tour": 0,
+        "U_avant": 8,
+        "B": 8,
+        "bits_selon_B": 4,
+        "bits_selon_W": 4,
+        "scores": 4,
+        "scores_enroules": 0,
+        "plus_grand_score": 8,
+        "ligne_retenue": 3,
+        "residu_retenu": 0,
+        "minimum_exact": 0
+      },
+      "dernier_tour_de_classement": {
+        "j_avant_le_tour": 0,
+        "U_avant": 8,
+        "B": 8,
+        "bits_selon_B": 4,
+        "bits_selon_W": 4,
+        "scores": 4,
+        "scores_enroules": 0,
+        "plus_grand_score": 8,
+        "ligne_retenue": 3,
+        "residu_retenu": 0,
+        "minimum_exact": 0
+      },
+      "arret_classement": {
+        "apres_tours": 1,
+        "U": 0,
+        "B": 6
+      },
+      "premier_enroulement": null
+    },
+    "unique": {
+      "n": 3,
+      "clauses": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "solutions": 1,
+      "arret_decision": {
+        "apres_tours": 8,
+        "U": 1,
+        "B": 0,
+        "motif": "B=0",
+        "decision": true,
+        "scores_calcules": 64
+      },
+      "premier_tour": {
+        "j_avant_le_tour": 0,
+        "U_avant": 8,
+        "B": 8,
+        "bits_selon_B": 4,
+        "bits_selon_W": 4,
+        "scores": 8,
+        "scores_enroules": 0,
+        "plus_grand_score": 8,
+        "ligne_retenue": 1,
+        "residu_retenu": 4,
+        "minimum_exact": 4
+      },
+      "dernier_tour_de_classement": {
+        "j_avant_le_tour": 7,
+        "U_avant": 1,
+        "B": 1,
+        "bits_selon_B": 1,
+        "bits_selon_W": 1,
+        "scores": 8,
+        "scores_enroules": 0,
+        "plus_grand_score": 1,
+        "ligne_retenue": 0,
+        "residu_retenu": 1,
+        "minimum_exact": 1
+      },
+      "arret_classement": {
+        "apres_tours": 8,
+        "U": 1,
+        "B": 0
+      },
+      "premier_enroulement": null
+    },
+    "multiple": {
+      "n": 5,
+      "clauses": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "solutions": 15,
+      "arret_decision": {
+        "apres_tours": 3,
+        "U": 15,
+        "B": 13,
+        "motif": "U>B",
+        "decision": true,
+        "scores_calcules": 96
+      },
+      "premier_tour": {
+        "j_avant_le_tour": 0,
+        "U_avant": 32,
+        "B": 32,
+        "bits_selon_B": 6,
+        "bits_selon_W": 6,
+        "scores": 32,
+        "scores_enroules": 0,
+        "plus_grand_score": 32,
+        "ligne_retenue": 19,
+        "residu_retenu": 20,
+        "minimum_exact": 20
+      },
+      "dernier_tour_de_classement": {
+        "j_avant_le_tour": 12,
+        "U_avant": 15,
+        "B": 1,
+        "bits_selon_B": 1,
+        "bits_selon_W": 1,
+        "scores": 32,
+        "scores_enroules": 32,
+        "plus_grand_score": 15,
+        "ligne_retenue": 0,
+        "residu_retenu": 1,
+        "minimum_exact": 15
+      },
+      "arret_classement": {
+        "apres_tours": 13,
+        "U": 15,
+        "B": 0
+      },
+      "premier_enroulement": {
+        "j_avant_le_tour": 5,
+        "U_avant": 15,
+        "B": 7,
+        "bits_selon_B": 3,
+        "bits_selon_W": 3,
+        "scores": 32,
+        "scores_enroules": 32,
+        "plus_grand_score": 15,
+        "ligne_retenue": 0,
+        "residu_retenu": 7,
+        "minimum_exact": 15
+      }
+    },
+    "cube_entier": {
+      "n": 3,
+      "clauses": [],
+      "solutions": 8,
+      "arret_decision": {
+        "apres_tours": 1,
+        "U": 8,
+        "B": 6,
+        "motif": "U>B",
+        "decision": true,
+        "scores_calcules": 1
+      },
+      "premier_tour": {
+        "j_avant_le_tour": 0,
+        "U_avant": 8,
+        "B": 8,
+        "bits_selon_B": 4,
+        "bits_selon_W": 4,
+        "scores": 1,
+        "scores_enroules": 0,
+        "plus_grand_score": 8,
+        "ligne_retenue": 0,
+        "residu_retenu": 8,
+        "minimum_exact": 8
+      },
+      "dernier_tour_de_classement": {
+        "j_avant_le_tour": 7,
+        "U_avant": 8,
+        "B": 1,
+        "bits_selon_B": 1,
+        "bits_selon_W": 1,
+        "scores": 1,
+        "scores_enroules": 1,
+        "plus_grand_score": 8,
+        "ligne_retenue": 0,
+        "residu_retenu": 0,
+        "minimum_exact": 8
+      },
+      "arret_classement": {
+        "apres_tours": 8,
+        "U": 8,
+        "B": 0
+      },
+      "premier_enroulement": {
+        "j_avant_le_tour": 1,
+        "U_avant": 8,
+        "B": 6,
+        "bits_selon_B": 3,
+        "bits_selon_W": 3,
+        "scores": 1,
+        "scores_enroules": 1,
+        "plus_grand_score": 8,
+        "ligne_retenue": 0,
+        "residu_retenu": 0,
+        "minimum_exact": 8
+      }
+    }
+  },
+  "inversion_sur_prefixe_fourni": {
+    "portee": "Préfixe concret satisfaisant l'invariant. Les trois lignes répétées ne sont pas les choix gloutons depuis le préfixe vide.",
+    "n": 5,
+    "clauses": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "prefixe": [
+      1,
+      1,
+      1
+    ],
+    "solutions": 8,
+    "j": 3,
+    "U": 16,
+    "B": 13,
+    "bits": 4,
+    "scores_exacts": [
+      16,
+      16,
+      8,
+      8
+    ],
+    "residus": [
+      0,
+      0,
+      8,
+      8
+    ],
+    "scores_reconstruits": [
+      16,
+      16,
+      8,
+      8
+    ],
+    "premiere_ligne_minimisant_le_residu": 0,
+    "premiere_ligne_minimisant_le_compte": 2
+  }
+}

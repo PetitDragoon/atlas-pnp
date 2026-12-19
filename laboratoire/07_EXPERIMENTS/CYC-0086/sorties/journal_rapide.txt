@@ -1,0 +1,29 @@
+# CYC-0086 · expérience du rédacteur
+Python 3.14.8 ; début 2026-12-06 20:29:00
+## Force brute
+  n=3 : force brute k <= 3 en 0.1 s ; k=1: 33 fonctions, k=2: 114 fonctions, k=3: 80 fonctions
+  n=3, k=1 : |E=_1| = 33, r de 1 à 13, moyenne 2.091, CV 1.650, Lambda 0.4743, Var ln r 0.544
+## Énumération exacte, base B2, n = 3, k <= 4
+  [B2 n=3] niveau 0: 1 orbites d états ; coûts connus jusqu à 1 (19 normales) ; 0.0 s
+  [B2 n=3] niveau 1: 2 orbites d états ; coûts connus jusqu à 2 (76 normales) ; 0.0 s
+  [B2 n=3] niveau 2: 12 orbites d états ; coûts connus jusqu à 3 (116 normales) ; 0.0 s
+  [B2 n=3] k=2: 5 orbites, |E=_k| = 114, circuits normalisés énumérés 9 (0.0 s)
+  [B2 n=3] k=3: 3 orbites, |E=_k| = 80, circuits normalisés énumérés 13 (0.0 s)
+  [B2 n=3] k=4: 2 orbites, |E=_k| = 24, circuits normalisés énumérés 93 (0.0 s)
+  [B2 n=3] durée 0.0 s
+## Énumération exacte, base B2, n = 4, k <= 5
+  [B2 n=4] niveau 0: 1 orbites d états ; coûts connus jusqu à 1 (35 normales) ; 0.0 s
+  [B2 n=4] niveau 1: 2 orbites d états ; coûts connus jusqu à 2 (263 normales) ; 0.0 s
+  [B2 n=4] niveau 2: 15 orbites d états ; coûts connus jusqu à 3 (1500 normales) ; 0.0 s
+  [B2 n=4] niveau 3: 156 orbites d états ; coûts connus jusqu à 4 (6812 normales) ; 0.0 s
+  [B2 n=4] k=2: 5 orbites, |E=_k| = 456, circuits normalisés énumérés 9 (0.0 s)
+  [B2 n=4] k=3: 20 orbites, |E=_k| = 2474, circuits normalisés énumérés 70 (0.0 s)
+  [B2 n=4] k=4: 34 orbites, |E=_k| = 10624, circuits normalisés énumérés 249 (0.1 s)
+  [B2 n=4] k=5: 75 orbites, |E=_k| = 24184, circuits normalisés énumérés 1733 (0.5 s)
+  [B2 n=4] durée 0.6 s
+## Contrôle croisé : r(F) par force brute contre 2^(k-1) s(F)
+  n=3 : 194 accords, 0 désaccords (k = 2 et 3, toutes les fonctions)
+## Lambda_RO(N) par séries génératrices
+  base B2 : N <= 12 en 0.0 s
+  base ET : N <= 12 en 0.0 s
+## Durée totale 0.8 s

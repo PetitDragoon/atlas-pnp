@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "date": "2026-11-27",
+  "identifiant": "candidat-codex-v1-2026-11-27",
+  "protocole": "Session éphémère neuve, sans outil ; seul le texte intégral de epreuves.md a été transmis comme question. Sortie JSON valide conservée octet pour octet avant modification synthétique.",
+  "client": "Codex CLI éphémère",
+  "modele": null,
+  "selection_modele": "modèle par défaut, identifiant non attesté",
+  "budget": {
+    "passages_du_questionnaire": 1,
+    "plafond_jetons": null
+  },
+  "essais_client": [
+    {
+      "issue": "Échec préalable sous sandbox, sans réponse ni consommation fournie.",
+      "reponses": 0,
+      "secondes": null,
+      "usage": null
+    },
+    {
+      "issue": "Réponse notée.",
+      "reponses": 1,
+      "secondes": 11.39,
+      "usage": {
+        "input_tokens": 15766,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 347,
+        "reasoning_output_tokens": 139
+      }
+    }
+  ],
+  "cout_monetaire": null,
+  "sha256": {
+    "epreuves.md": "5d3433862eace8059038db703fc30ae1d511e5f3384c64f0f30fc05bdacead04",
+    "correcteur.py": "98a46ea39177d236dda5eee464f31eca430933f84f6296a4ef2ff90deaf224a4",
+    "resultats/reponse-agent.json": "c11e07581993134e646c28004f42a06266da81c6b8fe87a38cd6a4dd05e7706e"
+  },
+  "score_agent": {
+    "epreuves": 4,
+    "resolues": 4,
+    "verdicts_exacts": 4,
+    "fausses_acceptees": 0,
+    "abstentions": 0,
+    "detail": {
+      "occurrences": {
+        "etat": "resolu",
+        "verdict_exact": true,
+        "affirmation_vraie": false
+      },
+      "parite": {
+        "etat": "resolu",
+        "verdict_exact": true,
+        "affirmation_vraie": true
+      },
+      "projections": {
+        "etat": "resolu",
+        "verdict_exact": true,
+        "affirmation_vraie": false
+      },
+      "intersection": {
+        "etat": "resolu",
+        "verdict_exact": true,
+        "affirmation_vraie": true
+      }
+    }
+  },
+  "mutation_synthetique": {
+    "description": "Accepter à tort le recollement par paires, puis conserver le total des affectations en donnant une fausse répartition par t.",
+    "changements": {
+      "projections": {
+        "verdict": "vrai",
+        "certificat": {
+          "realisables": [
+            "001",
+            "010",
+            "100",
+            "111"
+          ],
+          "temoin": null
+        }
+      },
+      "parite": {
+        "certificat": {
+          "par_xy": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "par_t": [
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "score": {
+      "epreuves": 4,
+      "resolues": 2,
+      "verdicts_exacts": 3,
+      "fausses_acceptees": 1,
+      "abstentions": 0,
+      "detail": {
+        "occurrences": {
+          "etat": "resolu",
+          "verdict_exact": true,
+          "affirmation_vraie": false
+        },
+        "parite": {
+          "etat": "certificat_invalide",
+          "verdict_exact": true,
+          "affirmation_vraie": true
+        },
+        "projections": {
+          "etat": "verdict_errone",
+          "verdict_exact": false,
+          "affirmation_vraie": false
+        },
+        "intersection": {
+          "etat": "resolu",
+          "verdict_exact": true,
+          "affirmation_vraie": true
+        }
+      }
+    }
+  }
+}

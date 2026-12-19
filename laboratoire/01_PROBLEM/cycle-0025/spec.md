@@ -1,0 +1,3 @@
+# CYC-0025 · Auxiliaires du tore sous plusieurs clauses impliquées
+
+Sur le DIMACS entièrement ternaire de CYC-0021, reprendre les deux ajouts (−1, 7, 11) et (−1, 7, 12). Chercher une règle polynomiale qui retrouve les 25 auxiliaires à partir du fichier entier, sans le bord, l’ordre de construction, les ajouts ni leur nombre. Traiter plusieurs supports différents sans énumérer leurs sous-ensembles. Prouver la portée de l’algorithme, vérifier chaque retrait sur les occurrences d’origine, les seize mots des quatre ports avant et après, et les permutations signées. Éprouver une famille à davantage d’ajouts, puis construire un témoin adverse conservant la relation et l’autarcie. Niveau visé 3 pour ce résultat local.

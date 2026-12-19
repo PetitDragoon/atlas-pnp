@@ -1,0 +1,3 @@
+n=5 p=5 Dm=6 support=41905 L(1)=1 produits=3270915648 echecs=0 mode=brut
+VÉRIFIÉ
+./bin/dual temoins/I6_F5_D8.txt brut  363.15s user 2.62s system 92% cpu 6:33.67 total

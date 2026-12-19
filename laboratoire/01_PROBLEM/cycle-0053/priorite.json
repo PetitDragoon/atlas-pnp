@@ -1,0 +1,11 @@
+{
+  "pertinence": "Mesurer la longueur réellement nécessaire entre les deux états de la fiche 131.",
+  "nouveaute": "La fiche excluait les seuls carrés en période quatre.",
+  "faisabilite": "Calculer le désaccord et les plus courts cycles depuis les règles de voisinage.",
+  "verifiabilite": "Rejouer un chemin étiqueté et vérifier une obstruction indépendante des détours.",
+  "progres_attendu": "Un seuil uniforme exact pour cette paire ou un contre-exemple reproductible.",
+  "temoin_de_progres": "Un chemin et une borne inférieure portant sur tous les mouvements autorisés.",
+  "plafond_appels": 9,
+  "motif_plafond": "Trois explorations, puis rédaction, contradiction, formalisation, réponse et audit distincts.",
+  "niveau_vise": 3
+}

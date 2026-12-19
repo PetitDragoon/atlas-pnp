@@ -1,0 +1,15 @@
+G*_{4,4} : 45 faces, 90 arêtes, somme des charges = 7 (impaire)
+relache : d = 18 (etats visites 12220504)
+real 25.96
+user 21.61
+sys 1.17
+G*_{5,3} : 44 faces, 88 arêtes, somme des charges = 9 (impaire)
+relache : d = 18 (etats visites 12301082)
+real 23.86
+user 20.94
+sys 0.85
+G*_{5,2} : 33 faces, 66 arêtes, somme des charges = 9 (impaire)
+relache : d = 14 (etats visites 241628)
+real 0.23
+user 0.20
+sys 0.01

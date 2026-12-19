@@ -1,0 +1,241 @@
+{
+ "source": "Shpilka 2010",
+ "fichier": "bibliotheque/04-circuits-arithmetiques/Shpilka-Yehudayoff - Arithmetic Circuits, a survey (2010).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "lignes": [
+  {
+   "Outil": "[bornes sur la somme des dimensions des espaces de dérivées]",
+   "Page": "107",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Remarque suivant le théorème 5.7 p. 107 : Σ_k rank_k(f) ≤ ns pour ΣΠΣ multilinéaire par ensembles, ≤ 2^r ns si les portes ont degré ≤ r."
+  },
+  {
+   "Outil": "partial derivative with respect to a gate",
+   "Page": "20",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 20 : Φ_{w=y} détache les entrées de w, on dérive f_{v,w} en y puis on substitue f_w à y."
+  },
+  {
+   "Outil": "Theorem 1.3",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 1.3 p. 10 : taille poly(r,s), profondeur O(log r(log r + log s)). Le renvoi « page 23 » (PDF) est exact : éventail au plus deux. Renvoi de page dans l'énoncé."
+  },
+  {
+   "Outil": "[unicité de la représentation à deux portes de haut rang]",
+   "Page": "109",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 109 : si rank(Φ|V) ≥ R(4,r), tout autre ΣΠΣ(2) calculant Φ|V a N1 = M1|V ou N2 = M1|V ; circuit supposé simple."
+  },
+  {
+   "Outil": "[simulation d’une extension de corps par coordonnées]",
+   "Page": "27",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fin de preuve p. 27 : coordonnées sur F^k, somme coordonnée par coordonnée, formes bilinéaires λ_i, chaque porte dupliquée k fois ; facteur O(log k) en profondeur p. 28 (voisine), exact."
+  },
+  {
+   "Outil": "k’th symmetric polynomial",
+   "Page": "40",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 40 : σ_{k,m} = Σ_{|S|=k} Π_{i∈S} x_i."
+  },
+  {
+   "Outil": "[approximation par suppression des portes de rang élevé]",
+   "Page": "36",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Esquisse du théorème 3.7 p. 36 et haut de p. 37 (voisine) : rang ≥ R non nul avec probabilité ≤ (1−1/p)^R, rang < R représentable en degré ≤ pR, erreur ≤ s·2^{−c_p R}, a uniforme dans F_p^n."
+  },
+  {
+   "Outil": "[test d’identité des circuits diagonaux]",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Plan de la section 1.4.3 (p. 14) : PIT polynomial pour les circuits diagonaux de [Sax08] fondé sur les idées de [RS05], le test pour formules non commutatives. Annonce de plan."
+  },
+  {
+   "Outil": "[effondrement de NEXP sous une hypothèse de petits circuits]",
+   "Page": "66",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 66 : [IKW02] NEXP ⊆ P/poly implique NEXP = co-NEXP = MA."
+  },
+  {
+   "Outil": "Lemma 3.7",
+   "Page": "46",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 3.7 p. 46 : partition aléatoire conditionnée à A(X1) ⊂ Y, |X1| = n/4, n = 2m avec m pair, n^β < |X_v| < n − n^β, probabilité O(k n^{−β/2})."
+  },
+  {
+   "Outil": "[réduction du produit matriciel aux dérivées secondes]",
+   "Page": "21",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 21 : xABy de taille O(n²), ∂²/∂x_i∂y_j = (AB)_ij ; un analogue du théorème 2.5 pour les dérivées secondes donnerait la multiplication en O(n²)."
+  },
+  {
+   "Outil": "padding",
+   "Page": "104",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 104 : EXP ⊆ ZPP^RP donne par rembourrage EE ⊆ ZPEXP^RP, et EE contient des fonctions de complexité superpolynomiale."
+  },
+  {
+   "Outil": "homogeneous part of degree i",
+   "Page": "16",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 16 : homogène si tous les monômes ont même degré, H_i(f) partie de degré i, f = Σ_{i=0}^r H_i(f)."
+  },
+  {
+   "Outil": "[borne de rang par les appariements]",
+   "Page": "79",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 79 : appariements M_i de r paires dans au plus 3r formes, x_i ∈ span{ℓ,ℓ'} (Claim 4.2), donc 3r ≥ exp(R) quel que soit le corps et R = O(log r)."
+  },
+  {
+   "Outil": "hardness-randomness paradigm",
+   "Page": "65",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 65 : paradigme difficulté-aléa ; le renvoi à la p. 67 (PDF, construction de l'ensemble d'interpolation à partir d'un polynôme « difficile ») est exact. Renvoi de page dans l'énoncé."
+  },
+  {
+   "Outil": "[sous-additivité du rang tensoriel]",
+   "Page": "52",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Propriété (2) p. 52 : le rang tensoriel de Σ T_i est au plus la somme des rangs."
+  },
+  {
+   "Outil": "[unicité de la décomposition en groupes éloignés]",
+   "Page": "110",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 110-111 (voisine) : toute représentation en au plus k groupes éloignés a |J| = t et les mêmes groupes à permutation près ; unicité sur un sous-espace aléatoire de dimension polylog avec forte probabilité."
+  },
+  {
+   "Outil": "geometric complexity theory (GCT)",
+   "Page": "54",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": true,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 54 : comparaison des stabilisateurs du déterminant et du permanent sur C, fidèle ; « on cherche une obstruction » n'est pas sur la page (vocabulaire GCT ajouté de mémoire), qui parle de théorie des représentations et d'invariants."
+  },
+  {
+   "Outil": "Lemma 4.7",
+   "Page": "86",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 4.7 p. 86 : J ⊆ var(P) avec |J| ≥ c/k et |J ∩ var(P_ij)| ≤ 1 pour un ΣΠΣΠ(k) multilinéaire c-comprimé."
+  },
+  {
+   "Outil": "[stabilité de la lecture unique par dérivation]",
+   "Page": "92",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Incise de la preuve du lemme 4.10 p. 92 : une dérivée partielle d'un ROP est un ROP."
+  }
+ ],
+ "compte": {
+  "juste": 19,
+  "imprécise": 1,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 1,
+  "ajout_memoire": 1,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

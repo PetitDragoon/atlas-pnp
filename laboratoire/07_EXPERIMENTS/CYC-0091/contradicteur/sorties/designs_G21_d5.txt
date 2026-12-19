@@ -1,0 +1,6 @@
+G_{2,1} d=5 corps=3 |H|=20 : 44197 colorations, 2389 orbites, 5798 équations réduites, 111941 non réduites ; AUCUN design invariant (donc aucun design : réfutation de degré d) [2.0 s]
+   temps mur 2.04 s ; mémoire max 33 Mo
+G_{2,1} d=5 corps=1000003 |H|=60 : 44197 colorations, 829 orbites, 2000 équations réduites, 111941 non réduites ; AUCUN design invariant (donc aucun design : réfutation de degré d) [2.0 s]
+   temps mur 1.99 s ; mémoire max 30 Mo
+G_{2,1} d=5 corps=Q |H|=60 : 44197 colorations, 829 orbites, 2000 équations réduites, 111941 non réduites ; AUCUN design invariant (donc aucun design : réfutation de degré d) [2.3 s]
+   temps mur 2.36 s ; mémoire max 30 Mo

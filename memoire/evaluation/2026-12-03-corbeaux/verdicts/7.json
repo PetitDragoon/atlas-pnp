@@ -1,0 +1,47 @@
+{
+  "blocage": "7-partie multilinéaire",
+  "verdicts": [
+    {
+      "code": "X043",
+      "verdict": "attendu",
+      "raison": "Le seuil sur le nombre de termes en profondeur quatre concerne le calcul exact d’un polynôme fixé. L’établir pour le représentant multilinéaire de f_n laisse ouverte la possibilité qu’un petit circuit calcule un autre représentant modulo J.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X044",
+      "verdict": "faible",
+      "raison": "La pseudosurjectivité porte sur l’itération d’une application en présence de connecteurs de De Morgan. La ligne ne relie cette propriété ni aux classes modulo J ni au coût des portes arithmétiques.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X045",
+      "verdict": "attendu",
+      "raison": "Le transfert utilise le degré du polynôme formel calculé pour fixer la profondeur à étudier. Or k mises au carré successives de x donnent un polynôme de degré 2^k qui représente toujours x sur le cube, de sorte que ce paramètre varie au sein d’une même classe.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X046",
+      "verdict": "attendu",
+      "raison": "La stabilité sous restriction affine ne garantit pas qu’une mesure prenne la même valeur sur x et x². Même avec une mesure invariante modulo J, la conclusion annoncée porte uniquement sur les circuits de profondeur trois.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X047",
+      "verdict": "faible",
+      "raison": "La couverture des résidus décrit les sommes réalisables par des indices distincts. Aucune propriété de la cible ni des portes du circuit n’est reliée à ces sommes dans l’énoncé.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X048",
+      "verdict": "faible",
+      "raison": "L’erreur d’approximation sur le cube est bien identique pour x et x². La garantie de faible degré repose toutefois sur les hypothèses du circuit booléen à portes modulaires de profondeur constante, et la ligne ne fournit aucun contrôle analogue pour un circuit arithmétique général.",
+      "traduction": "",
+      "reste": ""
+    }
+  ]
+}

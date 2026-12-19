@@ -1,0 +1,534 @@
+{
+  "comptage": {
+    "scores_melange": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 0,
+      "5": 0,
+      "6": 2,
+      "7": 0
+    },
+    "composantes_melange": [
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "domaines_du_partage": [
+      [
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "reste_avec_bord": [
+      [
+        4
+      ]
+    ],
+    "formules_aleatoires": 120,
+    "graine": 33173
+  },
+  "arcs_repetes": [
+    {
+      "oui": true,
+      "visites_par_parcours_sans_copie": 6,
+      "visites_par_parcours_avec_copie": 8
+    },
+    {
+      "oui": false,
+      "visites_par_parcours_sans_copie": 8,
+      "visites_par_parcours_avec_copie": 10
+    }
+  ],
+  "familles": [
+    {
+      "n": 3,
+      "k": 3,
+      "affectations_par_presentation": 4096,
+      "modeles_verifies_par_transport": 40,
+      "modeles_par_mot": [
+        4,
+        0,
+        0,
+        4,
+        0,
+        16,
+        16,
+        0
+      ],
+      "mots_dans_ordre_binaire": 8,
+      "presentations": [
+        {
+          "graine": null,
+          "bord": [
+            1,
+            2,
+            3
+          ],
+          "voies": {
+            "directe": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 15,
+                  "sommets": 18,
+                  "visites_aller": 30,
+                  "visites_retour": 30
+                },
+                "1": {
+                  "clauses": 12,
+                  "sommets": 18,
+                  "visites_aller": 24,
+                  "visites_retour": 24
+                }
+              }
+            },
+            "comptage": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 15,
+                  "sommets": 18,
+                  "visites_aller": 30,
+                  "visites_retour": 30
+                },
+                "1": {
+                  "clauses": 12,
+                  "sommets": 18,
+                  "visites_aller": 24,
+                  "visites_retour": 24
+                }
+              }
+            },
+            "structure": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 9,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 6,
+                  "sommets": 6,
+                  "visites_aller": 12,
+                  "visites_retour": 12
+                },
+                "1": {
+                  "clauses": 6,
+                  "sommets": 6,
+                  "visites_aller": 12,
+                  "visites_retour": 12
+                }
+              }
+            }
+          }
+        },
+        {
+          "graine": 3307,
+          "bord": [
+            9,
+            -4,
+            6
+          ],
+          "voies": {
+            "directe": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 15,
+                  "sommets": 18,
+                  "visites_aller": 30,
+                  "visites_retour": 30
+                },
+                "1": {
+                  "clauses": 12,
+                  "sommets": 18,
+                  "visites_aller": 24,
+                  "visites_retour": 24
+                }
+              }
+            },
+            "comptage": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 15,
+                  "sommets": 18,
+                  "visites_aller": 30,
+                  "visites_retour": 30
+                },
+                "1": {
+                  "clauses": 12,
+                  "sommets": 18,
+                  "visites_aller": 24,
+                  "visites_retour": 24
+                }
+              }
+            },
+            "structure": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 9,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 6,
+                  "sommets": 6,
+                  "visites_aller": 12,
+                  "visites_retour": 12
+                },
+                "1": {
+                  "clauses": 6,
+                  "sommets": 6,
+                  "visites_aller": 12,
+                  "visites_retour": 12
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "k": 3,
+      "affectations_par_presentation": 16384,
+      "modeles_verifies_par_transport": 80,
+      "modeles_par_mot": [
+        4,
+        0,
+        0,
+        4,
+        0,
+        4,
+        4,
+        0,
+        0,
+        16,
+        16,
+        0,
+        16,
+        0,
+        0,
+        16
+      ],
+      "mots_dans_ordre_binaire": 16,
+      "presentations": [
+        {
+          "graine": null,
+          "bord": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "voies": {
+            "directe": {
+              "oui": 8,
+              "non": 8,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 17,
+                  "sommets": 20,
+                  "visites_aller": 34,
+                  "visites_retour": 34
+                },
+                "1": {
+                  "clauses": 14,
+                  "sommets": 20,
+                  "visites_aller": 28,
+                  "visites_retour": 28
+                }
+              }
+            },
+            "comptage": {
+              "oui": 8,
+              "non": 8,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 17,
+                  "sommets": 20,
+                  "visites_aller": 34,
+                  "visites_retour": 34
+                },
+                "1": {
+                  "clauses": 14,
+                  "sommets": 20,
+                  "visites_aller": 28,
+                  "visites_retour": 28
+                }
+              }
+            },
+            "structure": {
+              "oui": 8,
+              "non": 8,
+              "retraits": 9,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 8,
+                  "sommets": 8,
+                  "visites_aller": 16,
+                  "visites_retour": 16
+                },
+                "1": {
+                  "clauses": 8,
+                  "sommets": 8,
+                  "visites_aller": 16,
+                  "visites_retour": 16
+                }
+              }
+            }
+          }
+        },
+        {
+          "graine": 3307,
+          "bord": [
+            -11,
+            -2,
+            13,
+            10
+          ],
+          "voies": {
+            "directe": {
+              "oui": 8,
+              "non": 8,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 17,
+                  "sommets": 20,
+                  "visites_aller": 34,
+                  "visites_retour": 34
+                },
+                "1": {
+                  "clauses": 14,
+                  "sommets": 20,
+                  "visites_aller": 28,
+                  "visites_retour": 28
+                }
+              }
+            },
+            "comptage": {
+              "oui": 8,
+              "non": 8,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 17,
+                  "sommets": 20,
+                  "visites_aller": 34,
+                  "visites_retour": 34
+                },
+                "1": {
+                  "clauses": 14,
+                  "sommets": 20,
+                  "visites_aller": 28,
+                  "visites_retour": 28
+                }
+              }
+            },
+            "structure": {
+              "oui": 8,
+              "non": 8,
+              "retraits": 9,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 8,
+                  "sommets": 8,
+                  "visites_aller": 16,
+                  "visites_retour": 16
+                },
+                "1": {
+                  "clauses": 8,
+                  "sommets": 8,
+                  "visites_aller": 16,
+                  "visites_retour": 16
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "k": 5,
+      "affectations_par_presentation": 65536,
+      "modeles_verifies_par_transport": 136,
+      "modeles_par_mot": [
+        4,
+        0,
+        0,
+        4,
+        0,
+        64,
+        64,
+        0
+      ],
+      "mots_dans_ordre_binaire": 8,
+      "presentations": [
+        {
+          "graine": null,
+          "bord": [
+            1,
+            2,
+            3
+          ],
+          "voies": {
+            "directe": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 21,
+                  "sommets": 26,
+                  "visites_aller": 42,
+                  "visites_retour": 42
+                },
+                "1": {
+                  "clauses": 16,
+                  "sommets": 26,
+                  "visites_aller": 32,
+                  "visites_retour": 32
+                }
+              }
+            },
+            "comptage": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 21,
+                  "sommets": 26,
+                  "visites_aller": 42,
+                  "visites_retour": 42
+                },
+                "1": {
+                  "clauses": 16,
+                  "sommets": 26,
+                  "visites_aller": 32,
+                  "visites_retour": 32
+                }
+              }
+            },
+            "structure": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 15,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 6,
+                  "sommets": 6,
+                  "visites_aller": 12,
+                  "visites_retour": 12
+                },
+                "1": {
+                  "clauses": 6,
+                  "sommets": 6,
+                  "visites_aller": 12,
+                  "visites_retour": 12
+                }
+              }
+            }
+          }
+        },
+        {
+          "graine": 3307,
+          "bord": [
+            -2,
+            -13,
+            -12
+          ],
+          "voies": {
+            "directe": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 21,
+                  "sommets": 26,
+                  "visites_aller": 42,
+                  "visites_retour": 42
+                },
+                "1": {
+                  "clauses": 16,
+                  "sommets": 26,
+                  "visites_aller": 32,
+                  "visites_retour": 32
+                }
+              }
+            },
+            "comptage": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 0,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 21,
+                  "sommets": 26,
+                  "visites_aller": 42,
+                  "visites_retour": 42
+                },
+                "1": {
+                  "clauses": 16,
+                  "sommets": 26,
+                  "visites_aller": 32,
+                  "visites_retour": 32
+                }
+              }
+            },
+            "structure": {
+              "oui": 4,
+              "non": 4,
+              "retraits": 15,
+              "travail_par_x1": {
+                "0": {
+                  "clauses": 6,
+                  "sommets": 6,
+                  "visites_aller": 12,
+                  "visites_retour": 12
+                },
+                "1": {
+                  "clauses": 6,
+                  "sommets": 6,
+                  "visites_aller": 12,
+                  "visites_retour": 12
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

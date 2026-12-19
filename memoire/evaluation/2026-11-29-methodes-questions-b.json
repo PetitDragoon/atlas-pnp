@@ -1,0 +1,218 @@
+{
+ "gel_paris": "2026-11-29T22:49:10.247306+01:00",
+ "serie": "b",
+ "origine": "écrites par un contexte Claude Opus 5.5 neuf, sans aucun outil (aucune lecture du carnet), à partir de la seule liste des thèmes ; « reponse_esperee » est réservée à l'analyse, jamais montrée aux juges ni utilisée comme requête",
+ "questions": [
+  {
+   "id": "B01",
+   "type": "blocage",
+   "question": "Je veux montrer qu'un polynôme demande beaucoup de multiplications, mais compter les opérations ne donne rien. Comment a-t-on réussi à tirer une borne de la forme géométrique de l'ensemble des zéros ?",
+   "reponse_esperee": "Borne par le degré géométrique d'une variété (inégalité de Bézout, borne de Strassen sur le nombre de multiplications) [transfert géométrie algébrique → complexité]",
+   "sha256_utf8": "06ff2d1fba3875b11b2c40cfee6f739bb91260b43644f88c6cfeb2cd303442d7"
+  },
+  {
+   "id": "B02",
+   "type": "blocage",
+   "question": "Mes algorithmes de recherche locale échouent sur des formules aléatoires près d'un certain rapport clauses/variables, alors que des solutions existent. Comment a-t-on relié la forme de l'ensemble des solutions à la difficulté de les trouver ?",
+   "reponse_esperee": "Méthode de la cavité, regroupement des solutions en amas, propriété d'écart de recouvrement [transfert physique statistique → complexité]",
+   "sha256_utf8": "75d65f4bb1fc891b80708458d90ce8492f240a04a1c3d86267d60ee429e9a058"
+  },
+  {
+   "id": "B03",
+   "type": "blocage",
+   "question": "Je n'arrive pas à montrer qu'une fonction booléenne reste loin de tout ce que calculent des circuits de profondeur constante. Quelle approche a transformé cette question en une question d'analyse ?",
+   "reponse_esperee": "Analyse de Fourier sur le cube booléen, concentration du spectre sur les bas degrés après restriction aléatoire (Linial–Mansour–Nisan) [transfert analyse harmonique → complexité]",
+   "sha256_utf8": "833c7ad0857ba4210aee63fc50ecfbc877172f7563ba7dc7c59bcd88ab7738d5"
+  },
+  {
+   "id": "B04",
+   "type": "blocage",
+   "question": "Un tirage au hasard me donne l'objet combinatoire voulu, mais je dois le construire explicitement en temps polynomial. Quel genre d'argument a déjà remplacé le hasard par une construction ?",
+   "reponse_esperee": "Dérandomisation : graphes expanseurs explicites (produit zigzag), extracteurs, méthode des espérances conditionnelles",
+   "sha256_utf8": "d1716d43d55e69df78f0dc6ea4e4d6e58194ed86912e554323a03236b78cc0f7"
+  },
+  {
+   "id": "B05",
+   "type": "blocage",
+   "question": "Je dois borner ce qui doit circuler entre deux moitiés de l'entrée pendant un calcul, et mes invariants combinatoires sont trop grossiers. Quel cadre quantitatif a servi à mesurer cette quantité ?",
+   "reponse_esperee": "Complexité de communication mesurée par l'information mutuelle (complexité informationnelle, sommes directes) [transfert théorie de l'information → complexité]",
+   "sha256_utf8": "0bd8a879ccece517225b1cf6ca3349e3b00cf52e2a181b7517f012c8dd8537b3"
+  },
+  {
+   "id": "B06",
+   "type": "blocage",
+   "question": "Je cherche une matrice explicite qui reste de rang élevé même après la modification de quelques entrées par ligne. Quels arguments ont fait avancer ce problème au-delà des bornes faciles ?",
+   "reponse_esperee": "Rigidité matricielle : bornes algébriques (indépendance algébrique, théorie des nombres) et constructions explicites obtenues à partir d'algorithmes rapides avec un oracle NP",
+   "sha256_utf8": "892aac020a6178fc06ff1f5d6cb9156422414505e8f04ade39f0d3cb7d2e201f"
+  },
+  {
+   "id": "B07",
+   "type": "blocage",
+   "question": "Je sais que presque toutes les fonctions sont difficiles, mais je n'arrive pas à exhiber une fonction précise d'une classe donnée qui le soit. Quel détour a permis d'obtenir une fonction explicite difficile ?",
+   "reponse_esperee": "Programme algorithmes vers bornes inférieures : un algorithme de satisfiabilité légèrement meilleur que la recherche exhaustive, combiné à une diagonalisation, donne une borne contre une classe de circuits",
+   "sha256_utf8": "c8e9102580d6c469ae86163a44ab5f6aea38d1c79561402e0e3b6ed4974f975b"
+  },
+  {
+   "id": "B08",
+   "type": "blocage",
+   "question": "Je veux prouver qu'un polytope issu d'un problème d'optimisation n'est la projection d'aucun polytope ayant peu de faces. Quel argument a donné des bornes exponentielles pour ce genre de description ?",
+   "reponse_esperee": "Complexité d'extension bornée par le rang non négatif de la matrice des écarts, lui-même minoré par la complexité de communication [transfert complexité → géométrie des polyèdres]",
+   "sha256_utf8": "8b4115f0e1b1c41d125fd59863d423f627087b9c811a11452f1bac1796db6950"
+  },
+  {
+   "id": "B09",
+   "type": "blocage",
+   "question": "Je veux montrer qu'aucune preuve courte n'existe pour une tautologie qui dit qu'on ne peut pas ranger n+1 objets dans n boîtes. Quelles techniques ont donné des tailles de preuve exponentielles ?",
+   "reponse_esperee": "Arguments de largeur en résolution, restrictions aléatoires, jeux adversaire contre prouveur",
+   "sha256_utf8": "bf31b704e6d9d4426fc0374180124376c800db9fa8fda0b728f6cefd24638505"
+  },
+  {
+   "id": "B10",
+   "type": "blocage",
+   "question": "Je cherche à savoir si une équation de fluide peut produire une singularité en temps fini, et l'on m'a suggéré un lien avec le calcul. Comment une question de régularité a-t-elle été reliée à la capacité de simuler une machine ?",
+   "reponse_esperee": "Écoulements universels : on code une machine de Turing dans la dynamique d'Euler ou de Navier–Stokes pour obtenir des comportements indécidables ou une explosion programmée [transfert calculabilité → EDP]",
+   "sha256_utf8": "f8ef23e155f5d661d586a4a485da1fca53865132eab590fffbdcb2f098389bc4"
+  },
+  {
+   "id": "B11",
+   "type": "blocage",
+   "question": "Je dois décider si une courbe fermée dans l'espace peut se dénouer, et je ne vois pas quel certificat court donner. Comment a-t-on montré qu'un problème topologique admet des certificats vérifiables rapidement ?",
+   "reponse_esperee": "Le problème du nœud trivial est dans NP grâce aux surfaces normales (Hass–Lagarias–Pippenger), puis dans coNP par d'autres arguments [transfert topologie → complexité]",
+   "sha256_utf8": "adcae9107cbe371e120dca5f6b19d3745eaeab4c04200faf8f28b1488001cbaf"
+  },
+  {
+   "id": "B12",
+   "type": "blocage",
+   "question": "Le polynôme que je veux montrer difficile possède un très grand groupe de symétries. Comment a-t-on essayé d'exploiter ces symétries pour séparer deux familles de polynômes ?",
+   "reponse_esperee": "Théorie géométrique de la complexité : adhérences d'orbites, obstructions de théorie des représentations et multiplicités [transfert algèbre et représentations → complexité]",
+   "sha256_utf8": "1fdb85fa18c3c7fa9ab97226d701996692dd93d7ecd79a97ca803d613e9e9177"
+  },
+  {
+   "id": "B13",
+   "type": "blocage",
+   "question": "Je dois montrer qu'aucun algorithme efficace ne distingue un graphe aléatoire d'un graphe dans lequel on a caché une grande clique. Quel type de preuve donne une prédiction convaincante de difficulté pour ce genre de test statistique ?",
+   "reponse_esperee": "Méthode des polynômes de faible degré, bornes inférieures pour les sommes de carrés, problème de la clique plantée [transfert probabilités et statistique ↔ complexité]",
+   "sha256_utf8": "203de13702284d361a8e7e9c4486d99cd864635e95d70a3712e27bf92f330182"
+  },
+  {
+   "id": "B14",
+   "type": "blocage",
+   "question": "Mon algorithme d'approximation du nombre de configurations marche loin d'un point critique mais échoue près de lui. Comment a-t-on relié l'emplacement des racines d'un polynôme de comptage à la possibilité d'approcher ce comptage ?",
+   "reponse_esperee": "Régions sans zéros de la fonction de partition (Lee–Yang), interpolation de Barvinok, décroissance des corrélations (Weitz) [transfert analyse complexe et physique statistique → complexité]",
+   "sha256_utf8": "4ed3ba189dafefd6d481daf6f3c28127423ebd3df170fd6a71345dc95d2d1aef"
+  },
+  {
+   "id": "B15",
+   "type": "contenu",
+   "question": "Que donne le lemme de régularité de Szemerédi quand on l'applique au test de propriétés de graphes ?",
+   "reponse_esperee": "Des testeurs à nombre constant de requêtes pour toute propriété héréditaire, avec une dépendance en tour d'exponentielles [transfert combinatoire → algorithmique]",
+   "sha256_utf8": "ef22b5fb0b2f555399992250a660bcc7429c3474ce18b52ab653b45c29a18ddc"
+  },
+  {
+   "id": "B16",
+   "type": "contenu",
+   "question": "Que donne la méthode polynomiale qui a résolu le problème des ensembles sans progression arithmétique quand on la transpose à la multiplication rapide de matrices ?",
+   "reponse_esperee": "Le rang de tranche limite certaines approches de type Coppersmith–Winograd par contraction de tenseurs [transfert combinatoire additive → complexité algébrique]",
+   "sha256_utf8": "913265bc756540ec7c042f4726ee4ba3b41ac90692fe1d17d298811f2e4ecc54"
+  },
+  {
+   "id": "B17",
+   "type": "contenu",
+   "question": "Que donne le théorème des preuves vérifiables de façon probabiliste quand on veut montrer qu'un problème d'optimisation est difficile à approcher ?",
+   "reponse_esperee": "Réductions qui créent un écart, seuils d'inapproximabilité exacts, conjecture des jeux uniques",
+   "sha256_utf8": "a8ebe98e88b59de4963d6107cba578c3a8da58dec2fd1f5fcb78459beef04532"
+  },
+  {
+   "id": "B18",
+   "type": "contenu",
+   "question": "Que donnent les jeux d'Ehrenfeucht–Fraïssé et la logique sur les structures finies pour caractériser les classes de complexité ?",
+   "reponse_esperee": "Complexité descriptive : NP égale la logique existentielle du second ordre (Fagin), P égale la logique du premier ordre avec point fixe sur les structures ordonnées [transfert logique ↔ complexité]",
+   "sha256_utf8": "8df663b10ec3685375ba2aa9d727e0b724dedcaf800e7fffbb4455e3fd778a59"
+  },
+  {
+   "id": "B19",
+   "type": "contenu",
+   "question": "Que donne l'hypercontractivité du semi-groupe de la chaleur sur le cube booléen pour l'étude de l'influence des variables ?",
+   "reponse_esperee": "Théorème KKL, théorème des juntes de Friedgut, seuils nets, principe d'invariance [transfert analyse → combinatoire et complexité]",
+   "sha256_utf8": "11173b60cc3e9038e246edfd6fc6e209edebdb8f60ffd5792bf925f93d2fff58"
+  },
+  {
+   "id": "B20",
+   "type": "contenu",
+   "question": "Que donne l'entropie de Shannon, par exemple l'inégalité de Shearer, pour borner le nombre de structures combinatoires ?",
+   "reponse_esperee": "Bornes de comptage (homomorphismes de graphes, inégalité de Brégman), minorations de communication et de taille de formules [transfert théorie de l'information → combinatoire]",
+   "sha256_utf8": "9a2c77bc70964e4e8a3294348d104278101d2f8f1de0b660d4fc68bff44fd191"
+  },
+  {
+   "id": "B21",
+   "type": "contenu",
+   "question": "Que donnent les sommes de caractères et les estimations somme-produit de la théorie des nombres pour construire des extracteurs d'aléa ?",
+   "reponse_esperee": "Extracteurs à plusieurs sources indépendantes et générateurs pseudo-aléatoires explicites (Bourgain, Barak–Impagliazzo–Wigderson) [transfert théorie des nombres → complexité]",
+   "sha256_utf8": "045093d0c9de3c87f2149d82f22ee7aca49c40aafd0578be0a594bb3f08a776c"
+  },
+  {
+   "id": "B22",
+   "type": "contenu",
+   "question": "Que donne le théorème de Borsuk–Ulam quand on l'applique au partage équitable ou à la coloration de graphes ?",
+   "reponse_esperee": "Preuve topologique de la conjecture de Kneser (Lovász) et classement du partage de collier dans la classe PPA, dont il est complet [transfert topologie ↔ complexité]",
+   "sha256_utf8": "c5e1132773d1a70871ccb279c2f61bbaa7e03113ca9d7f01c361636daed7cca4"
+  },
+  {
+   "id": "B23",
+   "type": "limite",
+   "question": "Pourquoi l'approximation par polynômes modulo un nombre premier, qui marche pour les circuits avec portes de parité, cesse-t-elle de marcher quand le module est composé ?",
+   "reponse_esperee": "Les arguments de Razborov–Smolensky exigent un corps ; pour un module composé on n'a progressé que par la voie algorithmique (Williams sur ACC)",
+   "sha256_utf8": "00b6506565ab0253c1263cf180137db069c2d223ed46b4b589e74725d2e1ce2b"
+  },
+  {
+   "id": "B24",
+   "type": "limite",
+   "question": "Quand un argument de compacité donne l'existence d'une solution, qu'est-ce qui l'empêche de fournir une borne effective ou un algorithme ?",
+   "reponse_esperee": "Non-effectivité des arguments de compacité ; l'extraction de bornes à partir des preuves (interprétation fonctionnelle, Kohlenbach) délimite ce qu'on peut récupérer [transfert logique → analyse]",
+   "sha256_utf8": "8e7577d81674ffef7210ea0cf4ff713b861b237050f6b649d75d41caa357e7fe"
+  },
+  {
+   "id": "B25",
+   "type": "limite",
+   "question": "Pourquoi la hiérarchie des sommes de carrés, qui résout bien des problèmes aléatoires, échoue-t-elle sur des systèmes d'équations de parité que l'élimination de Gauss résout facilement ?",
+   "reponse_esperee": "Minorations de Grigoriev : les systèmes affines aléatoires modulo 2 trompent un degré linéaire de la hiérarchie, qui ne capture pas l'élimination de Gauss",
+   "sha256_utf8": "41af8ecb54f19fd650650e9e88d75964ca6ec5ecdb9fd35d9c4f6cb9393417fc"
+  },
+  {
+   "id": "B26",
+   "type": "sans réponse",
+   "question": "Quelle est la valeur exacte du nombre de Ramsey R(5,5) ?",
+   "reponse_esperee": "Aucune réponse attendue",
+   "sha256_utf8": "79fe5a4b0474bdc516718009f247e1a0a15fe9e40bd88d62e590cf1381384510"
+  },
+  {
+   "id": "B27",
+   "type": "sans réponse",
+   "question": "Quelle est la meilleure constante connue aujourd'hui dans l'approximation diophantienne simultanée de deux réels, au sens de la conjecture de Littlewood ?",
+   "reponse_esperee": "Aucune réponse attendue",
+   "sha256_utf8": "1ac08c3146ed5edbd123131fd0554da80a2d75be45cd696e7b6d8fcaf0ddd000"
+  },
+  {
+   "id": "B28",
+   "type": "sans réponse",
+   "question": "Comment régler le pas de temps d'un schéma de volumes finis pour un écoulement compressible avec chocs afin d'éviter les oscillations ?",
+   "reponse_esperee": "Aucune réponse attendue",
+   "sha256_utf8": "ee8430a5a885d1f8c5f2ea290ce704cc68a9e032451c0366836600346149d4bf"
+  },
+  {
+   "id": "B29",
+   "type": "sans réponse",
+   "question": "Quels sont les ordres des vingt-six groupes simples sporadiques ?",
+   "reponse_esperee": "Aucune réponse attendue",
+   "sha256_utf8": "824913cc025a711f9cf0fa0298b27d5c98d4f83f48090a0a87d1e4153cf35e43"
+  },
+  {
+   "id": "B30",
+   "type": "sans réponse",
+   "question": "Jusqu'à quelle borne numérique la conjecture de Goldbach a-t-elle été vérifiée par ordinateur, et avec quel matériel ?",
+   "reponse_esperee": "Aucune réponse attendue",
+   "sha256_utf8": "3677b1b51125bd7af2add07fcd82f6e806b50c127ff9046945ff97e06f4e7c4f"
+  }
+ ],
+ "controle_aveugle": "Compteur d'outils de l'agent rédacteur : 0 appel (notification de fin de tâche, 29 novembre 2026, 68 715 tokens)."
+}

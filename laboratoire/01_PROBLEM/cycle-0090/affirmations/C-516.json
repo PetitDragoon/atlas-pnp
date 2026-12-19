@@ -1,0 +1,20 @@
+{
+ "cycle": "CYC-0090",
+ "domaine": "Termes élémentaires 1_A·i^ℓ·(−1)^q sur 𝔽₂ⁿ (A sous-espace affine, ℓ forme linéaire, q de degré au plus deux), coefficients complexes ; R est le plus petit nombre de termes d'une écriture exacte, R_ℝ sa version à termes et coefficients réels ; C_k est l'indicatrice d'une clause de k littéraux. Rang exact, pas approché. Produits de m clauses de largeur k sans variable commune, R(k, m).",
+ "enonce": "R(2, 2) = R_ℝ(2, 2) = 3 ; 4 ≤ R(2, 3) ≤ R_ℝ(2, 3) ≤ 5 ; 5 ≤ R(3, 3) ≤ 8.",
+ "qualification": {
+  "statut": "candidat",
+  "auteur": "direction-cyc90",
+  "justification": "R(2, 2) ≥ 3 démontré à la main par les supports ; R(2, 2) ≤ 3 et R(2, 3) ≤ 5 par des identités explicites contrôlées par Lean (les majorations sont publiées, Laakkonen 2022b) ; R(2, 3) ≥ 4 démontré à partir de la classification et certifié par contraction ; R(3, 3) ≥ 5 certifié par calcul seulement, trois programmes, sans preuve à la main. Valeurs exactes de R(2, 3) et de R(3, 3) ouvertes. Niveau 3.",
+  "pieces": [
+   "depot:CYC-0090/demonstration",
+   "depot:CYC-0090/experience",
+   "depot:CYC-0090/critique",
+   "depot:CYC-0090/formalisation",
+   "depot:CYC-0090/audit",
+   "laboratoire/05_PROOFS/DRAFTS/CYC-0090-v2.md",
+   "laboratoire/05_PROOFS/CRITICISM/CYC-0090-reponse.md"
+  ],
+  "resume": "Deux clauses binaires : exactement trois termes. Trois clauses binaires : quatre ou cinq. Trois clauses ternaires : entre cinq et huit."
+ }
+}

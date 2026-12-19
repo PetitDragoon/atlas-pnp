@@ -1,0 +1,11 @@
+{
+  "pertinence": "Le candidat est la condition nécessaire exacte sur la projection du cycle 11 au budget extérieur nN.",
+  "nouveaute": "Le regroupement en trois effectifs et l’étude des symétries des fibres visent leurs masses dans Eₘ. Aucune priorité bibliographique revendiquée.",
+  "faisabilite": "On peut reproduire les petites lois et établir des identités de masse à grands paramètres sans énumérer toutes les fonctions.",
+  "verifiabilite": "Le seuil entier dépend de deux sommes explicites. Une déduplication par fonction et des contrôles sur des profils étiquetés permettent de tester le regroupement.",
+  "progres_attendu": "Obtenir une estimation quantitative d’une fibre, d’une tranche ou de la somme des deux écarts à paramètres fixés, ou une obstruction démontrée à une méthode proposée.",
+  "temoin_de_progres": "Effectifs exacts, bijection entre fibres, majorant de la somme ou témoins de son dépassement avec leurs quantificateurs.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations indépendantes à l’ouverture, puis cinq interventions possibles à la reprise pour rédaction, contradiction, retour à l’auteur, formalisation et audit."
+}

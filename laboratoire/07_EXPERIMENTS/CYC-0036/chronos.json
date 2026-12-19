@@ -1,0 +1,810 @@
+{
+  "un_oui": {
+    "mots": 1,
+    "rotations": [
+      {
+        "directe": {
+          "preparation_ns": 508000,
+          "decisions_ns": 1460000,
+          "total_ns": 1968000,
+          "oui": 1,
+          "non": 0,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "huit": {
+          "preparation_ns": 10946000,
+          "decisions_ns": 64000,
+          "total_ns": 11010000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "tomographie": {
+          "preparation_ns": 2731000,
+          "decisions_ns": 58000,
+          "total_ns": 2789000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        }
+      },
+      {
+        "huit": {
+          "preparation_ns": 12662000,
+          "decisions_ns": 60000,
+          "total_ns": 12722000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "tomographie": {
+          "preparation_ns": 2815000,
+          "decisions_ns": 75000,
+          "total_ns": 2890000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "directe": {
+          "preparation_ns": 499000,
+          "decisions_ns": 1369000,
+          "total_ns": 1868000,
+          "oui": 1,
+          "non": 0,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        }
+      },
+      {
+        "tomographie": {
+          "preparation_ns": 2561000,
+          "decisions_ns": 54000,
+          "total_ns": 2615000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "directe": {
+          "preparation_ns": 459000,
+          "decisions_ns": 1350000,
+          "total_ns": 1809000,
+          "oui": 1,
+          "non": 0,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "huit": {
+          "preparation_ns": 10849000,
+          "decisions_ns": 48000,
+          "total_ns": 10897000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        }
+      },
+      {
+        "directe": {
+          "preparation_ns": 461000,
+          "decisions_ns": 1348000,
+          "total_ns": 1809000,
+          "oui": 1,
+          "non": 0,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "huit": {
+          "preparation_ns": 10754000,
+          "decisions_ns": 69000,
+          "total_ns": 10823000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "tomographie": {
+          "preparation_ns": 2643000,
+          "decisions_ns": 55000,
+          "total_ns": 2698000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        }
+      },
+      {
+        "huit": {
+          "preparation_ns": 10523000,
+          "decisions_ns": 62000,
+          "total_ns": 10585000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "tomographie": {
+          "preparation_ns": 2760000,
+          "decisions_ns": 54000,
+          "total_ns": 2814000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "directe": {
+          "preparation_ns": 478000,
+          "decisions_ns": 1385000,
+          "total_ns": 1863000,
+          "oui": 1,
+          "non": 0,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        }
+      },
+      {
+        "tomographie": {
+          "preparation_ns": 2778000,
+          "decisions_ns": 71000,
+          "total_ns": 2849000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "directe": {
+          "preparation_ns": 655000,
+          "decisions_ns": 1489000,
+          "total_ns": 2144000,
+          "oui": 1,
+          "non": 0,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "huit": {
+          "preparation_ns": 11122000,
+          "decisions_ns": 58000,
+          "total_ns": 11180000,
+          "oui": 1,
+          "non": 0,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        }
+      }
+    ],
+    "medianes": {
+      "directe": {
+        "preparation_ns": 488500.0,
+        "decisions_ns": 1377000.0,
+        "total_ns": 1865500.0,
+        "oui": 1,
+        "non": 0,
+        "lectures": 919,
+        "visites": 3572
+      },
+      "huit": {
+        "preparation_ns": 10897500.0,
+        "decisions_ns": 61000.0,
+        "total_ns": 10953500.0,
+        "oui": 1,
+        "non": 0,
+        "lectures": 50,
+        "visites": 96
+      },
+      "tomographie": {
+        "preparation_ns": 2745500.0,
+        "decisions_ns": 56500.0,
+        "total_ns": 2801500.0,
+        "oui": 1,
+        "non": 0,
+        "lectures": 50,
+        "visites": 96
+      }
+    }
+  },
+  "un_non_parite": {
+    "mots": 1,
+    "rotations": [
+      {
+        "directe": {
+          "preparation_ns": 550000,
+          "decisions_ns": 1312000,
+          "total_ns": 1862000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "huit": {
+          "preparation_ns": 10908000,
+          "decisions_ns": 62000,
+          "total_ns": 10970000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "tomographie": {
+          "preparation_ns": 2699000,
+          "decisions_ns": 55000,
+          "total_ns": 2754000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      },
+      {
+        "huit": {
+          "preparation_ns": 13484000,
+          "decisions_ns": 62000,
+          "total_ns": 13546000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "tomographie": {
+          "preparation_ns": 2772000,
+          "decisions_ns": 54000,
+          "total_ns": 2826000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "directe": {
+          "preparation_ns": 558000,
+          "decisions_ns": 1314000,
+          "total_ns": 1872000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      },
+      {
+        "tomographie": {
+          "preparation_ns": 2928000,
+          "decisions_ns": 52000,
+          "total_ns": 2980000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "directe": {
+          "preparation_ns": 494000,
+          "decisions_ns": 1339000,
+          "total_ns": 1833000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "huit": {
+          "preparation_ns": 11005000,
+          "decisions_ns": 51000,
+          "total_ns": 11056000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      },
+      {
+        "directe": {
+          "preparation_ns": 479000,
+          "decisions_ns": 1353000,
+          "total_ns": 1832000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "huit": {
+          "preparation_ns": 10924000,
+          "decisions_ns": 52000,
+          "total_ns": 10976000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "tomographie": {
+          "preparation_ns": 2600000,
+          "decisions_ns": 51000,
+          "total_ns": 2651000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      },
+      {
+        "huit": {
+          "preparation_ns": 10801000,
+          "decisions_ns": 48000,
+          "total_ns": 10849000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "tomographie": {
+          "preparation_ns": 2557000,
+          "decisions_ns": 47000,
+          "total_ns": 2604000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "directe": {
+          "preparation_ns": 454000,
+          "decisions_ns": 1278000,
+          "total_ns": 1732000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      },
+      {
+        "tomographie": {
+          "preparation_ns": 2728000,
+          "decisions_ns": 72000,
+          "total_ns": 2800000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "directe": {
+          "preparation_ns": 604000,
+          "decisions_ns": 1402000,
+          "total_ns": 2006000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "huit": {
+          "preparation_ns": 10886000,
+          "decisions_ns": 47000,
+          "total_ns": 10933000,
+          "oui": 0,
+          "non": 1,
+          "visites": 96,
+          "lectures": 50,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      }
+    ],
+    "medianes": {
+      "directe": {
+        "preparation_ns": 522000.0,
+        "decisions_ns": 1326500.0,
+        "total_ns": 1847500.0,
+        "oui": 0,
+        "non": 1,
+        "lectures": 919,
+        "visites": 3572
+      },
+      "huit": {
+        "preparation_ns": 10916000.0,
+        "decisions_ns": 51500.0,
+        "total_ns": 10973000.0,
+        "oui": 0,
+        "non": 1,
+        "lectures": 50,
+        "visites": 96
+      },
+      "tomographie": {
+        "preparation_ns": 2713500.0,
+        "decisions_ns": 53000.0,
+        "total_ns": 2777000.0,
+        "oui": 0,
+        "non": 1,
+        "lectures": 50,
+        "visites": 96
+      }
+    }
+  },
+  "un_non_interface_pair": {
+    "mots": 1,
+    "rotations": [
+      {
+        "directe": {
+          "preparation_ns": 465000,
+          "decisions_ns": 1722000,
+          "total_ns": 2187000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "huit": {
+          "preparation_ns": 11288000,
+          "decisions_ns": 39000,
+          "total_ns": 11327000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "tomographie": {
+          "preparation_ns": 2672000,
+          "decisions_ns": 35000,
+          "total_ns": 2707000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      },
+      {
+        "huit": {
+          "preparation_ns": 11139000,
+          "decisions_ns": 46000,
+          "total_ns": 11185000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "tomographie": {
+          "preparation_ns": 2643000,
+          "decisions_ns": 33000,
+          "total_ns": 2676000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "directe": {
+          "preparation_ns": 467000,
+          "decisions_ns": 1332000,
+          "total_ns": 1799000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      },
+      {
+        "tomographie": {
+          "preparation_ns": 2620000,
+          "decisions_ns": 36000,
+          "total_ns": 2656000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "directe": {
+          "preparation_ns": 477000,
+          "decisions_ns": 1367000,
+          "total_ns": 1844000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "huit": {
+          "preparation_ns": 10783000,
+          "decisions_ns": 51000,
+          "total_ns": 10834000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      },
+      {
+        "directe": {
+          "preparation_ns": 597000,
+          "decisions_ns": 1635000,
+          "total_ns": 2232000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "huit": {
+          "preparation_ns": 10979000,
+          "decisions_ns": 45000,
+          "total_ns": 11024000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "tomographie": {
+          "preparation_ns": 2992000,
+          "decisions_ns": 42000,
+          "total_ns": 3034000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      },
+      {
+        "huit": {
+          "preparation_ns": 10804000,
+          "decisions_ns": 49000,
+          "total_ns": 10853000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "tomographie": {
+          "preparation_ns": 2889000,
+          "decisions_ns": 40000,
+          "total_ns": 2929000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "directe": {
+          "preparation_ns": 512000,
+          "decisions_ns": 1358000,
+          "total_ns": 1870000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      },
+      {
+        "tomographie": {
+          "preparation_ns": 2662000,
+          "decisions_ns": 43000,
+          "total_ns": 2705000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "directe": {
+          "preparation_ns": 496000,
+          "decisions_ns": 1318000,
+          "total_ns": 1814000,
+          "oui": 0,
+          "non": 1,
+          "visites": 3572,
+          "lectures": 919,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "huit": {
+          "preparation_ns": 10503000,
+          "decisions_ns": 36000,
+          "total_ns": 10539000,
+          "oui": 0,
+          "non": 1,
+          "visites": 0,
+          "lectures": 49,
+          "verdicts_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        }
+      }
+    ],
+    "medianes": {
+      "directe": {
+        "preparation_ns": 486500.0,
+        "decisions_ns": 1362500.0,
+        "total_ns": 1857000.0,
+        "oui": 0,
+        "non": 1,
+        "lectures": 919,
+        "visites": 3572
+      },
+      "huit": {
+        "preparation_ns": 10891500.0,
+        "decisions_ns": 45500.0,
+        "total_ns": 10938500.0,
+        "oui": 0,
+        "non": 1,
+        "lectures": 49,
+        "visites": 0
+      },
+      "tomographie": {
+        "preparation_ns": 2667000.0,
+        "decisions_ns": 38000.0,
+        "total_ns": 2706000.0,
+        "oui": 0,
+        "non": 1,
+        "lectures": 49,
+        "visites": 0
+      }
+    }
+  },
+  "lot_complet": {
+    "mots": 4096,
+    "rotations": [
+      {
+        "directe": {
+          "preparation_ns": 523000,
+          "decisions_ns": 5183447000,
+          "total_ns": 5183970000,
+          "oui": 1536,
+          "non": 2560,
+          "visites": 12263424,
+          "lectures": 3764224,
+          "verdicts_sha256": "d22ff7a1182df4ece1adf965a96e046d5b8d78aa12937baf73057240fc473d5c"
+        },
+        "huit": {
+          "preparation_ns": 11111000,
+          "decisions_ns": 139279000,
+          "total_ns": 150390000,
+          "oui": 1536,
+          "non": 2560,
+          "visites": 294912,
+          "lectures": 204288,
+          "verdicts_sha256": "d22ff7a1182df4ece1adf965a96e046d5b8d78aa12937baf73057240fc473d5c"
+        },
+        "tomographie": {
+          "preparation_ns": 2825000,
+          "decisions_ns": 141515000,
+          "total_ns": 144340000,
+          "oui": 1536,
+          "non": 2560,
+          "visites": 294912,
+          "lectures": 204288,
+          "verdicts_sha256": "d22ff7a1182df4ece1adf965a96e046d5b8d78aa12937baf73057240fc473d5c"
+        }
+      },
+      {
+        "huit": {
+          "preparation_ns": 11157000,
+          "decisions_ns": 139980000,
+          "total_ns": 151137000,
+          "oui": 1536,
+          "non": 2560,
+          "visites": 294912,
+          "lectures": 204288,
+          "verdicts_sha256": "d22ff7a1182df4ece1adf965a96e046d5b8d78aa12937baf73057240fc473d5c"
+        },
+        "tomographie": {
+          "preparation_ns": 2738000,
+          "decisions_ns": 145568000,
+          "total_ns": 148306000,
+          "oui": 1536,
+          "non": 2560,
+          "visites": 294912,
+          "lectures": 204288,
+          "verdicts_sha256": "d22ff7a1182df4ece1adf965a96e046d5b8d78aa12937baf73057240fc473d5c"
+        },
+        "directe": {
+          "preparation_ns": 616000,
+          "decisions_ns": 5187902000,
+          "total_ns": 5188518000,
+          "oui": 1536,
+          "non": 2560,
+          "visites": 12263424,
+          "lectures": 3764224,
+          "verdicts_sha256": "d22ff7a1182df4ece1adf965a96e046d5b8d78aa12937baf73057240fc473d5c"
+        }
+      },
+      {
+        "tomographie": {
+          "preparation_ns": 2828000,
+          "decisions_ns": 144135000,
+          "total_ns": 146963000,
+          "oui": 1536,
+          "non": 2560,
+          "visites": 294912,
+          "lectures": 204288,
+          "verdicts_sha256": "d22ff7a1182df4ece1adf965a96e046d5b8d78aa12937baf73057240fc473d5c"
+        },
+        "directe": {
+          "preparation_ns": 623000,
+          "decisions_ns": 5248291000,
+          "total_ns": 5248914000,
+          "oui": 1536,
+          "non": 2560,
+          "visites": 12263424,
+          "lectures": 3764224,
+          "verdicts_sha256": "d22ff7a1182df4ece1adf965a96e046d5b8d78aa12937baf73057240fc473d5c"
+        },
+        "huit": {
+          "preparation_ns": 10841000,
+          "decisions_ns": 139879000,
+          "total_ns": 150720000,
+          "oui": 1536,
+          "non": 2560,
+          "visites": 294912,
+          "lectures": 204288,
+          "verdicts_sha256": "d22ff7a1182df4ece1adf965a96e046d5b8d78aa12937baf73057240fc473d5c"
+        }
+      }
+    ],
+    "medianes": {
+      "directe": {
+        "preparation_ns": 616000,
+        "decisions_ns": 5187902000,
+        "total_ns": 5188518000,
+        "oui": 1536,
+        "non": 2560,
+        "lectures": 3764224,
+        "visites": 12263424
+      },
+      "huit": {
+        "preparation_ns": 11111000,
+        "decisions_ns": 139879000,
+        "total_ns": 150720000,
+        "oui": 1536,
+        "non": 2560,
+        "lectures": 204288,
+        "visites": 294912
+      },
+      "tomographie": {
+        "preparation_ns": 2825000,
+        "decisions_ns": 144135000,
+        "total_ns": 146963000,
+        "oui": 1536,
+        "non": 2560,
+        "lectures": 204288,
+        "visites": 294912
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+1182 homomorphismes vérifiés arête par arête (k <= 12, r <= 12), dont les composées G_{k,r} -> G_{j+1,j} avec j >= min(k,r) - 2 quand min(k,r) >= 3 : tout vrai

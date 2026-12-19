@@ -1,0 +1,5 @@
+r=1 : 1 composante(s) ; degré minimal de Phi = 2 (z fixé, donc 3 avec x_z) ; constantes par composante d'une solution générique non nulles : True
+r=2 : 1 composante(s) ; degré minimal de Phi = 2 (z fixé, donc 3 avec x_z) ; constantes par composante d'une solution générique non nulles : True
+r=3 : 2 composante(s) ; degré minimal de Phi = 2 (z fixé, donc 3 avec x_z) ; constantes par composante d'une solution générique non nulles : True
+r=4 : 2 composante(s) ; degré minimal de Phi = 2 (z fixé, donc 3 avec x_z) ; constantes par composante d'une solution générique non nulles : True
+r=5 : 2 composante(s) ; degré minimal de Phi = 2 (z fixé, donc 3 avec x_z) ; constantes par composante d'une solution générique non nulles : True

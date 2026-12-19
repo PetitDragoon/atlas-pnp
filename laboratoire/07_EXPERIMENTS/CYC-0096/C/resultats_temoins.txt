@@ -1,0 +1,162 @@
+I3 r=2 K=2 D=6 Q inconnues 198 monomes 126 CERTIFICAT 0.10s
+  verification exacte sum g f = 1 : True  degre max g*f : 6
+I3 r=2 K=1 D=4 Q equations 34 monomes 34 TEMOIN DUAL 0.01s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+I3 r=2 K=2 D=6 F_3 inconnues 198 monomes 126 CERTIFICAT 0.09s
+  verification exacte sum g f = 1 : True  degre max g*f : 6
+I3 r=2 K=1 D=4 F_3 equations 34 monomes 34 TEMOIN DUAL 0.01s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+I3 r=2 K=2 D=6 F_5 inconnues 198 monomes 126 CERTIFICAT 0.09s
+  verification exacte sum g f = 1 : True  degre max g*f : 6
+I3 r=2 K=1 D=4 F_5 equations 34 monomes 34 TEMOIN DUAL 0.01s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+I3 r=2 K=2 D=6 F_7 inconnues 198 monomes 126 CERTIFICAT 0.09s
+  verification exacte sum g f = 1 : True  degre max g*f : 6
+I3 r=2 K=1 D=4 F_7 equations 34 monomes 34 TEMOIN DUAL 0.01s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+I3 r=2 K=2 D=6 F_1000003 inconnues 198 monomes 126 CERTIFICAT 0.09s
+  verification exacte sum g f = 1 : True  degre max g*f : 6
+I3 r=2 K=1 D=4 F_1000003 equations 34 monomes 34 TEMOIN DUAL 0.01s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+I3 r=2 K=1 D=4 F_2 inconnues 33 monomes 34 CERTIFICAT 0.01s
+  verification exacte sum g f = 1 : True  degre max g*f : 4
+W r=2 K=2 D=9 Q inconnues 187 monomes 124 CERTIFICAT 0.08s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+W r=2 K=1 D=6 Q equations 34 monomes 34 TEMOIN DUAL 0.01s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+W r=2 K=2 D=9 F_3 inconnues 187 monomes 124 CERTIFICAT 0.08s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+W r=2 K=1 D=6 F_3 equations 34 monomes 34 TEMOIN DUAL 0.01s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+W r=2 K=2 D=9 F_5 inconnues 187 monomes 124 CERTIFICAT 0.08s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+W r=2 K=1 D=6 F_5 equations 34 monomes 34 TEMOIN DUAL 0.01s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+W r=2 K=2 D=9 F_7 inconnues 187 monomes 124 CERTIFICAT 0.08s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+W r=2 K=1 D=6 F_7 equations 34 monomes 34 TEMOIN DUAL 0.01s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+W r=2 K=2 D=9 F_1000003 inconnues 187 monomes 124 CERTIFICAT 0.08s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+W r=2 K=1 D=6 F_1000003 equations 34 monomes 34 TEMOIN DUAL 0.01s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+W r=2 K=1 D=6 F_2 inconnues 33 monomes 34 CERTIFICAT 0.01s
+  verification exacte sum g f = 1 : True  degre max g*f : 6
+Wc r=2 K=2 D=9 Q inconnues 187 monomes 124 CERTIFICAT 0.32s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+Wc r=2 K=1 D=6 Q equations 34 monomes 34 TEMOIN DUAL 0.03s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+Wc r=2 K=2 D=9 F_3 inconnues 187 monomes 124 CERTIFICAT 0.32s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+Wc r=2 K=1 D=6 F_3 equations 34 monomes 34 TEMOIN DUAL 0.03s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+Wc r=2 K=2 D=9 F_5 inconnues 187 monomes 124 CERTIFICAT 0.31s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+Wc r=2 K=1 D=6 F_5 equations 34 monomes 34 TEMOIN DUAL 0.03s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+Wc r=2 K=2 D=9 F_7 inconnues 187 monomes 124 CERTIFICAT 0.31s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+Wc r=2 K=1 D=6 F_7 equations 34 monomes 34 TEMOIN DUAL 0.03s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+Wc r=2 K=2 D=9 F_1000003 inconnues 187 monomes 124 CERTIFICAT 0.32s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+Wc r=2 K=1 D=6 F_1000003 equations 34 monomes 34 TEMOIN DUAL 0.03s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+Wc r=2 K=1 D=6 F_2 inconnues 33 monomes 34 CERTIFICAT 0.03s
+  verification exacte sum g f = 1 : True  degre max g*f : 6
+S r=2 K=2 D=9 Q inconnues 3324 monomes 1893 CERTIFICAT 0.39s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+S r=2 K=1 D=6 Q equations 301 monomes 277 TEMOIN DUAL 0.03s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+S r=2 K=2 D=9 F_3 inconnues 3324 monomes 1893 CERTIFICAT 0.24s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+S r=2 K=1 D=6 F_3 equations 301 monomes 277 TEMOIN DUAL 0.02s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+S r=2 K=2 D=9 F_5 inconnues 3324 monomes 1893 CERTIFICAT 0.26s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+S r=2 K=1 D=6 F_5 equations 301 monomes 277 TEMOIN DUAL 0.02s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+S r=2 K=2 D=9 F_7 inconnues 3324 monomes 1893 CERTIFICAT 0.25s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+S r=2 K=1 D=6 F_7 equations 301 monomes 277 TEMOIN DUAL 0.02s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+S r=2 K=2 D=9 F_1000003 inconnues 3324 monomes 1893 CERTIFICAT 0.25s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+S r=2 K=1 D=6 F_1000003 equations 301 monomes 277 TEMOIN DUAL 0.02s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+S r=2 K=1 D=6 F_2 inconnues 300 monomes 277 CERTIFICAT 0.02s
+  verification exacte sum g f = 1 : True  degre max g*f : 6
+U3 r=2 K=2 D=9 Q inconnues 594 monomes 222 CERTIFICAT 4.92s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+U3 r=2 K=1 D=6 Q equations 58 monomes 46 TEMOIN DUAL 0.23s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+U3 r=2 K=2 D=9 F_3 inconnues 594 monomes 222 CERTIFICAT 4.92s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+U3 r=2 K=1 D=6 F_3 equations 58 monomes 46 TEMOIN DUAL 0.23s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+U3 r=2 K=2 D=9 F_5 inconnues 594 monomes 222 CERTIFICAT 4.91s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+U3 r=2 K=1 D=6 F_5 equations 58 monomes 46 TEMOIN DUAL 0.22s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+U3 r=2 K=2 D=9 F_7 inconnues 594 monomes 222 CERTIFICAT 4.93s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+U3 r=2 K=1 D=6 F_7 equations 58 monomes 46 TEMOIN DUAL 0.22s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+U3 r=2 K=2 D=9 F_1000003 inconnues 594 monomes 222 CERTIFICAT 4.91s
+  verification exacte sum g f = 1 : True  degre max g*f : 9
+U3 r=2 K=1 D=6 F_1000003 equations 58 monomes 46 TEMOIN DUAL 0.23s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+U3 r=2 K=1 D=6 F_2 inconnues 57 monomes 46 CERTIFICAT 0.22s
+  verification exacte sum g f = 1 : True  degre max g*f : 6
+W4 r=2 K=2 D=12 Q inconnues 448 monomes 265 CERTIFICAT 0.92s
+  verification exacte sum g f = 1 : True  degre max g*f : 12
+W4 r=2 K=1 D=8 Q equations 61 monomes 57 TEMOIN DUAL 0.07s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+W4 r=2 K=2 D=12 F_3 inconnues 448 monomes 265 CERTIFICAT 0.88s
+  verification exacte sum g f = 1 : True  degre max g*f : 12
+W4 r=2 K=1 D=8 F_3 equations 61 monomes 57 TEMOIN DUAL 0.07s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+W4 r=2 K=2 D=12 F_5 inconnues 448 monomes 265 CERTIFICAT 0.88s
+  verification exacte sum g f = 1 : True  degre max g*f : 12
+W4 r=2 K=1 D=8 F_5 equations 61 monomes 57 TEMOIN DUAL 0.07s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+W4 r=2 K=2 D=12 F_7 inconnues 448 monomes 265 CERTIFICAT 0.91s
+  verification exacte sum g f = 1 : True  degre max g*f : 12
+W4 r=2 K=1 D=8 F_7 equations 61 monomes 57 TEMOIN DUAL 0.07s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+W4 r=2 K=2 D=12 F_1000003 inconnues 448 monomes 265 CERTIFICAT 0.88s
+  verification exacte sum g f = 1 : True  degre max g*f : 12
+W4 r=2 K=1 D=8 F_1000003 equations 61 monomes 57 TEMOIN DUAL 0.07s
+  verification exacte (colonnes filtrees) : True
+  verification exacte (toutes colonnes equilibrees, sans filtre de tore) : True
+W4 r=2 K=1 D=8 F_2 inconnues 60 monomes 57 CERTIFICAT 0.07s
+  verification exacte sum g f = 1 : True  degre max g*f : 8

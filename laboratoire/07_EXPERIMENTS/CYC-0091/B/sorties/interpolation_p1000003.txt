@@ -1,0 +1,3 @@
+p=1000003 cycle C_3 : valeurs de W = [-3, 3] ; prod (W - v) dans I_e(P(C_n)) pour e = 3 ; borne d_NS(G_{1,r}) <= max(e, 5) pour tout r  [0.0 s]
+p=1000003 cycle C_5 : valeurs de W = [-3, 3] ; prod (W - v) dans I_e(P(C_n)) pour e = 5 ; borne d_NS(G_{2,r}) <= max(e, 5) pour tout r  [0.1 s]
+p=1000003 cycle C_7 : valeurs de W = [-3, 3] ; prod (W - v) dans I_e(P(C_n)) pour e = 5 ; borne d_NS(G_{3,r}) <= max(e, 5) pour tout r  [1.1 s]

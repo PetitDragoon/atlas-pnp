@@ -1,0 +1,10 @@
+{
+  "pertinence": "Trancher une question uniforme en la période après le résultat fini de CYC-0023.",
+  "nouveaute": "Chercher une obstruction de taille fixe dont le certificat survit à l'agrandissement du réseau.",
+  "faisabilite": "Examiner les incidences du graphe fourni et vérifier le cas initial par flot.",
+  "verifiabilite": "Confronter le comptage de frontière, le point fixe et les tranches à la géométrie périodique.",
+  "progres_attendu": "Une borne K et un seuil avec preuve de transport, ou un obstacle précisément localisé.",
+  "temoin_de_progres": "Motif coordonné de période quatre et construction uniforme vérifiée.",
+  "plafond_appels": 12,
+  "niveau_vise": 3
+}

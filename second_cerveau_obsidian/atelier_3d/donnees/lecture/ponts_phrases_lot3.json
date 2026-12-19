@@ -1,0 +1,200 @@
+[
+ {
+  "rang": 3,
+  "a": "1 - Fiches de fond/46-recabler-le-compteur-de-parite.md",
+  "b": "2 - Constatations du laboratoire/2026-11-28-plusieurs-fils-du-compteur.md",
+  "verdict": "evident",
+  "raison_verdict": "Même série du compteur de parité gardée (CYC-0013 puis complément de CYC-0014) : la fiche 46 crée le compteur recâblé que le sélecteur à garde de sortie ne propose plus, et la note des fils multiples retrouve des recâblages anonymisés (6/6) ; la filiation passe par les fiches 47 et 49 et la note à une liaison.",
+  "phrase": "Les deux notes semblent être deux étapes du même repérage : un échange de deux fils qui cache le compteur au sélecteur, puis un détecteur par ports et tables de prises qui le retrouve même quand deux fils servent au décor.",
+  "usage": "Compléter la filiation 46 → 47/49 → fils multiples ; le Manque de 46 (essayer plusieurs orientations d’un XOR) est traité dans la même lignée."
+ },
+ {
+  "rang": 7,
+  "a": "1 - Fiches de fond/39-detection-parite-masquee.md",
+  "b": "2 - Constatations du laboratoire/2026-11-28-parite-deux-clauses-impliquees.md",
+  "verdict": "evident",
+  "raison_verdict": "Même lignée de reconnaissance syntaxique de la parité (compilateur de CYC-0010, puis compilateur par groupes de portes de la fiche 49 éprouvé en CYC-0014) ; les deux Manque demandent une reconnaissance stable sous une réécriture qui conserve les solutions, copies d’un port chez 39, clause impliquée chez l’autre.",
+  "phrase": "Les deux notes semblent constater la même fragilité : une parité reconnue à la forme de ses clauses disparaît sous une réécriture qui garde toutes les solutions, copies forcées égales d’un côté, conséquence logique ajoutée de l’autre.",
+  "usage": "Regrouper les deux témoins de fragilité sous un même critère d’invariance sémantique ; [Inférence] la coNP-difficulté établie dans 39 sur un bord de deux noms borne ce qu’on peut attendre d’un tel critère hors des petits blocs."
+ },
+ {
+  "rang": 9,
+  "a": "3 - Veille OpenAI Math/openai-math-151.md",
+  "b": "3 - Veille OpenAI Math/openai-math-152.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de dynamique d’entropie nulle (contre-exemple à la conjecture de Shub, système sans modèle lisse à volume positif) dont les transferts visent des étapes sans rapport : hauteur d’une chaîne pour l’arrêt de la propagation de CYC-0020, erreur d’estimation de fréquences pour CYC-0017.",
+  "phrase": "Les deux notes semblent partager seulement leur objet, des systèmes d’entropie nulle construits par blocs ; l’une borne le nombre d’étapes productives d’une file de propagation, l’autre l’erreur d’une moyenne de vecteurs de probabilité.",
+  "usage": "Regrouper 151 et 152 sous un thème d’entropie nulle ; aucun usage commun de laboratoire ne ressort."
+ },
+ {
+  "rang": 10,
+  "a": "1 - Fiches de fond/07-magnification.md",
+  "b": "4 - Dépôts extérieurs/DominicBreuker-p_versus_np.md",
+  "verdict": "fort",
+  "raison_verdict": "La note Breuker conclut qu’une minoration utile doit dire que chaque petit circuit se trompe sur au moins une instance du langage ; la fiche 07 fournit exactement cet objet comme outil, un ensemble d’entrées où chaque petit circuit candidat se trompe (lemme 4.1), et propose de le vérifier exhaustivement à taille donnée. Aucune des deux notes ne cite l’autre ; le lien passe seulement par les fiches 23 et 24.",
+  "phrase": "Les deux notes semblent désigner le même objet, un ensemble d’entrées sur lequel chaque petit circuit se trompe, comme forme correcte d’une minoration : absent de l’axiome contradictoire du dépôt, outil de la preuve de magnification.",
+  "usage": "Écrire l’énoncé corrigé du dépôt Breuker sous la forme d’ensembles témoins à la Oliveira–Pich–Santhanam, et faire de l’expérience exhaustive proposée en fiche 07 un banc pour tout énoncé de minoration formalisé."
+ },
+ {
+  "rang": 12,
+  "a": "2 - Constatations du laboratoire/2026-11-28-garantie-decoupage-et-quota.md",
+  "b": "4 - Dépôts extérieurs/45ck-p-np-research.md",
+  "verdict": "fort",
+  "raison_verdict": "Même famille témoin des deux côtés : toutes les clauses positives (xᵢ ∨ xⱼ) sur p variables. La note du quota y établit le score exact p−3 qui réfute une borne logarithmique pour le couplage et le déficit ; la fiche 45ck rapporte sur la même formule la profondeur m−t−1 vers la largeur d’incidence t, qui dément une borne logarithmique pour cette cible. Le Φ qui divise par deux, cible de la note du quota, a un analogue dans la mesure Σ h(J)k(J) de H471. Aucun renvoi existant. Réserve de relecture (direction, 3 décembre 2026) : la fiche 45ck donne la formule de profondeur de la famille clique pour une largeur t fixée, « sans borne inférieure explicite dans ce passage » ; que ce côté défasse une borne logarithmique est une [Inférence], non écrite dans la fiche.",
+  "phrase": "Les deux notes semblent employer la même clique de clauses positives pour défaire une profondeur logarithmique de fixation, avec deux cibles résiduelles différentes, couplage sans déficit d’un côté, largeur d’incidence bornée de l’autre.",
+  "usage": "Comparer les cibles résiduelles sur ce témoin commun (formule Krom, donc profondeur nulle vers Krom) ; [Inférence] éprouver la mesure Σ h(J)k(J) de H471 comme candidat au Φ qui se divise par deux demandé par la note du quota."
+ },
+ {
+  "rang": 13,
+  "a": "3 - Veille OpenAI Math/openai-math-198.md",
+  "b": "3 - Veille OpenAI Math/openai-math-199.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines d’algèbre homologique sur des algèbres de dimension finie (résolutions de longueur non bornée, contre-exemples d’Auslander–Reiten et de Tachikawa) dont les transferts visent des cycles différents : produit de projecteurs pour CYC-0040, lecture du mot manquant par cardinal et marge pour CYC-0013.",
+  "phrase": "Les deux notes semblent partager seulement le cadre, des modules sur une algèbre de dimension finie testés par extensions ou résolutions ; leurs mécanismes passés au laboratoire n’ont rien en commun.",
+  "usage": "Regrouper 198 et 199 sous un thème d’algèbre homologique ; aucun rapprochement entre CYC-0040 et CYC-0013 ne ressort."
+ },
+ {
+  "rang": 17,
+  "a": "3 - Veille OpenAI Math/openai-math-363.md",
+  "b": "3 - Veille OpenAI Math/openai-math-364.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines sur le gaz de Boltzmann (non-unicité des solutions, fluctuations gaussiennes du gaz dilué) ; leurs transferts portent sur des étapes distinctes, l’annulation des flux intérieurs du certificat de coupure de CYC-0026 et la sommation des choix facultatifs de CYC-0035.",
+  "phrase": "Les deux notes semblent tirer du même gaz deux calculs sans lien : un bilan de masse qui ne garde que les flèches du bord, un regroupement de graphes par arbre qui simplifie quatre clauses à deux lampes communes.",
+  "usage": "Regrouper 363 et 364 sous un thème cinétique ; aucun usage commun de laboratoire ne ressort."
+ },
+ {
+  "rang": 19,
+  "a": "1 - Fiches de fond/36-distinction-tables-masquees-gap-mcsp.md",
+  "b": "2 - Constatations du laboratoire/2026-11-29-detecteur-unilateral-boules-et-circuits.md",
+  "verdict": "evident",
+  "raison_verdict": "Même série Gap-MCSP sur le support masqué et le budget extérieur n·2ⁿ (CYC-0009, puis C-411 et CYC-0068) ; les deux notes butent sur le même point, un test sans limite de taille reconnaît tout le support (36) et décider l’appartenance à E_u dans le budget suffirait (68).",
+  "phrase": "Les deux notes semblent étudier le même écart d’acceptation entre tables faciles masquées et tables uniformes ; la seconde établit que les tests par boules de Hamming ou par systèmes de parités restent loin de cet écart.",
+  "usage": "[Inférence] Lire le plafond de CYC-0068 comme le cas restreint aux tests par boules de la conjecture de distinction de la fiche 36, et le noter dans la filiation."
+ },
+ {
+  "rang": 21,
+  "a": "1 - Fiches de fond/33-partitions-affines-tables-oui.md",
+  "b": "4 - Dépôts extérieurs/veille-pequalnp-a167.md",
+  "verdict": "faible",
+  "raison_verdict": "Ressemblance de vocabulaire (tables, circuits, blocs) : la fiche 33 partitionne des tables OUI de Gap-MCSP en blocs à enveloppe affine permise, A-167 compile la satisfiabilité des fils d’un circuit ET/OU par sacs de largeur bornée ; aucun objet ni mécanisme commun.",
+  "phrase": "Les deux notes semblent seulement parler de regrouper des éléments d’un circuit, enveloppes affines de tables d’un côté, sacs de variables partagées entre branches de l’autre.",
+  "usage": ""
+ },
+ {
+  "rang": 22,
+  "a": "3 - Veille OpenAI Math/openai-math-247.md",
+  "b": "3 - Veille OpenAI Math/openai-math-252.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de théorie des groupes sur la finitude résiduelle, prises de part et d’autre : un quotient fini sépare chaque élément non trivial (247), un élément non trivial disparaît dans tous (252). Leurs transferts visent des étapes sans rapport, les mots publics de CYC-0047 et la somme sur le cube de CYC-0009 et CYC-0011.",
+  "phrase": "Les deux notes semblent décrire les deux issues de la même question, un quotient fini voit-il un élément donné : oui pour le groupe de type 2 construit, non pour le groupe hyperbolique non résiduellement fini.",
+  "usage": "Mettre en regard 247 et 252 sur la finitude résiduelle ; aucun usage commun pour les cycles visés."
+ },
+ {
+  "rang": 23,
+  "a": "3 - Veille OpenAI Math/openai-math-170.md",
+  "b": "3 - Veille OpenAI Math/openai-math-184.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de graphes extrémaux excluant une clique (Ramsey, coloriage par listes), sans idée commune dans leurs transferts : seuil d’information mutuelle pour CYC-0018, retrait glouton pour CYC-0037.",
+  "phrase": "Les deux notes semblent partager seulement l’objet extrémal, des graphes sans clique fixée où un ensemble indépendant reste petit ; l’une sert le test des deux lampes, l’autre l’attribution de blocs aux clauses du cercle.",
+  "usage": "Aucun usage commun ne ressort ; 170 et 184 complètent le groupe déjà noté avec 157."
+ },
+ {
+  "rang": 26,
+  "a": "2 - Constatations du laboratoire/2026-11-28-transferts-entre-cycles.md",
+  "b": "4 - Dépôts extérieurs/45ck-p-np-research.md",
+  "verdict": "faible",
+  "raison_verdict": "Le point commun est générique : des tables d’états compatibles calculées sur une décomposition (moteur du cycle 6 qui choisit l’arbre depuis les clauses, îlots et cœur de H471 avec décomposition fournie). [Inférence] Les clauses transversales du cercle pourraient jouer le rôle du cœur de H471, mais aucune des deux notes ne l’écrit, et la note des transferts est un bilan d’occasions entre cycles.",
+  "phrase": "Les deux notes semblent seulement partager l’idée de décider une formule par tables sur une décomposition tirée de ses clauses, sans mécanisme précis qui passe de l’une à l’autre.",
+  "usage": ""
+ },
+ {
+  "rang": 28,
+  "a": "3 - Veille OpenAI Math/openai-math-337.md",
+  "b": "3 - Veille OpenAI Math/openai-math-349.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de géométrie (isopérimétrie en courbure négative, plus petit volume après l’équateur) transférées au même certificat de la glace : annulation des liaisons intérieures et bilan du bord, pour CYC-0026 et la quatrième coupe de CYC-0023 ; même Manque, trouver la région à tester.",
+  "phrase": "Les deux notes semblent retrouver le même bilan de rive, où les liaisons intérieures s’annulent et le bord ne peut porter plus de sorties que d’entrées, et laisser ouverte la même question, quelle région examiner.",
+  "usage": "Regrouper 337, 349 (et 363) comme reformulations géométriques du certificat de coupe de la glace ; aucune ne fournit la région."
+ },
+ {
+  "rang": 29,
+  "a": "3 - Veille OpenAI Math/openai-math-112.md",
+  "b": "4 - Dépôts extérieurs/veille-pequalnp-a167.md",
+  "verdict": "faible",
+  "raison_verdict": "Vocabulaire commun (circuits ET/OU, CNF, largeur) sans mécanisme partagé : 112 minore la taille des circuits OU–ET–OU de profondeur trois en partitionnant les CNF de largeur bornée, A-167 compile l’existence d’un témoin par fil sous des sacs de largeur bornée.",
+  "phrase": "Les deux notes semblent seulement employer le mot largeur pour deux objets différents, la largeur des clauses d’une CNF et la taille des sacs de variables suivies ensemble.",
+  "usage": ""
+ },
+ {
+  "rang": 31,
+  "a": "1 - Fiches de fond/07-magnification.md",
+  "b": "2 - Constatations du laboratoire/2026-11-28-pequalnp-circuits-coupures-et-parites.md",
+  "verdict": "fort",
+  "raison_verdict": "Deux implications vers NP ⊄ P/poly à partir d’une borne à peine superlinéaire : N^(1+ε) pour Gap-MCSP dans la fiche 07, coût ET/OU au-delà de 4n + ⌊n/d⌋ pour une famille de graphes dans NP (L-meta-12318) dans la note pequalnp, qui écarte la couronne par sa borne supérieure 3n + 4⌈√n⌉ − 9. Les deux notes posent aussi la question du modèle de portes. Aucune ne cite l’autre.",
+  "phrase": "Les deux notes semblent décrire deux implications du même type, une minoration juste au-dessus du linéaire sur un problème explicite qui suffirait à sortir NP de P/poly, l’une pour les tables de Gap-MCSP, l’autre pour des graphes sous promesse.",
+  "usage": "Mettre côte à côte les deux seuils et leurs modèles (B₂ contre ET/OU) dans le dossier de méthode de magnification, et confronter les familles du laboratoire au seuil 4n + n/d."
+ },
+ {
+  "rang": 33,
+  "a": "3 - Veille OpenAI Math/openai-math-218.md",
+  "b": "3 - Veille OpenAI Math/openai-math-236.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines sur le modèle d’Ising (universalité sous faible désordre, facteur de variables indépendantes sur l’arbre) dont les transferts visent des étapes distinctes : parité des circuits fermés pour CYC-0040 et CYC-0044, fusion après fixation du bord pour CYC-0002 et flèche forcée pour CYC-0016.",
+  "phrase": "Les deux notes semblent partager seulement le modèle d’Ising ; l’une reconstruit les spins par la parité des traversées, l’autre multiplie des comptes une fois fixé le signe du parent.",
+  "usage": "Regrouper 218 et 236 sous le thème Ising ; la reconstruction par circuits de 218 rejoint plutôt 231 pour CYC-0044."
+ },
+ {
+  "rang": 34,
+  "a": "3 - Veille OpenAI Math/openai-math-351.md",
+  "b": "3 - Veille OpenAI Math/openai-math-352.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de flots géométriques (Ricci, Calabi) et de leurs singularités ; leurs transferts sont sans rapport, produit de trois signes pour le trio de CYC-0032, arrondi certifié d’une marge à 49 entrées pour CYC-0041.",
+  "phrase": "Les deux notes semblent partager seulement la question des singularités en temps fini ; chacune redonne une étape close d’un cycle différent.",
+  "usage": "Regrouper 351 et 352 sous un thème de flots géométriques ; aucun usage commun de laboratoire."
+ },
+ {
+  "rang": 36,
+  "a": "3 - Veille OpenAI Math/openai-math-176.md",
+  "b": "3 - Veille OpenAI Math/openai-math-219.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles de graphes aléatoires (seuil d’apparition d’un motif, spectre des graphes réguliers aléatoires) dont les transferts n’ont pas d’idée commune : premier moment des cliques pour CYC-0003, inclusion-exclusion et poids des ports pour CYC-0032 et CYC-0037.",
+  "phrase": "Les deux notes semblent partager seulement le tirage aléatoire de graphes ; l’une compte des cliques parmi des bits privés, l’autre montre qu’oublier des étiquettes déforme la loi des mots de ports.",
+  "usage": "Aucun usage commun ne ressort ; simple voisinage thématique entre deux familles de graphes aléatoires."
+ },
+ {
+  "rang": 37,
+  "a": "3 - Veille OpenAI Math/openai-math-247.md",
+  "b": "3 - Veille OpenAI Math/openai-math-253.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de théorie des groupes, groupes infinis de présentation finie (type 2 résiduellement fini, groupe simple moyennable) ; leurs transferts visent des cycles différents, les mots publics de CYC-0047 et le témoin triple de CYC-0032.",
+  "phrase": "Les deux notes semblent partager seulement l’objet, un groupe infini décrit par un nombre fini de règles ; l’une compte des mots qui évitent 00, l’autre détecte une intersection triple par un commutateur itéré.",
+  "usage": "Regrouper 247 et 253 sous un thème de groupes de présentation finie ; aucun usage commun de laboratoire."
+ },
+ {
+  "rang": 38,
+  "a": "1 - Fiches de fond/17-clauses-mixtes.md",
+  "b": "2 - Constatations du laboratoire/2026-11-29-resolution-eth-par-deformation-et-interpolation.md",
+  "verdict": "fort",
+  "raison_verdict": "La fiche 17 propose de compter par groupes de clauses qui n’interagissent que par les formes linéaires communes à leurs espaces, en conditionnant sur ces formes, et réclame une borne de coût par famille couvrant groupes, tables et combinaison ; la note ETH fait ce découpage après déformation, chaque groupe ne voyant les autres que par au plus 2τn mesures entières, avec inclusion-exclusion et un coût en trois facteurs explicites. Aucun renvoi entre elles.",
+  "phrase": "Les deux notes semblent compter les solutions en conditionnant sur quelques mesures linéaires partagées entre groupes de variables, puis en comptant chaque groupe séparément et en recombinant par inclusion-exclusion.",
+  "usage": "Prendre la conception (r, τ, D) et son décompte de coût comme modèle de la borne par famille demandée en fiche 17, puis l’éprouver sur ses cas témoins (systèmes affines de fort rang, triplet W = U ⊕ V)."
+ },
+ {
+  "rang": 39,
+  "a": "1 - Fiches de fond/33-partitions-affines-tables-oui.md",
+  "b": "2 - Constatations du laboratoire/2026-11-28-orientations-49-50.md",
+  "verdict": "evident",
+  "raison_verdict": "Même programme Gap-MCSP en base B₂ avec énumération exacte des boules E_j à petit n (CYC-0007 pour les partitions affines, CYC-0027 pour le biais cubique) ; les deux butent sur un plafond de comptage aux grandes longueurs, sans outil qui passe de l’une à l’autre.",
+  "phrase": "Les deux notes semblent manipuler les mêmes ensembles de tables de coût borné, l’une pour grouper des tables OUI sous des enveloppes affines, l’autre pour compter les passages de M à M+1 portes.",
+  "usage": "Rapprocher les deux usages des boules E_j et de l’invariance affine ; aucun usage direct d’une fiche pour l’autre."
+ },
+ {
+  "rang": 40,
+  "a": "3 - Veille OpenAI Math/openai-math-231.md",
+  "b": "3 - Veille OpenAI Math/openai-math-236.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de facteurs de variables indépendantes sur graphes infinis (forêt couvrante, Ising sur l’arbre), toutes deux appliquées à l’unicité dans CYC-0016 et avec le même Manque, un rayon fini ou un temps de lecture borné.",
+  "phrase": "Les deux notes semblent éclairer la même étape du cycle 16 : unicité du prolongement quand les liaisons cachées forment un arbre (231), flèche forcée alors que plusieurs états restent possibles (236).",
+  "usage": "Articuler pour CYC-0016 l’unicité globale sur arbre caché et la flèche forcée sans unicité, la liaison 6429 relevant du second cas."
+ }
+]

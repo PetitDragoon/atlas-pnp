@@ -1,0 +1,9 @@
+{
+  "pertinence":"La marge stricte du maximum est la prémisse restante du transfert inter-longueurs.",
+  "nouveaute":"Comparer directement la maille des lois à δ_k et éprouver la densité des couvertures par de vrais lecteurs ordinaires.",
+  "faisabilite":"La taille des supports, les erreurs entières et les conditions sur des circuits restreints admettent des contrôles indépendants.",
+  "verifiabilite":"Contre-épreuve de support par oracle, dénombrements entiers, contrôle des faux négatifs et du quantificateur sur tous les DAG.",
+  "progres_attendu":"Borne uniforme, témoin adverse ou première inégalité restante sur une classe exactement définie.",
+  "temoin_de_progres":"Comparaison explicite à δ_k au même n pour chaque hypothèse et chaque modèle.",
+  "niveau_vise":3,"plafond_appels":8,"motif_plafond":"Trois contextes indépendants, un rédacteur, une critique, une formalisation, un audit et une marge de correction."
+}

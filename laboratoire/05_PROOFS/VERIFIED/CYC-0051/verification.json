@@ -1,0 +1,14 @@
+{
+  "version": "Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "declaration": "Circle51.deuxMinima",
+  "axiomes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sha256": "a7a9b0e768c17f002d57036fa9b13597c6cbbcd54d69bd6c93a8712a017e897c",
+  "sha256_binaire": "9544be237d91099efe1db8cb97d0c359fa13aa94f565e9972bfb8b63abbcb437",
+  "sortie": "'Circle51.restrict_ancestor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.restricted_derivation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.free_quaternary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.count_requirements' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.cost_of_restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.shared_lower_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.neutral_lower_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.shared_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.neutral_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.compile_built' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.refutes_unsatisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.minimum_unsatisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.deuxMinima' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle51.deuxMinima' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "sha256_cible": "f638626960d4688b14d071ac4bcbe8a7d35ffb3fa1053526242738d6333cce08",
+  "correspondance": "'PnpCorrespondance' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

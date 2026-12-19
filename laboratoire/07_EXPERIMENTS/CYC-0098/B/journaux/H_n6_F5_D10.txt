@@ -1,0 +1,4 @@
+  200000 représentants de couples (sur 16126119 couples), 302832 inconnues, 191093 pivots, 191 s
+n=6 p=5 D=10 |H|=112 : 17646351 couples, 371899 représentants, 385011 inconnues, 287922 pivots, 727 s
+AUCUN témoin H-invariant : un certificat de degré 10 existe (p ne divise pas |H|)
+timeout 2700 ./bin/temoin_H 6 $p 10 temoins/H_n6_p${p}_D10.txt  690.06s user 37.42s system 85% cpu 14:13.58 total

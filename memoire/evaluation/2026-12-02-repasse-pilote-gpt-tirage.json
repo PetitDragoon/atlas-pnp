@@ -1,0 +1,44 @@
+{
+  "graine": 20261202,
+  "date": "2026-12-02",
+  "quotas": {
+    "fond": 2,
+    "labo": 4,
+    "veille_oai": 5,
+    "veille_ext": 1,
+    "resolution": 2
+  },
+  "regles": "strates : fond = fiches numérotées ; labo = fiches datées du 20 au 28 novembre 2026 ; veille_oai = familles openai-math ; veille_ext = autres dossiers de veille ; exclusions : les 20 fiches du pilote Opus du 29 novembre et toute fiche écrite depuis le 29 novembre ; résolution : 2 des 8 fiches de résolution de l'autre session, pour la seule section « Travaux antérieurs employés »",
+  "effectifs": {
+    "fond": 63,
+    "labo": 47,
+    "veille_oai": 367,
+    "veille_ext": 7
+  },
+  "tirage": {
+    "fond": [
+      "12-vp-vnp",
+      "44-tomographie-parite-et-mot-manquant"
+    ],
+    "labo": [
+      "2026-11-28-annulation-commune-aux-cibles",
+      "2026-11-28-contre-audit-du-budget-de-c238",
+      "2026-11-28-glace-borne-quadratique-sites-ternaires",
+      "2026-11-28-un-fil-du-compteur-sert-au-decor"
+    ],
+    "veille_oai": [
+      "openai-math-005/README",
+      "openai-math-129/README",
+      "openai-math-130/README",
+      "openai-math-272/README",
+      "openai-math-293/README"
+    ],
+    "veille_ext": [
+      "veille-barriere-localite/README"
+    ],
+    "resolution": [
+      "2026-11-29-resolution-eth-par-deformation-et-interpolation",
+      "2026-12-01-resolution-williams-un-algorithme-donne-une-borne"
+    ]
+  }
+}

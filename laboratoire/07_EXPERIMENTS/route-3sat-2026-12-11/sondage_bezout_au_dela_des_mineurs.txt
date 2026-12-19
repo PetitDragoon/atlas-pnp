@@ -1,0 +1,35 @@
+Sondage : Bézout au-delà des mineurs — modulo p = 2147483647, graine 20261211
+contrôle : un groupe, rang <= d, multilinéaire : ordre maximal k - d, atteint par le déterminant (k, d) = (3,1), (4,1), (4,2) — conforme à De Concini, Eisenbud et Procesi
+
+== A · k = 4, multilinéaire, 2 ou 3 points tirés ==
+études faites : 1500 (configurations x multidegrés) en 16 s
+études où un mineur s'annule plus que sa chute garantie : 0
+études où la somme des maxima par point dépasse le meilleur produit de familles (le test n'y est pas vide) : 222
+études où un G bat tous les produits de mineurs de familles : 0
+
+== B · k = 5, multilinéaire, 2 à 4 points tirés ==
+études faites : 200 (configurations x multidegrés) en 82 s
+études où un mineur s'annule plus que sa chute garantie : 0
+études où la somme des maxima par point dépasse le meilleur produit de familles (le test n'y est pas vide) : 64
+études où un G bat tous les produits de mineurs de familles : 0
+
+== C · k = 4, multidegrés avec répétition (somme <= 6), 2 ou 3 points tirés ==
+études faites : 400 (configurations x multidegrés) en 17 s
+études où un mineur s'annule plus que sa chute garantie : 0
+études où la somme des maxima par point dépasse le meilleur produit de familles (le test n'y est pas vide) : 50
+études où un G bat tous les produits de mineurs de familles : 0
+
+== D · k = 4, multidegré (2,2,2,2), 2 points tirés ==
+études faites : 6 (configurations x multidegrés) en 18 s
+études où un mineur s'annule plus que sa chute garantie : 0
+études où la somme des maxima par point dépasse le meilleur produit de familles (le test n'y est pas vide) : 1
+études où un G bat tous les produits de mineurs de familles : 0
+
+== E · k = 6, multilinéaire, 2 ou 3 points tirés ==
+études faites : 7 (configurations x multidegrés) en 412 s
+études où un mineur s'annule plus que sa chute garantie : 0
+études où la somme des maxima par point dépasse le meilleur produit de familles (le test n'y est pas vide) : 3
+études où un G bat tous les produits de mineurs de familles : 0
+
+TOTAL : 2113 études ; 0 où un G bat les produits de mineurs de familles.
+python3 -B "$F"  540.03s user 3.29s system 99% cpu 9:04.53 total

@@ -1,0 +1,180 @@
+{
+ "source": "Nordström 2016",
+ "fichier": "bibliotheque/03-complexite-des-preuves/Nordström - DD2442 lecon 3, borne de Tseitin (notes, 2016).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine",
+ "lignes": [
+  {
+   "Outil": "variables and edges",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Identification des variables aux arêtes : simple convention."
+  },
+  {
+   "Outil": "Prosecutor–Defendant game",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Jeu Procureur–Défenseur sur toute CNF insatisfaisable : conforme."
+  },
+  {
+   "Outil": "charge of a function",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Charge et parité de la charge : conforme."
+  },
+  {
+   "Outil": "large component",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Grande composante (taille > |V|/2) après suppression modérée : conforme."
+  },
+  {
+   "Outil": "Theorem 4.3′",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Théorème 4.3′ de Bollobás : conforme."
+  },
+  {
+   "Outil": "Observation A.3",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Observation A.3 : conforme."
+  },
+  {
+   "Outil": "matrix form",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Mise sous forme matricielle des contraintes de parité : conforme."
+  },
+  {
+   "Outil": "invertible submatrix",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Approche 2 de la proposition A.2 : conforme."
+  },
+  {
+   "Outil": "Galois field with two elements",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Définition élémentaire de F_2."
+  },
+  {
+   "Outil": "Proposition 3.1",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Proposition 3.1 (Urquhart) : conforme."
+  },
+  {
+   "Outil": "Forget",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Simple sous-règle du jeu (instruction Forget), déjà contenue dans la définition du jeu."
+  },
+  {
+   "Outil": "Lemma 6.4",
+   "Page": "7",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Lemme 6.4 : conforme."
+  },
+  {
+   "Outil": "Proposition A.2",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Proposition A.2 : conforme."
+  },
+  {
+   "Outil": "Charge update",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Mise à jour des charges χ′(v) = χ(v) + ρ(e) : conforme."
+  },
+  {
+   "Outil": "full support",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Support plein (énoncé page 9, nom page 10) : conforme."
+  },
+  {
+   "Outil": "Algebraic expansion",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Expansion algébrique (écart spectral) : conforme."
+  },
+  {
+   "Outil": "set of outgoing edges (4.1)",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Bord ∂U (4.1) : conforme."
+  },
+  {
+   "Outil": "lower bound strategy",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Plan de la preuve de borne inférieure en quatre points : conforme."
+  },
+  {
+   "Outil": "linearity of expectation",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "E|dom(R) ∩ E′| ≥ c²n/(2d) : conforme."
+  },
+  {
+   "Outil": "Defendant Strategy for Tseitin Formulas",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Stratégie du défenseur (pages 5–6) : conforme."
+  }
+ ],
+ "compte": {
+  "juste": 20,
+  "imprécise": 0,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 3,
+  "total": 20,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

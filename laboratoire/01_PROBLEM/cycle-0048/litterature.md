@@ -1,0 +1,3 @@
+# Sources primaires
+
+Le score signé et la capacité par tri des degrés proviennent de [CYC-0034](../../05_PROOFS/DRAFTS/CYC-0034.md). Le premier retrait de classes entières est chiffré en [CYC-0039](../../05_PROOFS/DRAFTS/CYC-0039.md). Les signes des triples répartis et la masse des petites composantes sont établis en [CYC-0041](../../05_PROOFS/DRAFTS/CYC-0041.md). La récente involution concerne une population réelle avec mêmes degrés, à lire avec la [preuve de CYC-0043](../../05_PROOFS/DRAFTS/CYC-0043.md) et sa [rectification](../../05_PROOFS/CRITICISM/CYC-0043-reponse.md). Leur portée est locale au niveau 3.

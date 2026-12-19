@@ -1,0 +1,11 @@
+{
+  "pertinence": "Mesurer directement la disparition du dernier prolongement sous une observation de plus.",
+  "nouveaute": "Prolonger le témoin de deux oxygènes sur des réseaux Ih périodiques, avec contrôles indépendants et coupes non alignées sur une tranche entière.",
+  "faisabilite": "Flot entier en Python et projecteur existant sur une petite interface.",
+  "verifiabilite": "Renvoyer les flèches d'un témoin, comparer la table de bord exacte et conserver les premières lectures incompatibles.",
+  "progres_attendu": "Distinguer les extinctions visibles depuis un site ou une tranche de celles qui exigent un contrôle collectif.",
+  "temoin_de_progres": "Paires différant d'une lecture, verdicts et campagne reproductibles.",
+  "complement": "Le retard à la lecture 263 a motivé le calcul du sens forcé avant lecture et la vérification de sa coupure. Le plafond initial de dix interventions est passé à treize pour ce contrôle et l'audit, puis à quatorze pour reprendre l'audit après une interruption du fournisseur.",
+  "plafond_appels": 14,
+  "niveau_vise": 2
+}

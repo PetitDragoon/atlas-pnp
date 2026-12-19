@@ -1,0 +1,21 @@
+r=2 : T_r a 18 sommets, 21 arêtes, 1 composante(s), biparti = True
+r=2 : y_A + y_B - 1 nul sur les colorations propres de la fenêtre : True ; deg y = 4
+  fenêtre r=2 p=3 d=1 : lignes ajoutées=7, colonnes de taille d=21, rang=7, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=2 p=3 d=2 : lignes ajoutées=126, colonnes de taille d=168, rang=112, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=2 p=3 d=3 : lignes ajoutées=840, colonnes de taille d=651, rang=672, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=2 p=3 d=4 : lignes ajoutées=2604, colonnes de taille d=1302, rang=1981, appartenances={'y_A+y_B-1': 4}, témoin négatif y_A+y_B dans I_d : False  [0.1 s]
+RÉSULTAT r=2 p=3 : d_loc = 4 ; borne composée d_NS <= 8 (tout corps) ; borne annoncée par C : 3r+5 = 11
+r=2 : T_r a 18 sommets, 21 arêtes, 1 composante(s), biparti = True
+r=2 : y_A + y_B - 1 nul sur les colorations propres de la fenêtre : True ; deg y = 4
+  fenêtre r=2 p=1000003 d=1 : lignes ajoutées=7, colonnes de taille d=21, rang=7, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=2 p=1000003 d=2 : lignes ajoutées=126, colonnes de taille d=168, rang=112, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=2 p=1000003 d=3 : lignes ajoutées=840, colonnes de taille d=651, rang=672, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=2 p=1000003 d=4 : lignes ajoutées=2604, colonnes de taille d=1302, rang=1981, appartenances={'y_A+y_B-1': 4}, témoin négatif y_A+y_B dans I_d : False  [0.1 s]
+RÉSULTAT r=2 p=1000003 : d_loc = 4 ; borne composée d_NS <= 8 (tout corps) ; borne annoncée par C : 3r+5 = 11
+r=2 : T_r a 18 sommets, 21 arêtes, 1 composante(s), biparti = True
+r=2 : y_A + y_B - 1 nul sur les colorations propres de la fenêtre : True ; deg y = 4
+  fenêtre r=2 p=0 d=1 : lignes ajoutées=7, colonnes de taille d=21, rang=7, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=2 p=0 d=2 : lignes ajoutées=126, colonnes de taille d=168, rang=112, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=2 p=0 d=3 : lignes ajoutées=840, colonnes de taille d=651, rang=672, appartenances={'y_A+y_B-1': None}, témoin négatif y_A+y_B dans I_d : None  [0.0 s]
+  fenêtre r=2 p=0 d=4 : lignes ajoutées=2604, colonnes de taille d=1302, rang=1981, appartenances={'y_A+y_B-1': 4}, témoin négatif y_A+y_B dans I_d : False  [0.3 s]
+RÉSULTAT r=2 p=0 : d_loc = 4 ; borne composée d_NS <= 8 (tout corps) ; borne annoncée par C : 3r+5 = 11

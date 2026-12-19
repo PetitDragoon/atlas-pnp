@@ -1,0 +1,580 @@
+[
+  {
+    "id": 20,
+    "titre": "Flèches forcées",
+    "question": "En répétant les déductions autour de chaque site de glace, voit-on toujours quand les flèches restantes deviennent impossibles à orienter ?",
+    "resultat": "Avec le contrôle des tranches, la propagation retrouve les 75 incompatibilités du premier banc. Sur un réseau de 16 sites, quatre observations laissent 16 configurations possibles, mais une cinquième peut les éliminer toutes sans déclencher d’alerte locale.",
+    "limite": "Il faut examiner le bord d’une autre région du réseau pour expliquer cette cinquième observation.",
+    "parents": [
+      16
+    ],
+    "liens": {
+      "16": {
+        "type": "suite",
+        "libelle": "Les mêmes observations de liaisons sont rejouées en propageant les contraintes jusqu’à stabilisation."
+      }
+    },
+    "direction": "transversal",
+    "source": "fiches/2026-11-28-glace-apres-propagation.md"
+  },
+  {
+    "id": 21,
+    "titre": "Auxiliaires du tore",
+    "question": "Peut-on retrouver les 25 variables auxiliaires du tore quand on efface l’indice qui les distinguait dans les clauses à deux variables ?",
+    "resultat": "Sur deux versions masquées du fichier, les équations de parité retrouvent les 25 noms. Une vérification sur les clauses d’origine autorise alors 250 ou 275 retraits, selon la version.",
+    "limite": "Deux clauses redondantes qui touchent des groupes différents suffisent à cacher ces noms, même si le retrait reste valable.",
+    "parents": [
+      19
+    ],
+    "liens": {
+      "19": {
+        "type": "suite",
+        "libelle": "Le tore à 25 auxiliaires est repris en masquant les clauses qui permettaient de les repérer."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0021.md"
+  },
+  {
+    "id": 22,
+    "titre": "Fréquence du terme cubique",
+    "question": "Parmi les fonctions calculables avec un budget de portes donné, un même terme à trois variables apparaît-il environ une fois sur deux ?",
+    "resultat": "Les fonctions qui utilisent très peu de portes occupent une fraction négligeable de l’ensemble. À 52 entrées, celles qui exigent au plus 12 portes représentent moins d’une part sur 2¹⁸⁰ de celles calculables avec 104 portes ou moins.",
+    "limite": "Il reste à mesurer l’écart entre les deux fréquences sur les fonctions qui utilisent l’essentiel du budget.",
+    "parents": [
+      17
+    ],
+    "liens": {
+      "17": {
+        "type": "suite",
+        "libelle": "L’étude du profil cubique se concentre sur la fréquence d’un seul de ses coefficients."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0022.md"
+  },
+  {
+    "id": 23,
+    "titre": "La quatrième coupe",
+    "question": "Combien de liaisons faut-il observer, dans le plus petit réseau de glace étudié, pour tromper les contrôles locaux et les six tranches ?",
+    "resultat": "Cinq observations sont nécessaires. Les 112 cas manqués à cette taille obligent tous cinq flèches à traverser dans le même sens un bord qui ne peut en laisser sortir que quatre.",
+    "limite": "Le classement exhaustif porte sur la période deux et sur cinq observations au plus.",
+    "parents": [
+      20
+    ],
+    "liens": {
+      "20": {
+        "type": "suite",
+        "libelle": "Le contre-exemple de période deux devient une recherche exhaustive du minimum de lectures."
+      }
+    },
+    "direction": "transversal",
+    "source": "fiches/2026-11-28-glace-quatrieme-coupe.md"
+  },
+  {
+    "id": 24,
+    "titre": "Deux lampes à fixer",
+    "question": "Peut-on choisir deux lampes du cercle pour que les suivantes se décident en ne gardant que deux voisines à la fois ?",
+    "resultat": "Le programme reconnaît cette possibilité et décide les formules de cette classe. Il résout ainsi le cercle qui dépassait le budget du solveur précédent.",
+    "limite": "Une règle reliant les lampes 1, 4 et 7 suffit à faire échouer la recherche de coupure sur dix lampes, malgré 101 réglages possibles.",
+    "parents": [
+      18
+    ],
+    "liens": {
+      "18": {
+        "type": "suite",
+        "libelle": "Le solveur issu du montage à deux sorties cherche une coupure pour traiter le cercle qui le bloquait."
+      }
+    },
+    "direction": "egalite",
+    "source": "fiches/2026-11-28-deux-voisins-apres-coupure.md"
+  },
+  {
+    "id": 25,
+    "titre": "Clauses redondantes du tore",
+    "question": "Comment retrouver les variables auxiliaires quand plusieurs règles déjà imposées sont réécrites sous forme de clauses supplémentaires ?",
+    "resultat": "Sur les 71 noms du tore étudié, garder les plus petites sous-clauses déduites permet de retrouver les 25 auxiliaires après tout ajout redondant de largeur au plus trois.",
+    "limite": "Quatre noms nouveaux cachent une incompatibilité à la propagation et font échouer la découverte, alors que 251 clauses restent retirables.",
+    "parents": [
+      21
+    ],
+    "liens": {
+      "21": {
+        "type": "suite",
+        "libelle": "Le détecteur cherche les auxiliaires après l’ajout des clauses redondantes qui les masquaient."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0025.md"
+  },
+  {
+    "id": 26,
+    "titre": "Huit flèches impossibles",
+    "question": "Les filtres locaux de la glace manquent-ils encore des contradictions quand la taille du réseau augmente ?",
+    "resultat": "À toute période paire à partir de quatre, huit lectures imposent huit sorties sur le bord d’une région qui compte quatorze liaisons. Seules sept sorties sont possibles, alors que tous les filtres testés acceptent les lectures.",
+    "limite": "Huit est une borne supérieure. Le minimum aux grandes périodes reste à établir.",
+    "parents": [
+      23
+    ],
+    "liens": {
+      "23": {
+        "type": "suite",
+        "libelle": "L’obstruction par une coupe est recherchée sur des réseaux de glace de période croissante."
+      }
+    },
+    "direction": "transversal",
+    "source": "fiches/2026-11-28-glace-huit-lectures-toutes-periodes.md"
+  },
+  {
+    "id": 27,
+    "titre": "Une porte de plus",
+    "question": "Quand une modification fait passer le coût minimal d’une fonction de M à M + 1 portes, un sens de changement de son coefficient cubique domine-t-il ?",
+    "resultat": "Une identité compte la différence entre les deux sens sur tout le passage. Elle permet de borner la contribution des groupes dont les parités varient assez entre les faces de leur table.",
+    "limite": "Le poids des autres groupes et la compensation de leurs signes restent à établir au budget de portes demandé.",
+    "parents": [
+      22
+    ],
+    "liens": {
+      "22": {
+        "type": "suite",
+        "libelle": "Les changements du coefficient cubique sont comptés entre deux budgets de portes consécutifs."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0027.md"
+  },
+  {
+    "id": 28,
+    "titre": "Contradiction entre deux gardes",
+    "question": "Peut-on retrouver le tore lorsque deux règles conditionnelles utilisent un nombre quelconque de nouvelles variables ?",
+    "resultat": "Si, après fixation des deux gardes, les clauses à deux variables révèlent la contradiction, la méthode retrouve les 25 auxiliaires. Avec la clause qui relie les gardes au tore, elle certifie 251 retraits.",
+    "limite": "Dans une formule de 1 605 clauses, deux parités à trois variables cachent la contradiction aux tests binaires.",
+    "parents": [
+      25,
+      21
+    ],
+    "liens": {
+      "25": {
+        "type": "suite",
+        "libelle": "Un test sur les clauses binaires révèle la contradiction qui empêchait de retrouver le tore."
+      },
+      "21": {
+        "type": "methode",
+        "libelle": "Le tore masqué de 1 592 clauses sert de base aux tests des deux gardes."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0028.md"
+  },
+  {
+    "id": 29,
+    "titre": "Le cercle caché",
+    "question": "Comment retrouver l’ordre de lampes présentées en vrac et vérifier en même temps les règles qui relient des points éloignés du cercle ?",
+    "resultat": "Avec t clauses supplémentaires, la recherche du cercle et la décision coûtent ensemble au plus 2ᵗ fois un polynôme en la taille du fichier. La méthode résout le témoin à dix lampes du cycle précédent.",
+    "limite": "Avec un nombre libre de clauses supplémentaires, le cercle peut représenter toute instance de 3-SAT, même quand son ordre est fourni.",
+    "parents": [
+      24
+    ],
+    "liens": {
+      "24": {
+        "type": "suite",
+        "libelle": "Le cercle à dix lampes et sa clause transversale deviennent le premier test d’un nouveau solveur."
+      }
+    },
+    "direction": "egalite",
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0029.md"
+  },
+  {
+    "id": 30,
+    "titre": "Directions du tore",
+    "question": "Le détecteur retrouve-t-il le même bloc quand le tore et les contraintes qui le cachent grandissent ensemble ?",
+    "resultat": "Il le retrouve sur la famille construite. Lorsque les pas sont libres, les directions conservées doivent engendrer les deux dimensions du tore pour réunir tous les auxiliaires.",
+    "limite": "Des pas parallèles laissent le détecteur initial avec des lignes séparées. Une variante conserve toutes les couches et répare ce cas dans la famille étudiée.",
+    "parents": [
+      28,
+      19,
+      21,
+      12
+    ],
+    "liens": {
+      "28": {
+        "type": "suite",
+        "libelle": "Le même détecteur est éprouvé quand le tore et les deux systèmes gardés grandissent ensemble."
+      },
+      "19": {
+        "type": "methode",
+        "libelle": "Le générateur construit les tores à plusieurs directions."
+      },
+      "21": {
+        "type": "methode",
+        "libelle": "Le masque transforme les clauses binaires en ternaires avant l’ajout des gardes."
+      },
+      "12": {
+        "type": "methode",
+        "libelle": "La chaîne de portes OU et ET fournit les entrées des couches du tore."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0030.md"
+  },
+  {
+    "id": 31,
+    "titre": "Entrées qui forcent tout",
+    "question": "Quelques fonctions exceptionnelles peuvent-elles, à elles seules, peser trop lourd dans le comptage des passages de M à M + 1 portes ?",
+    "resultat": "Une fonction peut dépasser le plafond individuel proposé. Pourtant la contribution cumulée des fonctions ayant au moins p entrées capables de forcer la sortie est bornée, après normalisation, par 8/p!.",
+    "limite": "Cette estimation laisse ouverte la contribution des fonctions ayant moins de p entrées de ce type.",
+    "parents": [
+      27
+    ],
+    "liens": {
+      "27": {
+        "type": "suite",
+        "libelle": "Les fonctions aux entrées qui forcent la sortie éprouvent la borne proposée pour chaque fonction."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0031.md"
+  },
+  {
+    "id": 32,
+    "titre": "Le trio décisif",
+    "question": "Sur un cercle de lampes, suffit-il de savoir combien de réglages chaque paire de règles élimine en commun ?",
+    "resultat": "Sur six lampes, les mêmes comptes pour chaque règle et chaque paire sont compatibles avec zéro solution ou avec une solution. Un seul comptage portant sur trois règles distingue ces deux cas.",
+    "limite": "Le cercle est donné dans l’ordre. Des groupes de quatre règles qui se recouvrent peuvent échapper à la méthode par trios.",
+    "parents": [
+      29,
+      1
+    ],
+    "liens": {
+      "29": {
+        "type": "suite",
+        "libelle": "Sur le même cercle signé, l’ordre est désormais fourni pour étudier les recouvrements des clauses."
+      },
+      "1": {
+        "type": "methode",
+        "libelle": "L’inclusion-exclusion corrige les doubles comptes, ici jusqu’aux intersections de trois règles."
+      }
+    },
+    "direction": "egalite",
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0032.md"
+  },
+  {
+    "id": 33,
+    "titre": "Retirer avant de décider",
+    "question": "Le travail pour repérer et retirer des clauses inutiles est-il compensé lorsqu’on teste beaucoup de réglages sur un même fichier ?",
+    "resultat": "Sur le cycle de parité à douze ports, les 4 096 réponses sont les mêmes. Le retrait structurel ramène le nombre total de visites d’arcs du solveur de 12 230 656 à 393 216.",
+    "limite": "Le repérage demande une préparation. Le gain dépend du nombre de questions posées et du solveur choisi.",
+    "parents": [
+      30,
+      21,
+      19
+    ],
+    "liens": {
+      "30": {
+        "type": "suite",
+        "libelle": "Le dernier tore sert à comparer deux façons de repérer les clauses à retirer."
+      },
+      "21": {
+        "type": "methode",
+        "libelle": "Le vérificateur relit les occurrences d’origine avant d’autoriser chaque retrait."
+      },
+      "19": {
+        "type": "methode",
+        "libelle": "Le solveur de clauses binaires sert à comparer le travail avant et après retrait."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0033.md"
+  },
+  {
+    "id": 34,
+    "titre": "Neuf degrés de basculement",
+    "question": "Comment compter les passages vers une porte supplémentaire une fois écartées les fonctions qui ont de nombreuses entrées capables de forcer leur sortie ?",
+    "resultat": "Pour trois entrées choisies, on classe les fonctions selon le nombre de réglages qui provoquent le passage, de zéro à huit. Cette répartition donne une formule exacte pour le solde et une borne pour certains contrôles masqués.",
+    "limite": "Les groupes qui échouent au critère de compensation restent à mesurer pour borner le solde total.",
+    "parents": [
+      31
+    ],
+    "liens": {
+      "31": {
+        "type": "suite",
+        "libelle": "Après retrait des fonctions qui ont de nombreux contrôles directs, les autres sont classées par nombre de basculements."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0034.md"
+  },
+  {
+    "id": 35,
+    "titre": "Deux lampes communes",
+    "question": "Quand quatre règles ou davantage peuvent échouer ensemble, peut-on choisir quels groupes compter sans essayer chaque quadruplet ?",
+    "resultat": "Vingt clauses qui partagent deux lampes et leurs signes se traitent en trois comptages. Une autre règle de comptage traite les 56 trios formés sur huit lampes.",
+    "limite": "Pour huit clauses sur des lampes disjointes, le calcul de repli conserve encore 256 combinaisons.",
+    "parents": [
+      32
+    ],
+    "liens": {
+      "32": {
+        "type": "suite",
+        "libelle": "Le calcul par trios est repris lorsque quatre règles peuvent échouer ensemble."
+      }
+    },
+    "direction": "egalite",
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0035.md"
+  },
+  {
+    "id": 36,
+    "titre": "Deux attaches au cycle",
+    "question": "Peut-on découvrir comment la garde agit sur les deux attaches de l’anneau sans essayer séparément chacun des huit réglages ?",
+    "resultat": "Les deux méthodes trouvent que les attaches doivent être égales lorsque la garde est fausse et sont libres lorsqu’elle est vraie. Elles donnent les mêmes 4 096 réponses sur le fichier à douze ports.",
+    "limite": "La lecture par tranches économise des opérations pendant la préparation. Les décisions suivantes ont le même coût dans les deux méthodes.",
+    "parents": [
+      33,
+      13
+    ],
+    "liens": {
+      "33": {
+        "type": "suite",
+        "libelle": "Deux attaches sont ajoutées à l’anneau de parité pour mesurer ce qu’elles imposent aux ports."
+      },
+      "13": {
+        "type": "methode",
+        "libelle": "La tomographie examine les réglages visibles après fixation de la garde."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0036.md"
+  },
+  {
+    "id": 37,
+    "titre": "Blocs de lampes disjoints",
+    "question": "Quand chaque règle supplémentaire porte sur trois lampes que les autres règles n’utilisent pas, comment trouver un réglage et compter les solutions ?",
+    "resultat": "Un couplage attribue un bloc de lampes distinct à chaque règle et construit un réglage en temps polynomial, quel que soit le câblage disjoint. Les calculs de comptage couvrent trois dispositions reconnues sur 48 lampes.",
+    "limite": "Un comptage rapide et exact pour tout câblage disjoint reste ouvert. Deux réglages des ports peuvent avoir des nombres différents de prolongements.",
+    "parents": [
+      35
+    ],
+    "liens": {
+      "35": {
+        "type": "suite",
+        "libelle": "Les clauses disjointes qui exigeaient 256 combinaisons servent à chercher un calcul plus court."
+      }
+    },
+    "direction": "egalite",
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0037.md"
+  },
+  {
+    "id": 38,
+    "titre": "Copies hors du bloc",
+    "question": "Comment retrouver l’anneau du cycle précédent lorsqu’une variable extérieure est copiée, puis calculer ce que le bloc autorise à ses attaches ?",
+    "resultat": "Les agents retrouvent l’anneau et réutilisent la méthode de résolution du cycle 4. Ils remplacent ses 871 clauses par deux règles. Les 4 096 réglages testés gardent tous la même réponse.",
+    "limite": "Si une nouvelle égalité rattache l’intérieur de l’anneau à une variable du contexte, les deux groupes fusionnent. Le détecteur ne reconnaît plus l’anneau.",
+    "parents": [
+      36,
+      4
+    ],
+    "liens": {
+      "36": {
+        "type": "suite",
+        "libelle": "L’anneau et ses deux attaches sont repris après l’ajout de copies extérieures."
+      },
+      "4": {
+        "type": "methode",
+        "libelle": "La résolution élimine les variables internes des clauses binaires pour ne garder que la relation aux attaches."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0038.md"
+  },
+  {
+    "id": 39,
+    "titre": "Quand les signes se compensent",
+    "question": "Quand une modification fait passer une fonction de 49 à 50 portes, quelle part des contributions positives et négatives s’annule ?",
+    "resultat": "À 49 entrées, 12 types de groupes contribuent négativement et 60 positivement dans l’ensemble étudié. Leur solde est positif et le cycle borne le poids de cet ensemble parmi les fonctions du budget fixé.",
+    "limite": "Le solde des groupes restants demeure inconnu.",
+    "parents": [
+      34
+    ],
+    "liens": {
+      "34": {
+        "type": "suite",
+        "libelle": "Les groupes restés sans borne sont examinés pour mesurer leur poids et la compensation de leurs signes."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0039.md"
+  },
+  {
+    "id": 40,
+    "titre": "Les fils partagés",
+    "question": "Lorsqu’un fil relie un bloc de clauses à son voisin, quelles valeurs faut-il garder pour pouvoir remplacer le bloc ?",
+    "resultat": "Conserver les fils communs préserve la réponse pour chaque réglage de ces fils et des ports. Sur l’anneau à douze ports, chacune des deux liaisons laisse passer 1 536 réglages à elle seule. Ensemble, elles n’en laissent passer que 1 024.",
+    "limite": "Le test qui détermine exactement les fils indispensables porte sur les blocs à clauses binaires, éventuellement après fixation d’une garde.",
+    "parents": [
+      38,
+      36,
+      4
+    ],
+    "liens": {
+      "38": {
+        "type": "suite",
+        "libelle": "Les liaisons qui faisaient échouer la détection deviennent des états partagés à conserver."
+      },
+      "36": {
+        "type": "methode",
+        "libelle": "L’anneau à deux attaches sert à vérifier les réponses avec et sans liaison supplémentaire."
+      },
+      "4": {
+        "type": "methode",
+        "libelle": "La projection par résolution résume les clauses binaires en gardant les variables partagées."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0040.md"
+  },
+  {
+    "id": 41,
+    "titre": "Trois variables dans un circuit",
+    "question": "Combien de portes faut-il ajouter pour modifier une table sur trois variables, et comment leur répartition entre les composantes de parité influe-t-elle sur le comptage ?",
+    "resultat": "Dans chacun des 96 cas laissés ouverts, la modification impose deux portes de plus que le coût minimal de la fonction de départ. Le cycle borne aussi la proportion de fonctions où au moins une des trois variables appartient à une petite composante de parité.",
+    "limite": "La contribution des fonctions restantes au solde entre les deux sens de changement reste à borner.",
+    "parents": [
+      39
+    ],
+    "liens": {
+      "39": {
+        "type": "suite",
+        "libelle": "Le cycle détermine le coût des 96 modifications que le comptage précédent laissait ouvertes."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0041.md"
+  },
+  {
+    "id": 42,
+    "titre": "Le permanent dans la glace",
+    "question": "Peut-on choisir des poids pour les états de chaque site de glace afin que la somme sur toutes les orientations redonne le permanent d’une matrice quelconque ?",
+    "resultat": "Trois états autorisés au plus par site suffisent pour représenter le permanent. Chaque permutation correspond à une orientation complète du tore. Avec au plus deux états par site, cette représentation est impossible dès que la matrice a trois lignes.",
+    "limite": "Les poids peuvent varier d’un site à l’autre. Un complément audité situe le minimum de sites à trois états entre m(m−2) et 2m(m−2) pour une matrice d’ordre m ≥ 3, même avec des poids signés. Le minimum exact reste ouvert.",
+    "parents": [
+      26
+    ],
+    "liens": {
+      "26": {
+        "type": "suite",
+        "libelle": "Après le comptage des orientations par un permanent d’incidence, le cycle demande si la glace pondérée peut représenter tout permanent."
+      }
+    },
+    "direction": "transversal",
+    "source": "fiches/2026-11-28-glace-borne-quadratique-sites-ternaires.md"
+  },
+  {
+    "id": 43,
+    "titre": "Quels signes se compensent au passage de 49 à 50 portes ?",
+    "question": "À 49 entrées, de combien peut-on resserrer les bornes sur le solde des modifications qui font passer un circuit de 49 à 50 portes ?",
+    "resultat": "Le calcul des contributions signées de nouvelles classes resserre les deux bornes sur le passage entier. Dans huit types de classes, des termes opposés s’annulent exactement alors que leur borne en valeur absolue était positive.",
+    "limite": "Le simple tri en classes faibles et fortes laisse l’intervalle total inchangé. La contribution des autres grands blocs et celle des trois variables réparties entre plusieurs blocs restent à borner.",
+    "parents": [
+      41,
+      34
+    ],
+    "liens": {
+      "41": {
+        "type": "suite",
+        "libelle": "Le cycle reprend l’intervalle obtenu à 49 entrées et calcule le solde de classes dont seule une borne était connue."
+      },
+      "34": {
+        "type": "methode",
+        "libelle": "Le nombre de basculements de chaque fonction et le signe de sa contribution servent à comparer les deux bornes sur la même population."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0043.md"
+  },
+  {
+    "id": 44,
+    "titre": "Une condition pour fermer le cercle",
+    "question": "Comment décider si les blocs acceptent les mêmes états partagés pour un mot public donné ?",
+    "resultat": "Lorsque leurs relations se donnent par des clauses de largeur au plus deux, les blocs se décident ensemble par 2-SAT. Sur le cercle à 156 états partagés, les deux compilations retrouvent une parité sur douze ports, avec 2 048 mots admis sur 4 096.",
+    "limite": "Sur cette famille de cercles XOR, la compilation directe atteint la même borne de coût que la projection des blocs, préparation comprise. La comparaison s’arrête sur cette famille. Une relation ternaire peut perdre un NON si on la projette sur ses paires.",
+    "parents": [
+      40,
+      33
+    ],
+    "liens": {
+      "40": {
+        "type": "suite",
+        "libelle": "Le cycle assemble les projections exactes en conservant les états communs découverts au cycle 40."
+      },
+      "33": {
+        "type": "methode",
+        "libelle": "Le solveur 2-SAT sur le fichier restreint est la référence par mot."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0044.md"
+  },
+  {
+    "id": 45,
+    "titre": "Une clause de largeur quatre par règle cachée",
+    "question": "Dans une réfutation par résolution de largeur au plus quatre, combien de clauses distinctes de quatre littéraux faut-il pour établir la contradiction du cercle de Quigley à k liaisons ?",
+    "resultat": "Pour tout k ≥ 3, le minimum est exactement 2k. Une règle de sélection le réalise sur les clauses anonymes. La reconstruction systématique en emploie 34k.",
+    "limite": "La preuve suppose les blocs privés de cette famille et la résolution binaire sans affaiblissement. Le minimum reste à déterminer lorsque les variables libres des blocs se recouvrent.",
+    "parents": [],
+    "liens": {},
+    "direction": "transversal",
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0045.md"
+  },
+  {
+    "id": 46,
+    "titre": "Huit lectures sont nécessaires en période quatre",
+    "question": "Sur le réseau de glace de période quatre, combien de liaisons faut-il orienter pour rendre tout prolongement impossible tout en passant la propagation et les contrôles de coupe ?",
+    "resultat": "Le minimum est huit. Toute prescription d’au plus sept lectures qui passe la propagation jusqu’à stabilisation se prolonge sur le réseau entier. Le témoin à huit passe aussi les douze tranches et la coupe de parité, mais impose huit sorties sur un bord qui n’en autorise que sept.",
+    "limite": "Le témoin se transporte à toute période paire à partir de quatre. La preuve du minimum porte sur la seule période quatre.",
+    "parents": [
+      26
+    ],
+    "liens": {
+      "26": {
+        "type": "suite",
+        "libelle": "Le témoin transportable à huit lectures donnait un plafond. Le cycle établit que sept lectures ne suffisent jamais en période quatre."
+      }
+    },
+    "direction": "transversal",
+    "source": "fiches/2026-11-28-glace-minimum-huit-periode-quatre.md"
+  },
+  {
+    "id": 47,
+    "titre": "Réduire un arbre de clauses à sa frontière",
+    "question": "La projection des variables intérieures fournit-elle un gain que le traitement direct du même fichier ne sait pas retrouver ?",
+    "resultat": "Sur toute la famille, compter les incidences privées retrouve la même relation que la résolution des feuilles, au même ordre de coût, préparation et décisions comprises. Avec 558 variables intérieures, les deux voies produisent neuf clauses et acceptent les mêmes 144 mots sur 1 024.",
+    "limite": "La piste des bouquets d’arbres est arrêtée. Chaque variable intérieure y apparaît deux fois avec des signes opposés et chaque arbre porte au plus deux ports distincts. La borne linéaire de la projection dépend de cette dernière restriction.",
+    "parents": [
+      44,
+      4
+    ],
+    "liens": {
+      "44": {
+        "type": "suite",
+        "libelle": "Après la clôture des cercles XOR, les deux méthodes obtiennent les mêmes droits de préparation dès l’ouverture."
+      },
+      "4": {
+        "type": "methode",
+        "libelle": "L’élimination d’un pivot par résolution conserve la projection existentielle."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0047.md"
+  },
+  {
+    "id": 48,
+    "titre": "Le coût des écarts entre les deux parités",
+    "question": "Pour un triple de variables fixé, peut-on borner collectivement les écarts qui subsistent lorsqu’on apparie les nombres de basculements des deux parités ?",
+    "resultat": "Dans un même bloc à dérivée triple constante, si deux monômes de degré au moins quatre omettent chacun une variable différente du bloc, le secteur entier pèse au plus 1/392 des fonctions du budget à 49 entrées et 1/442 à 52. Ces fractions bornent aussi sa contribution en valeur absolue.",
+    "limite": "Le solde signé des autres blocs et sa compensation avec la contribution des pivots répartis restent ouverts. La borne visée par C-238 sur l’ensemble des classes reste à démontrer.",
+    "parents": [
+      43
+    ],
+    "liens": {
+      "43": {
+        "type": "suite",
+        "libelle": "Le cycle reprend les classes restant dans l’intervalle du cycle 43 et compare leurs degrés de basculement à chacun des huit seuils."
+      }
+    },
+    "source": "laboratoire/08_DECISIONS/SESSION_REPORTS/CYC-0048.md"
+  },
+  {
+    "id": 99,
+    "titre": "Quelles négations peut-on effacer malgré le partage ?",
+    "question": "Quand quelques valeurs d’un même témoin justifient plusieurs lectures négatives, combien de portes monotones suffisent pour décider SAT ?",
+    "resultat": "Une copie du circuit par couleur du graphe des conflits suffit. Justifier ensemble les négations marquées d’une trace par t coordonnées donne au plus 2^t binom(n,t) couleurs.",
+    "limite": "Sur 3-XOR-SAT, une justification par lecture ou un contrôle limité aux deux fils des ET échoue. Pour 3-SAT général, aucune borne suffisante sur le nombre de couleurs n’est établie.",
+    "parents": [],
+    "liens": {},
+    "direction": "separation",
+    "source": "laboratoire/08_DECISIONS/campagne-2026-12-19/retour-astra-3.md"
+  }
+]

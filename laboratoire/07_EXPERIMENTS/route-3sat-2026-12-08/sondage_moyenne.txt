@@ -1,0 +1,31 @@
+1. Identité de la moyenne et absence de cycle, tous les xi énumérés
+   r Q R |X|  nb de xi  moyenne exacte = somme des rho2   meilleur xi
+   3 3 1  14       512        127/32 =  3.9688              9
+   3 3 2  18       512         37/32 =  1.1562              5
+   3 4 2  16      4096       311/256 =  1.2148              9
+   4 3 2  20      4096        105/64 =  1.6406              11
+   2 5 2  20      1024       375/256 =  1.4648              7
+   3 4 3  25      4096        97/256 =  0.3789              7
+
+2. Témoins de la version 2 de CYC-0089 (proposition 18)
+   r = 4, Q = 4, R = 3, K = mots de poids 2 : somme des rho2 = 27/128 = 0.2109, meilleur xi = 1, valeur exacte connue c_X = 1
+   r = 4, Q = 3, R = 3, code pair : somme des rho2 = 0, meilleur xi = 0, c_X = 0 connu
+
+3. La queue rho2(m, R) pour m = Q/2 (paires à distance Q/2), comparée à exp(-2 R^2/Q)
+        Q      R   R/Q      rho2(Q/2, R)   exp(-2R^2/Q)   -ln(rho2)·Q/R^2
+       64      8  0.125     2.997059e-02   1.353353e-01      3.508
+       64     16  0.250     3.866538e-05   3.354626e-04      2.540
+       64     32  0.500     5.421011e-20   1.266417e-14      2.773
+      256     16  0.062     2.623584e-02   1.353353e-01      3.641
+      256     32  0.125     3.802649e-05   3.354626e-04      2.544
+      256     64  0.250     2.448551e-16   1.266417e-14      2.247
+     1024     32  0.031     2.446442e-02   1.353353e-01      3.711
+     1024     64  0.062     3.540600e-05   3.354626e-04      2.562
+     1024    128  0.125     5.725330e-16   1.266417e-14      2.194
+     4096     64  0.016     2.360042e-02   1.353353e-01      3.746
+     4096    128  0.031     3.365739e-05   3.354626e-04      2.575
+     4096    256  0.062     6.498396e-16   1.266417e-14      2.186
+
+Lecture : la borne par moyenne ne dépend que des distances des étiquettes portées.
+Elle décroît comme exp(-2R²/Q) : elle ne dit rien quand Q est grand devant le logarithme
+du nombre d'horaires. C'est ce cas que la question de cadrage laisse ouvert.

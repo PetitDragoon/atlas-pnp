@@ -1,0 +1,3 @@
+182 lignes ; énoncés numérotés couverts 0/0
+ligne 28 (uniformization theorem) : code MSC 53A30 inexistant, remplacé par ?
+ligne 161 (Lorentz boost (3)) : type « transformation » hors liste

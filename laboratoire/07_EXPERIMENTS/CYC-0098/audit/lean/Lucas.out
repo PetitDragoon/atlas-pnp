@@ -1,0 +1,8 @@
+'Cyc98.ligne_length' depends on axioms: [propext]
+'Cyc98.choose_grand' depends on axioms: [propext, Quot.sound]
+'Cyc98.ligne_getD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc98.lignesDe_get' depends on axioms: [propext, Quot.sound]
+'Cyc98.table_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc98.lucas_de' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyc98.lucas_controle_127' does not depend on any axioms
+'Cyc98.retenue_lucas' depends on axioms: [propext, Classical.choice, Quot.sound]

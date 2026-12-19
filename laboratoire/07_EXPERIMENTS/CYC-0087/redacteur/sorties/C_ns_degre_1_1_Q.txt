@@ -1,0 +1,6 @@
+G_{1,1}: 7 sommets, 12 aretes ; F_0 ; |H| = 36
+  d=1: colonnes (orbites)=4 lignes=7 rang=3 -> refutation de degre 1 : non
+  d=2: colonnes (orbites)=13 lignes=25 rang=9 -> refutation de degre 2 : non
+  d=3: colonnes (orbites)=34 lignes=70 rang=29 -> refutation de degre 3 : non
+  d=4: colonnes (orbites)=60 lignes=154 rang=60 -> refutation de degre 4 : OUI
+RESULTAT G_{1,1} F_0: d_NS = 4

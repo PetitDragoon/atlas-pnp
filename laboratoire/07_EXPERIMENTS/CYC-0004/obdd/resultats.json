@@ -1,0 +1,628 @@
+{
+  "tests_exhaustifs": [
+    {
+      "n": 1,
+      "couples_x_k": 4,
+      "vecteurs_x": 2
+    },
+    {
+      "n": 2,
+      "couples_x_k": 16,
+      "vecteurs_x": 4
+    },
+    {
+      "n": 3,
+      "couples_x_k": 32,
+      "vecteurs_x": 8
+    },
+    {
+      "n": 4,
+      "couples_x_k": 128,
+      "vecteurs_x": 16
+    },
+    {
+      "n": 5,
+      "couples_x_k": 256,
+      "vecteurs_x": 32
+    },
+    {
+      "n": 6,
+      "couples_x_k": 512,
+      "vecteurs_x": 64
+    },
+    {
+      "n": 7,
+      "couples_x_k": 1024,
+      "vecteurs_x": 128
+    },
+    {
+      "n": 8,
+      "couples_x_k": 4096,
+      "vecteurs_x": 256
+    },
+    {
+      "n": 9,
+      "couples_x_k": 8192,
+      "vecteurs_x": 512
+    },
+    {
+      "n": 10,
+      "couples_x_k": 16384,
+      "vecteurs_x": 1024
+    }
+  ],
+  "mesures": [
+    {
+      "n": 2,
+      "bits_k": 2,
+      "union_accessible_enfants": 12,
+      "etapes": {
+        "R": {
+          "accessibles": 8,
+          "alloues_etape": 8,
+          "alloues_cumul": 8,
+          "appels_mk": 8,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 0
+        },
+        "S": {
+          "accessibles": 5,
+          "alloues_etape": 4,
+          "alloues_cumul": 12,
+          "appels_mk": 5,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 1
+        },
+        "produit": {
+          "accessibles": 7,
+          "alloues_etape": 3,
+          "alloues_cumul": 15,
+          "appels_mk": 5,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 2,
+          "AND": {
+            "appels": 11,
+            "paires_distinctes": 10
+          }
+        },
+        "projection": {
+          "accessibles": 1,
+          "alloues_etape": 0,
+          "alloues_cumul": 15,
+          "appels_mk": 2,
+          "tests_redondants_elimines": 1,
+          "triplets_reutilises": 1,
+          "abstraction": {
+            "appels": 7,
+            "racines_distinctes": 6
+          },
+          "OR": {
+            "appels": 7,
+            "paires_distinctes": 6
+          }
+        }
+      },
+      "temoins_poids_verifies": 4
+    },
+    {
+      "n": 4,
+      "bits_k": 3,
+      "union_accessible_enfants": 29,
+      "etapes": {
+        "R": {
+          "accessibles": 20,
+          "alloues_etape": 20,
+          "alloues_cumul": 20,
+          "appels_mk": 21,
+          "tests_redondants_elimines": 1,
+          "triplets_reutilises": 0
+        },
+        "S": {
+          "accessibles": 10,
+          "alloues_etape": 9,
+          "alloues_cumul": 29,
+          "appels_mk": 11,
+          "tests_redondants_elimines": 1,
+          "triplets_reutilises": 1
+        },
+        "produit": {
+          "accessibles": 21,
+          "alloues_etape": 11,
+          "alloues_cumul": 40,
+          "appels_mk": 18,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 7,
+          "AND": {
+            "appels": 37,
+            "paires_distinctes": 31
+          }
+        },
+        "projection": {
+          "accessibles": 8,
+          "alloues_etape": 10,
+          "alloues_cumul": 50,
+          "appels_mk": 12,
+          "tests_redondants_elimines": 2,
+          "triplets_reutilises": 0,
+          "abstraction": {
+            "appels": 13,
+            "racines_distinctes": 11
+          },
+          "OR": {
+            "appels": 30,
+            "paires_distinctes": 21
+          }
+        }
+      },
+      "temoins_poids_verifies": 8
+    },
+    {
+      "n": 8,
+      "bits_k": 4,
+      "union_accessible_enfants": 73,
+      "etapes": {
+        "R": {
+          "accessibles": 55,
+          "alloues_etape": 55,
+          "alloues_cumul": 55,
+          "appels_mk": 59,
+          "tests_redondants_elimines": 4,
+          "triplets_reutilises": 0
+        },
+        "S": {
+          "accessibles": 19,
+          "alloues_etape": 18,
+          "alloues_cumul": 73,
+          "appels_mk": 23,
+          "tests_redondants_elimines": 4,
+          "triplets_reutilises": 1
+        },
+        "produit": {
+          "accessibles": 85,
+          "alloues_etape": 58,
+          "alloues_cumul": 131,
+          "appels_mk": 80,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 22,
+          "AND": {
+            "appels": 161,
+            "paires_distinctes": 121
+          }
+        },
+        "projection": {
+          "accessibles": 55,
+          "alloues_etape": 94,
+          "alloues_cumul": 225,
+          "appels_mk": 101,
+          "tests_redondants_elimines": 7,
+          "triplets_reutilises": 0,
+          "abstraction": {
+            "appels": 23,
+            "racines_distinctes": 20
+          },
+          "OR": {
+            "appels": 213,
+            "paires_distinctes": 142
+          }
+        }
+      },
+      "temoins_poids_verifies": 16
+    },
+    {
+      "n": 12,
+      "bits_k": 4,
+      "union_accessible_enfants": 129,
+      "etapes": {
+        "R": {
+          "accessibles": 104,
+          "alloues_etape": 104,
+          "alloues_cumul": 104,
+          "appels_mk": 105,
+          "tests_redondants_elimines": 1,
+          "triplets_reutilises": 0
+        },
+        "S": {
+          "accessibles": 26,
+          "alloues_etape": 25,
+          "alloues_cumul": 129,
+          "appels_mk": 27,
+          "tests_redondants_elimines": 1,
+          "triplets_reutilises": 1
+        },
+        "produit": {
+          "accessibles": 223,
+          "alloues_etape": 173,
+          "alloues_cumul": 302,
+          "appels_mk": 216,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 43,
+          "AND": {
+            "appels": 433,
+            "paires_distinctes": 301
+          }
+        },
+        "projection": {
+          "accessibles": 238,
+          "alloues_etape": 462,
+          "alloues_cumul": 764,
+          "appels_mk": 494,
+          "tests_redondants_elimines": 14,
+          "triplets_reutilises": 18,
+          "abstraction": {
+            "appels": 29,
+            "racines_distinctes": 27
+          },
+          "OR": {
+            "appels": 1002,
+            "paires_distinctes": 637
+          }
+        }
+      },
+      "temoins_poids_verifies": 24
+    },
+    {
+      "n": 16,
+      "bits_k": 5,
+      "union_accessible_enfants": 207,
+      "etapes": {
+        "R": {
+          "accessibles": 172,
+          "alloues_etape": 172,
+          "alloues_cumul": 172,
+          "appels_mk": 183,
+          "tests_redondants_elimines": 11,
+          "triplets_reutilises": 0
+        },
+        "S": {
+          "accessibles": 36,
+          "alloues_etape": 35,
+          "alloues_cumul": 207,
+          "appels_mk": 47,
+          "tests_redondants_elimines": 11,
+          "triplets_reutilises": 1
+        },
+        "produit": {
+          "accessibles": 472,
+          "alloues_etape": 388,
+          "alloues_cumul": 595,
+          "appels_mk": 463,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 75,
+          "AND": {
+            "appels": 927,
+            "paires_distinctes": 608
+          }
+        },
+        "projection": {
+          "accessibles": 854,
+          "alloues_etape": 1368,
+          "alloues_cumul": 1963,
+          "appels_mk": 1507,
+          "tests_redondants_elimines": 23,
+          "triplets_reutilises": 116,
+          "abstraction": {
+            "appels": 41,
+            "racines_distinctes": 37
+          },
+          "OR": {
+            "appels": 3034,
+            "paires_distinctes": 1821
+          }
+        }
+      },
+      "temoins_poids_verifies": 32
+    },
+    {
+      "n": 20,
+      "bits_k": 5,
+      "union_accessible_enfants": 295,
+      "etapes": {
+        "R": {
+          "accessibles": 253,
+          "alloues_etape": 253,
+          "alloues_cumul": 253,
+          "appels_mk": 261,
+          "tests_redondants_elimines": 8,
+          "triplets_reutilises": 0
+        },
+        "S": {
+          "accessibles": 43,
+          "alloues_etape": 42,
+          "alloues_cumul": 295,
+          "appels_mk": 51,
+          "tests_redondants_elimines": 8,
+          "triplets_reutilises": 1
+        },
+        "produit": {
+          "accessibles": 858,
+          "alloues_etape": 736,
+          "alloues_cumul": 1031,
+          "appels_mk": 847,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 111,
+          "AND": {
+            "appels": 1695,
+            "paires_distinctes": 1068
+          }
+        },
+        "projection": {
+          "accessibles": 2819,
+          "alloues_etape": 4249,
+          "alloues_cumul": 5280,
+          "appels_mk": 4815,
+          "tests_redondants_elimines": 36,
+          "triplets_reutilises": 530,
+          "abstraction": {
+            "appels": 47,
+            "racines_distinctes": 44
+          },
+          "OR": {
+            "appels": 9653,
+            "paires_distinctes": 5795
+          }
+        }
+      },
+      "temoins_poids_verifies": 40
+    },
+    {
+      "n": 24,
+      "bits_k": 5,
+      "union_accessible_enfants": 401,
+      "etapes": {
+        "R": {
+          "accessibles": 351,
+          "alloues_etape": 351,
+          "alloues_cumul": 351,
+          "appels_mk": 355,
+          "tests_redondants_elimines": 4,
+          "triplets_reutilises": 0
+        },
+        "S": {
+          "accessibles": 51,
+          "alloues_etape": 50,
+          "alloues_cumul": 401,
+          "appels_mk": 55,
+          "tests_redondants_elimines": 4,
+          "triplets_reutilises": 1
+        },
+        "produit": {
+          "accessibles": 1417,
+          "alloues_etape": 1246,
+          "alloues_cumul": 1647,
+          "appels_mk": 1404,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 158,
+          "AND": {
+            "appels": 2809,
+            "paires_distinctes": 1717
+          }
+        },
+        "projection": {
+          "accessibles": 8959,
+          "alloues_etape": 14463,
+          "alloues_cumul": 16110,
+          "appels_mk": 17221,
+          "tests_redondants_elimines": 48,
+          "triplets_reutilises": 2710,
+          "abstraction": {
+            "appels": 55,
+            "racines_distinctes": 52
+          },
+          "OR": {
+            "appels": 34469,
+            "paires_distinctes": 20579
+          }
+        }
+      },
+      "temoins_poids_verifies": 48
+    },
+    {
+      "n": 28,
+      "bits_k": 5,
+      "union_accessible_enfants": 521,
+      "etapes": {
+        "R": {
+          "accessibles": 464,
+          "alloues_etape": 464,
+          "alloues_cumul": 464,
+          "appels_mk": 465,
+          "tests_redondants_elimines": 1,
+          "triplets_reutilises": 0
+        },
+        "S": {
+          "accessibles": 58,
+          "alloues_etape": 57,
+          "alloues_cumul": 521,
+          "appels_mk": 59,
+          "tests_redondants_elimines": 1,
+          "triplets_reutilises": 1
+        },
+        "produit": {
+          "accessibles": 2179,
+          "alloues_etape": 1953,
+          "alloues_cumul": 2474,
+          "appels_mk": 2164,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 211,
+          "AND": {
+            "appels": 4329,
+            "paires_distinctes": 2585
+          }
+        },
+        "projection": {
+          "accessibles": 27970,
+          "alloues_etape": 39320,
+          "alloues_cumul": 41794,
+          "appels_mk": 49821,
+          "tests_redondants_elimines": 64,
+          "triplets_reutilises": 10437,
+          "abstraction": {
+            "appels": 61,
+            "racines_distinctes": 59
+          },
+          "OR": {
+            "appels": 99672,
+            "paires_distinctes": 56504
+          }
+        }
+      },
+      "temoins_poids_verifies": 56
+    },
+    {
+      "n": 32,
+      "bits_k": 6,
+      "union_accessible_enfants": 665,
+      "etapes": {
+        "R": {
+          "accessibles": 597,
+          "alloues_etape": 597,
+          "alloues_cumul": 597,
+          "appels_mk": 623,
+          "tests_redondants_elimines": 26,
+          "triplets_reutilises": 0
+        },
+        "S": {
+          "accessibles": 69,
+          "alloues_etape": 68,
+          "alloues_cumul": 665,
+          "appels_mk": 95,
+          "tests_redondants_elimines": 26,
+          "triplets_reutilises": 1
+        },
+        "produit": {
+          "accessibles": 3181,
+          "alloues_etape": 2888,
+          "alloues_cumul": 3553,
+          "appels_mk": 3164,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 276,
+          "AND": {
+            "appels": 6329,
+            "paires_distinctes": 3709
+          }
+        },
+        "projection": {
+          "accessibles": 86634,
+          "alloues_etape": 103067,
+          "alloues_cumul": 106620,
+          "appels_mk": 134824,
+          "tests_redondants_elimines": 81,
+          "triplets_reutilises": 31676,
+          "abstraction": {
+            "appels": 75,
+            "racines_distinctes": 70
+          },
+          "OR": {
+            "appels": 269685,
+            "paires_distinctes": 145317
+          }
+        }
+      },
+      "temoins_poids_verifies": 64
+    },
+    {
+      "n": 36,
+      "bits_k": 6,
+      "union_accessible_enfants": 817,
+      "etapes": {
+        "R": {
+          "accessibles": 742,
+          "alloues_etape": 742,
+          "alloues_cumul": 742,
+          "appels_mk": 765,
+          "tests_redondants_elimines": 23,
+          "triplets_reutilises": 0
+        },
+        "S": {
+          "accessibles": 76,
+          "alloues_etape": 75,
+          "alloues_cumul": 817,
+          "appels_mk": 99,
+          "tests_redondants_elimines": 23,
+          "triplets_reutilises": 1
+        },
+        "produit": {
+          "accessibles": 4447,
+          "alloues_etape": 4085,
+          "alloues_cumul": 4902,
+          "appels_mk": 4428,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 343,
+          "AND": {
+            "appels": 8857,
+            "paires_distinctes": 5113
+          }
+        },
+        "projection": {
+          "accessibles": 267434,
+          "alloues_etape": 290597,
+          "alloues_cumul": 295499,
+          "appels_mk": 387581,
+          "tests_redondants_elimines": 97,
+          "triplets_reutilises": 96887,
+          "abstraction": {
+            "appels": 81,
+            "racines_distinctes": 77
+          },
+          "OR": {
+            "appels": 775202,
+            "paires_distinctes": 407020
+          }
+        }
+      },
+      "temoins_poids_verifies": 72
+    },
+    {
+      "n": 40,
+      "bits_k": 6,
+      "union_accessible_enfants": 987,
+      "etapes": {
+        "R": {
+          "accessibles": 904,
+          "alloues_etape": 904,
+          "alloues_cumul": 904,
+          "appels_mk": 923,
+          "tests_redondants_elimines": 19,
+          "triplets_reutilises": 0
+        },
+        "S": {
+          "accessibles": 84,
+          "alloues_etape": 83,
+          "alloues_cumul": 987,
+          "appels_mk": 103,
+          "tests_redondants_elimines": 19,
+          "triplets_reutilises": 1
+        },
+        "produit": {
+          "accessibles": 6014,
+          "alloues_etape": 5571,
+          "alloues_cumul": 6558,
+          "appels_mk": 5993,
+          "tests_redondants_elimines": 0,
+          "triplets_reutilises": 422,
+          "AND": {
+            "appels": 11987,
+            "paires_distinctes": 6834
+          }
+        },
+        "projection": {
+          "accessibles": 824377,
+          "alloues_etape": 871963,
+          "alloues_cumul": 878521,
+          "appels_mk": 1172227,
+          "tests_redondants_elimines": 117,
+          "triplets_reutilises": 300147,
+          "abstraction": {
+            "appels": 89,
+            "racines_distinctes": 85
+          },
+          "OR": {
+            "appels": 2344498,
+            "paires_distinctes": 1227010
+          }
+        }
+      },
+      "temoins_poids_verifies": 80
+    }
+  ]
+}

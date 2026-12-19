@@ -1,0 +1,2 @@
+99 lignes ; énoncés numérotés couverts 9/9
+ligne 100 (leveled branching program) : code MSC 68Q05 inexistant, remplacé par ?

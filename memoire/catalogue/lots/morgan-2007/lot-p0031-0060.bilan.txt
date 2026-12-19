@@ -1,0 +1,2 @@
+108 lignes ; énoncés numérotés couverts 31/31
+ligne 101 ([développement de la métrique en coordonnées normales]) : type « approximation » hors liste

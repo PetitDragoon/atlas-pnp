@@ -1,0 +1,53 @@
+{
+  "architecture": "arm64",
+  "campagne_ns": 1536580250,
+  "familles": {
+    "cas_cibles": {
+      "fusions": 17,
+      "maximum_fusion_ns": 7875,
+      "somme_fusions_ns": 50876
+    },
+    "clique_10": {
+      "fusions": 88,
+      "maximum_fusion_ns": 28709,
+      "somme_fusions_ns": 263245
+    },
+    "clique_12": {
+      "fusions": 130,
+      "maximum_fusion_ns": 139375,
+      "somme_fusions_ns": 507031
+    },
+    "clique_3": {
+      "fusions": 4,
+      "maximum_fusion_ns": 3750,
+      "somme_fusions_ns": 12250
+    },
+    "clique_5": {
+      "fusions": 18,
+      "maximum_fusion_ns": 8834,
+      "somme_fusions_ns": 57503
+    },
+    "clique_8": {
+      "fusions": 54,
+      "maximum_fusion_ns": 19375,
+      "somme_fusions_ns": 146338
+    },
+    "paires_exhaustives": {
+      "fusions": 361,
+      "maximum_fusion_ns": 7208,
+      "somme_fusions_ns": 805275
+    },
+    "triples_exhaustifs": {
+      "fusions": 27436,
+      "maximum_fusion_ns": 328500,
+      "somme_fusions_ns": 71487569
+    }
+  },
+  "python": "3.14.8",
+  "systeme": "Darwin",
+  "total": {
+    "fusions": 28108,
+    "maximum_fusion_ns": 328500,
+    "somme_fusions_ns": 73330087
+  }
+}

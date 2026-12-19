@@ -1,0 +1,15 @@
+php_n5_m7_p3_e3.txt n=5 N=7 p=3 temoin ordinaire au degre 6: support=938 couples=1529 echecs=0 L(1)=1 OK
+php_n5_m8_p3_e3.txt n=5 N=8 p=3 temoin ordinaire au degre 6: support=1439 couples=2353 echecs=0 L(1)=1 OK
+php_n5_m10_p3_e3.txt n=5 N=10 p=3 temoin ordinaire au degre 6: support=2927 couples=4804 echecs=0 L(1)=1 OK
+php_n5_m13_p3_e3.txt.gz n=5 N=13 p=3 temoin ordinaire au degre 6: support=6689 couples=11013 echecs=0 L(1)=1 OK
+php_n5_m17_p3_e3.txt.gz n=5 N=17 p=3 temoin ordinaire au degre 6: support=15443 couples=25489 echecs=0 L(1)=1 OK
+php_n5_m24_p3_e3.txt.gz n=5 N=24 p=3 temoin ordinaire au degre 6: support=44815 couples=74153 echecs=0 L(1)=1 OK
+php_n5_m32_p3_e3.txt.gz n=5 N=32 p=3 temoin ordinaire au degre 6: support=108263 couples=179429 echecs=0 L(1)=1 OK
+php_n5_m41_p3_e3.txt.gz n=5 N=41 p=3 temoin ordinaire au degre 6: support=230591 couples=382601 echecs=0 L(1)=1 OK
+php_n7_p2_e4.txt n=7 N=8 p=2 temoin ordinaire au degre 8: support=12168 couples=28357 echecs=0 L(1)=1 OK
+php_n6_p3_e4.txt n=6 N=7 p=3 temoin ordinaire au degre 8: support=7494 couples=17734 echecs=0 L(1)=1 OK
+php_n3_p2_e2.txt n=3 N=4 p=2 temoin ordinaire au degre 4: support=24 couples=29 echecs=0 L(1)=1 OK
+php_n4_p2_e3.txt n=4 N=5 p=2 temoin ordinaire au degre 6: support=217 couples=431 echecs=0 L(1)=1 OK
+php_n5_p3_e3.txt n=5 N=6 p=3 temoin ordinaire au degre 6: support=571 couples=926 echecs=0 L(1)=1 OK
+php_n5_m6_p3_e3.txt n=5 N=6 p=3 temoin ordinaire au degre 6: support=571 couples=926 echecs=0 L(1)=1 OK
+# CONTROLE NEGATIF (valeur alteree) : neg.txt n=5 N=6 p=3 temoin ordinaire au degre 6: support=570 couples=926 echecs=3 L(1)=1 REJET

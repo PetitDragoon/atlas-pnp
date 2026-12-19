@@ -1,0 +1,18 @@
+cible ks:35 : 36720 etats ; generateurs gardes 9/9 ; conjugaison oui
+orbites du premier terme : 2651 (taille max 24)
+test exhaustif rang <= 2 (toutes les paires, sans symetrie) : 0 candidats mod P, 0 ecritures exactes
+  ... 200/2651 representants, 0 succes du filtre, 4 s
+  ... 400/2651 representants, 0 succes du filtre, 8 s
+  ... 600/2651 representants, 0 succes du filtre, 11 s
+  ... 800/2651 representants, 0 succes du filtre, 16 s
+  ... 1000/2651 representants, 0 succes du filtre, 20 s
+  ... 1200/2651 representants, 0 succes du filtre, 24 s
+  ... 1400/2651 representants, 0 succes du filtre, 27 s
+  ... 1600/2651 representants, 0 succes du filtre, 31 s
+  ... 1800/2651 representants, 0 succes du filtre, 34 s
+  ... 2000/2651 representants, 0 succes du filtre, 38 s
+  ... 2200/2651 representants, 0 succes du filtre, 42 s
+  ... 2400/2651 representants, 0 succes du filtre, 46 s
+  ... 2600/2651 representants, 0 succes du filtre, 50 s
+AUCUNE ecriture a <= 3 termes : R >= 4 (certifie).
+statistiques : {'reps': 2651, 'succes_filtre': 0, 'temps': 50.7} ; temps 51.7 s

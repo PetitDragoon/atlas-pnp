@@ -1,0 +1,57 @@
+
+==============================================================================
+D1. Majoration de E*(n) dans le modèle (corollaire 15, version 2)
+==============================================================================
+  A(16) = 2.63470, B(16) = 0.008795, kappa1 = 3(A+B) = 7.93049 >= 2e = 5.43656
+  C2 = kappa1/2 + 4/16^2 = 3.98087 <= 4
+  lambda= 16.0 : log2 r=8, Q=2047, R=318, 3R/Q=0.466 ; E/n <= 1.665 = 1.665 psi
+  lambda= 20.0 : log2 r=10, Q=2.621e+04, R=1259, 3R/Q=0.1441 ; E/n <= 0.7581 = 1.941 psi
+  lambda= 24.0 : log2 r=12, Q=3.495e+05, R=5000, 3R/Q=0.04292 ; E/n <= 0.3006 = 2.138 psi
+  lambda= 30.0 : log2 r=15, Q=1.79e+07, R=3.972e+04, 3R/Q=0.006658 ; E/n <= 0.06451 = 2.349 psi
+  lambda= 40.0 : log2 r=20, Q=1.374e+10, R=1.262e+06, 3R/Q=0.0002755 ; E/n <= 0.003934 = 2.578 psi
+  lambda= 60.0 : log2 r=30, Q=9.608e+15, R=1.283e+09, 3R/Q=4.006e-07 ; E/n <= 9.495e-06 = 2.832 psi
+  lambda=100.0 : log2 r=50, Q=6.338e+27, R=1.337e+15, 3R/Q=6.33e-13 ; E/n <= 2.72e-11 = 3.063 psi
+  lambda=200.0 : log2 r=100, Q=4.017e+57, R=1.499e+30, 3R/Q=1.12e-27 ; E/n <= 1.03e-25 = 3.263 psi
+  lambda=400.0 : log2 r=200, Q=3.228e+117, R=1.896e+60, 3R/Q=1.762e-57 ; E/n <= 3.366e-55 = 3.380 psi
+  691 valeurs de lambda (pas 1/10 sur [16, 50], entiers de 51 à 400) : contraintes respectées, majorant <= 4 psi (max 3.384)
+
+==============================================================================
+D2. Paramètres du manuscrit (voie a) : propriétés annoncées, et seuil
+==============================================================================
+  log2 lambda0=20: r=2, Q=409, R=4.1e+03, 2Q log2 r <= l0/128 : True, 6R <= Q : False, R^2/(8Q) >= 256 nu : True, 3R/Q = 30
+  log2 lambda0=28: r=20, Q=7.49e+04, R=6.55e+04, 2Q log2 r <= l0/128 : True, 6R <= Q : False, R^2/(8Q) >= 256 nu : True, 3R/Q = 2.63
+  log2 lambda0=30: r=36, Q=2.8e+05, R=1.31e+05, 2Q log2 r <= l0/128 : True, 6R <= Q : False, R^2/(8Q) >= 256 nu : True, 3R/Q = 1.41
+  log2 lambda0=31: r=48, Q=5.41e+05, R=1.85e+05, 2Q log2 r <= l0/128 : True, 6R <= Q : False, R^2/(8Q) >= 256 nu : True, 3R/Q = 1.03
+  log2 lambda0=32: r=64, Q=1.05e+06, R=2.62e+05, 2Q log2 r <= l0/128 : True, 6R <= Q : False, R^2/(8Q) >= 256 nu : True, 3R/Q = 0.75
+  log2 lambda0=40: r=655, Q=2.15e+08, R=4.19e+06, 2Q log2 r <= l0/128 : True, 6R <= Q : True, R^2/(8Q) >= 256 nu : True, 3R/Q = 0.0586
+  log2 lambda0=60: r=298261, Q=1.5e+14, R=4.29e+09, 2Q log2 r <= l0/128 : True, 6R <= Q : True, R^2/(8Q) >= 256 nu : True, 3R/Q = 8.58e-05
+  toutes les propriétés tiennent à partir de log2 lambda0 = 34 (grille de puissances de 2)
+
+==============================================================================
+D3. Théorème 12 (iii) complété : R >= Q/8 et constante absolue
+==============================================================================
+  90880 triplets (r <= 9, Q <= 160, R >= Q/8) : rho >= s^Q et ln(D/(D rho)) <= 96.3 x ;
+  pour sqrt Q <= R <= Q : ln(D/(D rho)) <= 96.3 x + ln 16 ; max(ln 2, x/2 - ln 2) >= x/4
+
+==============================================================================
+D4. Corps : rang sur F_p de I - V0 f(W0), p impair >= R
+==============================================================================
+  33 cas (r,Q,p) in (2,2,3),(2,3,3),(2,3,5),(3,2,3),(3,2,5), R <= p, toutes les fenêtres :
+  admissible et rang sur F_p <= D - somme des mult de la fenêtre
+
+==============================================================================
+D5. Ordres des certificats (convention : aucun arc de u_i vers u_j pour i < j)
+==============================================================================
+  (2,3,2) : ordre de 8 étiquettes vérifié : ['000|110', '001|110', '011|110', '101|110', '000|101', '011|101', '000|011', '000|111']
+  (2,4,3) : ordre de 10 étiquettes vérifié : ['0000|1110', '0001|1110', '0011|1110', '0101|1110', '1001|1110', '0000|1101', '0011|1101', '0000|0111', '0000|1011', '0000|1111']
+  (3,2,2) : ordre de 8 étiquettes vérifié : ['11|22', '10|22', '01|22', '00|22', '01|12', '00|12', '00|21', '00|11']
+  l'énumération de la version 1 pour (3,2,2) a 11 arcs vers l'avant : ce n'était pas un ordre
+  théorème 3 : rangé par H(a) décroissant, aucun arc vers l'avant (5 cas)
+
+==============================================================================
+Fin
+==============================================================================
+  tous les contrôles passent ; durée 12.0 s ; Python 3.14.8
+real 12.02
+user 9.45
+sys 0.06

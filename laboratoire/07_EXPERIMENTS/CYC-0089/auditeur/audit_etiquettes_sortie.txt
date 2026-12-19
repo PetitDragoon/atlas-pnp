@@ -1,0 +1,13 @@
+E1. Théorème 19 : espérance de la variance sur tous les xi
+  (r,Q)=(3,3) : 3 K équilibrés, identité exacte sur 512 xi, max Var >= V
+  (r,Q)=(4,3) : 3 K équilibrés, identité exacte sur 4096 xi, max Var >= V
+  (r,Q)=(3,4) : 3 K équilibrés, identité exacte sur 4096 xi, max Var >= V
+  instance r=4, Q=8, |K|=400, R=1 : xi avec Var >= V trouvé, compte >= (1-2/r)|K|^2/(16Q)
+E2. Théorème 17 : grappes
+  |K| = 6, grappes 2/3/1 : acyclique 11 = rang de l'échange 11 = (|K|^2 - sum |K_i|^2)/2
+E3. Proposition 18
+  (ii) r=3, Q=6 : |K| = 15, équilibré, diamètre 4 = 2Q/3
+  (iv) X ∩ B' = 6 compléments, clique, c_X = 1 ; 1/36 = 0.0278 < 9/256 = 0.0352
+E4. Théorème 16 (iv)
+  K = {0,1} x {1,2}, R = 2 : X ∩ B' a 4 étiquettes formant une clique bidirigée : c_X = 1 = c(2,2,2)
+FIN : tous les contrôles de l'auditeur (étiquettes) passent

@@ -1,0 +1,14 @@
+P(Z3) n=2 exh. : points ou représentants = 4096 ; max |D| = 2 ; histogramme {0: 3612, 1: 340, 2: 144} ; point réalisant le max : {1} {0} {0} {}
+P(Z4) n=2 exh. : points ou représentants = 65536 ; max |D| = 2 ; histogramme {0: 62668, 1: 1540, 2: 1328} ; point réalisant le max : {1} {0} {0} {}
+P(Z4) n=3 exh. : points ou représentants = 16777216 ; max |D| = 2 ; histogramme {0: 16720936, 1: 34680, 2: 21600} ; point réalisant le max : {1} {0} {0} {} {0} {}
+P(Z4) n=3 réd. : points ou représentants = 11480 ; max |D| = 2 ; histogramme {0: 11422, 1: 40, 2: 18} ; point réalisant le max : {} {0} {} {0} {0} {1}
+P(Z4) n=4 réd. : points ou représentants = 123410 ; max |D| = 2 ; histogramme {0: 123314, 1: 75, 2: 21} ; point réalisant le max : {} {0} {} {0} {} {0} {0} {1}
+P(Z5) n=2 exh. : points ou représentants = 1048576 ; max |D| = 2 ; histogramme {0: 1031332, 1: 10244, 2: 7000} ; point réalisant le max : {1} {0} {0} {}
+P(Z5) n=3 exh. : points ou représentants = 1073741824 ; max |D| = 2 ; histogramme {0: 1073239496, 1: 364328, 2: 138000} ; point réalisant le max : {1} {0} {0} {} {} {3}
+P(Z5) n=3 réd. : points ou représentants = 215820 ; max |D| = 2 ; histogramme {0: 215666, 1: 118, 2: 36} ; point réalisant le max : {} {0} {} {0} {0} {1}
+P(Z5) n=4 réd. : points ou représentants = 5989005 ; max |D| = 2 ; histogramme {0: 5988725, 1: 244, 2: 36} ; point réalisant le max : {} {0} {} {0} {} {0} {0} {1}
+P(Z6) n=2 exh. : points ou représentants = 16777216 ; max |D| = 4 ; histogramme {0: 16698108, 1: 39348, 2: 38608, 3: 576, 4: 576} ; point réalisant le max : {3} {0} {1} {0}
+P(Z6) n=3 exh. : points ou représentants = 68719476736 ; max |D| = 4 ; histogramme {0: 68715731704, 1: 2584872, 2: 1118688, 3: 20736, 4: 20736} ; point réalisant le max : {3} {0} {1} {0} {0} {}
+P(Z6) n=3 réd. : points ou représentants = 7971964 ; max |D| = 4 ; histogramme {0: 7971152, 1: 581, 2: 225, 3: 2, 4: 4} ; point réalisant le max : {} {0} {0} {1} {0} {3}
+P(Z7) n=2 exh. : points ou représentants = 268435456 ; max |D| = 2 ; histogramme {0: 268046560, 1: 211908, 2: 176988} ; point réalisant le max : {1} {0} {0} {}
+P(Z7) n=3 réd. : points ou représentants = 275932384 ; max |D| = 2 ; histogramme {0: 275930153, 1: 1745, 2: 486} ; point réalisant le max : {} {0} {} {0} {0} {2,4}

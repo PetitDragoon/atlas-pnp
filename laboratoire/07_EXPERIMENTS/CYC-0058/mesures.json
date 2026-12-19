@@ -1,0 +1,1294 @@
+[
+  {
+    "fichier": "CYC-0058/non.cnf",
+    "sha256": "e6534ece526662a922e007e39d9daf7e677bb0cd2952ac2a87a91a3134c489f2",
+    "n": 5,
+    "m": 6,
+    "B_occurrences": 2,
+    "P_publie": 720000,
+    "branche": "dense",
+    "P": 720000,
+    "initiales": [],
+    "distance_noyau": 1,
+    "masques_admissibles": 64,
+    "listes_publiees_par_tour": "12^720000",
+    "premier_masque_divergent": 2,
+    "methodes": {
+      "cyc57": {
+        "taux": "3/4",
+        "compte_externe": 0,
+        "decision": "NON",
+        "tours": 2,
+        "nombre_appels": 128,
+        "appels_exacts_initiaux": 64,
+        "appels_residuels": 64,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 128,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 3,
+            "U": 8,
+            "B": 24,
+            "D_avant": 32,
+            "D_apres": 8,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 64,
+            "appels": 64,
+            "ell_residuelle": null,
+            "arret": null
+          },
+          {
+            "j": 2,
+            "masque": 12,
+            "U": 0,
+            "B": 18,
+            "D_avant": 8,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 64,
+            "appels": 64,
+            "ell_residuelle": 4,
+            "arret": "U=0"
+          }
+        ]
+      },
+      "min_meme_taux": {
+        "taux": "1/2",
+        "compte_externe": 0,
+        "decision": "NON",
+        "tours": 2,
+        "nombre_appels": 128,
+        "appels_exacts_initiaux": 64,
+        "appels_residuels": 64,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 128,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 3,
+            "U": 8,
+            "B": 16,
+            "D_avant": 32,
+            "D_apres": 8,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 64,
+            "appels": 64,
+            "ell_residuelle": null,
+            "arret": null
+          },
+          {
+            "j": 2,
+            "masque": 12,
+            "U": 0,
+            "B": 8,
+            "D_avant": 8,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 64,
+            "appels": 64,
+            "ell_residuelle": 4,
+            "arret": "U=0"
+          }
+        ]
+      },
+      "selection": {
+        "taux": "1/2",
+        "compte_externe": 0,
+        "decision": "NON",
+        "tours": 2,
+        "nombre_appels": 20,
+        "appels_exacts_initiaux": 10,
+        "appels_residuels": 10,
+        "couverture": 0,
+        "coefficients_auxiliaires": 16,
+        "scores_candidats": 4,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 3,
+            "U": 8,
+            "B": 16,
+            "D_avant": 32,
+            "D_apres": 8,
+            "couverture": 0,
+            "coefficients_auxiliaires": 8,
+            "scores_candidats": 2,
+            "appels": 10,
+            "ell_residuelle": null,
+            "arret": null,
+            "indices_selectionnes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "j": 2,
+            "masque": 13,
+            "U": 0,
+            "B": 8,
+            "D_avant": 8,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 8,
+            "scores_candidats": 2,
+            "appels": 10,
+            "ell_residuelle": 4,
+            "arret": "U=0",
+            "indices_selectionnes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "fichier": "CYC-0058/non.cnf",
+    "sha256": "e6534ece526662a922e007e39d9daf7e677bb0cd2952ac2a87a91a3134c489f2",
+    "n": 5,
+    "m": 6,
+    "B_occurrences": 2,
+    "P_publie": 720000,
+    "branche": "calibree",
+    "P": 3,
+    "initiales": [
+      63
+    ],
+    "distance_noyau": 2,
+    "masques_admissibles": 42,
+    "listes_publiees_par_tour": "12^3",
+    "premier_masque_divergent": null,
+    "methodes": {
+      "cyc57": {
+        "taux": "3/4",
+        "compte_externe": 0,
+        "decision": "NON",
+        "tours": 2,
+        "nombre_appels": 84,
+        "appels_exacts_initiaux": 42,
+        "appels_residuels": 42,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 84,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 3,
+            "U": 4,
+            "B": 24,
+            "D_avant": 16,
+            "D_apres": 4,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 42,
+            "appels": 42,
+            "ell_residuelle": null,
+            "arret": null
+          },
+          {
+            "j": 2,
+            "masque": 12,
+            "U": 0,
+            "B": 18,
+            "D_avant": 4,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 42,
+            "appels": 42,
+            "ell_residuelle": 3,
+            "arret": "U=0"
+          }
+        ]
+      },
+      "min_meme_taux": {
+        "taux": "11/16",
+        "compte_externe": 0,
+        "decision": "NON",
+        "tours": 2,
+        "nombre_appels": 84,
+        "appels_exacts_initiaux": 42,
+        "appels_residuels": 42,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 84,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 3,
+            "U": 4,
+            "B": 22,
+            "D_avant": 16,
+            "D_apres": 4,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 42,
+            "appels": 42,
+            "ell_residuelle": null,
+            "arret": null
+          },
+          {
+            "j": 2,
+            "masque": 12,
+            "U": 0,
+            "B": 15,
+            "D_avant": 4,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 42,
+            "appels": 42,
+            "ell_residuelle": 3,
+            "arret": "U=0"
+          }
+        ]
+      },
+      "selection": {
+        "taux": "11/16",
+        "compte_externe": 0,
+        "decision": "NON",
+        "tours": 2,
+        "nombre_appels": 38,
+        "appels_exacts_initiaux": 19,
+        "appels_residuels": 19,
+        "couverture": 30,
+        "coefficients_auxiliaires": 4,
+        "scores_candidats": 4,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 3,
+            "U": 4,
+            "B": 22,
+            "D_avant": 16,
+            "D_apres": 4,
+            "couverture": 15,
+            "coefficients_auxiliaires": 2,
+            "scores_candidats": 2,
+            "appels": 19,
+            "ell_residuelle": null,
+            "arret": null,
+            "indices_selectionnes": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "j": 2,
+            "masque": 12,
+            "U": 0,
+            "B": 15,
+            "D_avant": 4,
+            "D_apres": 0,
+            "couverture": 15,
+            "coefficients_auxiliaires": 2,
+            "scores_candidats": 2,
+            "appels": 19,
+            "ell_residuelle": 3,
+            "arret": "U=0",
+            "indices_selectionnes": [
+              2,
+              3,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "fichier": "CYC-0057/unique.cnf",
+    "sha256": "6c17cc1a62c24d933d47ae022426f7bd1aaa81a5123285f7bd8adefeefe36330",
+    "n": 3,
+    "m": 4,
+    "B_occurrences": 2,
+    "P_publie": 720000,
+    "branche": "dense",
+    "P": 720000,
+    "initiales": [],
+    "distance_noyau": 1,
+    "masques_admissibles": 16,
+    "listes_publiees_par_tour": "8^720000",
+    "premier_masque_divergent": 1,
+    "methodes": {
+      "cyc57": {
+        "taux": "3/4",
+        "compte_externe": 1,
+        "decision": "OUI",
+        "tours": 8,
+        "nombre_appels": 128,
+        "appels_exacts_initiaux": 16,
+        "appels_residuels": 112,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 128,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 3,
+            "U": 2,
+            "B": 6,
+            "D_avant": 7,
+            "D_apres": 1,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": null,
+            "arret": null
+          },
+          {
+            "j": 2,
+            "masque": 8,
+            "U": 1,
+            "B": 4,
+            "D_avant": 1,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": 2,
+            "arret": null
+          },
+          {
+            "j": 3,
+            "masque": 0,
+            "U": 1,
+            "B": 3,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 4,
+            "masque": 0,
+            "U": 1,
+            "B": 2,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 5,
+            "masque": 0,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 6,
+            "masque": 0,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 7,
+            "masque": 0,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 8,
+            "masque": 0,
+            "U": 1,
+            "B": 0,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": 1,
+            "arret": "U>B_j"
+          }
+        ]
+      },
+      "min_meme_taux": {
+        "taux": "1/2",
+        "compte_externe": 1,
+        "decision": "OUI",
+        "tours": 4,
+        "nombre_appels": 64,
+        "appels_exacts_initiaux": 16,
+        "appels_residuels": 48,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 64,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 3,
+            "U": 2,
+            "B": 4,
+            "D_avant": 7,
+            "D_apres": 1,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": null,
+            "arret": null
+          },
+          {
+            "j": 2,
+            "masque": 8,
+            "U": 1,
+            "B": 2,
+            "D_avant": 1,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": 2,
+            "arret": null
+          },
+          {
+            "j": 3,
+            "masque": 0,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 4,
+            "masque": 0,
+            "U": 1,
+            "B": 0,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 16,
+            "appels": 16,
+            "ell_residuelle": 1,
+            "arret": "U>B_j"
+          }
+        ]
+      },
+      "selection": {
+        "taux": "1/2",
+        "compte_externe": 1,
+        "decision": "OUI",
+        "tours": 4,
+        "nombre_appels": 24,
+        "appels_exacts_initiaux": 6,
+        "appels_residuels": 18,
+        "couverture": 0,
+        "coefficients_auxiliaires": 16,
+        "scores_candidats": 8,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 1,
+            "U": 4,
+            "B": 4,
+            "D_avant": 7,
+            "D_apres": 3,
+            "couverture": 0,
+            "coefficients_auxiliaires": 4,
+            "scores_candidats": 2,
+            "appels": 6,
+            "ell_residuelle": null,
+            "arret": null,
+            "indices_selectionnes": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "j": 2,
+            "masque": 13,
+            "U": 1,
+            "B": 2,
+            "D_avant": 3,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 4,
+            "scores_candidats": 2,
+            "appels": 6,
+            "ell_residuelle": 3,
+            "arret": null,
+            "indices_selectionnes": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "j": 3,
+            "masque": 1,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 4,
+            "scores_candidats": 2,
+            "appels": 6,
+            "ell_residuelle": 1,
+            "arret": null,
+            "indices_selectionnes": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "j": 4,
+            "masque": 1,
+            "U": 1,
+            "B": 0,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 4,
+            "scores_candidats": 2,
+            "appels": 6,
+            "ell_residuelle": 1,
+            "arret": "U>B_j",
+            "indices_selectionnes": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "fichier": "CYC-0057/unique.cnf",
+    "sha256": "6c17cc1a62c24d933d47ae022426f7bd1aaa81a5123285f7bd8adefeefe36330",
+    "n": 3,
+    "m": 4,
+    "B_occurrences": 2,
+    "P_publie": 720000,
+    "branche": "calibree",
+    "P": 2,
+    "initiales": [
+      15
+    ],
+    "distance_noyau": 2,
+    "masques_admissibles": 11,
+    "listes_publiees_par_tour": "8^2",
+    "premier_masque_divergent": 2,
+    "methodes": {
+      "cyc57": {
+        "taux": "3/4",
+        "compte_externe": 1,
+        "decision": "OUI",
+        "tours": 8,
+        "nombre_appels": 88,
+        "appels_exacts_initiaux": 11,
+        "appels_residuels": 77,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 88,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 3,
+            "U": 1,
+            "B": 6,
+            "D_avant": 5,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": null,
+            "arret": null
+          },
+          {
+            "j": 2,
+            "masque": 0,
+            "U": 1,
+            "B": 4,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 3,
+            "masque": 0,
+            "U": 1,
+            "B": 3,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 4,
+            "masque": 0,
+            "U": 1,
+            "B": 2,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 5,
+            "masque": 0,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 6,
+            "masque": 0,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 7,
+            "masque": 0,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 8,
+            "masque": 0,
+            "U": 1,
+            "B": 0,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": "U>B_j"
+          }
+        ]
+      },
+      "min_meme_taux": {
+        "taux": "11/16",
+        "compte_externe": 1,
+        "decision": "OUI",
+        "tours": 6,
+        "nombre_appels": 66,
+        "appels_exacts_initiaux": 11,
+        "appels_residuels": 55,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 66,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 3,
+            "U": 1,
+            "B": 5,
+            "D_avant": 5,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": null,
+            "arret": null
+          },
+          {
+            "j": 2,
+            "masque": 0,
+            "U": 1,
+            "B": 3,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 3,
+            "masque": 0,
+            "U": 1,
+            "B": 2,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 4,
+            "masque": 0,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 5,
+            "masque": 0,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": null
+          },
+          {
+            "j": 6,
+            "masque": 0,
+            "U": 1,
+            "B": 0,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 11,
+            "appels": 11,
+            "ell_residuelle": 1,
+            "arret": "U>B_j"
+          }
+        ]
+      },
+      "selection": {
+        "taux": "11/16",
+        "compte_externe": 1,
+        "decision": "OUI",
+        "tours": 6,
+        "nombre_appels": 54,
+        "appels_exacts_initiaux": 9,
+        "appels_residuels": 45,
+        "couverture": 42,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 12,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 3,
+            "U": 1,
+            "B": 5,
+            "D_avant": 5,
+            "D_apres": 0,
+            "couverture": 7,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 2,
+            "appels": 9,
+            "ell_residuelle": null,
+            "arret": null,
+            "indices_selectionnes": [
+              0,
+              1
+            ]
+          },
+          {
+            "j": 2,
+            "masque": 1,
+            "U": 1,
+            "B": 3,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 7,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 2,
+            "appels": 9,
+            "ell_residuelle": 1,
+            "arret": null,
+            "indices_selectionnes": [
+              0,
+              1
+            ]
+          },
+          {
+            "j": 3,
+            "masque": 1,
+            "U": 1,
+            "B": 2,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 7,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 2,
+            "appels": 9,
+            "ell_residuelle": 1,
+            "arret": null,
+            "indices_selectionnes": [
+              0,
+              1
+            ]
+          },
+          {
+            "j": 4,
+            "masque": 1,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 7,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 2,
+            "appels": 9,
+            "ell_residuelle": 1,
+            "arret": null,
+            "indices_selectionnes": [
+              0,
+              1
+            ]
+          },
+          {
+            "j": 5,
+            "masque": 1,
+            "U": 1,
+            "B": 1,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 7,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 2,
+            "appels": 9,
+            "ell_residuelle": 1,
+            "arret": null,
+            "indices_selectionnes": [
+              0,
+              1
+            ]
+          },
+          {
+            "j": 6,
+            "masque": 1,
+            "U": 1,
+            "B": 0,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 7,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 2,
+            "appels": 9,
+            "ell_residuelle": 1,
+            "arret": "U>B_j",
+            "indices_selectionnes": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "fichier": "CYC-0058/multiple.cnf",
+    "sha256": "fccbc2d44aee1622fde4cec4be3cc893fcb5f9c8bd94204d78622840983689b9",
+    "n": 5,
+    "m": 6,
+    "B_occurrences": 6,
+    "P_publie": 6480000,
+    "branche": "dense",
+    "P": 6480000,
+    "initiales": [],
+    "distance_noyau": 1,
+    "masques_admissibles": 64,
+    "listes_publiees_par_tour": "12^6480000",
+    "premier_masque_divergent": null,
+    "methodes": {
+      "cyc57": {
+        "taux": "3/4",
+        "compte_externe": 18,
+        "decision": "OUI",
+        "tours": 3,
+        "nombre_appels": 192,
+        "appels_exacts_initiaux": 64,
+        "appels_residuels": 128,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 192,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 11,
+            "U": 20,
+            "B": 24,
+            "D_avant": 14,
+            "D_apres": 2,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 64,
+            "appels": 64,
+            "ell_residuelle": null,
+            "arret": null
+          },
+          {
+            "j": 2,
+            "masque": 16,
+            "U": 18,
+            "B": 18,
+            "D_avant": 2,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 64,
+            "appels": 64,
+            "ell_residuelle": 5,
+            "arret": null
+          },
+          {
+            "j": 3,
+            "masque": 0,
+            "U": 18,
+            "B": 13,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 64,
+            "appels": 64,
+            "ell_residuelle": 5,
+            "arret": "U>B_j"
+          }
+        ]
+      },
+      "min_meme_taux": {
+        "taux": "1/2",
+        "compte_externe": 18,
+        "decision": "OUI",
+        "tours": 1,
+        "nombre_appels": 64,
+        "appels_exacts_initiaux": 64,
+        "appels_residuels": 0,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 64,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 11,
+            "U": 20,
+            "B": 16,
+            "D_avant": 14,
+            "D_apres": 2,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 64,
+            "appels": 64,
+            "ell_residuelle": null,
+            "arret": "U>B_j"
+          }
+        ]
+      },
+      "selection": {
+        "taux": "1/2",
+        "compte_externe": 18,
+        "decision": "OUI",
+        "tours": 1,
+        "nombre_appels": 10,
+        "appels_exacts_initiaux": 10,
+        "appels_residuels": 0,
+        "couverture": 0,
+        "coefficients_auxiliaires": 8,
+        "scores_candidats": 2,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 11,
+            "U": 20,
+            "B": 16,
+            "D_avant": 14,
+            "D_apres": 2,
+            "couverture": 0,
+            "coefficients_auxiliaires": 8,
+            "scores_candidats": 2,
+            "appels": 10,
+            "ell_residuelle": null,
+            "arret": "U>B_j",
+            "indices_selectionnes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "fichier": "CYC-0058/multiple.cnf",
+    "sha256": "fccbc2d44aee1622fde4cec4be3cc893fcb5f9c8bd94204d78622840983689b9",
+    "n": 5,
+    "m": 6,
+    "B_occurrences": 6,
+    "P_publie": 6480000,
+    "branche": "calibree",
+    "P": 3,
+    "initiales": [
+      63
+    ],
+    "distance_noyau": 2,
+    "masques_admissibles": 42,
+    "listes_publiees_par_tour": "12^3",
+    "premier_masque_divergent": 1,
+    "methodes": {
+      "cyc57": {
+        "taux": "3/4",
+        "compte_externe": 18,
+        "decision": "OUI",
+        "tours": 3,
+        "nombre_appels": 126,
+        "appels_exacts_initiaux": 42,
+        "appels_residuels": 84,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 126,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 11,
+            "U": 18,
+            "B": 24,
+            "D_avant": 8,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 42,
+            "appels": 42,
+            "ell_residuelle": null,
+            "arret": null
+          },
+          {
+            "j": 2,
+            "masque": 0,
+            "U": 18,
+            "B": 18,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 42,
+            "appels": 42,
+            "ell_residuelle": 5,
+            "arret": null
+          },
+          {
+            "j": 3,
+            "masque": 0,
+            "U": 18,
+            "B": 13,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 42,
+            "appels": 42,
+            "ell_residuelle": 5,
+            "arret": "U>B_j"
+          }
+        ]
+      },
+      "min_meme_taux": {
+        "taux": "11/16",
+        "compte_externe": 18,
+        "decision": "OUI",
+        "tours": 2,
+        "nombre_appels": 84,
+        "appels_exacts_initiaux": 42,
+        "appels_residuels": 42,
+        "couverture": 0,
+        "coefficients_auxiliaires": 0,
+        "scores_candidats": 84,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 11,
+            "U": 18,
+            "B": 22,
+            "D_avant": 8,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 42,
+            "appels": 42,
+            "ell_residuelle": null,
+            "arret": null
+          },
+          {
+            "j": 2,
+            "masque": 0,
+            "U": 18,
+            "B": 15,
+            "D_avant": 0,
+            "D_apres": 0,
+            "couverture": 0,
+            "coefficients_auxiliaires": 0,
+            "scores_candidats": 42,
+            "appels": 42,
+            "ell_residuelle": 5,
+            "arret": "U>B_j"
+          }
+        ]
+      },
+      "selection": {
+        "taux": "11/16",
+        "compte_externe": 18,
+        "decision": "OUI",
+        "tours": 2,
+        "nombre_appels": 38,
+        "appels_exacts_initiaux": 19,
+        "appels_residuels": 19,
+        "couverture": 30,
+        "coefficients_auxiliaires": 4,
+        "scores_candidats": 4,
+        "journal": [
+          {
+            "j": 1,
+            "masque": 36,
+            "U": 19,
+            "B": 22,
+            "D_avant": 8,
+            "D_apres": 1,
+            "couverture": 15,
+            "coefficients_auxiliaires": 2,
+            "scores_candidats": 2,
+            "appels": 19,
+            "ell_residuelle": null,
+            "arret": null,
+            "indices_selectionnes": [
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "j": 2,
+            "masque": 1,
+            "U": 18,
+            "B": 15,
+            "D_avant": 1,
+            "D_apres": 0,
+            "couverture": 15,
+            "coefficients_auxiliaires": 2,
+            "scores_candidats": 2,
+            "appels": 19,
+            "ell_residuelle": 5,
+            "arret": "U>B_j",
+            "indices_selectionnes": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

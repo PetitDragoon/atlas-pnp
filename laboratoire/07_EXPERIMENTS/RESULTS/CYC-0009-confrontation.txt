@@ -1,0 +1,20 @@
+m=1, tables=38, couples (effectif de classe, nombre)=[(0, 12), (8, 3), (14, 1)]
+  A: 10 portes, 0/608 contre 64/256, avantage=1/4
+  B: 6 portes, 0/608 contre 64/256, avantage=1/4
+  C: 6 portes, 352/608 contre 64/256, avantage=25/76
+  parité entière: 7 portes, 0/608 contre 128/256, avantage=1/2
+  DAG partagé: 8 portes, 128/608 contre 192/256, avantage=41/76
+  maximum: 17 portes, 608/608 contre 64/256, avantage=3/4
+  Plan de normale de poids 1: 8/38 impairs
+  Plan de normale de poids 2: 16/38 impairs
+  Plan de normale de poids 3: 24/38 impairs
+m=2, tables=152, couples (effectif de classe, nombre)=[(0, 1), (8, 11), (16, 4)]
+  A: 10 portes, 512/2432 contre 64/256, avantage=3/76
+  B: 6 portes, 384/2432 contre 64/256, avantage=7/76
+  C: 6 portes, 768/2432 contre 64/256, avantage=5/76
+  parité entière: 7 portes, 1024/2432 contre 128/256, avantage=3/38
+  DAG partagé: 8 portes, 1536/2432 contre 192/256, avantage=9/76
+  maximum: 17 portes, 1024/2432 contre 64/256, avantage=13/76
+  Plan de normale de poids 1: 64/152 impairs
+  Plan de normale de poids 2: 80/152 impairs
+  Plan de normale de poids 3: 80/152 impairs

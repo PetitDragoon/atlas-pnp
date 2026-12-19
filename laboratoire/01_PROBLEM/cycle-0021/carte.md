@@ -1,0 +1,2 @@
+# Obligations
+Conserver les mots du bord avant et après projection des variables introduites. Vérifier l’autarcie avec sa propre affectation dans chaque clause touchée. Mesurer ce que donne encore le détecteur binaire sur le fichier entier. Borner le nombre de candidats du nouveau repéreur sans supposer qu’il connaît le bord, la taille 25, le masque ni les indices des clauses. Rejouer sur les DIMACS mélangés et préciser si l’identification du domaine est unique.

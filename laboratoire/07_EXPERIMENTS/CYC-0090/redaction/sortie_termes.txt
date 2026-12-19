@@ -1,0 +1,4 @@
+n=1 : sous-espaces affines 3 ; termes 6 (formule 2^n prod(2^j+1) = 6) ; termes réels 4 (formule 2^n prod_(j<n)(2^j+1) = 4) ; 0.0 s
+n=2 : sous-espaces affines 11 ; termes 60 (formule 2^n prod(2^j+1) = 60) ; termes réels 24 (formule 2^n prod_(j<n)(2^j+1) = 24) ; 0.0 s
+n=3 : sous-espaces affines 51 ; termes 1080 (formule 2^n prod(2^j+1) = 1080) ; termes réels 240 (formule 2^n prod_(j<n)(2^j+1) = 240) ; 0.0 s
+n=4 : sous-espaces affines 307 ; termes 36720 (formule 2^n prod(2^j+1) = 36720) ; termes réels 4320 (formule 2^n prod_(j<n)(2^j+1) = 4320) ; 4.5 s

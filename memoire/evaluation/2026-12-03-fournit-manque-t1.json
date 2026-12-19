@@ -1,0 +1,270 @@
+{
+ "k": 10,
+ "paires_gelees": 46,
+ "paires_evaluees": 43,
+ "rappel": {
+  "rapprochement": 0.279,
+  "temoin": 0.372
+ },
+ "indicatif_seulement": false,
+ "detail": [
+  {
+   "fournit": "2026-11-29-glace-decagones-et-connexite-de-la-fibre",
+   "manque": "2026-11-28-glace-connexite-globale-au-plafond-huit",
+   "rang_rapprochement": 1,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-28-glace-raccord-du-profil-0401",
+   "manque": "2026-11-28-glace-barriere-du-desaccord",
+   "rang_rapprochement": 1,
+   "rang_temoin": 2
+  },
+  {
+   "fournit": "30-certificats-affines-gap-mcsp",
+   "manque": "27-gap-mcsp-portes-non-affines",
+   "rang_rapprochement": 9,
+   "rang_temoin": 1
+  },
+  {
+   "fournit": "34-gain-partage-simplexe-gap-mcsp",
+   "manque": "33-partitions-affines-tables-oui",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "28-supports-sat-par-resolution",
+   "manque": "45ck-p-np-research/README",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "32-choisir-arbre-et-supports",
+   "manque": "29-fusion-projection-diagrammes-sat",
+   "rang_rapprochement": 35,
+   "rang_temoin": 1
+  },
+  {
+   "fournit": "39-detection-parite-masquee",
+   "manque": "35-compression-non-constante-aux-fusions",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "41-substituer-les-copies-avant-parite",
+   "manque": "39-detection-parite-masquee",
+   "rang_rapprochement": 16,
+   "rang_temoin": 3
+  },
+  {
+   "fournit": "39-detection-parite-masquee",
+   "manque": "22-fusion-clauses-parites",
+   "rang_rapprochement": 155,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "44-tomographie-parite-et-mot-manquant",
+   "manque": "41-substituer-les-copies-avant-parite",
+   "rang_rapprochement": 103,
+   "rang_temoin": 5
+  },
+  {
+   "fournit": "47-localiser-le-compteur-par-ses-quatre-fils",
+   "manque": "46-recabler-le-compteur-de-parite",
+   "rang_rapprochement": 6,
+   "rang_temoin": 2
+  },
+  {
+   "fournit": "49-parite-par-groupes-de-portes",
+   "manque": "41-substituer-les-copies-avant-parite",
+   "rang_rapprochement": 71,
+   "rang_temoin": 3
+  },
+  {
+   "fournit": "49-parite-par-groupes-de-portes",
+   "manque": "46-recabler-le-compteur-de-parite",
+   "rang_rapprochement": 60,
+   "rang_temoin": 3
+  },
+  {
+   "fournit": "2026-11-28-plusieurs-fils-du-compteur",
+   "manque": "2026-11-28-un-fil-du-compteur-sert-au-decor",
+   "rang_rapprochement": 53,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-28-parite-deux-clauses-impliquees",
+   "manque": "2026-11-28-plusieurs-fils-du-compteur",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "53-autarcies-privees-et-parite",
+   "manque": "49-parite-par-groupes-de-portes",
+   "rang_rapprochement": null,
+   "rang_temoin": 6
+  },
+  {
+   "fournit": "53-autarcies-privees-et-parite",
+   "manque": "2026-11-28-parite-deux-clauses-impliquees",
+   "rang_rapprochement": 2,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-28-deux-voisins-apres-coupure",
+   "manque": "2026-11-28-solveur-quotas-et-branchements",
+   "rang_rapprochement": 102,
+   "rang_temoin": 4
+  },
+  {
+   "fournit": "2026-11-28-cercle-cache-et-regles-transversales",
+   "manque": "2026-11-28-deux-voisins-apres-coupure",
+   "rang_rapprochement": 70,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-28-autarcies-par-occurrences-binaires",
+   "manque": "53-autarcies-privees-et-parite",
+   "rang_rapprochement": 4,
+   "rang_temoin": 10
+  },
+  {
+   "fournit": "55-masquer-les-binaires-du-tore",
+   "manque": "53-autarcies-privees-et-parite",
+   "rang_rapprochement": 2,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-28-glace-quatrieme-coupe",
+   "manque": "2026-11-28-glace-apres-propagation",
+   "rang_rapprochement": 2,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "56-autarcie-du-tore-sous-clauses-impliquees",
+   "manque": "55-masquer-les-binaires-du-tore",
+   "rang_rapprochement": 2,
+   "rang_temoin": 1
+  },
+  {
+   "fournit": "57-sondes-binaires-et-gardes-fraiches",
+   "manque": "56-autarcie-du-tore-sous-clauses-impliquees",
+   "rang_rapprochement": 5,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-28-quatre-regles-et-deux-lampes-communes",
+   "manque": "2026-11-28-garantie-decoupage-et-quota",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-28-solde-du-complement-par-degre",
+   "manque": "2026-11-28-orientations-49-50",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "openai-math-379/README",
+   "manque": "24-comptage-clique-privee",
+   "rang_rapprochement": 26,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "openai-math-006/README",
+   "manque": "44-tomographie-parite-et-mot-manquant",
+   "rang_rapprochement": 4,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "openai-math-007/README",
+   "manque": "2026-11-28-quatre-regles-et-deux-lampes-communes",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "openai-math-107/README",
+   "manque": "openai-math-379/README",
+   "rang_rapprochement": 113,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "openai-math-284/README",
+   "manque": "openai-math-122/README",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "openai-math-265/README",
+   "manque": "2026-11-28-blocs-disjoints-trouver-et-compter",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "openai-math-254/README",
+   "manque": "55-masquer-les-binaires-du-tore",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "openai-math-069/README",
+   "manque": "38-quotient-et-tests-tables-masquees",
+   "rang_rapprochement": 149,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-28-surcout-et-composantes-xor-des-pivots",
+   "manque": "2026-11-28-masse-et-compensation-des-classes-fortes",
+   "rang_rapprochement": 51,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-28-glace-borne-quadratique-sites-ternaires",
+   "manque": "2026-11-28-glace-ponderee-seuil-trois-etats",
+   "rang_rapprochement": 1,
+   "rang_temoin": 1
+  },
+  {
+   "fournit": "2026-11-28-glace-minimum-huit-periode-quatre",
+   "manque": "2026-11-28-glace-huit-lectures-toutes-periodes",
+   "rang_rapprochement": 11,
+   "rang_temoin": 1
+  },
+  {
+   "fournit": "2026-11-28-glace-seuil-cycles-deux-orientations",
+   "manque": "openai-math-131/README",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-29-symetries-des-contraintes-du-carnet",
+   "manque": "17-clauses-mixtes",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-29-symetries-des-contraintes-du-carnet",
+   "manque": "28-supports-sat-par-resolution",
+   "rang_rapprochement": null,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-29-compter-sur-le-cercle-est-difficile",
+   "manque": "2026-11-28-blocs-disjoints-trouver-et-compter",
+   "rang_rapprochement": null,
+   "rang_temoin": 10
+  },
+  {
+   "fournit": "2026-11-29-compter-sur-le-cercle-sans-croisement",
+   "manque": "2026-11-29-compter-sur-le-cercle-est-difficile",
+   "rang_rapprochement": 31,
+   "rang_temoin": null
+  },
+  {
+   "fournit": "2026-11-29-un-couple-a-promesse-classe-difficile",
+   "manque": "2026-11-29-problemes-a-promesse-booleens-etat-de-l-art",
+   "rang_rapprochement": 87,
+   "rang_temoin": 5
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+p=5 n=3 N=5 libre A=[[0, 0, 2, 4, 1], [4, 0, 2, 3, 1], [2, 3, 0, 3, 3], [0, 2, 3, 1, 1], [2, 1, 4, 3, 3]]
+  D=2: aucun certificat (generateurs 25, pivots 25, 0.0 s)
+  D=4: aucun certificat (generateurs 1900, pivots 1600, 0.0 s)
+  D=6: aucun certificat (generateurs 65650, pivots 44500, 2.4 s)
+  D=8: CERTIFICAT (generateurs 180066, pivots 129744, 6.0 s)
+p=2 n=3 N=5 libre A=[[1, 0, 0, 1, 0], [0, 0, 1, 0, 0], [1, 0, 1, 1, 1], [1, 0, 0, 0, 0], [0, 1, 0, 0, 1]]
+  D=2: aucun certificat (generateurs 25, pivots 25, 0.0 s)
+  D=4: aucun certificat (generateurs 1900, pivots 1600, 0.0 s)
+  D=6: CERTIFICAT (generateurs 21736, pivots 17549, 0.1 s)

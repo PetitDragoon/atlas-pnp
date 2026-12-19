@@ -1,0 +1,14 @@
+B: cas limites + 142 formules aléatoires : G_F = f^(Sat), extraction correcte
+C3: cas limites + 136 formules aléatoires : G_F = f^(Sat), extraction correcte
+B2: cas limites + 136 formules aléatoires : G_F = f^(Sat), extraction correcte
+Lambda: cas limites + 141 formules aléatoires : G_F = f^(Sat), extraction correcte
+Pi3: cas limites + 135 formules aléatoires : G_F = f^(Sat), extraction correcte
+P(Z3): cas limites + 139 formules aléatoires : G_F = f^(Sat), extraction correcte
+  vide: satisfaisable=True, r=0, |Sat bits|=1
+  clause vide: satisfaisable=False, r=0, |Sat bits|=0
+  clause vide + autre: satisfaisable=False, r=1, |Sat bits|=0
+  tautologie: satisfaisable=True, r=2, |Sat bits|=2
+  variable répétée: satisfaisable=True, r=3, |Sat bits|=3
+  clauses répétées: satisfaisable=True, r=5, |Sat bits|=1
+  insatisfaisable: satisfaisable=False, r=2, |Sat bits|=0
+  x ou x, non x: satisfaisable=False, r=3, |Sat bits|=0

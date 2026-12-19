@@ -1,0 +1,40 @@
+cible ab:1+i,1-i : 36720 etats ; generateurs gardes 12/13 ; conjugaison non
+orbites du premier terme : 1763 (taille max 36)
+test exhaustif rang <= 2 (toutes les paires, sans symetrie) : 0 candidats mod P, 0 ecritures exactes
+  ... {'reps': 50, 'candidats': 35500, 'degeneres': 0}
+  ... {'reps': 100, 'candidats': 71000, 'degeneres': 0}
+  ... {'reps': 150, 'candidats': 106500, 'degeneres': 0}
+  ... {'reps': 200, 'candidats': 142000, 'degeneres': 0}
+  ... {'reps': 250, 'candidats': 177500, 'degeneres': 0}
+  ... {'reps': 300, 'candidats': 213000, 'degeneres': 0}
+  ... {'reps': 350, 'candidats': 248500, 'degeneres': 0}
+  ... {'reps': 400, 'candidats': 284000, 'degeneres': 0}
+  ... {'reps': 450, 'candidats': 319500, 'degeneres': 0}
+  ... {'reps': 500, 'candidats': 355000, 'degeneres': 0}
+  ... {'reps': 550, 'candidats': 390500, 'degeneres': 0}
+  ... {'reps': 600, 'candidats': 426000, 'degeneres': 0}
+  ... {'reps': 650, 'candidats': 461500, 'degeneres': 0}
+  ... {'reps': 700, 'candidats': 497000, 'degeneres': 0}
+  ... {'reps': 750, 'candidats': 532500, 'degeneres': 0}
+  ... {'reps': 800, 'candidats': 568000, 'degeneres': 0}
+  ... {'reps': 850, 'candidats': 603500, 'degeneres': 0}
+  ... {'reps': 900, 'candidats': 639000, 'degeneres': 0}
+  ... {'reps': 950, 'candidats': 674500, 'degeneres': 0}
+  ... {'reps': 1000, 'candidats': 710000, 'degeneres': 0}
+  ... {'reps': 1050, 'candidats': 745500, 'degeneres': 0}
+  ... {'reps': 1100, 'candidats': 781000, 'degeneres': 0}
+  ... {'reps': 1150, 'candidats': 816500, 'degeneres': 0}
+  ... {'reps': 1200, 'candidats': 852000, 'degeneres': 0}
+  ... {'reps': 1250, 'candidats': 887500, 'degeneres': 0}
+  ... {'reps': 1300, 'candidats': 923000, 'degeneres': 0}
+  ... {'reps': 1350, 'candidats': 958500, 'degeneres': 0}
+  ... {'reps': 1400, 'candidats': 994000, 'degeneres': 0}
+  ... {'reps': 1450, 'candidats': 1029500, 'degeneres': 0}
+  ... {'reps': 1500, 'candidats': 1065000, 'degeneres': 0}
+  ... {'reps': 1550, 'candidats': 1100500, 'degeneres': 0}
+  ... {'reps': 1600, 'candidats': 1136000, 'degeneres': 0}
+  ... {'reps': 1650, 'candidats': 1171500, 'degeneres': 0}
+  ... {'reps': 1700, 'candidats': 1207000, 'degeneres': 0}
+  ... {'reps': 1750, 'candidats': 1242500, 'degeneres': 0}
+AUCUNE ecriture a <= 3 termes : R >= 4 (certifie).
+statistiques : {'reps': 1763, 'candidats': 1251730, 'degeneres': 0} ; temps 1127.8 s

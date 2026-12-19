@@ -1,0 +1,11 @@
+r=1 : y_A + y_B - 1 dans I_3 : certificat de 88 termes, vérifié True, coefficients entiers True
+  G_(1,1) : réfutation entière composée : 2730 termes ; somme = 1 dans Z[x] : True ; degré 6 (<= 2r+4 = 6) ; arêtes True ; entiers True  [0.0 s]
+  G_(2,1) : réfutation entière composée : 4490 termes ; somme = 1 dans Z[x] : True ; degré 6 (<= 2r+4 = 6) ; arêtes True ; entiers True  [0.1 s]
+  G_(3,1) : réfutation entière composée : 6250 termes ; somme = 1 dans Z[x] : True ; degré 6 (<= 2r+4 = 6) ; arêtes True ; entiers True  [0.1 s]
+  G_(5,1) : réfutation entière composée : 9770 termes ; somme = 1 dans Z[x] : True ; degré 6 (<= 2r+4 = 6) ; arêtes True ; entiers True  [0.1 s]
+r=2 : y_A + y_B - 1 dans I_4 : certificat de 198 termes, vérifié True, coefficients entiers True
+  G_(1,2) : réfutation entière composée : 17409 termes ; somme = 1 dans Z[x] : True ; degré 8 (<= 2r+4 = 8) ; arêtes True ; entiers True  [0.3 s]
+  G_(2,2) : réfutation entière composée : 28497 termes ; somme = 1 dans Z[x] : True ; degré 8 (<= 2r+4 = 8) ; arêtes True ; entiers True  [0.5 s]
+  G_(3,2) : réfutation entière composée : 39585 termes ; somme = 1 dans Z[x] : True ; degré 8 (<= 2r+4 = 8) ; arêtes True ; entiers True  [0.7 s]
+TOUT VRAI [1.9 s]
+PYTHONPATH=$R python3 -B $R/dloc_certificat.py  1.95s user 0.01s system 99% cpu 1.983 total

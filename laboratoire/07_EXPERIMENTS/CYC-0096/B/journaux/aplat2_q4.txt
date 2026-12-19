@@ -1,0 +1,4 @@
+F_4 : 4^16 tenseurs, 2356096 gardés
+real 285.44
+user 282.40
+sys 1.09

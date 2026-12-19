@@ -1,0 +1,60 @@
+=== fiches/openai-math-340/README.md
+
+- **Fournit** — objet : lagrangienne fermée exacte $L$ plongée dans un fibré cotangent $T^*Q$ ; propriété : $L$ est difféomorphe à $Q$ et aucune isotopie hamiltonienne à support compact n’envoie la section nulle sur $L$ ; cadre : $Q=S^9\times S^{N-1}$ pour un certain entier pair $N$ suffisamment grand ; MSC : 53D — ancrage : « Aucune isotopie hamiltonienne à support compact ne l’obtient à partir de la section nulle. »
+
+=== fiches/openai-math-341/README.md
+
+- **Fournit** — objet : chemin lisse de triplets hypersymplectiques ; propriété : le chemin part du triplet donné, conserve la classe de cohomologie de chacune des trois formes et aboutit à trois formes parallèles pour une même métrique hyperkählérienne ; cadre : triplet initial lisse sur une variété lisse fermée, connexe et orientée de dimension quatre, avec normalisation $\int_X\omega_i\wedge\omega_j=\delta_{ij}$ après changement de base constant ; MSC : 53D — ancrage : « déformer un tel triplet jusqu’à rendre les trois formes parallèles pour une même métrique, en conservant pour chacune ses intégrales sur les surfaces fermées. »
+
+=== fiches/openai-math-342/README.md
+
+- **Fournit** — objet : forme symplectique compatible avec une structure presque complexe $J$ ; propriété : il existe une forme lisse fermée $\omega$ telle que $\omega(Ju,Jv)=\omega(u,v)$ et $\omega(v,Jv)>0$ pour tout $v\ne0$ ; cadre : variété lisse fermée connexe de dimension réelle quatre, munie d’une structure presque complexe lisse $J$ domptée par une forme symplectique ; MSC : 53D — ancrage : « pour toute variété lisse, compacte, sans bord, connexe et de dimension réelle quatre, et toute structure presque complexe lisse $J$ domptée par une forme symplectique, il existe une forme symplectique lisse compatible avec ce même $J$. »
+
+=== fiches/openai-math-343/README.md
+
+- **Fournit** — objet : empilement symplectique de boules fermées de capacités $R_1,\ldots,R_k$ dans l’intérieur d’une boule de capacité $R$ ; propriété : des plongements à images disjointes existent si et seulement si $\sum_{i=1}^k R_i^n<R^n$ et $R_i+R_j<R$ pour toute paire $i<j$ ; cadre : dimension réelle $2n\ge6$, $k\ge1$, capacités strictement positives et plongements définis sur des voisinages des boules fermées ; MSC : 53D — ancrage : « Si la dimension vaut 2n, il faut et il suffit que la somme des n-ièmes puissances des capacités soit inférieure à la n-ième puissance de la capacité cible et que la somme des capacités de chaque paire soit strictement inférieure à la capacité cible. »
+
+=== fiches/openai-math-344/README.md
+
+- **Fournit** — objet : métrique riemannienne dont le rayon d’injectivité global égale le diamètre ; propriété : à un facteur d’échelle près, la variété est isométrique à une sphère ronde, à un espace projectif standard réel, complexe ou quaternionique, ou au plan projectif octonionique standard ; cadre : variété riemannienne lisse fermée connexe de dimension strictement positive ; MSC : 53C — ancrage : « Le manuscrit classe, à un changement d’échelle près, les métriques fermées et connexes dont le rayon d’injectivité global égale le diamètre. »
+
+=== fiches/openai-math-345/README.md
+
+- **Fournit** — objet : géodésiques fermées premières d’une sphère ; propriété : il en existe une infinité dont les images sont deux à deux distinctes ; cadre : toute métrique riemannienne lisse sur la sphère lisse standard $S^n$, pour tout $n\ge2$ ; MSC : 53C — ancrage : « une infinité de géodésiques fermées premières dont les images sont deux à deux distinctes. »
+
+=== fiches/openai-math-346/README.md
+
+- **Fournit** — objet : lieu singulier d’un varifold intégral stationnaire $V$ de dimension $m$ ; propriété : $\dim_{\mathrm H}(\mathrm{Sing}\,V)\le m-1$, avec égalité pour deux $m$-plans distincts se coupant suivant un $(m-1)$-plan ; cadre : varifold dans un ouvert de $\mathbb R^{m+n}$, pour tous entiers $m,n\ge1$ ; MSC : 49Q — ancrage : « Dans l’espace euclidien, le premier manuscrit borne cette dimension par celle de la surface diminuée de un. »
+
+=== fiches/openai-math-347/README.md
+
+- **Fournit** — objet : difféomorphisme hamiltonien au temps un à points fixes non dégénérés ; propriété : son nombre de points fixes est inférieur de $16m$ au minimum du nombre de points critiques des fonctions stabilisées à points critiques non dégénérés et quadratiques à l’infini ; cadre : pour chaque entier $m\ge1$, sur une variété kählérienne fermée simplement connexe de dimension réelle 22 dépendant de $m$, toutes les trajectoires des points fixes étant contractiles ; MSC : 53D — ancrage : « En dimension réelle 22, le premier manuscrit construit pour tout entier m ≥ 1 des exemples ayant un déficit de 16m points fixes. »
+
+=== fiches/openai-math-348/README.md
+
+- **Fournit** — objet : type différentiable d’une variété riemannienne de dimension quatre à courbure sectionnelle non négative ; propriété : la variété est difféomorphe à $S^4$, au plan projectif complexe ou à $S^2\times S^2$ ; cadre : variété lisse fermée simplement connexe vérifiant $\int_M|\mathrm{Ric}_g-\tfrac14\mathrm{Scal}_g\,g|_g^2\,d\mu_g<\varepsilon_0$ pour un seuil universel $\varepsilon_0>0$ ; MSC : 53C — ancrage : « Ce sont la sphère de dimension quatre, le plan projectif complexe et le produit de deux sphères de dimension deux. »
+
+=== fiches/openai-math-349/README.md
+
+- **Fournit** — objet : volume induit d’une hypersurface minimale immergée dans la sphère ronde unité $S^{m+1}$ ; propriété : son minimum est le plus petit des volumes des produits $S^k(\sqrt{k/m})\times S^{m-k}(\sqrt{(m-k)/m})$ pour $1\le k<m$, et un tel produit l’atteint ; cadre : immersion minimale lisse d’une variété fermée connexe de dimension $m\ge2$, d’image non totalement géodésique, avec volume compté sur le domaine ; MSC : 53A — ancrage : « Parmi les immersions minimales connexes dont l’image n’est pas totalement géodésique, le plus petit volume est celui du plus petit produit »
+
+=== fiches/openai-math-350/README.md
+
+- **Fournit** — objet : longueur de l’ensemble nodal $Z(u)$ d’une fonction propre du laplacien d’une surface ; propriété : $\mathcal H^1_g(Z(u))\le C(M,g)\sqrt{\lambda}$ avec une même constante pour toutes les fonctions propres de la surface ; cadre : surface riemannienne lisse fermée connexe fixée, fonction propre réelle non nulle et valeur propre $\lambda>0$ de $-\Delta_g$ ; MSC : 58J — ancrage : « Pour une surface connexe fixée et une valeur propre positive λ, la longueur du lieu des zéros est au plus C√λ, avec la même constante pour tous les modes. »
+
+=== fiches/openai-math-351/README.md
+
+- **Fournit** — objet : prolongement lisse du flot de métriques $\partial_tg=-2\,\mathrm{Ric}_g$ ; propriété : si la courbure scalaire reste uniformément bornée en valeur absolue sur $M\times[0,T)$, le flot se prolonge sur la même variété au-delà de $T$ ; cadre : métrique initiale lisse sur une variété fermée connexe de dimension quatre et temps $0<T<\infty$ ; MSC : 53E — ancrage : « En dimension quatre, le flot sur une variété fermée se prolonge si la courbure scalaire reste uniformément bornée. »
+- **Manque** — objet : dimension minimale d’un produit de sphères $S^2\times S^{q+1}$ portant un flot singulier à courbure scalaire bornée ; propriété : déterminer le plus petit entier $q$ pour lequel la norme maximale du tenseur de courbure peut diverger en temps fini tandis que la courbure scalaire reste uniformément bornée ; cadre : flot $\partial_tg=-2\,\mathrm{Ric}_g$ issu d’une métrique lisse, avec un exemple construit pour un certain $q\ge10$ ; MSC : 53E — ancrage : « Le théorème ne fixe pas le plus petit $q$ possible. »
+
+=== fiches/openai-math-352/README.md
+
+- **Fournit** — objet : flot de métriques kählériennes dont le potentiel évolue selon $\partial_t\varphi=\mathrm{Scal}(g_\varphi)-\overline{\mathrm{Scal}}$ ; propriété : pour une métrique initiale lisse construite dans la classe projective standard, le temps maximal $T$ est fini et la courbure scalaire en un point fixe est équivalente à $a(T-t)^{-1/2}$ avec $a>0$ ; cadre : espace projectif complexe de dimension dix, métrique initiale invariante sous le groupe unitaire $U(10)$ ; MSC : 53E — ancrage : « Sur l’espace projectif complexe de dimension dix, le manuscrit construit une métrique initiale lisse dont la courbure scalaire en un point diverge comme une constante positive fois (T−t)⁻¹ᐟ² à un temps fini T. »
+
+=== fiches/openai-math-353/README.md
+
+- **Fournit** — objet : graphe strictement convexe stationnaire pour l’aire affine ; propriété : en dimensions trois à neuf, tout tel graphe complet est celui d’un polynôme quadratique sur tout $\mathbb R^n$, et en dimension dix il existe un exemple entier non quadratique ; cadre : fonction lisse à hessienne partout définie positive sur un ouvert convexe non vide de $\mathbb R^n$, graphe complet pour la longueur euclidienne induite ; MSC : 53A — ancrage : « De trois à neuf variables, la complétude pour la longueur euclidienne induite et l’équation imposent un graphe quadratique. »
+
+=== fiches/openai-math-354/README.md
+
+- **Fournit** — objet : profil isopérimétrique du tore plat cubique unité et régions qui en réalisent le minimum ; propriété : le périmètre minimal vaut $\min\{(36\pi)^{1/3}v^{2/3},2\sqrt{\pi v},2\}$, atteint successivement par la boule, le tube circulaire autour d’une plus courte géodésique fermée et la tranche entre plans de coordonnées parallèles, avec les deux types voisins à chaque seuil $4\pi/81$ et $1/\pi$ ; cadre : régions de périmètre fini de volume $0<V<1$ dans $\mathbb R^3/\mathbb Z^3$, avec $v=\min(V,1-V)$ et classification à complément, isométrie et ensemble de mesure nulle près ; MSC : 49Q — ancrage : « Pour $V\leq 1/2$, les trois formes successives sont la boule jusqu’à $4\pi/81$, le tube circulaire plein autour d’une plus courte géodésique fermée de $4\pi/81$ à $1/\pi$, puis la tranche comprise entre deux plans de coordonnées parallèles jusqu’à $1/2$. »

@@ -1,0 +1,4 @@
+n=5 p=5 D=6 : 11826 colonnes (0.0 s)
+  pas de certificat ; témoin de support 1234, 0.5 s
+temoin sorties/I6_F5_D6.dual.json 0.5 s
+python3 -I ns.py 5 5 6  0.54s user 0.01s system 98% cpu 0.560 total

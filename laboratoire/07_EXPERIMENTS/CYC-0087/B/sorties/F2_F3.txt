@@ -1,0 +1,21 @@
+G_{3,2} p=2 d=1 : orbites niveau d=4, inconnues=5, équations ajoutées=22, rang=4, réfutation=non  [0.0 s]
+G_{3,2} p=2 d=2 : orbites niveau d=93, inconnues=98, équations ajoutées=84, rang=37, réfutation=non  [0.0 s]
+G_{3,2} p=2 d=3 : orbites niveau d=1638, inconnues=1736, équations ajoutées=1860, rang=1454, réfutation=OUI  [0.1 s]
+G_{3,1} p=3 d=1 : orbites niveau d=6, inconnues=7, équations ajoutées=15, rang=3, réfutation=non  [0.0 s]
+G_{3,1} p=3 d=2 : orbites niveau d=48, inconnues=55, équations ajoutées=84, rang=33, réfutation=non  [0.0 s]
+G_{3,1} p=3 d=3 : orbites niveau d=382, inconnues=437, équations ajoutées=624, rang=343, réfutation=non  [0.1 s]
+G_{3,1} p=3 d=4 : orbites niveau d=2357, inconnues=2794, équations ajoutées=4584, rang=2548, réfutation=non  [0.4 s]
+G_{3,1} p=3 d=5 : orbites niveau d=10204, inconnues=12998, équations ajoutées=25927, rang=12676, réfutation=OUI  [2.9 s]
+G_{2,2} p=3 d=1 : orbites niveau d=8, inconnues=9, équations ajoutées=16, rang=4, réfutation=non  [0.0 s]
+G_{2,2} p=3 d=2 : orbites niveau d=76, inconnues=85, équations ajoutées=120, rang=52, réfutation=non  [0.0 s]
+G_{2,2} p=3 d=3 : orbites niveau d=669, inconnues=754, équations ajoutées=1064, rang=590, réfutation=non  [0.1 s]
+G_{2,2} p=3 d=4 : orbites niveau d=4537, inconnues=5291, équations ajoutées=8697, rang=4810, réfutation=non  [0.7 s]
+G_{2,2} p=3 d=5 : orbites niveau d=21841, inconnues=27132, équations ajoutées=54444, rang=26440, réfutation=OUI  [5.3 s]
+G_{3,2} p=3 d=1 : orbites niveau d=8, inconnues=9, équations ajoutées=22, rang=4, réfutation=non  [0.0 s]
+G_{3,2} p=3 d=2 : orbites niveau d=103, inconnues=112, équations ajoutées=168, rang=67, réfutation=non  [0.0 s]
+G_{3,2} p=3 d=3 : orbites niveau d=1371, inconnues=1483, équations ajoutées=2060, rang=1133, réfutation=non  [0.2 s]
+G_{3,2} p=3 d=4 : orbites niveau d=14920, inconnues=16403, équations ajoutées=26049, rang=14468, réfutation=non  [2.4 s]
+G_{3,2} p=3 d=5 : orbites niveau d=121252, inconnues=137655, équations ajoutées=268560, rang=131131, réfutation=OUI  [32.6 s]
+real 32.68
+user 30.74
+sys 0.26

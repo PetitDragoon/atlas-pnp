@@ -1,0 +1,21 @@
+{
+  "enonce": "Pour le rang des entrées des t NON, M=2^t, les coupes et feuilles coûtent au plus M(s+t) portes monotones. À coût monotone partagé B, on restitue les mots et la sortie avec t NON et au plus B+6M+t portes. Si p est le maximum d’intervalles d’inversion disjoints, p coupures sont nécessaires et suffisantes pour regrouper sans inversion interne. On recalcule alors la sortie avec ⌈log₂(p+1)⌉ NON et un surcoût polynomial.",
+  "domaine": "DAG binaires, sortie monotone, ordre topologique fixé, t≤⌈log₂ b⌉. Regroupement contigu et non uniforme. Les indices ne sont pas fournis par un algorithme polynomial.",
+  "cycle": "CYC-0100",
+  "hypothese": "HYP-0077",
+  "qualification": {
+    "statut": "candidat",
+    "auteur": "Astra2",
+    "justification": "Gel par mot, seuils et sélection à un NON par étage, puis argument d’intervalles. Audit interne de niveau 3.",
+    "pieces": [
+      "depot:CYC-0100/demonstration",
+      "laboratoire/05_PROOFS/CRITICISM/CYC-0100-reponse.md",
+      "depot:CYC-0100/critique",
+      "depot:CYC-0100/audit",
+      "depot:CYC-0100/experience",
+      "laboratoire/07_EXPERIMENTS/CYC-0100/verifier.py",
+      "laboratoire/07_EXPERIMENTS/CYC-0100/contre_epreuve.py",
+      "depot:CYC-0100/litterature"
+    ]
+  }
+}

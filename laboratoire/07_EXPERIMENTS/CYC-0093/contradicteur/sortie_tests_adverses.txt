@@ -1,0 +1,36 @@
+CYC-0093 · tests adverses du contradicteur ; Python 3.14.8
+T5 · constantes recalculées
+  [OK] θ=0.0539 : c_θ/κ² > 584 — 10858.9
+  [OK] θ=0.5286 : c_θ/κ² > 584 — 1106.4
+  [OK] θ=1.0000 : c_θ/κ² > 584 — 584.8
+  [OK] max (lnΛ)⁴/Λ < 4,7 ; max (lnΛ)²/Λ < 0,55 — 4.6888, 0.5413
+    θ≈0,0539 : à ℓ = log₂ n = 10, 32Λ/(θ lnΛ) = 2230 > 2^10 ; premier ℓ où l'hypothèse tient : 12
+  [ÉCHEC] l'hypothèse du théorème 26 « tient pour ℓ = log₂ n ≥ 10 » (texte de C13 et du § 4.3) — faux pour θ ≈ 0,0539 : il faut ℓ ≥ 12 ; C13 parcourt en fait λ = log₂ log₂ n ∈ {10,…,128}
+    ε_T(θ≈0,0539) à log₂ n = 16 : 1.254e-03
+    ε_T(θ≈0,0539) à log₂ n = 65536 : 6.147e-06
+  [OK] (3/2)·log₂3 ≥ 2,377 — 2.37744
+  [OK] théorème 28 : 1/33 ≤ 3/(4√2) − ½ (marge réelle de l'hypothèse n ≥ 33/(βθ√(lnΛ/Λ))) — 1/33 = 0.030303, 3/(4√2) − ½ = 0.030330 ; le texte dit « 1/n ≤ 0,03·βθ·√… », ce que l'hypothèse ne donne pas exactement
+  [OK] κ₁/2 + 4,505/256 < 3,983 — 3.98284
+  [OK] h ≤ 9n/D + 9/N₀ + 3 ≤ 9,03·n/D si N₀ ≥ 2 et n/D ≥ 256 — 7,5 ≤ 7.68
+  [OK] T₂ : 18,06/12 = 1,505
+  [OK] prop. 31 : 2√(2·log₂3/6) > 1,45 — 1.4537
+  [OK] prop. 32 : 4/(1,1077 ln 2) ≥ 5,209 ; 3√(4/(1,1077 ln 2)) ≥ 6,847 (arrondi : 3√5,209 = 6,84697) ; 6,843/ln2 > 9,8 — 5.20970 ; 6.84743 ; 9.8724
+T6 · proposition 30 (r = ⌊n/3⌋) aux petites tailles
+  [ÉCHEC] r = ⌊n/3⌋ ≥ 2 pour tout n ≥ 3 (hypothèse de l'énoncé) — r = 1 pour n ∈ [3, 4, 5] : choix hors modèle (r ≥ 2) ; r = max(2, ⌊n/3⌋) répare
+T7 · proposition 18 : |Far_s| sur le cube recopié selon s (k = 40)
+    s = 1/4 : |Far_s|/N² = P[Bin(k,½) ≥ sk] = 9.997e-01
+    s = 1/2 : |Far_s|/N² = P[Bin(k,½) ≥ sk] = 5.627e-01
+    s = 3/4 : |Far_s|/N² = P[Bin(k,½) ≥ sk] = 1.111e-03
+    s = 9/10 : |Far_s|/N² = P[Bin(k,½) ≥ sk] = 9.285e-08
+  [OK] |Far_s| ≥ N²/2 seulement pour s ≤ 1/2 : la conséquence « aucune borne p·|Far_s| au-delà de 1/√log N » n'est établie que pour s ≤ 1/2
+T3 · lemme 22 (accord ≤ M(2/r + σ₂/3)) sur des graphes bipartis 3-réguliers aléatoires, partages exhaustifs
+  [OK] accord maximal ≤ M(2/r + σ₂/3) — n=6 r=3 σ₂=2.000 accord 14/18 ≤ 24.00 ; n=6 r=3 σ₂=2.000 accord 14/18 ≤ 24.00 ; n=7 r=3 σ₂=2.732 accord 19/21 ≤ 33.12 ; n=8 r=3 σ₂=2.392 accord 20/24 ≤ 35.14 ; n=8 r=3 σ₂=2.392 accord 20/24 ≤ 35.14
+T4 · construction du théorème 29 (tourniquet + clauses gloutonnes) sur des formules adverses
+  [OK] équilibre et h ≤ T + 2, même quand une clause répète un horaire de variable — meme_horaire (r,Q,n)=(3,2,900) : h=102 ≤ T+2=103, n/D=11.1 ; meme_horaire (r,Q,n)=(4,2,1600) : h=57 ≤ T+2=59, n/D=6.2 ; meme_horaire (r,Q,n)=(2,3,640) : h=93 ≤ T+2=93, n/D=10.0 ; aleatoire (r,Q,n)=(3,2,900) : h=103 ≤ T+2=103, n/D=11.1 ; petites_clauses (r,Q,n)=(2,4,1600) : h=58 ≤ T+2=59, n/D=6.2
+T2 · théorème 14 contre le majorant « couverture par cliques » (proposition 8 du cycle 89)
+  [OK] ½·N^{−8(R−1)/m_s}·|Far_s| ≤ couverture par cliques — 569 cas, 0 violation ; rapport minimal majorant/borne 1.000 (R=1, m_s=2, N=3, |Far|=6, couverture=3)
+T1 · lemme 13 (protection), métriques rationnelles non entières, toutes les permutations, β exact
+  [OK] (ii) conditionnel exact
+  [OK] (iii) P ≥ (g(Δ/4−ρ)/g(Δ/2+ρ))^{8ρ/Δ} ≥ N^{−8ρ/Δ} — 2060 cas ; rapport minimal à N^(-8ρ/Δ) pour ρ > 0 : 1.1400 (graphe, N=4)
+
+Bilan : 2 échec(s) : ["l'hypothèse du théorème 26 « tient pour ℓ = log₂ n ≥ 10 » (texte de C13 et du § 4.3)", "r = ⌊n/3⌋ ≥ 2 pour tout n ≥ 3 (hypothèse de l'énoncé)"]

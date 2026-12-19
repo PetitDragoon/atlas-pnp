@@ -1,0 +1,51 @@
+comptes de portes (n : circuit ci-dessus, 7n-5, récurrence (A,B) repliée)
+  n= 0 :   0 portes ; 7n-5 =  -5 ; récurrence (A,B) :   0 portes
+  n= 1 :   1 portes ; 7n-5 =   2 ; récurrence (A,B) :   6 portes
+  n= 2 :   9 portes ; 7n-5 =   9 ; récurrence (A,B) :  15 portes
+  n= 3 :  16 portes ; 7n-5 =  16 ; récurrence (A,B) :  25 portes
+  n= 4 :  23 portes ; 7n-5 =  23 ; récurrence (A,B) :  35 portes
+  n= 5 :  30 portes ; 7n-5 =  30 ; récurrence (A,B) :  45 portes
+  n= 6 :  37 portes ; 7n-5 =  37 ; récurrence (A,B) :  55 portes
+  n= 7 :  44 portes ; 7n-5 =  44 ; récurrence (A,B) :  65 portes
+  n= 8 :  51 portes ; 7n-5 =  51 ; récurrence (A,B) :  75 portes
+  n= 9 :  58 portes ; 7n-5 =  58 ; récurrence (A,B) :  85 portes
+  n=10 :  65 portes ; 7n-5 =  65 ; récurrence (A,B) :  95 portes
+  (a) n=1 circuit           : égal à la définition dans B[X] : True (1 monômes)
+  (a) n=1 récurrence (A,B)  : égal à la définition dans B[X] : True (1 monômes)
+  (a) n=2 circuit           : égal à la définition dans B[X] : True (5 monômes)
+  (a) n=2 récurrence (A,B)  : égal à la définition dans B[X] : True (5 monômes)
+  (a) n=3 circuit           : égal à la définition dans B[X] : True (19 monômes)
+  (a) n=3 récurrence (A,B)  : égal à la définition dans B[X] : True (19 monômes)
+  (a) n=4 circuit           : égal à la définition dans B[X] : True (65 monômes)
+  (a) n=4 récurrence (A,B)  : égal à la définition dans B[X] : True (65 monômes)
+  (a) n=5 circuit           : égal à la définition dans B[X] : True (211 monômes)
+  (a) n=5 récurrence (A,B)  : égal à la définition dans B[X] : True (211 monômes)
+  (a) n=6 circuit           : égal à la définition dans B[X] : True (665 monômes)
+  (a) n=6 récurrence (A,B)  : égal à la définition dans B[X] : True (665 monômes)
+  (a) n=7 circuit           : égal à la définition dans B[X] : True (2059 monômes)
+  (a) n=7 récurrence (A,B)  : égal à la définition dans B[X] : True (2059 monômes)
+  (b) B       n=1 : 4 points (tous), écarts : 0
+  (b) B       n=2 : 16 points (tous), écarts : 0
+  (b) B       n=3 : 64 points (tous), écarts : 0
+  (b) B       n=4 : 256 points (tous), écarts : 0
+  (b) C3      n=1 : 9 points (tous), écarts : 0
+  (b) C3      n=2 : 81 points (tous), écarts : 0
+  (b) C3      n=3 : 729 points (tous), écarts : 0
+  (b) C3      n=4 : 6561 points (tous), écarts : 0
+  (b) B2      n=1 : 16 points (tous), écarts : 0
+  (b) B2      n=2 : 256 points (tous), écarts : 0
+  (b) B2      n=3 : 4096 points (tous), écarts : 0
+  (b) B2      n=4 : 65536 points (tous), écarts : 0
+  (b) Lambda  n=1 : 16 points (tous), écarts : 0
+  (b) Lambda  n=2 : 256 points (tous), écarts : 0
+  (b) Lambda  n=3 : 4096 points (tous), écarts : 0
+  (b) Lambda  n=4 : 65536 points (tous), écarts : 0
+  (b) Pi3     n=1 : 25 points (tous), écarts : 0
+  (b) Pi3     n=2 : 625 points (tous), écarts : 0
+  (b) Pi3     n=3 : 15625 points (tous), écarts : 0
+  (b) Pi3     n=4 : 20000 points (tirés), écarts : 0
+  (b) P(Z3)   n=1 : 64 points (tous), écarts : 0
+  (b) P(Z3)   n=2 : 4096 points (tous), écarts : 0
+  (b) P(Z3)   n=3 : 262144 points (tous), écarts : 0
+  (b) P(Z3)   n=4 : 20000 points (tirés), écarts : 0
+durée 6.7 s

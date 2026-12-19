@@ -1,0 +1,516 @@
+[
+  {
+    "n": 3,
+    "presentation": "I",
+    "clauses": 286,
+    "noeud": 486,
+    "methode": "degre",
+    "bord": 4,
+    "clauses_bloc": 33,
+    "paquets_masques": 0,
+    "mixtes": 33,
+    "statut": "refus",
+    "pivot": 5,
+    "positive": [
+      -12,
+      -11,
+      5
+    ],
+    "negative": [
+      -14,
+      -13,
+      -5
+    ],
+    "resolvante": [
+      -14,
+      -13,
+      -12,
+      -11
+    ],
+    "paires_condensees": 8,
+    "evaluations_locales": 120,
+    "paquets_retrouves": 2,
+    "branches": 2,
+    "oracle": {
+      "mots": 16,
+      "admis": 12
+    },
+    "modele_global_verifie": true
+  },
+  {
+    "n": 3,
+    "presentation": "R",
+    "clauses": 286,
+    "noeud": 343,
+    "methode": "degre",
+    "bord": 4,
+    "clauses_bloc": 33,
+    "paquets_masques": 0,
+    "mixtes": 33,
+    "statut": "refus",
+    "pivot": 24,
+    "positive": [
+      -39,
+      -32,
+      24
+    ],
+    "negative": [
+      -31,
+      -24,
+      -9
+    ],
+    "resolvante": [
+      -39,
+      -32,
+      -31,
+      -9
+    ],
+    "paires_condensees": 8,
+    "evaluations_locales": 120,
+    "paquets_retrouves": 2,
+    "branches": 2,
+    "oracle": {
+      "mots": 16,
+      "admis": 12
+    },
+    "modele_global_verifie": true
+  },
+  {
+    "n": 4,
+    "presentation": "I",
+    "clauses": 577,
+    "noeud": 1017,
+    "methode": "degre",
+    "bord": 5,
+    "clauses_bloc": 49,
+    "paquets_masques": 0,
+    "mixtes": 49,
+    "statut": "refus",
+    "pivot": 6,
+    "positive": [
+      -14,
+      -13,
+      6
+    ],
+    "negative": [
+      -16,
+      -15,
+      -6
+    ],
+    "resolvante": [
+      -16,
+      -15,
+      -14,
+      -13
+    ],
+    "paires_condensees": 12,
+    "evaluations_locales": 180,
+    "paquets_retrouves": 3,
+    "branches": 2,
+    "oracle": {
+      "mots": 32,
+      "admis": 24
+    },
+    "modele_global_verifie": true
+  },
+  {
+    "n": 4,
+    "presentation": "R",
+    "clauses": 577,
+    "noeud": 1017,
+    "methode": "degre",
+    "bord": 5,
+    "clauses_bloc": 49,
+    "paquets_masques": 0,
+    "mixtes": 49,
+    "statut": "refus",
+    "pivot": 2,
+    "positive": [
+      -44,
+      2,
+      31
+    ],
+    "negative": [
+      -37,
+      -34,
+      -2
+    ],
+    "resolvante": [
+      -44,
+      -37,
+      -34,
+      31
+    ],
+    "paires_condensees": 12,
+    "evaluations_locales": 180,
+    "paquets_retrouves": 3,
+    "branches": 2,
+    "oracle": {
+      "mots": 32,
+      "admis": 24
+    },
+    "modele_global_verifie": true
+  },
+  {
+    "n": 5,
+    "presentation": "I",
+    "clauses": 968,
+    "noeud": 1739,
+    "methode": "hors_promesse_coeur",
+    "bord": 6,
+    "clauses_bloc": 65,
+    "paquets_masques": 0,
+    "mixtes": 65,
+    "statut": "refus",
+    "pivot": 7,
+    "positive": [
+      -16,
+      -15,
+      7
+    ],
+    "negative": [
+      -18,
+      -17,
+      -7
+    ],
+    "resolvante": [
+      -18,
+      -17,
+      -16,
+      -15
+    ],
+    "paires_condensees": 16,
+    "evaluations_locales": 240,
+    "paquets_retrouves": 4,
+    "branches": 2,
+    "oracle": {
+      "mots": 64,
+      "admis": 48
+    },
+    "modele_global_verifie": true
+  },
+  {
+    "n": 5,
+    "presentation": "R",
+    "clauses": 968,
+    "noeud": 1370,
+    "methode": "hors_promesse_coeur",
+    "bord": 6,
+    "clauses_bloc": 65,
+    "paquets_masques": 0,
+    "mixtes": 65,
+    "statut": "refus",
+    "pivot": 9,
+    "positive": [
+      -69,
+      -37,
+      9
+    ],
+    "negative": [
+      -74,
+      -64,
+      -9
+    ],
+    "resolvante": [
+      -74,
+      -69,
+      -64,
+      -37
+    ],
+    "paires_condensees": 16,
+    "evaluations_locales": 240,
+    "paquets_retrouves": 4,
+    "branches": 2,
+    "oracle": {
+      "mots": 64,
+      "admis": 48
+    },
+    "modele_global_verifie": true
+  },
+  {
+    "n": 6,
+    "presentation": "I",
+    "clauses": 1459,
+    "noeud": 2661,
+    "methode": "hors_promesse_coeur",
+    "bord": 7,
+    "clauses_bloc": 81,
+    "paquets_masques": 0,
+    "mixtes": 81,
+    "statut": "refus",
+    "pivot": 8,
+    "positive": [
+      -18,
+      -17,
+      8
+    ],
+    "negative": [
+      -20,
+      -19,
+      -8
+    ],
+    "resolvante": [
+      -20,
+      -19,
+      -18,
+      -17
+    ],
+    "paires_condensees": 20,
+    "evaluations_locales": 300,
+    "paquets_retrouves": 5,
+    "branches": 2,
+    "oracle": {
+      "mots": 128,
+      "admis": 96
+    },
+    "modele_global_verifie": true
+  },
+  {
+    "n": 6,
+    "presentation": "R",
+    "clauses": 1459,
+    "noeud": 1618,
+    "methode": "hors_promesse_coeur",
+    "bord": 7,
+    "clauses_bloc": 81,
+    "paquets_masques": 0,
+    "mixtes": 81,
+    "statut": "refus",
+    "pivot": 18,
+    "positive": [
+      -98,
+      -41,
+      18
+    ],
+    "negative": [
+      -62,
+      -31,
+      -18
+    ],
+    "resolvante": [
+      -98,
+      -62,
+      -41,
+      -31
+    ],
+    "paires_condensees": 20,
+    "evaluations_locales": 300,
+    "paquets_retrouves": 5,
+    "branches": 2,
+    "oracle": {
+      "mots": 128,
+      "admis": 96
+    },
+    "modele_global_verifie": true
+  },
+  {
+    "n": 8,
+    "presentation": "I",
+    "clauses": 2741,
+    "noeud": 5096,
+    "methode": "hors_promesse_coeur",
+    "bord": 9,
+    "clauses_bloc": 113,
+    "paquets_masques": 0,
+    "mixtes": 113,
+    "statut": "refus",
+    "pivot": 10,
+    "positive": [
+      -22,
+      -21,
+      10
+    ],
+    "negative": [
+      -24,
+      -23,
+      -10
+    ],
+    "resolvante": [
+      -24,
+      -23,
+      -22,
+      -21
+    ],
+    "paires_condensees": 28,
+    "evaluations_locales": 420,
+    "paquets_retrouves": 7,
+    "branches": 2,
+    "oracle": null,
+    "modele_global_verifie": true
+  },
+  {
+    "n": 8,
+    "presentation": "R",
+    "clauses": 2741,
+    "noeud": 4305,
+    "methode": "hors_promesse_coeur",
+    "bord": 9,
+    "clauses_bloc": 113,
+    "paquets_masques": 0,
+    "mixtes": 113,
+    "statut": "refus",
+    "pivot": 19,
+    "positive": [
+      -85,
+      -80,
+      19
+    ],
+    "negative": [
+      -122,
+      -19,
+      31
+    ],
+    "resolvante": [
+      -122,
+      -85,
+      -80,
+      31
+    ],
+    "paires_condensees": 28,
+    "evaluations_locales": 420,
+    "paquets_retrouves": 7,
+    "branches": 2,
+    "oracle": null,
+    "modele_global_verifie": true
+  },
+  {
+    "n": 16,
+    "presentation": "I",
+    "clauses": 11869,
+    "noeud": 22767,
+    "methode": "hors_promesse_coeur",
+    "bord": 17,
+    "clauses_bloc": 241,
+    "paquets_masques": 0,
+    "mixtes": 241,
+    "statut": "refus",
+    "pivot": 18,
+    "positive": [
+      -38,
+      -37,
+      18
+    ],
+    "negative": [
+      -40,
+      -39,
+      -18
+    ],
+    "resolvante": [
+      -40,
+      -39,
+      -38,
+      -37
+    ],
+    "paires_condensees": 60,
+    "evaluations_locales": 900,
+    "paquets_retrouves": 15,
+    "branches": 2,
+    "oracle": null,
+    "modele_global_verifie": true
+  },
+  {
+    "n": 16,
+    "presentation": "R",
+    "clauses": 11869,
+    "noeud": 16972,
+    "methode": "hors_promesse_coeur",
+    "bord": 17,
+    "clauses_bloc": 241,
+    "paquets_masques": 0,
+    "mixtes": 241,
+    "statut": "refus",
+    "pivot": 15,
+    "positive": [
+      -244,
+      -202,
+      15
+    ],
+    "negative": [
+      -145,
+      -42,
+      -15
+    ],
+    "resolvante": [
+      -244,
+      -202,
+      -145,
+      -42
+    ],
+    "paires_condensees": 60,
+    "evaluations_locales": 900,
+    "paquets_retrouves": 15,
+    "branches": 2,
+    "oracle": null,
+    "modele_global_verifie": true
+  },
+  {
+    "n": 32,
+    "presentation": "I",
+    "clauses": 49325,
+    "noeud": 96342,
+    "methode": "hors_promesse_coeur",
+    "bord": 33,
+    "clauses_bloc": 497,
+    "paquets_masques": 0,
+    "mixtes": 497,
+    "statut": "refus",
+    "pivot": 34,
+    "positive": [
+      -70,
+      -69,
+      34
+    ],
+    "negative": [
+      -72,
+      -71,
+      -34
+    ],
+    "resolvante": [
+      -72,
+      -71,
+      -70,
+      -69
+    ],
+    "paires_condensees": 124,
+    "evaluations_locales": 1860,
+    "paquets_retrouves": 31,
+    "branches": 2,
+    "oracle": null,
+    "modele_global_verifie": true
+  },
+  {
+    "n": 32,
+    "presentation": "R",
+    "clauses": 49325,
+    "noeud": 93288,
+    "methode": "hors_promesse_coeur",
+    "bord": 33,
+    "clauses_bloc": 497,
+    "paquets_masques": 0,
+    "mixtes": 497,
+    "statut": "refus",
+    "pivot": 12,
+    "positive": [
+      -572,
+      -475,
+      12
+    ],
+    "negative": [
+      -463,
+      -288,
+      -12
+    ],
+    "resolvante": [
+      -572,
+      -475,
+      -463,
+      -288
+    ],
+    "paires_condensees": 124,
+    "evaluations_locales": 1860,
+    "paquets_retrouves": 31,
+    "branches": 2,
+    "oracle": null,
+    "modele_global_verifie": true
+  }
+]

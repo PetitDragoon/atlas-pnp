@@ -1,0 +1,8 @@
+termes élémentaires de span{1,d} sur 2 bits : [(0, -1, -1, -1), (0, 0, 0, 0), (0, 2, 2, 2)]
+m = 2 : minimum 3 produits ; 2 écritures ; exemples :
+    ['1 1', 'd d', 'v v']
+    ['1 v', 'd d', 'v 1']
+termes élémentaires de span{1,d} sur 2 bits : [(0, -1, -1, -1), (0, 0, 0, 0), (0, 2, 2, 2)]
+m = 3 : minimum 5 produits ; 2 écritures ; exemples :
+    ['1 1 1', '1 v v', 'd d d', 'v 1 v', 'v v 1']
+    ['1 1 v', '1 v 1', 'd d d', 'v 1 1', 'v v v']

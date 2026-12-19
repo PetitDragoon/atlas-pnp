@@ -1,0 +1,170 @@
+CYC-0095 · expérience du rédacteur, version 2 — Python 3.14.8
+C1 · chute de rang (L1) et inégalité des familles (L4)
+  [OK] (T − t)^{k − rang N(t)} divise det N — 120 matrices à déterminant non nul, ordre strictement plus grand que k − rang dans 1 cas
+  [OK] Σ_t (k − rang N(t)) ≤ deg det N ≤ kR, N(0) = I — 66 matrices P·D·P⁻¹
+    (C1 : 0.1 s)
+C2 · rang par blocs, forme fine (L3')
+  [OK] rang N_F(t) ≤ Σ_h min(m_h, d_h + b_h) ≤ mauvais_F(t) + ρ_t(F) — 300 configurations ; forme fine strictement meilleure dans 252
+    (C2 : 0.0 s)
+C3 · absorption à d lignes : borne atteinte, vraie absorption, mineur de la source
+    (k, d, R) = (2, 1, 1) : m = 2 points = ⌊kR/(k−d)⌋, max dim = 1, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 2 ≤ kR = 2
+    (k, d, R) = (2, 1, 2) : m = 4 points = ⌊kR/(k−d)⌋, max dim = 1, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 4 ≤ kR = 4
+    (k, d, R) = (2, 1, 3) : m = 6 points = ⌊kR/(k−d)⌋, max dim = 1, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 6 ≤ kR = 6
+    (k, d, R) = (3, 1, 1) : m = 1 points = ⌊kR/(k−d)⌋, max dim = 1, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 2 ≤ kR = 3
+    (k, d, R) = (3, 1, 2) : m = 3 points = ⌊kR/(k−d)⌋, max dim = 1, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 6 ≤ kR = 6
+    (k, d, R) = (3, 2, 1) : m = 3 points = ⌊kR/(k−d)⌋, max dim = 2, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 3 ≤ kR = 3
+    (k, d, R) = (3, 2, 2) : m = 6 points = ⌊kR/(k−d)⌋, max dim = 2, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 6 ≤ kR = 6
+    (k, d, R) = (4, 1, 2) : m = 2 points = ⌊kR/(k−d)⌋, max dim = 1, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 6 ≤ kR = 8
+    (k, d, R) = (4, 2, 1) : m = 2 points = ⌊kR/(k−d)⌋, max dim = 2, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 4 ≤ kR = 4
+    (k, d, R) = (4, 2, 3) : m = 6 points = ⌊kR/(k−d)⌋, max dim = 2, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 12 ≤ kR = 12
+    (k, d, R) = (4, 3, 1) : m = 4 points = ⌊kR/(k−d)⌋, max dim = 3, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 4 ≤ kR = 4
+    (k, d, R) = (5, 2, 2) : m = 3 points = ⌊kR/(k−d)⌋, max dim = 2, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 9 ≤ kR = 10
+    (k, d, R) = (5, 3, 1) : m = 2 points = ⌊kR/(k−d)⌋, max dim = 3, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 4 ≤ kR = 5
+    (k, d, R) = (6, 4, 1) : m = 3 points = ⌊kR/(k−d)⌋, max dim = 4, (3) violations = 0, P(0) = e_v et deg ≤ R : True, coefficients propres non nuls : True, Σ chutes = 6 ≤ kR = 6
+  [OK] borne ⌊kR/(k−d)⌋ atteinte sans perte de variable — 14 triplets
+  [OK] k = 2 : det N_F = c·c′ − p·p′ (mineur de Dias et Lima), vaut 1 en 0, degré ≤ 2R — 100 tirages
+  [OK] deux occurrences d'une même variable logées par une ligne en 10 points, R = 0
+    (C3 : 0.0 s)
+C4 · nombre de conditions de Hermite (L5')
+  [OK] Λ existe ⇔ Σ_t (q_t + 1) ≥ D + 1 (points non nuls distincts) — 150 cas
+    (C4 : 0.1 s)
+C5 · inégalités des étapes 4 et 5 du plancher en n^{2/3} (lois exactes)
+  [OK] E W⁴ ≤ σ² + 3σ⁴ (W centrée, termes bornés par 1) et σ² = Σ p(1 − p) — 400 lois
+  [OK] E|W| ≥ σ²/√(1 + 3σ²) (Hölder)
+  [OK] E|W| ≥ ½·min(σ², σ)
+  [OK] E Z_+ ≥ ½·EZ + ¼·E|Z − EZ| — 5 décalages par loi
+    (C5 : 0.1 s)
+C6 · famille aléatoire F_π : indépendance, Σ_h E Z_h = −ρ_t, minoration de D_t (espérances exactes)
+  [OK] loi jointe de (X_h, Y_h) = produit des marginales — 24 conceptions sur K4 et Fano
+  [OK] Σ_h E Z_h = −ρ_t
+  [OK] σ_h² ≥ (1 − π)·E X_h et MAD_h ≥ ½·min(σ_h², σ_h)
+  [OK] D_t = E ch(t) ≥ ¼·Σ_h MAD_h − ρ_t/2
+    (C6 : 2.0 s)
+C6 (suite) · Σ_t E ch(t) ≤ Σ_t E(k − rang N_F(t)) ≤ πnR sur le témoin de Fano I5 (espérance exacte)
+    π = 1/3 : Σ_t E ch(t) = 291704/531441 ≤ Σ_t E(k − rang) = 4/3 ≤ πnR = 7/3
+    π = 1/2 : Σ_t E ch(t) = 8927/11664 ≤ Σ_t E(k − rang) = 2 ≤ πnR = 7/2
+    π = 1 : Σ_t E ch(t) = 1004/729 ≤ Σ_t E(k − rang) = 4 ≤ πnR = 7
+  [OK] inégalité de l'étape 1 sur un schéma valide
+    (C6bis : 0.7 s)
+C7 · matrices d'incidence, mélange et lemme de coupe
+  [OK] BᵀB = 2J + I (K4, σ₂ = 1) ; 2I + J (Fano, σ₂ = √2) ; J + 2I − A (Petersen, σ₂ = 2)
+  [OK] formules de 𝓕(λ₀) : n clauses de trois variables distinctes, trois occurrences par variable
+  [OK] lemme de coupe sur K4 : non étrangères ≤ 3s + σ₂n — 15 partages, affectation la meilleure ; max de (non étrangères − 3s)/(σ₂n) = 0.500 [flottant]
+  [OK] lemme de coupe sur Fano : non étrangères ≤ 3s + σ₂n — 877 partages, affectation la meilleure ; max de (non étrangères − 3s)/(σ₂n) = 0.404 [flottant]
+  [OK] lemme de coupe sur Petersen : non étrangères ≤ 3s + σ₂n — 115975 partages, affectation la meilleure ; max de (non étrangères − 3s)/(σ₂n) = 0.500 [flottant]
+  [OK] mélange |e(S,T) − 3|S||T|/n| ≤ σ₂√(|S||T|) sur K4 — 256 couples (S, T)
+  [OK] mélange |e(S,T) − 3|S||T|/n| ≤ σ₂√(|S||T|) sur Fano — 16384 couples (S, T)
+    durée C7 : 0.4 s
+    (C7 : 0.4 s)
+C8 · largeur d'arbre exacte des graphes primaux, minorant γ₀n/(12 + γ₀)
+    K4 : tw = 3, tw + 1 = 4 ≥ γ₀n/(12 + γ₀) = 1.600 [flottant] ; A : γ₀n/(54 + γ₀) = 0.516 ; bibliothécaire : min(1/9, γ₀/27)·n = 0.444
+    Fano : tw = 6, tw + 1 = 7 ≥ γ₀n/(12 + γ₀) = 2.579 [flottant] ; A : γ₀n/(54 + γ₀) = 0.803 ; bibliothécaire : min(1/9, γ₀/27)·n = 0.778
+    Petersen : tw = 7, tw + 1 = 8 ≥ γ₀n/(12 + γ₀) = 2.941 [flottant] ; A : γ₀n/(54 + γ₀) = 0.847 ; bibliothécaire : min(1/9, γ₀/27)·n = 1.111
+  [OK] tw + 1 ≥ γ₀n/(12 + γ₀)
+    (C8 : 0.0 s)
+C9 · schéma par horaires dans le modèle (formes, (3), statique, ρ_t, récupération)
+  [OK] instances de B, R_s = R + 1, cinq M0 (dont deux aléatoires sur le support permis) — 55 schémas : (3), P(0) = e_v, degré ≤ R_s − 1, statique, coefficient propre 1 − σ + σφ_uu, ρ^min ≤ ρ^C ≤ Σ_g min(|S|, hc) ≤ min(n, rhc), ρ^C ≥ rang(E − A(0)), Hermite exacte
+    exemple détaillé (variable à plusieurs étiquettes dans la copie 0, M0 aléatoire), Fano I5, R_s = 3 :
+      occurrence (0, 0) d'étiquette ((0, 0, 1), (0, 0, 1)) : M0[u, w] ≠ 0 pour une autre étiquette w = ((0, 0, 1), (0, 0, 0)) de la même variable dans la même copie ; contrôles : True
+  [OK] coefficient propre et caractère statique quand une variable a deux étiquettes dans une copie
+    Fano I5 (R_s = 2), détail des trois M0 :
+      M0 = zero : (3) violations 0, P(0)/degré True, statique True, coef. propre True, h = 3, c = rang(I − M0) = 16, r·h·c = 96, ρ^C = [7, 7, 7], ρ^min = [3, 6, 6], Σ_g min(|S|, hc) = [7, 7, 7], rang(E − A(0)) = 7, Hermite q = 7 exacte jusqu'au degré 21 : True
+      M0 = identite : (3) violations 0, P(0)/degré True, statique True, coef. propre True, h = 3, c = rang(I − M0) = 4, r·h·c = 24, ρ^C = [4, 4, 4], ρ^min = [3, 4, 2], Σ_g min(|S|, hc) = [7, 7, 7], rang(E − A(0)) = 4, Hermite q = 7 exacte jusqu'au degré 21 : True
+      M0 = cliques : (3) violations 0, P(0)/degré True, statique True, coef. propre True, h = 3, c = rang(I − M0) = 3, r·h·c = 18, ρ^C = [4, 4, 4], ρ^min = [3, 4, 2], Σ_g min(|S|, hc) = [7, 7, 7], rang(E − A(0)) = 3, Hermite q = 7 exacte jusqu'au degré 21 : True
+    (C9 : 2.2 s)
+C10 · critère linéaire (L17) et son dual ; une ligne « somme » par groupe (L22)
+  [OK] exactement l'un des deux existe : solution, ou certificat (λ_t ∈ W_t^⊥, Σ t^j λ_t = 0, (Σλ_t)_v ≠ 0) — 500 systèmes, 437 faisables, 63 infaisables
+  [OK] ligne somme : |Z| ≤ R suffit ; faisable ⇒ |Z(x)| ≤ R pour tout x ≠ v — 300 occurrences
+    (C10 : 0.2 s)
+C11 · petits cas de la question 4 (groupes et affectations fixés, X = {1, …, Q})
+    minorant : plus petite configuration de dimensions satisfaisant L3' + L4 pour TOUTES les familles (programmation dynamique exhaustive) ;
+    majorant : optimum exact des schémas par perte, témoin vérifié en fractions ;
+    horaires : meilleur de M0 ∈ {zéro, identité permise, cliques}, même degré R (R_s = R + 1).
+    I1 K4, r=2, Q=3, R=1 : max ρ_t ∈ [2, 2] (certifié) ; Σ ρ_t ∈ [4, 4] (perte) ; témoin ρ^min = [2, 0, 2] ; horaires : max ρ^min = 4 (ρ^C 4), Σ ρ^min = 8, r·h·c = 8 (M0 = identite) ; 20 signatures, 21 états ; 0.0 s
+    I2 K4, r=2, Q=4, R=2 : max ρ_t ∈ [1, 1] (certifié) ; Σ ρ_t ∈ [3, 3] (perte) ; témoin ρ^min = [1, 1, 1, 0] ; horaires : max ρ^min = 2 (ρ^C 2), Σ ρ^min = 7, r·h·c = 4 (M0 = identite) ; 90 signatures, 91 états ; 0.1 s
+    I3 chaîne, r=2, Q=3, R=1 : max ρ_t ∈ [2, 2] (certifié) ; Σ ρ_t ∈ [5, 5] (perte) ; témoin ρ^min = [2, 2, 1] ; horaires : max ρ^min = 3 (ρ^C 3), Σ ρ^min = 8, r·h·c = 24 (M0 = identite) ; 6 signatures, 7 états ; 0.0 s
+    I4 disjointes, r=2, Q=3, R=1 : max ρ_t ∈ [0, 0] (certifié) ; Σ ρ_t ∈ [0, 0] (perte) ; témoin ρ^min = [0, 0, 0] ; horaires : max ρ^min = 0 (ρ^C 0), Σ ρ^min = 0, r·h·c = 0 (M0 = identite) ; 8 signatures, 9 états ; 0.0 s
+    I5 Fano, r=2, Q=3, R=1 : max ρ_t ∈ [2, 2] (certifié) ; Σ ρ_t ∈ [4, 4] (perte) ; témoin ρ^min = [2, 2, 0] ; horaires : max ρ^min = 4 (ρ^C 4), Σ ρ^min = 9, r·h·c = 24 (M0 = identite) ; 110 signatures, 111 états ; 0.1 s
+    I6 Fano, r=2, Q=4, R=2 : max ρ_t ∈ [2, 2] (certifié) ; Σ ρ_t ∈ [5, 7] (perte) ; témoin ρ^min = [2, 2, 2, 1] ; horaires : max ρ^min = 5 (ρ^C 5), Σ ρ^min = 17, r·h·c = 20 (M0 = identite) ; 589 signatures, 590 états ; 0.4 s
+    I7 Fano, r=3, Q=2, R=1 : max ρ_t ∈ [2, 2] (certifié) ; Σ ρ_t ∈ [4, 4] (perte) ; témoin ρ^min = [2, 2] ; horaires : max ρ^min = 4 (ρ^C 4), Σ ρ^min = 8, r·h·c = 54 (M0 = identite) ; 81 signatures, 160 états ; 0.1 s
+    I8 Fano, r=2, Q=4, R=1 : max ρ_t ∈ [2, 2] (certifié) ; Σ ρ_t ∈ [5, 7] (perte) ; témoin ρ^min = [2, 2, 1, 2] ; horaires : max ρ^min = 4 (ρ^C 6), Σ ρ^min = 13, r·h·c = 24 (M0 = identite) ; 545 signatures, 546 états ; 0.1 s
+    I9 Fano, r=2, Q=4, R=2 : max ρ_t ∈ [1, 1] (certifié) ; Σ ρ_t ∈ [1, 1] (perte) ; témoin ρ^min = [1, 0, 0, 0] ; horaires : max ρ^min = 1 (ρ^C 1), Σ ρ^min = 3, r·h·c = 4 (M0 = identite) ; 545 signatures, 546 états ; 0.4 s
+    I10 Petersen, r=2, Q=3, R=1 : max ρ_t ∈ [4, 4] (certifié) ; Σ ρ_t ∈ [8, 8] (perte) ; témoin ρ^min = [4, 3, 1] ; horaires : max ρ^min = 7 (ρ^C 7), Σ ρ^min = 15, r·h·c = 40 (M0 = identite) ; 50 signatures, 51 états ; 0.2 s
+    I11 Fano, r=2, Q=3, R=1 : max ρ_t ∈ [2, 3] (encadré) ; Σ ρ_t ∈ [5, 8] (perte) ; témoin ρ^min = [2, 3, 3] ; horaires : max ρ^min = 6 (ρ^C 7), Σ ρ^min = 18, r·h·c = 36 (M0 = identite) ; 243 signatures, 244 états ; 0.1 s
+    I12 K4, r=2, Q=4, R=1 : max ρ_t ∈ [2, 2] (certifié) ; Σ ρ_t ∈ [5, 6] (perte) ; témoin ρ^min = [2, 2, 1, 1] ; horaires : max ρ^min = 3 (ρ^C 4), Σ ρ^min = 11, r·h·c = 16 (M0 = identite) ; 76 signatures, 77 états ; 0.0 s
+    instances A(k, Q, R) de l'explorateur A (un groupe pour les k variables, toutes étrangères) :
+    A(2,2,1) : max ρ_t = 1 (minorant 1, ⌈k(Q−R)/Q⌉ = 1), Σ = 2 (minorant 2, k(Q−R) = 2) ; horaires : max 2, Σ 4
+    A(3,2,1) : max ρ_t = 2 (minorant 2, ⌈k(Q−R)/Q⌉ = 2), Σ = 3 (minorant 3, k(Q−R) = 3) ; horaires : max 3, Σ 6
+    A(4,2,1) : max ρ_t = 2 (minorant 2, ⌈k(Q−R)/Q⌉ = 2), Σ = 4 (minorant 4, k(Q−R) = 4) ; horaires : max 4, Σ 8
+    A(4,3,1) : max ρ_t = 3 (minorant 3, ⌈k(Q−R)/Q⌉ = 3), Σ = 8 (minorant 8, k(Q−R) = 8) ; horaires : max 4, Σ 12
+    A(4,3,2) : max ρ_t = 2 (minorant 2, ⌈k(Q−R)/Q⌉ = 2), Σ = 4 (minorant 4, k(Q−R) = 4) ; horaires : max 4, Σ 12
+    A(5,4,2) : max ρ_t = 3 (minorant 3, ⌈k(Q−R)/Q⌉ = 3), Σ = 10 (minorant 10, k(Q−R) = 10) ; horaires : max 5, Σ 20
+    A(6,4,3) : max ρ_t = 2 (minorant 2, ⌈k(Q−R)/Q⌉ = 2), Σ = 6 (minorant 6, k(Q−R) = 6) ; horaires : max 6, Σ 24
+    A(3,5,2) : max ρ_t = 2 (minorant 2, ⌈k(Q−R)/Q⌉ = 2), Σ = 9 (minorant 9, k(Q−R) = 9) ; horaires : max 3, Σ 15
+    instances à motifs d'appartenance variables (type B de l'explorateur A, tirées à nouveau) :
+  [OK] petits cas : témoins valides, minorant ≤ majorant, valeurs de A(k, Q, R) retrouvées — instances à motifs : 40 tirées, minimum certifié 40 fois, horaires strictement au-dessus 19 fois
+    (C11 : 3.4 s)
+C12 · lemme de rang des matrices creuses : rang ≥ k²/(k + 2a)
+  [OK] rang ≥ k²/(k + 2a) (a entrées non nulles hors diagonale) — 300 matrices ; blocs de uns (k, taille, rang, borne) : [(8, 2, 4, '8/3'), (9, 3, 3, '9/5'), (12, 4, 3, '12/7')]
+    (C12 : 0.0 s)
+C13 · profil de B (L11) : groupes avec autant de clauses que de variables ; E(Z_h)_+ exact
+    s = 4 : E(Z)_+ = d=0:0.634, d=1:0.239, d=2:0.0589, d=3:0.00701, d=4:0, d=5:0, d=6:0
+    s = 8 : E(Z)_+ = d=0:0.909, d=1:0.483, d=2:0.219, d=3:0.0822, d=4:0.0242, d=5:0.00521, d=6:0.000727
+    s = 16 : E(Z)_+ = d=0:1.29, d=1:0.847, d=2:0.518, d=3:0.293, d=4:0.152, d=5:0.072, d=6:0.0306, d=7:0.0116, d=8:0.00383, d=9:0.00109, d=10:0.000262
+    s = 24 : E(Z)_+ = d=0:1.59, d=1:1.13, d=2:0.772, d=3:0.503, d=4:0.311, d=5:0.182, d=6:0.1, d=7:0.0519, d=8:0.0251, d=9:0.0112, d=10:0.00466
+  [OK] E(X − Y − d)_+ ≤ E X·e^{−d²/(2s)} [comparaison en flottants d'espérances exactes]
+    (C13 : 0.0 s)
+C14 · arithmétique des étapes 7 et 8 du plancher en n^{2/3} (fractions exactes)
+  [OK] x = 192SP/(θ²n) ; 3D/π ≥ A/max(1,√λ) − B/λ ; cas 1 : > 3θn/128 ; cas 2 : = θ³n²/(8192SP) ; cas 3 : SP² > θ³n²/24576 — cas 1 : 826, cas 2 : 556, cas 3 : 1316 tirages
+    (C14 : 0.1 s)
+C15 · évaluation numérique des planchers [flottants]
+  [OK] arrondis : 20,15 < 8192^(1/3) ≤ 20,16 ; 29,07 < 24576^(1/3) < 29,08 ; 24576^(1/3) < 29,1 — exact, en entiers
+    constantes : 24576^(1/3) = 29.0739 ; 8192^(1/3) = 20.1587
+    λ₀ = 2√2 + 0,01 (famille infinie) : θ = 0.053858 ; plancher en √n : √(2θ/3) = 0.1895 ; θn^(2/3)/29,1 − 1 > 0 dès n > 1.256e+04 ; θn^(2/3)/24576^(1/3) − 1 dépasse √(2θn/3) − 1 à partir de n ≈ 1.146e+12
+      n = 1e+06 : √n-plancher 188.5 ; n^(2/3)-plancher 17.52 ; 3θn/128 − 1 = 1261 ; majoration 4n(log log n)²/√log n = 1.67e+07 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+09 : √n-plancher 5991 ; n^(2/3)-plancher 1851 ; 3θn/128 − 1 = 1.262e+06 ; majoration 4n(log log n)²/√log n = 1.758e+10 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+12 : √n-plancher 1.895e+05 ; n^(2/3)-plancher 1.852e+05 ; 3θn/128 − 1 = 1.262e+09 ; majoration 4n(log log n)²/√log n = 1.791e+13 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+15 : √n-plancher 5.992e+06 ; n^(2/3)-plancher 1.852e+07 ; 3θn/128 − 1 = 1.262e+12 ; majoration 4n(log log n)²/√log n = 1.802e+16 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+18 : √n-plancher 1.895e+08 ; n^(2/3)-plancher 1.852e+09 ; 3θn/128 − 1 = 1.262e+15 ; majoration 4n(log log n)²/√log n = 1.802e+19 (valable pour n ≥ 2^(2^16) seulement)
+    θ de Fano, graphe isolé, aucune famille infinie : θ = 0.528595 ; plancher en √n : √(2θ/3) = 0.5936 ; θn^(2/3)/29,1 − 1 > 0 dès n > 408.5 ; θn^(2/3)/24576^(1/3) − 1 dépasse √(2θn/3) − 1 à partir de n ≈ 1.212e+09
+      n = 1e+06 : √n-plancher 592.6 ; n^(2/3)-plancher 180.8 ; 3θn/128 − 1 = 1.239e+04 ; majoration 4n(log log n)²/√log n = 1.67e+07 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+09 : √n-plancher 1.877e+04 ; n^(2/3)-plancher 1.818e+04 ; 3θn/128 − 1 = 1.239e+07 ; majoration 4n(log log n)²/√log n = 1.758e+10 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+12 : √n-plancher 5.936e+05 ; n^(2/3)-plancher 1.818e+06 ; 3θn/128 − 1 = 1.239e+10 ; majoration 4n(log log n)²/√log n = 1.791e+13 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+15 : √n-plancher 1.877e+07 ; n^(2/3)-plancher 1.818e+08 ; 3θn/128 − 1 = 1.239e+13 ; majoration 4n(log log n)²/√log n = 1.802e+16 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+18 : √n-plancher 5.936e+08 ; n^(2/3)-plancher 1.818e+10 ; 3θn/128 − 1 = 1.239e+16 ; majoration 4n(log log n)²/√log n = 1.802e+19 (valable pour n ≥ 2^(2^16) seulement)
+    θ de Petersen, graphe isolé, aucune famille infinie : θ = 0.333333 ; plancher en √n : √(2θ/3) = 0.4714 ; θn^(2/3)/29,1 − 1 > 0 dès n > 815.7 ; θn^(2/3)/24576^(1/3) − 1 dépasse √(2θn/3) − 1 à partir de n ≈ 4.832e+09
+      n = 1e+06 : √n-plancher 470.4 ; n^(2/3)-plancher 113.7 ; 3θn/128 − 1 = 7812 ; majoration 4n(log log n)²/√log n = 1.67e+07 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+09 : √n-plancher 1.491e+04 ; n^(2/3)-plancher 1.146e+04 ; 3θn/128 − 1 = 7.812e+06 ; majoration 4n(log log n)²/√log n = 1.758e+10 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+12 : √n-plancher 4.714e+05 ; n^(2/3)-plancher 1.147e+06 ; 3θn/128 − 1 = 7.812e+09 ; majoration 4n(log log n)²/√log n = 1.791e+13 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+15 : √n-plancher 1.491e+07 ; n^(2/3)-plancher 1.147e+08 ; 3θn/128 − 1 = 7.812e+12 ; majoration 4n(log log n)²/√log n = 1.802e+16 (valable pour n ≥ 2^(2^16) seulement)
+      n = 1e+18 : √n-plancher 4.714e+08 ; n^(2/3)-plancher 1.147e+10 ; 3θn/128 − 1 = 7.812e+15 ; majoration 4n(log log n)²/√log n = 1.802e+19 (valable pour n ≥ 2^(2^16) seulement)
+  [OK] évaluation faite
+    (C15 : 0.0 s)
+C16 · étapes 3 à 8 sur de grandes conceptions concrètes (formules (3,3)-régulières aléatoires, lois marginales exactes, θ effectif)
+    n = 150, S̄ = 3, ρ = 32, θ = 0.671, cas 3, affectation glouton : D = 3.327 ≥ étape 7 : -15.592 ; 3D/π = 133.87 ≥ -638.99 [affichage en flottants]
+    n = 150, S̄ = 2, ρ = 81, θ = 0.673, cas 3, affectation glouton : D = 2.639 ≥ étape 7 : -39.896 ; 3D/π = 70.55 ≥ -1077.94 [affichage en flottants]
+    n = 150, S̄ = 3, ρ = 71, θ = 0.993, cas 3, affectation hasard : D = 4.382 ≥ étape 7 : -34.622 ; 3D/π = 119.10 ≥ -957.95 [affichage en flottants]
+    n = 450, S̄ = 2, ρ = 101, θ = 0.999, cas 3, affectation equilibre : D = 32.101 ≥ étape 7 : -46.634 ; 3D/π = 578.25 ≥ -888.60 [affichage en flottants]
+  [OK] Σ_h E Z_h = −ρ_t ; D_t ≥ ¼ΣMAD − ρ_t/2 ; σ_h² ≥ (1 − π)E X_h ; groupes légers : masse ≥ π(θn/2 − S̄) et σ_h² ≤ 3πS̄/θ ; minorations des étapes 7 et 8 — conceptions par cas (1, 2, 3) : [3, 0, 15] ; espérances exactes
+    (C16 : 0.5 s)
+C17 · lemmes 3 et 4 et étape 1 sur de vrais schémas à espaces non coordonnés (formes résolues par le lemme 27)
+  [OK] (3) vérifiée ; rang N_F(t) ≤ Σ_h min(m_h, d_h + b_h) ; Σ_t (k − rang) ≤ kR ; ord_t det ≥ k − rang ; Σ_t E ch ≤ Σ_t E(k − rang) ≤ πnR (π = ½) — 12 schémas, 34 espaces non coordonnés, 35316 familles, 204 déterminants calculés, lemme 4 serré (égalité) pour 12 familles
+    (C17 : 6.2 s)
+C18 · minorant du schéma par horaires valable pour TOUTE M0 admissible (instances de B, R_s = R + 1)
+    I1 K4, r=2, Q=3, R=1 : minorant toute M0 = 4 (par point [4, 0, 4]) ; meilleur des trois M0 = 4 ; modèle ≤ 2 ; strictement plus cher que le modèle pour toute M0 : oui
+    I2 K4, r=2, Q=4, R=2 : minorant toute M0 = 2 (par point [2, 1, 2, 2]) ; meilleur des trois M0 = 2 ; modèle ≤ 1 ; strictement plus cher que le modèle pour toute M0 : oui
+    I3 chaîne, r=2, Q=3, R=1 : minorant toute M0 = 3 (par point [3, 2, 3]) ; meilleur des trois M0 = 3 ; modèle ≤ 2 ; strictement plus cher que le modèle pour toute M0 : oui
+    I4 disjointes, r=2, Q=3, R=1 : minorant toute M0 = 0 (par point [0, 0, 0]) ; meilleur des trois M0 = 0 ; modèle ≤ 0 ; strictement plus cher que le modèle pour toute M0 : non établi
+    I5 Fano, r=2, Q=3, R=1 : minorant toute M0 = 4 (par point [3, 4, 2]) ; meilleur des trois M0 = 4 ; modèle ≤ 2 ; strictement plus cher que le modèle pour toute M0 : oui
+    I6 Fano, r=2, Q=4, R=2 : minorant toute M0 = 5 (par point [4, 3, 5, 3]) ; meilleur des trois M0 = 5 ; modèle ≤ 2 ; strictement plus cher que le modèle pour toute M0 : oui
+    I7 Fano, r=3, Q=2, R=1 : minorant toute M0 = 4 (par point [4, 4]) ; meilleur des trois M0 = 4 ; modèle ≤ 2 ; strictement plus cher que le modèle pour toute M0 : oui
+    I8 Fano, r=2, Q=4, R=1 : minorant toute M0 = 4 (par point [2, 4, 4, 3]) ; meilleur des trois M0 = 4 ; modèle ≤ 2 ; strictement plus cher que le modèle pour toute M0 : oui
+    I9 Fano, r=2, Q=4, R=2 : minorant toute M0 = 1 (par point [1, 1, 0, 1]) ; meilleur des trois M0 = 1 ; modèle ≤ 1 ; strictement plus cher que le modèle pour toute M0 : non établi
+    I10 Petersen, r=2, Q=3, R=1 : minorant toute M0 = 7 (par point [7, 7, 1]) ; meilleur des trois M0 = 7 ; modèle ≤ 4 ; strictement plus cher que le modèle pour toute M0 : oui
+    I11 Fano, r=2, Q=3, R=1 : minorant toute M0 = 6 (par point [5, 6, 6]) ; meilleur des trois M0 = 6 ; modèle ≤ 3 ; strictement plus cher que le modèle pour toute M0 : oui
+    I12 K4, r=2, Q=4, R=1 : minorant toute M0 = 3 (par point [3, 3, 3, 2]) ; meilleur des trois M0 = 3 ; modèle ≤ 2 ; strictement plus cher que le modèle pour toute M0 : oui
+  [OK] minorant ≤ valeur atteinte par les M0 essayées (cohérence) — écart strict démontré pour toute M0 sur : ['I1', 'I2', 'I3', 'I5', 'I6', 'I7', 'I8', 'I10', 'I11', 'I12']
+    (C18 : 1.4 s)
+
+Durée totale : 17.5 s
+SUCCÈS : tous les contrôles passent.

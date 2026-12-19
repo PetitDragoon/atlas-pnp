@@ -1,0 +1,9 @@
+formule vide                       r=0 sat=True |A∩B|=1 : P,Q,G = sommes ; G≡H ⟺ insat ; extraction juste
+clause vide seule                  r=0 sat=False |A∩B|=0 : P,Q,G = sommes ; G≡H ⟺ insat ; extraction juste
+clause vide + clause               r=1 sat=False |A∩B|=0 : P,Q,G = sommes ; G≡H ⟺ insat ; extraction juste
+tautologie x ∨ ¬x                  r=2 sat=True |A∩B|=2 : P,Q,G = sommes ; G≡H ⟺ insat ; extraction juste
+variable répétée x ∨ x ∨ y         r=3 sat=True |A∩B|=3 : P,Q,G = sommes ; G≡H ⟺ insat ; extraction juste
+clauses répétées (x)(x)(¬x)        r=3 sat=False |A∩B|=0 : P,Q,G = sommes ; G≡H ⟺ insat ; extraction juste
+x ∧ ¬x                             r=2 sat=False |A∩B|=0 : P,Q,G = sommes ; G≡H ⟺ insat ; extraction juste
+clauses répétées satisfaisables    r=4 sat=True |A∩B|=3 : P,Q,G = sommes ; G≡H ⟺ insat ; extraction juste
+64 formules contrôlées (dont 8 dégénérées), sur 𝔹, C3, Λ, Π3, 𝒫(ℤ3), ℤ_max

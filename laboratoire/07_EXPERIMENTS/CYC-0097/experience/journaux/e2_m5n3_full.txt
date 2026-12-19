@@ -1,0 +1,4 @@
+m=5 n=3 mode=full tranche=1/4 max|D|=2 histo: 0:268362004 1:51652 2:21800 ; point max : {1} {0} {0} {} {} {3}
+m=5 n=3 mode=full tranche=0/4 max|D|=2 histo: 0:268120384 1:225172 2:89900 ; point max : {1} {0} {0} {} {0} {}
+m=5 n=3 mode=full tranche=2/4 max|D|=2 histo: 0:268362004 1:51652 2:21800 ; point max : {1} {0} {0} {} {} {4}
+m=5 n=3 mode=full tranche=3/4 max|D|=2 histo: 0:268395104 1:35852 2:4500 ; point max : {1} {0} {0} {} {} {3,4}

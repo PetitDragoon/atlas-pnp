@@ -1,0 +1,10 @@
+Cible C2xC2 sur F_2^4 ; valeurs aux points 0..15 : [0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1]
+  r=1 : 36720 termes testes, 0 ecriture(s) ; r=2 : 36720 images Q(g), 0 ecriture(s) ; 0.3 s
+  r=3 : 36720 termes g1, 674160840 images, 8690402 paires candidates (8690400 liees, 0 hors du span), jokers nuls 0, replis exacts 0 ; 2 ecriture(s) ; 134.6 s
+Niveau r=1 : 0 ecriture(s)
+Niveau r=2 : 0 ecriture(s)
+Niveau r=3 : 2 ecriture(s)
+   f = -1 * d(x)d  [terme 11475 = 0...............]  +  1/2 * 1(x)1  [terme 17119 = 0000000000000000]  +  1/2 * v(x)v  [terme 30303 = 0222200020002000]   ; verification sur les 16 points : OK
+   f = 1 * d(x)d  [terme 11475 = 0...............]  +  1/2 * 1(x)v  [terme 17505 = 0000222222222222]  +  1/2 * v(x)1  [terme 30127 = 0222022202220222]   ; verification sur les 16 points : OK
+Temps total 135.1 s
+python3 -B executer.py C2xC2 3  1311.18s user 11.79s system 978% cpu 2:15.16 total

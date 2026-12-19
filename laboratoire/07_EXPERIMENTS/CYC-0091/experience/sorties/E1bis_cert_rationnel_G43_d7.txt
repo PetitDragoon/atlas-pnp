@@ -1,0 +1,7 @@
+G_{4,3}, degré 7, 2892 lignes ; premiers [2147483647, 2147483629, 2147483587, 1000003] ; hauteur max 240 (8 bits)
+vérification exacte sur Q : orbites touchées 3325, coordonnées non vides non nulles 0, coefficient de e[vide] = 1
+vérification terme à terme sur Q : 349948 monômes propres, 227124 termes impropres écartés, 0 monômes propres non constants non nuls, coefficient de 1 = 108 (|H| = 108)
+VERDICT : réfutation de degré 7 sur Q (dénominateur commun 1, facteurs à éviter pour la réduction modulo p)
+real 4.28
+user 3.86
+sys 0.13

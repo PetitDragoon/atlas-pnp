@@ -1,0 +1,5 @@
+87 lignes ; énoncés numérotés couverts 33/34
+ligne 36 (Definition 14.1 (Multi-k-ic depth three circuits)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 53 (Definition 15.1 (Multilinear ABPs)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 58 ([programme de branchement du polynôme Fₙ]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 84 (Definition 16.10 (Set-multilinear formulas)) : code MSC 68Q05 inexistant, remplacé par ?

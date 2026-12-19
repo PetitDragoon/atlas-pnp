@@ -1,0 +1,14 @@
+n=4 k=1: Delta=_k=0.9932  TV(pi rho,U)=0.9932  Lambda=0.4203  TV(pi nu=,pi rho)=0.3362 <= Lambda : True ; Delta=_k <= Lambda+TV(pi rho,U) : True
+n=4 k=2: Delta=_k=0.9502  TV(pi rho,U)=0.9502  Lambda=0.2021  TV(pi nu=,pi rho)=0.1011 <= Lambda : True ; Delta=_k <= Lambda+TV(pi rho,U) : True
+n=4 k=3: Delta=_k=0.7057  TV(pi rho,U)=0.7345  Lambda=0.3300  TV(pi nu=,pi rho)=0.2045 <= Lambda : True ; Delta=_k <= Lambda+TV(pi rho,U) : True
+n=4 k=4: Delta=_k=0.3967  TV(pi rho,U)=0.4639  Lambda=0.3807  TV(pi nu=,pi rho)=0.1827 <= Lambda : True ; Delta=_k <= Lambda+TV(pi rho,U) : True
+n=4 k=5: Delta=_k=0.1494  TV(pi rho,U)=0.2333  Lambda=0.3922  TV(pi nu=,pi rho)=0.1691 <= Lambda : True ; Delta=_k <= Lambda+TV(pi rho,U) : True
+n=4 k=6: Delta=_k=0.2531  TV(pi rho,U)=0.2853  Lambda=0.4083  TV(pi nu=,pi rho)=0.1366 <= Lambda : True ; Delta=_k <= Lambda+TV(pi rho,U) : True
+n=4 k=7: Delta=_k=0.4464  TV(pi rho,U)=0.5206  Lambda=0.2407  TV(pi nu=,pi rho)=0.1882 <= Lambda : True ; Delta=_k <= Lambda+TV(pi rho,U) : True
+n=4 m=1: |E_m|=70  Delta_m=1017/1024 (0.993164) <= convexite 0.9937 <= transfert 1.3779 : True
+n=4 m=2: |E_m|=526  Delta_m=973/1024 (0.950195) <= convexite 0.9560 <= transfert 1.1823 : True
+n=4 m=3: |E_m|=3000  Delta_m=45467/64000 (0.710422) <= convexite 0.7496 <= transfert 1.0852 : True
+n=4 m=4: |E_m|=13624  Delta_m=14749/33536 (0.439796) <= convexite 0.4744 <= transfert 0.8976 : True
+n=4 m=5: |E_m|=37808  Delta_m=3583/18904 (0.189537) <= convexite 0.2665 <= transfert 0.7235 : True
+n=4 m=6: |E_m|=62816  Delta_m=38851/2010112 (0.019328) <= convexite 0.2612 <= transfert 0.7116 : True
+n=4 m=7: |E_m|=65536  Delta_m=0 (0.000000) <= convexite 0.2689 <= transfert 0.7137 : True

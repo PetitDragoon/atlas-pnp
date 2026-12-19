@@ -1,0 +1,19 @@
+125 lignes ; énoncés numérotés couverts 1/1
+ligne 47 (conflict-driven clause learning (CDCL)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 48 (DPLL) : code MSC 68T15 inexistant, remplacé par ?
+ligne 49 (clause learning) : code MSC 68T15 inexistant, remplacé par ?
+ligne 52 (unit propagation) : code MSC 68T15 inexistant, remplacé par ?
+ligne 54 (DPLL with unit propagation) : code MSC 68T15 inexistant, remplacé par ?
+ligne 55 (decision level) : code MSC 68T15 inexistant, remplacé par ?
+ligne 57 (UIP or assertive property) : code MSC 68T15 inexistant, remplacé par ?
+ligne 58 ([existence d’une clause assertive]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 59 (first unique implication point (1UIP) learning scheme) : code MSC 68T15 inexistant, remplacé par ?
+ligne 60 (conflict graph) : code MSC 68T15 inexistant, remplacé par ?
+ligne 61 (Figure 7.4) : code MSC 68T15 inexistant, remplacé par ?
+ligne 62 (DPLL with clause learning (DPLL-CL)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 63 (backjumping (nonchronological backtracking)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 64 (assertion level) : code MSC 68T15 inexistant, remplacé par ?
+ligne 65 (restart) : code MSC 68T15 inexistant, remplacé par ?
+ligne 69 (clause deletion or clause erasure) : code MSC 68T15 inexistant, remplacé par ?
+ligne 72 (preprocessing) : code MSC 68T15 inexistant, remplacé par ?
+ligne 73 (inprocessing) : code MSC 68T15 inexistant, remplacé par ?

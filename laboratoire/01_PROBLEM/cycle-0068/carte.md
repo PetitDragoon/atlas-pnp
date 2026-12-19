@@ -1,0 +1,2 @@
+# Obligations
+Calculer le nombre entier de faces libres et de copies payables (y compris le ET), la probabilité produit et le rôle du choix de j et des constantes. Examiner un test avec coût, densité, certificat de couverture et comparaison au seuil à la même longueur. Éprouver les paramètres adaptatifs et distinguer les densités garanties des vraies densités. Traiter les longueurs et les classes des circuits exactement.

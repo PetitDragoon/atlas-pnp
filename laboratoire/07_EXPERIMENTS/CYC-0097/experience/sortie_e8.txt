@@ -1,0 +1,13 @@
+formule vide                               r=0 v=0 satisfaisable=True G_F=H dans B[X]=False {'circ_ecarts': 0, 'ident_ecart': 0, 'extr': 121, 'extr_ech': 0, 'tests_ecart': 0}
+clause vide seule                          r=0 v=0 satisfaisable=False G_F=H dans B[X]=True {'circ_ecarts': 0, 'ident_ecart': 0, 'extr': 0, 'extr_ech': 0, 'tests_ecart': 0}
+clause vide + (x1)                         r=1 v=1 satisfaisable=False G_F=H dans B[X]=True {'circ_ecarts': 0, 'ident_ecart': 0, 'extr': 0, 'extr_ech': 0, 'tests_ecart': 0}
+tautologie (x1 v -x1)                      r=2 v=1 satisfaisable=True G_F=H dans B[X]=False {'circ_ecarts': 0, 'ident_ecart': 0, 'extr': 73, 'extr_ech': 0, 'tests_ecart': 0}
+variable répétée (x1 v x1 v -x2)           r=3 v=2 satisfaisable=True G_F=H dans B[X]=False {'circ_ecarts': 0, 'ident_ecart': 0, 'extr': 48, 'extr_ech': 0, 'tests_ecart': 0}
+clauses répétées (x1 v -x2)(x1 v -x2)      r=4 v=2 satisfaisable=True G_F=H dans B[X]=False {'circ_ecarts': 0, 'ident_ecart': 0, 'extr': 19, 'extr_ech': 0, 'tests_ecart': 0}
+(x1)(-x1)                                  r=2 v=1 satisfaisable=False G_F=H dans B[X]=True {'circ_ecarts': 0, 'ident_ecart': 0, 'extr': 0, 'extr_ech': 0, 'tests_ecart': 0}
+(x1 v x1)(-x1 v -x1)                       r=4 v=1 satisfaisable=False G_F=H dans B[X]=True {'circ_ecarts': 0, 'ident_ecart': 0, 'extr': 0, 'extr_ech': 0, 'tests_ecart': 0}
+tautologie + (-x1)(x1)                     r=4 v=1 satisfaisable=False G_F=H dans B[X]=True {'circ_ecarts': 0, 'ident_ecart': 0, 'extr': 0, 'extr_ech': 0, 'tests_ecart': 0}
+formules : 9 dégénérées + 320 aléatoires (239 satisfaisables)
+totaux : {'circ_ecarts': 0, 'ident_ecart': 0, 'extr': 9552, 'extr_ech': 0, 'tests_ecart': 0}
+extractions par semi-anneau : {'B': 511, 'C3': 1346, 'B2': 1608, 'Lambda': 1194, 'Pi3': 1448, 'P(Z3)': 1349, 'Zmax': 2096}
+durée 150.8 s

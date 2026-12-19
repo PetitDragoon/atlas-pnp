@@ -1,0 +1,31 @@
+p=3 n=3 N=4 libre A=[[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+  D=2: aucun certificat (generateurs 16, pivots 16, 0.0 s)
+  D=4: aucun certificat (generateurs 784, pivots 664, 0.0 s)
+  D=6: CERTIFICAT (generateurs 11418, pivots 8961, 0.1 s)
+p=3 n=3 N=4 libre A=[[1, 0, 2, 0], [0, 0, 2, 2], [1, 1, 2, 1], [2, 2, 2, 1]]
+  D=2: aucun certificat (generateurs 16, pivots 16, 0.0 s)
+  D=4: aucun certificat (generateurs 784, pivots 664, 0.0 s)
+  D=6: CERTIFICAT (generateurs 11418, pivots 8961, 0.1 s)
+p=2 n=3 N=4 libre A=[[1, 1, 1, 1], [0, 0, 1, 1], [0, 0, 1, 0], [0, 1, 0, 0]]
+  D=2: aucun certificat (generateurs 16, pivots 16, 0.0 s)
+  D=4: aucun certificat (generateurs 784, pivots 664, 0.0 s)
+  D=6: CERTIFICAT (generateurs 7625, pivots 6165, 0.0 s)
+p=3 n=2 N=4 libre A=[[0, 1, 2, 0], [1, 0, 2, 1], [0, 2, 1, 2], [1, 1, 1, 2]]
+  D=2: aucun certificat (generateurs 16, pivots 16, 0.0 s)
+  D=4: aucun certificat (generateurs 528, pivots 388, 0.0 s)
+  D=6: CERTIFICAT (generateurs 1321, pivots 1064, 0.0 s)
+p=5 n=2 N=4 libre A=[[1, 4, 1, 4], [3, 2, 3, 2], [4, 2, 4, 4], [0, 0, 4, 0]]
+  D=2: aucun certificat (generateurs 16, pivots 16, 0.0 s)
+  D=4: aucun certificat (generateurs 528, pivots 388, 0.0 s)
+  D=6: CERTIFICAT (generateurs 1677, pivots 1278, 0.0 s)
+p=2 n=2 N=4 libre A=[[1, 1, 1, 0], [1, 0, 0, 0], [1, 1, 1, 0], [0, 0, 1, 0]]
+  D=2: aucun certificat (generateurs 16, pivots 16, 0.0 s)
+  D=4: CERTIFICAT (generateurs 438, pivots 362, 0.0 s)
+p=2 n=3 N=5 libre A=[[1, 0, 0, 0, 0], [0, 0, 1, 0, 1], [1, 0, 1, 1, 1], [0, 1, 0, 1, 0], [0, 0, 1, 0, 1]]
+  D=2: aucun certificat (generateurs 25, pivots 25, 0.0 s)
+  D=4: aucun certificat (generateurs 1900, pivots 1600, 0.0 s)
+  D=6: CERTIFICAT (generateurs 21561, pivots 17400, 0.1 s)
+p=3 n=3 N=5 libre A=[[0, 1, 0, 1, 1], [2, 2, 1, 0, 1], [1, 1, 0, 1, 0], [1, 1, 0, 0, 0], [2, 2, 2, 2, 2]]
+  D=2: aucun certificat (generateurs 25, pivots 25, 0.0 s)
+  D=4: aucun certificat (generateurs 1900, pivots 1600, 0.0 s)
+  D=6: CERTIFICAT (generateurs 33961, pivots 26552, 0.3 s)

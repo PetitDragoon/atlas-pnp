@@ -1,0 +1,73 @@
+{
+  "portee": "Relèvement entier spécialisé sur le cube et produit tronqué. Aucune construction de plan, interpolation d’Hermite ou sparsification.",
+  "systemes": [
+    {
+      "n": 0,
+      "polynomes": 2,
+      "systemes_ordonnes": 7,
+      "systemes_selon_le_compte_exact": {
+        "0": 4,
+        "1": 3
+      }
+    },
+    {
+      "n": 1,
+      "polynomes": 4,
+      "systemes_ordonnes": 21,
+      "systemes_selon_le_compte_exact": {
+        "0": 10,
+        "1": 8,
+        "2": 3
+      }
+    },
+    {
+      "n": 2,
+      "polynomes": 16,
+      "systemes_ordonnes": 273,
+      "systemes_selon_le_compte_exact": {
+        "0": 82,
+        "1": 112,
+        "2": 60,
+        "3": 16,
+        "4": 3
+      }
+    },
+    {
+      "n": 3,
+      "polynomes": 256,
+      "systemes_ordonnes": 65793,
+      "systemes_selon_le_compte_exact": {
+        "0": 6562,
+        "1": 17504,
+        "2": 20440,
+        "3": 13664,
+        "4": 5740,
+        "5": 1568,
+        "6": 280,
+        "7": 32,
+        "8": 3
+      }
+    }
+  ],
+  "choix": {
+    "modele": "Toutes les lignes binaires distinctes, ordre numérique, préfixe initial vide, 3n tours. Vérification d’une variante finie de la sélection, sans reconstruire les contrôles initiaux du manuscrit.",
+    "n": 2,
+    "clauses_par_formule": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "formules": 220,
+    "scores_candidats_compares": 9114,
+    "tours_avec_plusieurs_minimiseurs": 1199,
+    "derniers_minima_reutilises_et_recomptes": 220,
+    "formules_selon_le_compte_final": {
+      "0": 81,
+      "1": 68,
+      "2": 58,
+      "3": 12,
+      "4": 1
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# CYC-0063 · Réponse du rédacteur au contradicteur · 28 novembre 2026
+
+J’accepte l’[avis du contradicteur](CYC-0063.md) sur la [démonstration](../DRAFTS/CYC-0063.md), SHA-256 `f472d2b8a3cb1ddff28b65f72b3b5eba806d66ee0362cbcfae930d8931291be1`. L’égalité de la densité à $\delta$ témoigne déjà de l’échec à une longueur. Une réfutation pour un exposant fixé exige un témoin à chaque longueur admissible à partir d’un certain rang.
+
+Je retiens deux précisions de portée. Le conseil non uniforme du § 5 permet de choisir ensemble le lecteur, son orientation et le masque. Au § 6, la couverture doit accepter chaque restriction facile, et seule la loi uniforme fournit l’indépendance des faces. La contraposition relevée dans l’avis est donc valide. La cible pour tous les exposants suffisamment petits entraînerait que MCSP exact échappe à $\mathrm{P/poly}$, puis $\mathrm{NP}\nsubseteq\mathrm{P/poly}$ et $\mathrm P\ne\mathrm{NP}$. La densité minimale des couvertures ordinaires du budget entier demeure ouverte inconditionnellement.

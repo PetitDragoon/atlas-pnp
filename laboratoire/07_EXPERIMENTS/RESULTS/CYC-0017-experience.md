@@ -1,0 +1,18 @@
+# CYC-0017 · Loi du poids, mélanges d’orbites et faces
+
+Expérience de la direction du 28 novembre 2026. Depuis la racine du projet, les deux commandes suivantes reproduisent les sorties archivées. Elles utilisent la bibliothèque standard de Python.
+
+```sh
+python3 -B laboratoire/07_EXPERIMENTS/collisions_cubiques.py
+python3 -B laboratoire/07_EXPERIMENTS/poids_cubique_boule.py
+```
+
+**Population entière à n=m=4.** Une fonction est représentée par sa table de 16 bits, indexée par x₁+2x₂+4x₃+8x₄. L’énumérateur conserve les tables de tous les fils d’un DAG à chaque étape, combine deux fils du même état avec chacune des seize opérations, et déduplique les sorties. L’ordre topologique couvre tous les DAG, y compris ceux qui partagent un fil. Le contrôle d’ouverture compte les coefficients d’après la forme normale algébrique. Le nouveau calcul obtient le poids par les quatre tranches de la différence seconde h, à l’origine puis à chacun des quatre sommets. La distribution de J sur les 13 624 fonctions est (5080,6560,1984). La loi marginale à k=1 compte 8360 et 5264 fonctions. Les 97 599 296 paires ordonnées en collision donnent X=149769/2900209<1/16. Cette calibration est hors calendrier. [Programme d’ouverture](../collisions_cubiques.py) · [Sortie](CYC-0017-ouverture.txt)
+
+**Énergie des origines.** Pour chaque table, on compte la loi de son profil lorsque l’origine est uniforme. L’énergie moyenne est 1023/1703>1/16. Elle dépasse X de 1592400/2900209. Le seuil de la loi mélangée réussit ici même lorsque le critère suffisant du rapport A échoue. Pour son calcul témoin où h est uniforme sur toutes les tables, l’énumération traite toutes les fonctions h et les origines jusqu’à ℓ=4. Les énergies 1/2, 3/4 et 3/8 coïncident avec (2ᵏ−1+k+binom(k,2))/2^ℓ aux couples (ℓ,k)=(2,1),(3,2),(4,2).
+
+**Secteur quartique.** Les 5440 tables dont le coefficient quartique vaut 1 donnent 2720 fonctions dans chacune des deux fibres. Parmi celles où il vaut zéro, les effectifs ayant 0,1,2,3,4 monômes cubiques sont (1432,3648,2784,320,0). L’écart signé entre les deux fibres vaut 3096, comme le prévoit le calcul de B.
+
+**Faces constantes.** En décidant la constance sur chacune des deux faces zᵢ=0 par lecture des huit valeurs de la table, on obtient 896 fonctions dans leur union. 448 ont J=0, 448 ont J=1 et 672 ont un profil observé nul. Dans les boules de dimension réduite on trouve |E₃(3)|=232, |E₂(2)|=16, et 112 fonctions de E₃(3) ont le coefficient x₁x₂ égal à 1. Ces chiffres reproduisent l’inclusion-exclusion et la partition par poids de la preuve. Le programme vérifie séparément les deux constantes et leurs intersections.
+
+**Épreuves de la construction à toute longueur.** Sur les 6 puis 7 entrées, m=n, la forme normale algébrique identifie sans collision les 1344 et 15 360 fonctions de la famille de couplages construite avec toutes les sorties à zéro porte pour g. Les deux multiplicités par mot complet sont 84 et 480. Le test vérifie pour chaque direction qu’une paire entière du couplage survit sur la face correspondante. À n=52,m=104, un circuit de 104 portes combine 25 paires translatées, les bits de contrôle et 26 monômes quadratiques plus un fil linéaire dans le fond g. La relecture retrouve son mot complet de poids 14. À n=53,m=129, le circuit de 105 portes contient le sommet libre du couplage impair et donne le mot prévu de poids 15. Le calcul entier à 52 donne un plancher de 293 pour le logarithme binaire du minorant par mot complet. L’injectivité générale et les bornes par couche résultent de la preuve, sans énumérer les grandes boules. [Nouveau programme](../poids_cubique_boule.py) · [Sortie complète](CYC-0017-poids.txt)

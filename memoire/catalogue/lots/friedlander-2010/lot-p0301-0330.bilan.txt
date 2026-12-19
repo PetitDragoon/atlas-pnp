@@ -1,0 +1,2 @@
+90 lignes ; énoncés numérotés couverts 21/22
+ligne 64 ([expression des sommes sur les racines par des sommes de Salié]) : type « transformation » hors liste

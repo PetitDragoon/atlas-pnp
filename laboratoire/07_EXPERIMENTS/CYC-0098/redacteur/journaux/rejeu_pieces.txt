@@ -1,0 +1,6 @@
+{"fichier": "sorties/D3_n5_cert8.json", "p": 3, "n": 5, "N": 6, "D": 8, "termes": 10211, "deg_max_gf": 8, "somme_vaut_1": true, "ok": true}
+{"fichier": "sorties/D3_n5_temoin6.json", "p": 3, "n": 5, "N": 6, "degre_exclu": 6, "support": 1194, "L(1)": 1, "couples_controles": 2068, "echecs": 0, "ok": true}
+n=6 N=7 p=3 termes=5053482 deg max g*f=10 (borne 10) monômes produits=11286024 somme==1 : oui
+VÉRIFIÉ
+N=7 n=6 p=3 Dm=6 support=31317 L(1)=1 produits=2165212 echecs=0 mode=support
+VÉRIFIÉ

@@ -1,0 +1,60 @@
+=== fiches/openai-math-325/README.md
+
+- **Fournit** — objet : trace des puissances de la matrice de transfert du cercle périodique ; propriété : le nombre de mots autorisés vaut $1+s_t$, où $s_t$ est la trace de la puissance $t$ de la restriction au sous-espace invariant des vecteurs $(a,b,b,c)$ et satisfait une récurrence linéaire d’ordre trois ; cadre : cercle de $6t$ lampes avec $t$ clauses positives portant chacune sur trois ports successifs, le quotient de dimension un contribuant pour $1$ ; MSC : 05A — ancrage : « En posant $s_t=\operatorname{tr}(C^t)$, les trois valeurs initiales $3,18,270$ et la récurrence $s_{t+3}=18s_{t+2}-27s_{t+1}+2s_t$ donnent le compte $1+s_t$. »
+- **Manque** — objet : récurrence de dénombrement des mots autorisés sur le cercle ; propriété : étendre le calcul exact à tout câblage disjoint et déterminer si cette extension procure un gain de temps mesurable ; cadre : clauses raccordées aux ports du cercle selon un câblage disjoint arbitraire ; MSC : 05A — ancrage : « L’extension de la récurrence aux câblages arbitraires et un gain de temps mesuré restent à établir. »
+
+=== fiches/openai-math-326/README.md
+
+- **Fournit** — objet : mot binaire omis d’un support projeté sur $k$ bits ; propriété : chacune de ses coordonnées se reconstruit par $z_i=(1+d_i(T)-d_i(R))/2$ à partir des seules marges de premier ordre ; cadre : le modèle $T$ est fixé, le support observé est exactement $R=T\setminus\{z\}$ et $d_i$ compte les uns moins les zéros en position $i$ ; MSC : 05A — ancrage : « Ces $k$ soustractions retrouvent directement le mot à proposer à la réparation, une fois les marges obtenues. »
+
+=== fiches/openai-math-327/README.md
+
+- **Fournit** — objet : couplage maximal des lois uniformes sur les tables booléennes avant et après masquage quadratique ; propriété : pour un masque $H$ fixé, la probabilité maximale d’accord vaut $|E_m\cap(E_m\oplus H)|/|E_m|$, d’où un avantage de distinction après projection et moyenne sur les masques d’au plus $1-|E_{m-2q}|/|E_m|$ ; cadre : $E_m$ réunit les tables distinctes sur $n$ bits réalisables avec au plus $m$ portes binaires, le masque quadratique homogène est uniforme et $m\ge 2q$ avec $q=\binom n2$ ; MSC : 68Q — ancrage : « Ces ensembles ont le même cardinal, donc leur masse d’accord maximale vaut $|E_m\cap(E_m\oplus H)|/|E_m|$. »
+
+=== fiches/openai-math-328/README.md
+
+- **Fournit** — objet : distribution invariante sur l’orbite d’une fonction booléenne sous inversion de sa quatrième entrée ; propriété : les deux fonctions ont chacune masse $1/2$ et les signes $(-1)^c$ de leurs coefficients cubiques $c$ sur la première tranche ont une moyenne nulle ; cadre : noyau à quatre entrées dont les deux tranches ont respectivement trois et quatre sorties à un, donc des parités opposées ; MSC : 06E — ancrage : « Sur cette orbite de taille deux, la distribution fixe vaut $(1/2,1/2)$ et le signe moyen vaut zéro. »
+
+=== fiches/openai-math-329/README.md
+
+- **Fournit** — objet : profils réels des réponses des préfixes aux suffixes du cercle ; propriété : il faut au moins $2^t$ profils pour approcher toutes les réponses avec une erreur uniforme strictement inférieure à $1/2$, tandis que le profil constant $1/2$ suffit au seuil ; cadre : coupure après la première des trois bandes du cercle à $6t$ lampes, chaque clause ayant un port par bande et un suffixe qui teste si elle est déjà satisfaite ; MSC : 68Q — ancrage : « Il faut donc encore \(2^t\) profils si l’on veut seulement approcher toutes les réponses avec cette précision. »
+
+=== fiches/openai-math-330/README.md
+
+- **Fournit** — objet : fonction 1-lipschitzienne certifiant le coût minimal d’appariement de deux histogrammes de degrés ; propriété : avec les incréments $\operatorname{sgn}(p_t-q_t)$, la différence de ses sommes sur les deux listes vaut $\sum_{t=1}^8|p_t-q_t|$, coût atteint en appariant les degrés triés ; cadre : deux listes de 128 degrés entre 0 et 8, coût $|i-j|$ par paire et effectifs $p_t,q_t$ des degrés au moins égaux à $t$ ; MSC : 90C — ancrage : « Les neuf valeurs de $f$ et l’appariement trié certifient ainsi l’optimalité par deux vérifications élémentaires. »
+
+=== fiches/openai-math-331/README.md
+
+- **Fournit** — objet : probabilité de coïncidence à un de deux indicatrices équilibrées $U,V$ ; propriété : elle vaut $(1-d)/2$ pour $d=\|U-V\|_1=P(U\ne V)$, ce qui donne le nombre de solutions $s=N(1-d)$ ; cadre : montage à $2N$ modèles équiprobables où chaque sortie vaut un avec probabilité $1/2$ et où exactement $s$ modèles donnent la sortie $11$ ; MSC : 05A — ancrage : « Deux fois la probabilité que toutes deux valent un est donc égale à un moins la probabilité qu’elles diffèrent. »
+
+=== fiches/openai-math-332/README.md
+
+- **Fournit** — objet : certificat de non-représentabilité de la relation $a\lor b\lor c$ par projection existentielle de clauses binaires ; propriété : les trois mots admis $100,010,001$ ont pour majorité coordonnée le mot exclu $000$, alors que toute relation ainsi projetée est fermée sous cette majorité ; cadre : conjonction de clauses d’au plus deux littéraux sur trois variables visibles et un nombre quelconque de variables privées quantifiées existentiellement ; MSC : 03B — ancrage : « La majorité coordonnée par coordonnée des trois mots vaut 000, que la clause ternaire refuse. »
+
+=== fiches/openai-math-333/README.md
+
+- **Fournit** — objet : immersion isométrique lisse d’une surface fermée dans $\mathbb R^4$ ; propriété : sa différentielle préserve en chaque point le produit scalaire prescrit sur le plan tangent ; cadre : toute surface lisse compacte sans bord munie d’une métrique riemannienne lisse, y compris si elle est non orientable ou non connexe ; MSC : 53C — ancrage : « Le manuscrit obtient une immersion lisse préservant les produits scalaires tangents, y compris pour les surfaces non orientables. »
+
+=== fiches/openai-math-334/README.md
+
+- **Fournit** — objet : métrique lisse dont le jet infini à l’origine est celui de la métrique plane ; propriété : aucun voisinage de l’origine n’admet d’immersion isométrique lisse dans $\mathbb R^3$ pour cette métrique ; cadre : métrique définie positive sur le carré ouvert $(-1,1)^2$, à courbure prenant les deux signes ; MSC : 53C — ancrage : « Le manuscrit construit une métrique lisse qui coïncide à tout ordre avec la métrique plane à l’origine et qui n’admet d’immersion isométrique lisse dans ℝ³ sur aucun voisinage de ce point. »
+
+=== fiches/openai-math-335/README.md
+
+- **Fournit** — objet : coupure de quatorze arêtes autour d’une région de huit sites du réseau de glace ; propriété : l’annulation des incidences intérieures impose exactement sept sorties sur la coupure, ce qui certifie l’impossibilité de prolonger les huit sorties prescrites ; cadre : période paire au moins égale à quatre, neuf arêtes internes à la région et deux flèches entrantes et deux sortantes par site ; MSC : 05C — ancrage : « L’équilibre en autorise exactement sept sortantes, une de moins que les huit prescrites. »
+
+=== fiches/openai-math-336/README.md
+
+- **Fournit** — objet : forêt d’incidence des variables privées entre occurrences de clauses ; propriété : la suppression de chacune des 558 arêtes sépare ses extrémités, ce qui certifie que les neuf composantes de 63 clauses sont des arbres ; cadre : chaque variable privée apparaît avec des signes opposés dans deux clauses distinctes et définit l’arête qui les relie ; MSC : 05C — ancrage : « Chacune des 558 suppressions déconnecte ses deux extrémités. »
+
+=== fiches/openai-math-337/README.md
+
+- **Fournit** — objet : périmètre ambiant d’un ensemble mesurable de volume fixé ; propriété : il est au moins égal à l’aire du bord de la boule de même volume dans le modèle simplement connexe de courbure constante $\kappa$ ; cadre : ensemble de volume et de périmètre finis dans une variété riemannienne lisse complète simplement connexe de dimension au moins deux, de courbure sectionnelle au plus $\kappa\le 0$ ; MSC : 53C — ancrage : « Sur une variété complète simplement connexe, le périmètre de tout ensemble de volume et de périmètre finis est au moins celui de la boule de même volume dans le modèle à courbure constante κ. »
+
+=== fiches/openai-math-338/README.md
+
+- **Fournit** — objet : ensemble des contraintes quadratiques d’un ellipsoïde centré contenant un support binaire ; propriété : le retrait de $0000$ conserve les huit matrices distinctes $zz^*$, car le mot restant $1111$ donne le vecteur opposé et impose la même contrainte ; cadre : codage $z(b)=(2b-\mathbf 1)/2$ de quatre bits, trois bits de données soumis à la parité paire lorsque la garde vaut zéro et libres sinon, contraintes prises sans multiplicité ; MSC : 52A — ancrage : « Comme 1111 reste présent, enlever 0000 laisse toutes les contraintes de l’ellipsoïde intactes. »
+
+=== fiches/openai-math-339/README.md
+
+- **Fournit** — objet : polynôme de comptage des préfixes par nombre de valeurs interdites atteintes et par état de bord ; propriété : le transfert modulo $z^3$ conserve exactement les effectifs de degrés zéro, un et deux, dont la somme après fermeture du cercle compte tous les mots admis ; cadre : cercle binaire sans fenêtre constante de trois lampes, avec une clause sur chaque triple de ports et une même valeur interdite pour chaque occurrence d’un port donné ; MSC : 05A — ancrage : « On peut donc faire tout le transfert modulo $z^3$, puis additionner les trois coefficients après la fermeture du cercle. »

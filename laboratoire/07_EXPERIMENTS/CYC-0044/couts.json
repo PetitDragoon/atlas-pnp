@@ -1,0 +1,1420 @@
+{
+  "presentations": [
+    {
+      "cas": "chemin-40",
+      "r": null,
+      "d": null,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256_dimacs": "06c2fd792dd910f8279024cfead9c85c5f2c8cf22a7da0add022c2ea379f945e",
+      "octets": 173,
+      "occurrences": 19,
+      "litteraux": 50,
+      "coeurs": 1,
+      "blocs_residuels": 1,
+      "equations_interface": 1,
+      "clauses_interface": 7,
+      "aretes": 4,
+      "circuits": 2,
+      "visites_aretes_circuits": 5,
+      "clauses_publiques_compilees": 1,
+      "longueurs_tests_compiles": [
+        1,
+        1
+      ],
+      "mots_distincts": 16,
+      "oui": 6,
+      "non": 10,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mot_non": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "sha256_verdicts": {
+        "direct": "bebec873da3b4930c575af72c194207f6f2d43ce4e1729fc90de57af0e67a94f",
+        "interfaces": "bebec873da3b4930c575af72c194207f6f2d43ce4e1729fc90de57af0e67a94f",
+        "compile": "bebec873da3b4930c575af72c194207f6f2d43ce4e1729fc90de57af0e67a94f"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 19,
+            "clauses_residuelles": 11,
+            "sommets": 10,
+            "arcs_construits": 22,
+            "visites_aller": 22,
+            "visites_retour": 22
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 9,
+            "clauses_residuelles": 6,
+            "sommets": 4,
+            "arcs_construits": 12,
+            "visites_aller": 12,
+            "visites_retour": 12
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 19,
+            "clauses_residuelles": 11,
+            "sommets": 10,
+            "arcs_construits": 22,
+            "visites_aller": 22,
+            "visites_retour": 22
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 9,
+            "clauses_residuelles": 6,
+            "sommets": 4,
+            "arcs_construits": 12,
+            "visites_aller": 12,
+            "visites_retour": 12
+          }
+        }
+      }
+    },
+    {
+      "cas": "chemin-40",
+      "r": null,
+      "d": null,
+      "graine": 44017,
+      "ports": [
+        7,
+        -8,
+        1,
+        -4
+      ],
+      "sha256_dimacs": "cc797321ad2c85e6f6f0e3e8869199b67725ce5e99fd5868489b2da295b07e58",
+      "octets": 174,
+      "occurrences": 19,
+      "litteraux": 50,
+      "coeurs": 1,
+      "blocs_residuels": 1,
+      "equations_interface": 1,
+      "clauses_interface": 7,
+      "aretes": 4,
+      "circuits": 2,
+      "visites_aretes_circuits": 5,
+      "clauses_publiques_compilees": 1,
+      "longueurs_tests_compiles": [
+        1,
+        1
+      ],
+      "mots_distincts": 16,
+      "oui": 6,
+      "non": 10,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mot_non": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "sha256_verdicts": {
+        "direct": "bebec873da3b4930c575af72c194207f6f2d43ce4e1729fc90de57af0e67a94f",
+        "interfaces": "bebec873da3b4930c575af72c194207f6f2d43ce4e1729fc90de57af0e67a94f",
+        "compile": "bebec873da3b4930c575af72c194207f6f2d43ce4e1729fc90de57af0e67a94f"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 19,
+            "clauses_residuelles": 11,
+            "sommets": 10,
+            "arcs_construits": 22,
+            "visites_aller": 22,
+            "visites_retour": 22
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 9,
+            "clauses_residuelles": 6,
+            "sommets": 4,
+            "arcs_construits": 12,
+            "visites_aller": 12,
+            "visites_retour": 12
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 19,
+            "clauses_residuelles": 11,
+            "sommets": 10,
+            "arcs_construits": 22,
+            "visites_aller": 22,
+            "visites_retour": 22
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 9,
+            "clauses_residuelles": 6,
+            "sommets": 4,
+            "arcs_construits": 12,
+            "visites_aller": 12,
+            "visites_retour": 12
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d1",
+      "r": 3,
+      "d": 1,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256_dimacs": "c1a6c9aeaacd47a812bb940d3b03db97fcaa76c0c89b4cafe86b27920c25169f",
+      "octets": 322,
+      "occurrences": 30,
+      "litteraux": 84,
+      "coeurs": 3,
+      "blocs_residuels": 3,
+      "equations_interface": 3,
+      "clauses_interface": 6,
+      "aretes": 6,
+      "circuits": 1,
+      "visites_aretes_circuits": 6,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        6
+      ],
+      "mots_distincts": 64,
+      "oui": 32,
+      "non": 32,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+        "interfaces": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+        "compile": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 30,
+            "clauses_residuelles": 18,
+            "sommets": 18,
+            "arcs_construits": 36,
+            "visites_aller": 36,
+            "visites_retour": 36
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 12,
+            "clauses_residuelles": 12,
+            "sommets": 12,
+            "arcs_construits": 24,
+            "visites_aller": 24,
+            "visites_retour": 24
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 30,
+            "clauses_residuelles": 18,
+            "sommets": 18,
+            "arcs_construits": 36,
+            "visites_aller": 36,
+            "visites_retour": 36
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 12,
+            "clauses_residuelles": 12,
+            "sommets": 12,
+            "arcs_construits": 24,
+            "visites_aller": 24,
+            "visites_retour": 24
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d1",
+      "r": 3,
+      "d": 1,
+      "graine": 44017,
+      "ports": [
+        8,
+        -5,
+        6,
+        -4,
+        1,
+        -15
+      ],
+      "sha256_dimacs": "0d860c55d3538033572ed71b6d3227817f58c1d019455d3b5cd2adc776cca158",
+      "octets": 322,
+      "occurrences": 30,
+      "litteraux": 84,
+      "coeurs": 3,
+      "blocs_residuels": 3,
+      "equations_interface": 3,
+      "clauses_interface": 6,
+      "aretes": 6,
+      "circuits": 1,
+      "visites_aretes_circuits": 6,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        6
+      ],
+      "mots_distincts": 64,
+      "oui": 32,
+      "non": 32,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+        "interfaces": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+        "compile": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 30,
+            "clauses_residuelles": 18,
+            "sommets": 18,
+            "arcs_construits": 36,
+            "visites_aller": 36,
+            "visites_retour": 36
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 12,
+            "clauses_residuelles": 12,
+            "sommets": 12,
+            "arcs_construits": 24,
+            "visites_aller": 24,
+            "visites_retour": 24
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 30,
+            "clauses_residuelles": 18,
+            "sommets": 18,
+            "arcs_construits": 36,
+            "visites_aller": 36,
+            "visites_retour": 36
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 12,
+            "clauses_residuelles": 12,
+            "sommets": 12,
+            "arcs_construits": 24,
+            "visites_aller": 24,
+            "visites_retour": 24
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d1",
+      "r": 4,
+      "d": 1,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sha256_dimacs": "39a57002c30a5d20f6f0a3fecc3e86b1feb963a7c1086271a4036ac2a9d92e98",
+      "octets": 446,
+      "occurrences": 40,
+      "litteraux": 112,
+      "coeurs": 4,
+      "blocs_residuels": 4,
+      "equations_interface": 4,
+      "clauses_interface": 8,
+      "aretes": 8,
+      "circuits": 1,
+      "visites_aretes_circuits": 8,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        8
+      ],
+      "mots_distincts": 256,
+      "oui": 128,
+      "non": 128,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+        "interfaces": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+        "compile": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 40,
+            "clauses_residuelles": 24,
+            "sommets": 24,
+            "arcs_construits": 48,
+            "visites_aller": 48,
+            "visites_retour": 48
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 16,
+            "clauses_residuelles": 16,
+            "sommets": 16,
+            "arcs_construits": 32,
+            "visites_aller": 32,
+            "visites_retour": 32
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 40,
+            "clauses_residuelles": 24,
+            "sommets": 24,
+            "arcs_construits": 48,
+            "visites_aller": 48,
+            "visites_retour": 48
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 16,
+            "clauses_residuelles": 16,
+            "sommets": 16,
+            "arcs_construits": 32,
+            "visites_aller": 32,
+            "visites_retour": 32
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d1",
+      "r": 4,
+      "d": 1,
+      "graine": 44017,
+      "ports": [
+        -1,
+        16,
+        -12,
+        -3,
+        10,
+        11,
+        -18,
+        -13
+      ],
+      "sha256_dimacs": "e650dfac50b9bfedc5f72a6f909fc37c20894340a0565fda15fd9d9a3df39f0b",
+      "octets": 426,
+      "occurrences": 40,
+      "litteraux": 112,
+      "coeurs": 4,
+      "blocs_residuels": 4,
+      "equations_interface": 4,
+      "clauses_interface": 8,
+      "aretes": 8,
+      "circuits": 1,
+      "visites_aretes_circuits": 8,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        8
+      ],
+      "mots_distincts": 256,
+      "oui": 128,
+      "non": 128,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+        "interfaces": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+        "compile": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 40,
+            "clauses_residuelles": 24,
+            "sommets": 24,
+            "arcs_construits": 48,
+            "visites_aller": 48,
+            "visites_retour": 48
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 16,
+            "clauses_residuelles": 16,
+            "sommets": 16,
+            "arcs_construits": 32,
+            "visites_aller": 32,
+            "visites_retour": 32
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 40,
+            "clauses_residuelles": 24,
+            "sommets": 24,
+            "arcs_construits": 48,
+            "visites_aller": 48,
+            "visites_retour": 48
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 16,
+            "clauses_residuelles": 16,
+            "sommets": 16,
+            "arcs_construits": 32,
+            "visites_aller": 32,
+            "visites_retour": 32
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d1",
+      "r": 6,
+      "d": 1,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256_dimacs": "2e20ad242545146863d6c0c34231f416467b746e2b6748a1707b215bdc244179",
+      "octets": 684,
+      "occurrences": 60,
+      "litteraux": 168,
+      "coeurs": 6,
+      "blocs_residuels": 6,
+      "equations_interface": 6,
+      "clauses_interface": 12,
+      "aretes": 12,
+      "circuits": 1,
+      "visites_aretes_circuits": 12,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        12
+      ],
+      "mots_distincts": 4096,
+      "oui": 2048,
+      "non": 2048,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+        "interfaces": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+        "compile": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 60,
+            "clauses_residuelles": 36,
+            "sommets": 36,
+            "arcs_construits": 72,
+            "visites_aller": 72,
+            "visites_retour": 72
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 24,
+            "clauses_residuelles": 24,
+            "sommets": 24,
+            "arcs_construits": 48,
+            "visites_aller": 48,
+            "visites_retour": 48
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 60,
+            "clauses_residuelles": 36,
+            "sommets": 36,
+            "arcs_construits": 72,
+            "visites_aller": 72,
+            "visites_retour": 72
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 24,
+            "clauses_residuelles": 24,
+            "sommets": 24,
+            "arcs_construits": 48,
+            "visites_aller": 48,
+            "visites_retour": 48
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d1",
+      "r": 6,
+      "d": 1,
+      "graine": 44017,
+      "ports": [
+        11,
+        -8,
+        -19,
+        -23,
+        -1,
+        9,
+        -20,
+        -26,
+        28,
+        15,
+        30,
+        -24
+      ],
+      "sha256_dimacs": "0f8b824c9ed31cd85ab151a581f0a4cc37fc4a8b34d126ad2634561765ded6b4",
+      "octets": 668,
+      "occurrences": 60,
+      "litteraux": 168,
+      "coeurs": 6,
+      "blocs_residuels": 6,
+      "equations_interface": 6,
+      "clauses_interface": 12,
+      "aretes": 12,
+      "circuits": 1,
+      "visites_aretes_circuits": 12,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        12
+      ],
+      "mots_distincts": 4096,
+      "oui": 2048,
+      "non": 2048,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+        "interfaces": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+        "compile": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 60,
+            "clauses_residuelles": 36,
+            "sommets": 36,
+            "arcs_construits": 72,
+            "visites_aller": 72,
+            "visites_retour": 72
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 24,
+            "clauses_residuelles": 24,
+            "sommets": 24,
+            "arcs_construits": 48,
+            "visites_aller": 48,
+            "visites_retour": 48
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 60,
+            "clauses_residuelles": 36,
+            "sommets": 36,
+            "arcs_construits": 72,
+            "visites_aller": 72,
+            "visites_retour": 72
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 24,
+            "clauses_residuelles": 24,
+            "sommets": 24,
+            "arcs_construits": 48,
+            "visites_aller": 48,
+            "visites_retour": 48
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d7",
+      "r": 3,
+      "d": 7,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256_dimacs": "f1875de7aa68fc983b0f6aa97e3f98475b131bac9a9b0babd44b242de7eaaa96",
+      "octets": 2303,
+      "occurrences": 210,
+      "litteraux": 588,
+      "coeurs": 21,
+      "blocs_residuels": 21,
+      "equations_interface": 21,
+      "clauses_interface": 42,
+      "aretes": 42,
+      "circuits": 1,
+      "visites_aretes_circuits": 42,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        6
+      ],
+      "mots_distincts": 64,
+      "oui": 32,
+      "non": 32,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+        "interfaces": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+        "compile": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 210,
+            "clauses_residuelles": 126,
+            "sommets": 126,
+            "arcs_construits": 252,
+            "visites_aller": 252,
+            "visites_retour": 252
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 84,
+            "clauses_residuelles": 84,
+            "sommets": 84,
+            "arcs_construits": 168,
+            "visites_aller": 168,
+            "visites_retour": 168
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 210,
+            "clauses_residuelles": 126,
+            "sommets": 126,
+            "arcs_construits": 252,
+            "visites_aller": 252,
+            "visites_retour": 252
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 84,
+            "clauses_residuelles": 84,
+            "sommets": 84,
+            "arcs_construits": 168,
+            "visites_aller": 168,
+            "visites_retour": 168
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d7",
+      "r": 3,
+      "d": 7,
+      "graine": 44017,
+      "ports": [
+        30,
+        -43,
+        64,
+        -62,
+        -10,
+        11
+      ],
+      "sha256_dimacs": "e41dd1fdf038e57df8e785917dfa4252e99f3c6efc3216d94512cb3c84df4f8b",
+      "octets": 2429,
+      "occurrences": 210,
+      "litteraux": 588,
+      "coeurs": 21,
+      "blocs_residuels": 21,
+      "equations_interface": 21,
+      "clauses_interface": 42,
+      "aretes": 42,
+      "circuits": 1,
+      "visites_aretes_circuits": 42,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        6
+      ],
+      "mots_distincts": 64,
+      "oui": 32,
+      "non": 32,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+        "interfaces": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+        "compile": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 210,
+            "clauses_residuelles": 126,
+            "sommets": 126,
+            "arcs_construits": 252,
+            "visites_aller": 252,
+            "visites_retour": 252
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 84,
+            "clauses_residuelles": 84,
+            "sommets": 84,
+            "arcs_construits": 168,
+            "visites_aller": 168,
+            "visites_retour": 168
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 210,
+            "clauses_residuelles": 126,
+            "sommets": 126,
+            "arcs_construits": 252,
+            "visites_aller": 252,
+            "visites_retour": 252
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 84,
+            "clauses_residuelles": 84,
+            "sommets": 84,
+            "arcs_construits": 168,
+            "visites_aller": 168,
+            "visites_retour": 168
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d9",
+      "r": 4,
+      "d": 9,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sha256_dimacs": "3f5c7f688841ce7777e89d521a7837ff7e8a47b21580ed930f3e032666b324ac",
+      "octets": 4082,
+      "occurrences": 360,
+      "litteraux": 1008,
+      "coeurs": 36,
+      "blocs_residuels": 36,
+      "equations_interface": 36,
+      "clauses_interface": 72,
+      "aretes": 72,
+      "circuits": 1,
+      "visites_aretes_circuits": 72,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        8
+      ],
+      "mots_distincts": 256,
+      "oui": 128,
+      "non": 128,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+        "interfaces": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+        "compile": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 360,
+            "clauses_residuelles": 216,
+            "sommets": 216,
+            "arcs_construits": 432,
+            "visites_aller": 432,
+            "visites_retour": 432
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 144,
+            "clauses_residuelles": 144,
+            "sommets": 144,
+            "arcs_construits": 288,
+            "visites_aller": 288,
+            "visites_retour": 288
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 360,
+            "clauses_residuelles": 216,
+            "sommets": 216,
+            "arcs_construits": 432,
+            "visites_aller": 432,
+            "visites_retour": 432
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 144,
+            "clauses_residuelles": 144,
+            "sommets": 144,
+            "arcs_construits": 288,
+            "visites_aller": 288,
+            "visites_retour": 288
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d9",
+      "r": 4,
+      "d": 9,
+      "graine": 44017,
+      "ports": [
+        111,
+        26,
+        -36,
+        -38,
+        -68,
+        57,
+        2,
+        -81
+      ],
+      "sha256_dimacs": "b56d2769d2e6892cfeb9a9db1496c8605720818e0ddcba2f7f9a7b674ca279dd",
+      "octets": 4308,
+      "occurrences": 360,
+      "litteraux": 1008,
+      "coeurs": 36,
+      "blocs_residuels": 36,
+      "equations_interface": 36,
+      "clauses_interface": 72,
+      "aretes": 72,
+      "circuits": 1,
+      "visites_aretes_circuits": 72,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        8
+      ],
+      "mots_distincts": 256,
+      "oui": 128,
+      "non": 128,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+        "interfaces": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+        "compile": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 360,
+            "clauses_residuelles": 216,
+            "sommets": 216,
+            "arcs_construits": 432,
+            "visites_aller": 432,
+            "visites_retour": 432
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 144,
+            "clauses_residuelles": 144,
+            "sommets": 144,
+            "arcs_construits": 288,
+            "visites_aller": 288,
+            "visites_retour": 288
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 360,
+            "clauses_residuelles": 216,
+            "sommets": 216,
+            "arcs_construits": 432,
+            "visites_aller": 432,
+            "visites_retour": 432
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 144,
+            "clauses_residuelles": 144,
+            "sommets": 144,
+            "arcs_construits": 288,
+            "visites_aller": 288,
+            "visites_retour": 288
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d13",
+      "r": 6,
+      "d": 13,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256_dimacs": "40ab4742e42bf5d2a8cf7dad6028ebefd5a5696136a6ff498f855547f2f8c57a",
+      "octets": 9730,
+      "occurrences": 780,
+      "litteraux": 2184,
+      "coeurs": 78,
+      "blocs_residuels": 78,
+      "equations_interface": 78,
+      "clauses_interface": 156,
+      "aretes": 156,
+      "circuits": 1,
+      "visites_aretes_circuits": 156,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        12
+      ],
+      "mots_distincts": 4096,
+      "oui": 2048,
+      "non": 2048,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+        "interfaces": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+        "compile": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 780,
+            "clauses_residuelles": 468,
+            "sommets": 468,
+            "arcs_construits": 936,
+            "visites_aller": 936,
+            "visites_retour": 936
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 312,
+            "clauses_residuelles": 312,
+            "sommets": 312,
+            "arcs_construits": 624,
+            "visites_aller": 624,
+            "visites_retour": 624
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 780,
+            "clauses_residuelles": 468,
+            "sommets": 468,
+            "arcs_construits": 936,
+            "visites_aller": 936,
+            "visites_retour": 936
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 312,
+            "clauses_residuelles": 312,
+            "sommets": 312,
+            "arcs_construits": 624,
+            "visites_aller": 624,
+            "visites_retour": 624
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d13",
+      "r": 6,
+      "d": 13,
+      "graine": 44017,
+      "ports": [
+        167,
+        111,
+        -22,
+        106,
+        231,
+        1,
+        -105,
+        -83,
+        -131,
+        118,
+        -29,
+        -51
+      ],
+      "sha256_dimacs": "1923da069818f57aaac70c75482622b25f5da88e18aad9d1f3c53fcf80bb70ed",
+      "octets": 10416,
+      "occurrences": 780,
+      "litteraux": 2184,
+      "coeurs": 78,
+      "blocs_residuels": 78,
+      "equations_interface": 78,
+      "clauses_interface": 156,
+      "aretes": 156,
+      "circuits": 1,
+      "visites_aretes_circuits": 156,
+      "clauses_publiques_compilees": 0,
+      "longueurs_tests_compiles": [
+        12
+      ],
+      "mots_distincts": 4096,
+      "oui": 2048,
+      "non": 2048,
+      "mot_oui": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mot_non": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256_verdicts": {
+        "direct": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+        "interfaces": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+        "compile": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9"
+      },
+      "compteurs_2sat": {
+        "oui": {
+          "direct": {
+            "oui": true,
+            "occurrences_lues": 780,
+            "clauses_residuelles": 468,
+            "sommets": 468,
+            "arcs_construits": 936,
+            "visites_aller": 936,
+            "visites_retour": 936
+          },
+          "interfaces": {
+            "oui": true,
+            "occurrences_lues": 312,
+            "clauses_residuelles": 312,
+            "sommets": 312,
+            "arcs_construits": 624,
+            "visites_aller": 624,
+            "visites_retour": 624
+          }
+        },
+        "non": {
+          "direct": {
+            "oui": false,
+            "occurrences_lues": 780,
+            "clauses_residuelles": 468,
+            "sommets": 468,
+            "arcs_construits": 936,
+            "visites_aller": 936,
+            "visites_retour": 936
+          },
+          "interfaces": {
+            "oui": false,
+            "occurrences_lues": 312,
+            "clauses_residuelles": 312,
+            "sommets": 312,
+            "arcs_construits": 624,
+            "visites_aller": 624,
+            "visites_retour": 624
+          }
+        }
+      }
+    }
+  ]
+}

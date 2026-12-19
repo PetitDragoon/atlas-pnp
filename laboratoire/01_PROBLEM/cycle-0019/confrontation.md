@@ -1,0 +1,4 @@
+# Confrontation des trois enveloppes
+A, B et C démontrent l’exactitude par écrasement au bord fixé et bornent le nombre de retraits. A propose un cycle ancré au bord qui interdit toute autarcie privée. B étudie un codage fonctionnel avec garde et suggère un branchement. C identifie un cycle d’implications qui force la taille de toute autarcie et propose un test par composantes. Les trois explorations proviennent de contextes distincts de la même famille de modèles.
+
+La direction retient deux mécanismes à comparer au même nœud. Le premier cherche un ou deux privés. Le second étend la recherche à un domaine obtenu à partir de paires de littéraux répétées dans les ternaires et vérifié par 2-SAT. On comparera la répétition d’un cycle commun à plusieurs clauses et la dispersion de ses arcs entre plusieurs cycles. Les ajouts binaires impliqués servent de contrôle d’une autre cause d’échec. [Règle de sélection](regle.md)

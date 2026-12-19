@@ -1,0 +1,12 @@
+ee1d98079278709671e447e1dd9df790d403257a4b143c59446abab5a536e29f  ../A/sorties/Q4_p2_n4_N8_temoin6.json
+pieces/A_Q4_p2_n4_N8_temoin6.txt : support 1663, n=4 N=8 p=2 Dp=6
+{"fichier": "pieces/A_Q4_p2_n4_N8_temoin6.txt", "n": 4, "N": 8, "p": 2, "Dp": 6, "support": 1663, "L(1)": 1, "deg_support_ok": true, "couples_controles": 3335, "echecs": 0, "exemple_echec": null, "secondes": 0.0, "verdict": "VERIFIE"}
+627a2c256c397eccbe2e60801ecc4d17d16044e4064eaea56688d6c872f97c3e  ../A/sorties/Q4_p3_n5_N10_temoin6.json
+pieces/A_Q4_p3_n5_N10_temoin6.txt : support 6676, n=5 N=10 p=3 Dp=6
+{"fichier": "pieces/A_Q4_p3_n5_N10_temoin6.txt", "n": 5, "N": 10, "p": 3, "Dp": 6, "support": 6676, "L(1)": 1, "deg_support_ok": true, "couples_controles": 11700, "echecs": 0, "exemple_echec": null, "secondes": 0.0, "verdict": "VERIFIE"}
+bd3c65f0c6ef7e451dcafe1cf82b368ece94f09041861477792d5a9e0953d048  ../A/sorties/Q4_p2_n4_N8_cert8.json
+pieces/A_Q4_p2_n4_N8_cert8.txt : 1653 termes, n=4 N=8 p=2 D=8
+{"fichier": "pieces/A_Q4_p2_n4_N8_cert8.txt", "n": 4, "N": 8, "p": 2, "D": 8, "termes": 1653, "termes_non_nuls": 1653, "deg_max_gf": 8, "monomes_produits": 3525, "monomes_en_defaut": 0, "constante": 1, "debordement": 0, "verdict": "VERIFIE"}
+c084c73558621cb5af6b0d74a597718edb5ade8a20087492f7b571c673fbd435  ../A/sorties/Q4_p3_n5_N10_cert8.json
+pieces/A_Q4_p3_n5_N10_cert8.txt : 10211 termes, n=5 N=10 p=3 D=8
+{"fichier": "pieces/A_Q4_p3_n5_N10_cert8.txt", "n": 5, "N": 10, "p": 3, "D": 8, "termes": 10211, "termes_non_nuls": 10211, "deg_max_gf": 8, "monomes_produits": 26411, "monomes_en_defaut": 0, "constante": 1, "debordement": 0, "verdict": "VERIFIE"}

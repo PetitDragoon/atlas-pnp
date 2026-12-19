@@ -1,0 +1,7 @@
+|B'| = 36 ; non-voisins par sommet : [15]
+F_2, k=9 : meilleurs nombres de violations [18, 22, 18] (iterations [3000, 3000, 3000])
+F_3, k=9 : meilleurs nombres de violations [33, 33, 32] (iterations [3000, 3000, 3000])
+F_2, k=8 : meilleurs nombres de violations [22, 19, 17, 18] (iterations [6000, 6000, 6000, 6000])
+F_3, k=8 : meilleurs nombres de violations [31, 31, 30, 31] (iterations [6000, 6000, 6000, 6000])
+F_5, k=8 : meilleurs nombres de violations [36, 36, 36] (iterations [4000, 4000, 4000])
+F_7, k=8 : meilleurs nombres de violations [36, 36] (iterations [3000, 3000])

@@ -1,0 +1,6 @@
+G_{4,3} p=5 d=6 refutation=non lignes=1283959 colonnes=1330915 rang=901353 groupe=36 reductions=66375122 temps=70.2s
+           333660160  maximum resident set size
+G_{4,3} p=7 d=6 refutation=non lignes=1283959 colonnes=1330915 rang=901353 groupe=36 reductions=67369869 temps=73.9s
+           295092224  maximum resident set size
+G_{4,3} p=3 d=6 TEMPS lignes=10485760 colonnes=11374063 rang=7605026
+          1249542144  maximum resident set size

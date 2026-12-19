@@ -1,0 +1,21 @@
+146 lignes ; énoncés numérotés couverts 0/0
+ligne 8 (unit propagation) : code MSC 68T15 inexistant, remplacé par ?
+ligne 24 ([borne du temps de CDCL par la longueur de résolution]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 25 ([simulation polynomiale de la résolution par CDCL]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 26 ([recherche de preuves de petite largeur]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 27 ([borne sur la taille de la base de clauses de CDCL]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 113 (practical algebraic calculus (PAC)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 132 ([conversion différée des contraintes en clauses]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 133 ([conversion préalable de la formule en clauses]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 135 (Conflict-Driven Pseudo-Boolean Solving) : code MSC 68T15 inexistant, remplacé par ?
+ligne 136 (slack (7.38)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 137 (conflicting (7.39)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 138 (propagates (7.40)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 139 ([invariant de conflit sur la trace restante]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 140 (asserting) : code MSC 68T15 inexistant, remplacé par ?
+ligne 141 ([instance des deux majorités incompatibles] (7.41a)–(7.41b)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 143 (Chai-Kuehlmann reason reduction (Figure 7.16)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 144 (Pseudo-Boolean conflict analysis (Figure 7.17)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 145 ([sous-additivité de la marge] (7.46)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 146 ([effet de l’affaiblissement et de la saturation sur la marge]) : code MSC 68T15 inexistant, remplacé par ?
+ligne 147 ([coût de l’analyse de conflit clausale]) : code MSC 68T15 inexistant, remplacé par ?

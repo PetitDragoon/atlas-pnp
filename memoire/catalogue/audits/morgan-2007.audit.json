@@ -1,0 +1,241 @@
+{
+ "source": "Morgan 2007",
+ "fichier": "bibliotheque/08-geometrie-et-topologie/Ricci-pdf.pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "[encadrement du gradient de la fonction de Busemann]",
+   "Page": "72",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 72, preuve du théorème de décomposition : B_+ est coincée entre deux fonctions lisses construites sur les rayons asymptotes, de même valeur et même gradient unitaire en x, d'où |grad B_+| = 1 et une submersion riemannienne sur R. Conforme."
+  },
+  {
+   "Outil": "[borne du minimum de la longueur réduite]",
+   "Page": "29",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 29 (introduction) : pour une kappa-solution et tout t < 0, le minimum de la longueur réduite l_{(x,0)}(., t) est au plus 3/2. Conforme."
+  },
+  {
+   "Outil": "Definition 4.4",
+   "Page": "108",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 108, définition 4.4 : un champ lisse sur un voisinage ouvert d'un convexe fermé Z le préserve si psi(z) appartient au cône tangent T_zZ pour tout z de Z. Conforme."
+  },
+  {
+   "Outil": "[volume réduit d’une tranche entière]",
+   "Page": "207",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 207 : volume réduit égal à l'intégrale sur M de tau^{-n/2} exp(-l_x(q,tau)) dq pour 0 < tau < T, l_x étant défini sur tout M x (0,T). Conforme ; la finitude dans le cas non compact est l'objet de la proposition suivante."
+  },
+  {
+   "Outil": "[métrique riemannienne d’espace-temps]",
+   "Page": "176",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 176, proposition 6.56 : métrique G-chapeau somme orthogonale de G sur HTM et de dt^2 sur la droite engendrée par chi. Conforme."
+  },
+  {
+   "Outil": "partition of unity",
+   "Page": "205",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 205 : phi décomposée par partition de l'unité en phi_i portées par des B'_{(q_i,t)} ; les inégalités étant linéaires en phi, il suffit de les prouver pour chaque phi_i. Conforme."
+  },
+  {
+   "Outil": "Proposition 1.15",
+   "Page": "53",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 53, proposition 1.15 et corollaire 1.16 : l'opérateur de courbure du cône a un bloc s^2(Rm_g - Lambda^2 g) sur les bivecteurs de N et s'annule sur la partie radiale. Conforme."
+  },
+  {
+   "Outil": "[contrôle de la métrique interpolée par le cylindre]",
+   "Page": "382",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 382 : h = alpha R(x_0) rho*g + (1-alpha) eta g_0 est à K'delta de la métrique produit en topologie C^{[1/(K'delta)]}, K' dépendant de la norme de alpha, et les calculs précédents valent avec l'erreur K'delta. Conforme."
+  },
+  {
+   "Outil": "[cylindre rond rétrécissant]",
+   "Page": "249",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 249 : S^2 de courbure de Gauss 1/2 au temps -1 fois R, g(t) = |t| h_{-1} + ds^2, f = s^2/(4|t|) vérifie l'équation de soliton rétrécissant. Conforme."
+  },
+  {
+   "Outil": "[comparaison intégrale entre deux cols]",
+   "Page": "75",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 75, (2.2) : intégrale de <grad B, grad psi> égale à (alpha_2/R(x_2) - alpha_1/R(x_1)) fois l'aire de S^2 ronde de courbure scalaire 1, alpha_i tendant vers 1 ; positive ou nulle par la proposition 2.3, d'où R(x_2) au plus 2R(x_1). Conforme."
+  },
+  {
+   "Outil": "[noyau d’une forme symétrique positive ou nulle]",
+   "Page": "57",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 57 : pour une forme bilinéaire symétrique de forme quadratique positive, B(Y,Y) = 0 si et seulement si B(Y,.) = 0 (argument usuel). Conforme."
+  },
+  {
+   "Outil": "[min-max par disques de remplissage]",
+   "Page": "459",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 459 (historique de l'approche) : classe non triviale de pi_3 représentée dans pi_2 de l'espace des lacets, W(gamma) défini par min-max des aires de disques minimaux, inégalité sur le quotient de différences à droite préservée par la chirurgie, d'où W négatif en temps fini. Conforme."
+  },
+  {
+   "Outil": "[estimations du gradient et de la hessienne de la fonction conforme]",
+   "Page": "377",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Pages 377-378 : |grad f|_h = (q/s^2) f (1+O(delta)) ; f_00 égale la dérivée seconde axiale plus (q/s^2) f O(delta), et f_{i0}, f_{ij} sont en (q/s^2) f O(delta) (p. 378, voisine). Conforme ; le champ MSC contient « ? »."
+  },
+  {
+   "Outil": "Claim 10.3",
+   "Page": "291",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 291, assertion 10.3 : il existe une géodésique de X_n entre z_n et y_n, minimisante parmi les chemins de X_n ; les trois types de X_n (tube, tube à une calotte, tube à deux calottes) sont listés p. 290, voisine. Conforme."
+  },
+  {
+   "Outil": "Lemma 10.22",
+   "Page": "302",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 302, lemme 10.22 : pour trois rayons minimisants vers l'extrémité E, theta(gamma,mu) + theta(mu,nu) au moins égal à theta(gamma,nu). Conforme."
+  },
+  {
+   "Outil": "Claim 19.22",
+   "Page": "495",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 495, assertion 19.22 : pour 0 < lambda < 1, la rampe a une longueur au plus lambda plus la longueur de Gamma(c), et une courbure totale au plus n pi. Conforme."
+  },
+  {
+   "Outil": "Claim 19.67",
+   "Page": "537",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 537, assertion 19.67 : |<nabla_Z Y, Z>| au plus (|f_z|(|nabla_Z Y| + 2 delta |Y|) + delta |Z|^2 |Y|)(1+delta), avec Y = (0, phi). Conforme."
+  },
+  {
+   "Outil": "[estimation du quotient de la courbure par la composante circulaire]",
+   "Page": "490",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 490 : d/dt(k/u) au plus (k/u)'' + (2u'/u)(k/u)' + C' k/u, C' dépendant d'une borne de courbure sectionnelle ; principe du maximum : croissance au plus exponentielle. Conforme."
+  },
+  {
+   "Outil": "Proposition 3.21",
+   "Page": "88",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 88, proposition 3.21 : d/dt d_t(x_0,x_1) au moins -2(n-1)((2/3)K r_0 + 1/r_0) sous d_{t_0} au moins 2r_0 et Ric au plus (n-1)K sur les deux boules ; p. 89 (voisine) : lecture par la liminf des quotients différentiels à droite. Conforme."
+  },
+  {
+   "Outil": "Corollary A.6",
+   "Page": "542",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 542, corollaire A.6 : pour epsilon petit, une géodésique la plus courte dans un epsilon-col de longueur supérieure à R(x)^{-1/2} epsilon^{-1}/100 traverse chaque 2-sphère au plus une fois. Conforme."
+  }
+ ],
+ "compte": {
+  "juste": 20,
+  "imprécise": 0,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

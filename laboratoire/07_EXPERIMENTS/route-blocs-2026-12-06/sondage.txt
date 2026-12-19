@@ -1,0 +1,12 @@
+majorite(3) preserve OR3 : (False, ((0, 0, 1), (0, 1, 0), (1, 0, 0)))
+seuil 2 sur 4 preserve OR3 : True
+seuil 2 sur 4 est une quasi-unanimite : True
+projections binaires de OR3 pleines : True
+000 accepte par les trois projections binaires : True
+sous-espaces affines de F_2^4 : 307
+solutions : 9
+rang <= 1 : 0 décompositions 
+rang <= 2 : 0 décompositions 
+rang <= 3 : 0 décompositions 
+exactement-un-sur-trois = XOR3 et trois clauses binaires : True
+OR3 definie par conjonction et projection a partir de exactement-un-sur-trois et de la negation : True

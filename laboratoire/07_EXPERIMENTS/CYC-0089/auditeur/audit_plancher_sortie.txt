@@ -1,0 +1,40 @@
+P. Constantes de la chaîne du plancher
+  (P1) p_H >= 0.495, s >= 0.249975
+  (P3) R/Q < 0.0066717529, Q > 149.88565
+  (P5) alpha_1 < 0.0134783 ; coefficient 1.0069323 <= 1,007 ; ln(log2 100/8) = -0.1857490
+  (P6) 1,007*44/Q <= 0.2956120 ; somme 0.481362 <= 0,4814
+  (P7) 8/(1,1077 ln 2) = 10.419392 ; 3 sqrt(10,419) = 9.683543
+  (P8) 1/(67,3 ln 50) = 0.003798 <= 0,0038
+  (P9) 9,6797/ln 2 = 13.96486 >= 13,95
+S. Seuil explicite et epsilon_0
+  h(24) = 0.48207 ; h' > 0 pour lambda > 9.4134
+  min h sur [24, 4000] (pas 1/2) = 0.48207
+  lambda=16: eps0 = 1.7023e-01, lambda^2/(4 sqrt l) = 2.5000e-01, eps0/(lambda^2/sqrt l) = 0.1702
+  lambda=20: eps0 = 8.3601e-02, lambda^2/(4 sqrt l) = 9.7656e-02, eps0/(lambda^2/sqrt l) = 0.2140
+  lambda=24: eps0 = 3.6928e-02, lambda^2/(4 sqrt l) = 3.5156e-02, eps0/(lambda^2/sqrt l) = 0.2626
+  lambda=26: eps0 = 2.3741e-02, lambda^2/(4 sqrt l) = 2.0630e-02, eps0/(lambda^2/sqrt l) = 0.2877
+  lambda=27: eps0 = 1.8898e-02, lambda^2/(4 sqrt l) = 1.5731e-02, eps0/(lambda^2/sqrt l) = 0.3003
+  lambda=30: eps0 = 9.2873e-03, lambda^2/(4 sqrt l) = 6.8665e-03, eps0/(lambda^2/sqrt l) = 0.3381
+  lambda=40: eps0 = 6.9965e-04, lambda^2/(4 sqrt l) = 3.8147e-04, eps0/(lambda^2/sqrt l) = 0.4585
+  lambda=60: eps0 = 2.1973e-06, lambda^2/(4 sqrt l) = 8.3819e-07, eps0/(lambda^2/sqrt l) = 0.6554
+  lambda=80: eps0 = 4.6534e-09, lambda^2/(4 sqrt l) = 1.4552e-09, eps0/(lambda^2/sqrt l) = 0.7994
+  lambda=200: eps0 = 3.7581e-26, lambda^2/(4 sqrt l) = 7.8886e-27, eps0/(lambda^2/sqrt l) = 1.1910
+  lambda^2/(4 sqrt l) a lambda = 26,75 : 0.01684 ; limite 13,9 (ln 2)^2/4 = 1.66957
+T. Théorème 15
+  A(16) = 2.634702, B(16) = 0.008795, kappa1 = 7.930489, 2e = 5.43656
+  A et B décroissants sur [16, 56] au pas 1/50 ; asymptote A -> sqrt(8 ln 2) = 2.35482 ; constante asymptotique 3 sqrt(8 ln 2)/2 = 3.53223
+  lambda=16: log2 r=8, Q=2047, R=318, majorant E/n = 1.6614 psi
+  lambda=20: log2 r=10, Q=2.621e+04, R=1259, majorant E/n = 1.9382 psi
+  lambda=30: log2 r=15, Q=1.79e+07, R=3.972e+04, majorant E/n = 2.3478 psi
+  lambda=60: log2 r=30, Q=9.608e+15, R=1.283e+09, majorant E/n = 2.8318 psi
+  lambda=100: log2 r=50, Q=6.338e+27, R=1.337e+15, majorant E/n = 3.0626 psi
+  lambda=300: log2 r=150, Q=3.395e+87, R=1.685e+45, majorant E/n = 3.3394 psi
+  lambda=600: log2 r=300, Q=3.458e+177, R=2.402e+90, majorant E/n = 3.4242 psi
+  1041 valeurs de lambda : contraintes exactes respectées, majorant <= 3.4269 psi <= 3,981 psi
+G. Cohérence du plancher sur une grille (minorant ponctuel, pas une preuve)
+  lambda=16: minimum du minorant = 0.66230 ; plancher min(1/50, eps0) = 0.02000
+  lambda=18: minimum du minorant = 0.45105 ; plancher min(1/50, eps0) = 0.02000
+  lambda=20: minimum du minorant = 0.29611 ; plancher min(1/50, eps0) = 0.02000
+  lambda=24: minimum du minorant = 0.11772 ; plancher min(1/50, eps0) = 0.02000
+  lambda=28: minimum du minorant = 0.04339 ; plancher min(1/50, eps0) = 0.01498
+FIN : tous les contrôles de l'auditeur (plancher) passent

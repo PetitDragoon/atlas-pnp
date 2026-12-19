@@ -1,0 +1,12 @@
+83 lignes ; énoncés numérotés couverts 35/35
+ligne 15 : 10 cellules, écartée
+ligne 46 ([fonction de déformation conforme]) : code MSC 53A30 inexistant, remplacé par ?
+ligne 50 (formula for the curvature of a conformal change of metric (13.1)) : code MSC 53A30 inexistant, remplacé par ?
+ligne 52 ([estimations du gradient et de la hessienne de la fonction conforme]) : code MSC 53A30 inexistant, remplacé par ?
+ligne 53 ([choix du paramètre de décroissance (13.2)]) : code MSC 53A30 inexistant, remplacé par ?
+ligne 54 (Corollary 13.5) : code MSC 53A30 inexistant, remplacé par ?
+ligne 55 ([formule de changement conforme de la courbure scalaire]) : code MSC 53A30 inexistant, remplacé par ?
+ligne 56 (Corollary 13.6) : code MSC 53A30 inexistant, remplacé par ?
+ligne 61 (Lemma 13.9) : code MSC 53A30 inexistant, remplacé par ?
+ligne 63 (Corollary 13.11) : code MSC 53A30 inexistant, remplacé par ?
+ligne 64 (Corollary 13.12) : code MSC 53A30 inexistant, remplacé par ?

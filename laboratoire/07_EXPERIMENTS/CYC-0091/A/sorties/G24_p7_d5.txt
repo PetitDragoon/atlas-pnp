@@ -1,0 +1,11 @@
+G_{2,4} : 26 sommets ; p=7 ; |G_V|=10 |G_C|=6 |H|=60 ; mode=dual ; p ne divise pas |H| : exact
+d=1 : colonnes=7 (niveau d : 6), lignes ajoutées=26, rang=6, réfutation=non  [0.0 s]
+d=2 : colonnes=91 (niveau d : 84), lignes ajoutées=150, rang=51, réfutation=non  [0.0 s]
+d=3 : colonnes=1290 (niveau d : 1199), lignes ajoutées=2016, rang=1066, réfutation=non  [0.0 s]
+d=4 : colonnes=16702 (niveau d : 15412), lignes ajoutées=27577, rang=14161, réfutation=non  [0.0 s]
+d=5 : 339064 équations réparties par support [0.1 s]
+d=5 : colonnes de niveau d=157047 (somme sur 6818 groupes), lignes=339064, rang=165265 (global 15742 + local 149523), réfutation=OUI  [0.6 s]
+
+real	0m0.592s
+user	0m0.467s
+sys	0m0.010s

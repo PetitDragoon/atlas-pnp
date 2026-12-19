@@ -1,0 +1,51 @@
+F_2 : S(F) sur un 4-cycle, degré minimal 3, certificat à 42 termes
+    1 * 1 * A(0, 1, 0)
+    1 * 1 * A(0, 1, 2)
+    1 * 1 * A(1, 2, 1)
+    1 * 1 * A(2, 3, 0)
+    1 * 1 * A(2, 3, 2)
+    1 * 1 * A(3, 0, 1)
+    1 * 1 * S(1,)
+    1 * 1 * S(3,)
+    1 * x0a * S(1,)
+    1 * x0a * S(3,)
+    1 * x1a * A(2, 3, 1)
+    1 * x1a * A(2, 3, 2)
+    1 * x1a * A(3, 0, 1)
+    1 * x1a * A(3, 0, 2)
+    1 * x1a * S(0,)
+    1 * x1b * A(2, 3, 0)
+    1 * x1b * A(3, 0, 0)
+    1 * x1b * S(2,)
+    1 * x1c * S(0,)
+    1 * x2a * S(1,)
+    1 * x2a * S(3,)
+    1 * x3a * A(0, 1, 1)
+    1 * x3a * A(0, 1, 2)
+    1 * x3a * A(1, 2, 1)
+    1 * x3a * A(1, 2, 2)
+    1 * x3a * S(1,)
+    1 * x3b * A(0, 1, 0)
+    1 * x3b * A(1, 2, 0)
+    1 * x3b * S(0,)
+    1 * x3c * S(2,)
+    1 * x0a*x1a * S(3,)
+    1 * x0a*x3a * S(1,)
+    1 * x0b*x1a * S(3,)
+    1 * x0b*x3a * S(1,)
+    1 * x1a*x2a * S(3,)
+    1 * x1a*x2b * S(3,)
+    1 * x1a*x3a * S(2,)
+    1 * x1a*x3c * S(0,)
+    1 * x1a*x3c * S(2,)
+    1 * x1b*x3a * S(2,)
+    1 * x1c*x3a * S(0,)
+    1 * x2c*x3a * S(1,)
+F_2 : W(F) sur un 4-cycle, degré minimal 2, certificat à 26 termes
+F_2 : arête, s(u,v)+s(v,u)-1 au degré 2 ; w(u,v)^2-1 au degré 2
+Q : W(F) sur un 4-cycle, degré minimal 3, certificat à 59 termes
+Q : arête, s(u,v)+s(v,u)-1 au degré 2 ; w(u,v)^2-1 au degré 4
+F_3 : W(F) sur un 4-cycle, degré minimal 2, certificat à 16 termes
+F_3 : arête, s(u,v)+s(v,u)-1 au degré 2 ; w(u,v)^2-1 au degré 4
+F_1000003 : W(F) sur un 4-cycle, degré minimal 3, certificat à 59 termes
+F_1000003 : arête, s(u,v)+s(v,u)-1 au degré 2 ; w(u,v)^2-1 au degré 4

@@ -1,0 +1,126 @@
+sorte	forme citée	clé ou identifiant normalisé	fichiers qui citent
+nom	Aaronson 2004	aaronson 2004	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Aaronson 2010	aaronson 2010	fiches/2026-12-01-resolution-williams-un-algorithme-donne-une-borne.md ; laboratoire/02_LITERATURE/transformations-et-barrieres/2026-12-01-carte.md
+nom	Abrams et Lloyd 1998	abrams 1998	laboratoire/02_LITERATURE/panorama-p-np/marges.md
+nom	Achlioptas et Coja-Oghlan 2008	achlioptas 2008	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Addison-Wesley 2011	addison 2011	laboratoire/03_EXPLORATION/CYC-0085-C.md
+nom	Adleman 1994	adleman 1994	laboratoire/02_LITERATURE/panorama-p-np/marges.md
+nom	Agrawal, Kayal et Saxena 2002	agrawal 2002	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Ajtai 1996	ajtai 1996	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Alaoui et Moore 2019	alaoui 2019	laboratoire/02_LITERATURE/schema-transportable/jets/05-recouvrements.md
+nom	Allender et Das 2014	allender 2014	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Apply 1986	apply 1986	laboratoire/05_PROOFS/DRAFTS/CYC-0004.md
+nom	Arora 1996	arora 1996	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Arora, Barak et Steurer 2010	arora 2010	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Arteche, Khaniki, Pich et Santhanam 2024	arteche 2024	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Arthur 2013	arthur 2013	laboratoire/02_LITERATURE/riemann-travaux-anterieurs.md
+nom	Aspvall, Plass et Tarjan 1979	aspvall 1979	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Atserias, Bulatov et Dawar 2009	atserias 2009	fiches/2026-11-29-les-grilles-de-parites-et-la-forme-logique.md ; laboratoire/02_LITERATURE/schema-transportable/jets/06-indiscernables.md
+nom	Atserias, Fichte et Thurley 2011	atserias 2011	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md ; laboratoire/02_LITERATURE/schema-transportable/jets/06-indiscernables.md
+nom	Atserias, Buss et Müller 2023	atserias 2023	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Austrin, Guruswami et Håstad 2017	austrin 2017	laboratoire/02_LITERATURE/schema-transportable/jets/08-point-d-appui.md
+nom	Austrin et Risse 2023	austrin 2023	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Babai 2015	babai 2015	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Backurs et Indyk 2015	backurs 2015	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Barahona 1982	barahona 1982	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Barak, Hopkins, Kelner, Kothari, Moitra et Potechin 2016	barak 2016	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Barrington 1986	barrington 1986	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Basu et Isik 2016	basu 2016	laboratoire/02_LITERATURE/panorama-p-np/variantes.md
+nom	Bateman et Katz 2012	bateman 2012	fiches/2026-11-29-resolution-cap-set-par-le-rang.md
+nom	Baur–Strassen 1983	baur 1983	laboratoire/02_LITERATURE/CYC-0081-sources.md ; laboratoire/02_LITERATURE/schema-transportable/jets/07-partie-multilineaire.md
+nom	Beame, Kautz et Sabharwal 2004	beame 2004	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Behrend, Chowla–Selberg 1949	behrend 1949	laboratoire/02_LITERATURE/acces-aux-travaux.md
+nom	Bellantoni et Cook 1992	bellantoni 1992	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Bennett et Gill 1981	bennett 1981	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Bennett, Bernstein, Brassard et Vazirani 1997	bennett 1997	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Berkowitz 1982	berkowitz 1982	fiches/2026-11-29-quatre-pistes-de-transformation-etat-de-l-art.md
+nom	Berman et Hartmanis 1977	berman 1977	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Berndt–Evans 1981	berndt 1981	laboratoire/02_LITERATURE/acces-aux-travaux.md
+nom	Bertini 1882	bertini 1882	laboratoire/02_LITERATURE/acces-aux-travaux.md ; laboratoire/02_LITERATURE/riemann-travaux-anterieurs.md
+nom	Björklund 2010	bjorklund 2010	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Bogdanov et Trevisan 2000	bogdanov 2000	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Boppana 1997	boppana 1997	laboratoire/02_LITERATURE/schema-transportable/jets/03-somme-signee.md
+nom	Bourbaki 1948	bourbaki 1948	laboratoire/02_LITERATURE/acces-aux-travaux.md
+nom	Bourbaki 1972	bourbaki 1972	laboratoire/02_LITERATURE/acces-aux-travaux.md
+nom	Bourbaki 1973	bourbaki 1973	laboratoire/02_LITERATURE/acces-aux-travaux.md
+nom	Bourbaki 1994	bourbaki 1994	laboratoire/02_LITERATURE/acces-aux-travaux.md
+nom	Bourke, Tewari, Vinodchandran 2009	bourke 2009	laboratoire/02_LITERATURE/schema-transportable/jets/09-temoin-oracle.md
+nom	Braich 2002	braich 2002	laboratoire/02_LITERATURE/panorama-p-np/marges.md
+nom	Brakensiek 2026	brakensiek 2026	fiches/2026-11-29-problemes-a-promesse-booleens-etat-de-l-art.md
+nom	Braunstein, Mézard et Zecchina 2002	braunstein 2002	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Bringmann 2016	bringmann 2016	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Bryant 1986	bryant 1986	laboratoire/05_PROOFS/CRITICISM/CYC-0004-audit.md
+nom	Budapest 1953	budapest 1953	laboratoire/02_LITERATURE/acces-aux-travaux.md
+nom	Buhrman, Fortnow et Santhanam 2009	buhrman 2009	laboratoire/02_LITERATURE/schema-transportable/jets/04-toute-longueur.md ; laboratoire/05_PROOFS/CRITICISM/CYC-0067-audit.md
+nom	Bürgisser, Ikenmeyer et Panova 2016	burgisser 2016	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Buss, Grigoriev, Impagliazzo, Pitassi 2001	buss 2001	laboratoire/02_LITERATURE/schema-transportable/jets/06-indiscernables.md
+nom	Cai, Fu et Xia 2018	cai 2018	fiches/2026-11-29-quatre-pistes-de-transformation-etat-de-l-art.md
+nom	Cassels et Fröhlich 1967	cassels 1967	laboratoire/02_LITERATURE/schema-transportable/jets/00-catalogue-preuves-transportables.md
+nom	Cheraghchi, Kabanets, Lu, Myrisiotis 2019	cheraghchi 2019	laboratoire/02_LITERATURE/schema-transportable/jets/02-seuil-magnification.md
+nom	Combinatorica 1988	combinatorica 1988	laboratoire/02_LITERATURE/transformations-et-barrieres/2026-12-01-carte.md
+nom	Combinatorica 1990	combinatorica 1990	fiches/2026-11-29-le-degre-du-certificat-croit-avec-le-cercle.md
+nom	Combinatorica 1992	combinatorica 1992	laboratoire/02_LITERATURE/CYC-0080-sources.md
+nom	Combinatorica 1996	combinatorica 1996	fiches/2026-11-29-le-degre-du-certificat-croit-avec-le-cercle.md
+nom	Computing 2021	computing 2021	laboratoire/02_LITERATURE/PAPERS_INDEX.md
+nom	Cook et Reckhow 1979	cook 1979	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Corroboration 2017	corroboration 2017	laboratoire/02_LITERATURE/panorama-p-np/repertoire-des-annonces.md
+nom	Corvallis 1977	corvallis 1977	laboratoire/02_LITERATURE/acces-aux-travaux.md
+nom	Crawford et Auton 1993	crawford 1993	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Czerwinski 2023	czerwinski 2023	laboratoire/02_LITERATURE/panorama-p-np/marges.md
+nom	Darwiche et Marquis 2002	darwiche 2002	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Davis et Putnam 1960	davis 1960	laboratoire/05_PROOFS/DRAFTS/CYC-0004.md
+nom	Davis, Logemann et Loveland 1962	davis 1962	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Dawar–Richerby 2007	dawar 2007	laboratoire/03_EXPLORATION/TEAM_C/CYC-0080.md
+nom	Dechter 1999	dechter 1999	fiches/2026-11-28-deux-voisins-apres-coupure.md ; fiches/2026-11-28-plusieurs-fils-du-compteur.md ; fiches/2026-11-28-un-fil-du-compteur-sert-au-decor.md
+nom	Dekel, Gurel-Gurevich et Peres 2010	dekel 2010	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Demaine, Hohenberger et Liben-Nowell 2002	demaine 2002	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Deolalikar, Hamkins et Schindler 2003	deolalikar 2003	laboratoire/02_LITERATURE/panorama-p-np/variantes.md
+nom	Deolalikar 2010	deolalikar 2010	laboratoire/02_LITERATURE/panorama-p-np/marges.md
+nom	Dowling et Gallier 1984	dowling 1984	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Downey et Fellows 1995	downey 1995	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Dvir 2008	dvir 2008	fiches/2026-11-29-methode-polynomiale.md ; laboratoire/02_LITERATURE/schema-transportable/jets/00-catalogue-preuves-transportables.md
+nom	Dvir et Liu 2019	dvir 2019	laboratoire/02_LITERATURE/schema-transportable/jets/02-seuil-magnification.md
+nom	Dyer–Greenhill 2000	dyer 2000	laboratoire/05_PROOFS/CRITICISM/CYC-0073-critique.md ; laboratoire/05_PROOFS/CRITICISM/CYC-0073-reponse.md ; laboratoire/05_PROOFS/DRAFTS/CYC-0073.md
+nom	Edwards 2025	edwards 2025	laboratoire/02_LITERATURE/panorama-p-np/marges.md
+nom	Efremenko, Garg, Oliveira et Wigderson 2018	efremenko 2018	laboratoire/02_LITERATURE/schema-transportable/jets/02-seuil-magnification.md
+nom	Elsevier 2004	elsevier 2004	laboratoire/02_LITERATURE/acces-aux-travaux.md
+nom	Fagin 1974	fagin 1974	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md ; laboratoire/02_LITERATURE/schema-transportable/jets/06-indiscernables.md
+nom	Farhi, Goldstone, Gutmann et Sipser 2000	farhi 2000	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md ; laboratoire/02_LITERATURE/panorama-p-np/marges.md
+nom	Feige 2002	feige 2002	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Feigenbaum et Fortnow 1993	feigenbaum 1993	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Fenner, Gurjar, Thierauf 2016	fenner 2016	laboratoire/02_LITERATURE/schema-transportable/jets/09-temoin-oracle.md
+nom	Fiorini 2015	fiorini 2015	laboratoire/02_LITERATURE/schema-transportable/jets/06-indiscernables.md
+nom	Forbes, Shpilka et Volk 2017	forbes 2017	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Fortnow 1989	fortnow 1989	laboratoire/02_LITERATURE/transformations-et-barrieres/2026-12-01-carte.md
+nom	Fortnow 2009	fortnow 2009	laboratoire/02_LITERATURE/panorama-p-np/README.md ; laboratoire/02_LITERATURE/panorama-p-np/methode.md
+nom	Fortnow–Santhanam 2016	fortnow 2016	laboratoire/02_LITERATURE/schema-transportable/jets/04-toute-longueur.md
+nom	Fournier 2001	fournier 2001	laboratoire/02_LITERATURE/panorama-p-np/variantes.md
+nom	Gamarnik et Sudan 2014	gamarnik 2014	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Garey, Johnson et Sethi 1976	garey 1976	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Garey et Johnson 1977	garey 1977	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Geske–Huynh–Seiferas 1991	geske 1991	laboratoire/02_LITERATURE/schema-transportable/jets/04-toute-longueur.md
+nom	Gharan 2020	gharan 2020	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Gioan 2007	gioan 2007	laboratoire/05_PROOFS/CRITICISM/CYC-0053-audit.md ; laboratoire/05_PROOFS/CRITICISM/CYC-0056-audit.md
+nom	Goldwasser, Grossman 2017	goldwasser 2017	laboratoire/02_LITERATURE/schema-transportable/jets/09-temoin-oracle.md
+nom	Golovnev, Hirsch, Knop et Kulikov 2018	golovnev 2018	laboratoire/02_LITERATURE/schema-transportable/jets/02-seuil-magnification.md
+nom	Gould, Dover 1999	gould 1999	laboratoire/02_LITERATURE/acces-aux-travaux.md
+nom	Grigoriev et Karpinski 1998	grigoriev 1998	laboratoire/02_LITERATURE/schema-transportable/jets/07-partie-multilineaire.md
+nom	Grigoriev et Razborov 2000	grigoriev 2000	laboratoire/02_LITERATURE/schema-transportable/jets/07-partie-multilineaire.md
+nom	Grigoriev, Håstad 2017	grigoriev 2017	laboratoire/02_LITERATURE/schema-transportable/jets/06-indiscernables.md
+nom	Grochow et Pitassi 2014	grochow 2014	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Grochow, Kumar, Saks, Saraf 2017	grochow 2017	laboratoire/02_LITERATURE/transformations-et-barrieres/2026-12-01-carte.md
+nom	Grötschel, Lovász et Schrijver 1981	grotschel 1981	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Grover 1996	grover 1996	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Gubin 2007	gubin 2007	laboratoire/02_LITERATURE/panorama-p-np/marges.md
+nom	Guinand 1948	guinand 1948	laboratoire/02_LITERATURE/acces-aux-travaux.md ; laboratoire/02_LITERATURE/riemann-travaux-anterieurs.md
+nom	Guruswami, Kothari et Manohar 2022	guruswami 2022	laboratoire/02_LITERATURE/schema-transportable/jets/05-recouvrements.md
+nom	Hakoniemi, Limaye, Tzameret 2024	hakoniemi 2024	laboratoire/02_LITERATURE/CYC-0081-sources.md ; laboratoire/02_LITERATURE/schema-transportable/jets/07-partie-multilineaire.md
+nom	Hamkins et Lewis 1998	hamkins 1998	laboratoire/02_LITERATURE/panorama-p-np/variantes.md
+nom	Hartmanis et Hopcroft 1976	hartmanis 1976	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Håstad 1998	hastad 1998	laboratoire/02_LITERATURE/panorama-p-np/bornes.md
+nom	Håstad, Impagliazzo, Levin et Luby 1999	hastad 1999	laboratoire/02_LITERATURE/panorama-p-np/fondements-et-frontieres.md
+nom	Håstad 2017	hastad 2017	laboratoire/02_LITERATURE/schema-transportable/jets/06-indiscernables.md
+nom	Held et Karp 1962	held 1962	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Hertli 2011	hertli 2011	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Heule, Kullmann et Marek 2016	heule 2016	laboratoire/02_LITERATURE/panorama-p-np/algorithmes.md
+nom	Hirahara et Santhanam 2017	hirahara 2017	laboratoire/02_LITERATURE/schema-transportable/jets/01-longueur-49.md

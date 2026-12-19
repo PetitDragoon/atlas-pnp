@@ -1,0 +1,30 @@
+Forme logique sur les cercles de lampes · reconnaissance du 29 novembre 2026
+Programme : wl.py, même dossier (bibliothèque standard). 1-WL colore les éléments, 2-WL les couples d'éléments.
+Deux codages : « ordre » (les lampes voisines sont reliées) et « fenêtres » (le cercle n'est donné que par ses règles).
+« Confondues » : mêmes histogrammes de couleurs à tous les tours calculés.
+
+1. Jumeaux du cycle 32 — python3 -B wl.py jumeaux
+   U (0 solution) et S (1 solution), six lampes, huit règles : séparés par 1-WL et par 2-WL dès le tour 1, dans les deux codages.
+
+2. Formules à une orbite (une règle et toutes ses rotations) — python3 -B wl.py tournantes 13
+   lampes  formules  classes pour 1-WL  classes mêlant sans et avec solution
+   6       26        4                  0
+   7       40        4                  2
+   8       56        4                  0
+   9       74        4                  2
+   10      96        4                  0
+   11      120       4                  2
+   12      146       4                  0
+   13      176       4                  2
+   Exemple à 7 lampes : la règle (-1, 3, 7) et ses rotations n'a aucune solution ; la règle (-1, 6, 7) et ses
+   rotations en a 7. 1-WL les confond ; 2-WL les sépare au tour 1, dans les deux codages.
+   Même schéma à 9, 11 et 13 lampes : (-1, 3, n) contre (-1, n-1, n), avec 12, 22 et 39 solutions.
+   Paires sans/avec confondues par 1-WL et soumises à 2-WL : 18 par taille impaire ; confondues aussi par 2-WL : 0.
+
+3. 2-WL reconnaît-il chaque formule ? — python3 -B wl.py identifie N (codage « ordre »)
+   Formules à une ou deux orbites, comptées à rotation et retournement du cercle près.
+   lampes  formules  classes pour 1-WL  classes pour 2-WL  classes de 2-WL à plusieurs formules
+   6       191       14                 191                0
+   7       456       14                 456                0
+   8       848       14                 848                0
+   Cinq tours au plus avant stabilisation.

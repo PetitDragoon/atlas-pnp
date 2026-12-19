@@ -1,0 +1,10 @@
+{
+  "pertinence": "Traiter le port copié qui arrête les deux passes de CYC-0010.",
+  "nouveaute": "Vérifier la préservation du bord original et attaquer la substitution sur des encodages de la même relation.",
+  "faisabilite": "Réutiliser le compilateur, la condensation locale et le véritable sélecteur historique.",
+  "verifiabilite": "Contrôler les projections par mots, les comptes de réécriture et la réalité de la coupe.",
+  "progres_attendu": "Isoler une classe garantie et une frontière où la détection après substitution échoue.",
+  "temoin_de_progres": "Descripteurs exacts sur les ports copiés, preuve de coût et 3-CNF adverse vérifiée.",
+  "plafond_appels": 10,
+  "niveau_vise": 3
+}

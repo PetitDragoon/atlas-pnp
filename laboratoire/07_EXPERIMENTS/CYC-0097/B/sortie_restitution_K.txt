@@ -1,0 +1,46 @@
+== 𝒵 = S^{2n} ==
+B        n=1 q=1 K=2 témoin avec la nulle=True rest=1/3 (N+1−K)/(N+1)=1/3 =
+B        n=1 q=2 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+B        n=1 q=3 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+B        n=2 q=1 K=2 témoin avec la nulle=True rest=3/5 (N+1−K)/(N+1)=3/5 =
+B        n=2 q=2 K=3 témoin avec la nulle=True rest=2/5 (N+1−K)/(N+1)=2/5 =
+B        n=2 q=3 K=4 témoin avec la nulle=True rest=1/5 (N+1−K)/(N+1)=1/5 =
+C3       n=1 q=1 K=2 témoin avec la nulle=True rest=1/3 (N+1−K)/(N+1)=1/3 =
+C3       n=1 q=2 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+C3       n=1 q=3 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+C3       n=2 q=1 K=2 témoin avec la nulle=True rest=3/5 (N+1−K)/(N+1)=3/5 =
+C3       n=2 q=2 K=3 témoin avec la nulle=True rest=2/5 (N+1−K)/(N+1)=2/5 =
+C3       n=2 q=3 K=4 témoin avec la nulle=True rest=1/5 (N+1−K)/(N+1)=1/5 =
+B2       n=1 q=1 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+B2       n=1 q=2 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+B2       n=1 q=3 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+B2       n=2 q=1 K=3 témoin avec la nulle=True rest=2/5 (N+1−K)/(N+1)=2/5 =
+B2       n=2 q=2 K=5 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+B2       n=2 q=3 K=5 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+Lambda   n=1 q=1 K=2 témoin avec la nulle=True rest=1/3 (N+1−K)/(N+1)=1/3 =
+Lambda   n=1 q=2 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+Lambda   n=1 q=3 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+Lambda   n=2 q=1 K=2 témoin avec la nulle=True rest=3/5 (N+1−K)/(N+1)=3/5 =
+Lambda   n=2 q=2 K=3 témoin avec la nulle=True rest=2/5 (N+1−K)/(N+1)=2/5 =
+Lambda   n=2 q=3 K=4 témoin avec la nulle=True rest=1/5 (N+1−K)/(N+1)=1/5 =
+Pi3      n=1 q=1 K=2 témoin avec la nulle=True rest=1/3 (N+1−K)/(N+1)=1/3 =
+Pi3      n=1 q=2 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+Pi3      n=1 q=3 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+Pi3      n=2 q=1 K=2 témoin avec la nulle=True rest=3/5 (N+1−K)/(N+1)=3/5 =
+Pi3      n=2 q=2 K=4 témoin avec la nulle=True rest=1/5 (N+1−K)/(N+1)=1/5 =
+Pi3      n=2 q=3 K=5 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+P(Z3)    n=1 q=1 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+P(Z3)    n=1 q=2 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+P(Z3)    n=1 q=3 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+P(Z3)    n=2 q=1 K=3 témoin avec la nulle=True rest=2/5 (N+1−K)/(N+1)=2/5 =
+P(Z3)    n=2 q=2 K=5 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+P(Z3)    n=2 q=3 K=5 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+Mat2(B)  n=1 q=1 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+Mat2(B)  n=1 q=2 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+Mat2(B)  n=1 q=3 K=3 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+Mat2(B)  n=2 q=1 K=3 témoin avec la nulle=True rest=2/5 (N+1−K)/(N+1)=2/5 =
+Mat2(B)  n=2 q=2 K=5 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+Mat2(B)  n=2 q=3 K=5 témoin avec la nulle=True rest=0 (N+1−K)/(N+1)=0 =
+
+== 𝒵 aléatoires non symétriques (graine 7) ==
+cas=420 égalités=210 ; minoration jamais violée ; exemples d'écart : [('B', 1, 1, 2, True, Fraction(1, 2), Fraction(1, 3)), ('B', 1, 2, 2, True, Fraction(1, 2), Fraction(1, 3)), ('B', 1, 1, 2, True, Fraction(1, 2), Fraction(1, 3)), ('B', 1, 2, 2, True, Fraction(1, 2), Fraction(1, 3))]

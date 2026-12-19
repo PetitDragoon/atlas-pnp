@@ -1,0 +1,41 @@
+# Famille 136 · Travaux antérieurs employés
+
+Liste établie d’après la bibliographie du manuscrit et les passages où les auteurs emploient ces travaux. [M1, p. 144–147](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-PCP-for-PPAD-conjecture-a-quasilinear-reduction-September-25-2026/paper.pdf#page=144).
+
+[Fiche de la famille 136](../../fiches/openai-math-136/README.md)
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| Christos H. Papadimitriou, *On the complexity of the parity argument and other inefficient proofs of existence* | 1994 | P. 3. L’argument de parité aux extrémités fixe le problème de recherche totale qui sert de départ. | à verser |
+| Yakov Babichenko, Christos H. Papadimitriou et Aviad Rubinstein, *Can almost everybody be almost happy?* | 2016 | P. 3–4 et 129–133. La conjecture 2 fixe la robustesse demandée. Les théorèmes 2–4 transportent le résultat aux jeux et à l’allocation de cours. | à verser |
+| Xi Chen, Xiaotie Deng et Shang-Hua Teng, *Settling the complexity of computing two-player Nash equilibria* | 2007 | P. 3 et 132. Le circuit généralisé sert d’intermédiaire. Pour les jeux à deux joueurs, la preuve utilise aussi l’existence d’un témoin rationnel de taille polynomiale. | à verser |
+| Constantinos Daskalakis, Paul W. Goldberg et Christos H. Papadimitriou, *The complexity of computing a Nash equilibrium* | 2009 | P. 3. Les gadgets arithmétiques, de comparaison et booléens sont un précédent du langage de portes adopté. | à verser |
+| Argyrios Deligkas, John Fearnley, Alexandros Hollender et Themistoklis Melissourgos, *Pure-Circuit: Tight inapproximability for PPAD* | 2024 | P. 3–4. Le manuscrit adopte les conventions de portes à paramètres rationnels bornés. | à verser |
+| Argyrios Deligkas, John Fearnley, Alexandros Hollender et Themistoklis Melissourgos, *Fisher markets with approximately optimal bundles and the need for a PCP theorem for PPAD* | 2026 | P. 4 et 133–134. Outre les conventions de portes, le pont vers les circuits ternaires puis les marchés donne les réductions du § 11.5. | à verser |
+| Steffen Schuldenzucker et Sven Seuken, *Monotonic and non-monotonic solution concepts for generalized circuits* | 2019 | P. 5 et 129. La non-monotonie impose de garder une même tolérance. Les gadgets à éventail deux transmettent ensuite la garantie de fraction d’échecs. | à verser |
+| Aviad Rubinstein, *Settling the complexity of computing approximate two-player Nash equilibria* | 2016 | P. 6, 9, 68 et 113–117. Les chemins encodés, l’horloge locale, les certificats de sommes partielles et le champ de déplacement sont adaptés à la réduction. | à verser |
+| H. A. Helfgott, *The ternary Goldbach conjecture is true* | 2013 | P. 15. L’écriture d’un entier impair comme somme de trois nombres premiers fournit les trois tailles pour le code extérieur. | à verser |
+| Jean Bourgain et Alex Gamburd, *Uniform expansion bounds for Cayley graphs of SL2(Fp)* | 2008 | P. 16. L’écart spectral uniforme des graphes de groupes sur les corps premiers fournit l’expansion du quotient extérieur. | à verser |
+| Triantafyllos Xylouris, *On Linnik’s constant* | 2009 | P. 19. La borne effective pour le plus petit premier d’une progression permet de chercher le corps du code en temps polynomial. | à verser |
+| G. A. Margulis, *Explicit constructions of concentrators* | 1973 | P. 17. Construction du graphe explicite qui ordonne les positions du code. | à verser |
+| O. Gabber et Z. Galil, *Explicit constructions of linear-sized superconcentrators* | 1981 | P. 17. Les huit déplacements étiquetés sur deux coordonnées forment le graphe utilisé pour les marches locales. | à verser |
+| Emin Karayel, *Expander graphs* | 2023 | P. 17, 58 et 109. La formalisation donne la borne de norme pour ces huit mouvements à tout module, y compris composé. | à verser |
+| Irit Dinur, Shai Evra, Ron Livne, Alexander Lubotzky et Shahar Mozes, *Locally testable codes with constant rate, distance, and locality* | 2022 | P. 23. La correction diminue le nombre de désaccords. L’argument est adapté à des tuples et à des permutations qui commutent. | à verser |
+| James W. Cooley et John W. Tukey, *An algorithm for the machine calculation of complex Fourier series* | 1965 | P. 30. La factorisation en base deux réalise la transformée avec des opérations certifiées. | à verser |
+| C. H. Bennett, *Logical reversibility of computation* | 1973 | P. 33. Le calcul à rebours efface les auxiliaires tout en conservant la cible déjà calculée. | à verser |
+| V. E. Beneš, *Permutation groups, complexes, and rearrangeable connecting networks* | 1964 | P. 36. Le réseau de permutations fournit un routage par étages de paires. | à verser |
+| L. E. J. Brouwer, *Über Abbildung von Mannigfaltigkeiten* | 1911 | P. 64. Un point fixe de l’application continue du cube fournit l’affectation qui sera arrondie sur la grille. | à verser |
+| Mikhail Ershov et Andrei Jaikin-Zapirain, *Property (T) for noncommutative universal lattices* | 2010 | P. 86. La propriété spectrale des groupes élémentaires fournit un des deux ingrédients d’expansion du code intérieur. | à verser |
+| Yehuda Shalom, *Bounded generation and Kazhdan’s property (T)* | 1999 | P. 86. Le contrôle uniforme du déplacement des translations fournit le second ingrédient d’expansion. | à verser |
+| Prashanth Amireddy, Amik Raj Behera, Srikanth Srinivasan, Madhu Sudan et Sophus Valentin Willumsgaard, *A simple algebraic proof of the PCP theorem* | 2026 | P. 88. La représentation courte des coefficients et les deux masques d’évaluation sont adaptés au codage intérieur. | à verser |
+| Katalin Friedl et Madhu Sudan, *Some improvements to total degree tests* | 2013 | P. 89. Le théorème 13 corrigé contrôle le test scalaire sur les droites, avant le passage aux alphabets vectoriels. | à verser |
+| Manuel Blum, Michael Luby et Ronitt Rubinfeld, *Self-testing/correcting with applications to numerical problems* | 1993 | P. 90. L’autocorrection par majorité sert au test de l’addition dans le code intérieur. | à verser |
+| Gilles Zémor, *On expander codes* | 2001 | P. 93. Le décodage local alterné est adapté aux symboles vectoriels et aux arêtes répétées. | à verser |
+| Peter Gemmell et Madhu Sudan, *Highly resilient correctors for polynomials* | 1992 | P. 100. Le système linéaire de reconstruction décode le polynôme d’une droite qui porte assez de valeurs correctes. | à verser |
+| Aviad Rubinstein, *Inapproximability of Nash equilibrium* | 2018 | P. 130–131. Pour le corollaire sur les jeux, les gadgets à deux actions et l’élagage local convertissent une faible erreur moyenne. | à verser |
+| Eric Budish, *The combinatorial assignment problem: Approximate competitive equilibrium from equal incomes* | 2011 | P. 133. Le théorème d’existence garantit les budgets de l’allocation de cours dans l’intervalle choisi. | à verser |
+| Abraham Othman, Christos H. Papadimitriou et Aviad Rubinstein, *The complexity of fairness through equilibrium* | 2016 | P. 133. L’appartenance de la recherche d’allocation à la classe de parité fournit le sens d’appartenance du corollaire. | à verser |
+| Constantinos Daskalakis, Noah Golowich et Kaiqing Zhang, *The complexity of Markov equilibrium in stochastic games* | 2023 | P. 134–135. Le théorème 4 appliqué après normalisation des portes transporte la dureté aux équilibres stationnaires. | à verser |
+| Chanwoo Park, Kaiqing Zhang et Asuman Ozdaglar, *Multi-player zero-sum Markov games with networked separable interactions* | 2023 | P. 135–136. La construction triangulaire à somme nulle transporte le corollaire aux interactions séparables sur un réseau. | à verser |
+| Gabriele Farina, Andreas Kontogiannis, Ioannis Panageas et Vasilis Pollatos, *The complexity of computing coarse correlated equilibria in Markov games with a single controller* | 2026 | P. 136–137. Le théorème 5.5 transporte la dureté aux jeux à contrôleur unique une fois sa prémisse vérifiée. | à verser |
+| Mark Braverman, Jingyi Liu, Eric Xue et Chenghan Zhou, *Hardness of approximate Hylland–Zeckhauser equilibria* | 2026 | P. 137–138. Les deux réductions successives et le lemme de normalisation donnent le corollaire d’allocation à demande unitaire. | à verser |

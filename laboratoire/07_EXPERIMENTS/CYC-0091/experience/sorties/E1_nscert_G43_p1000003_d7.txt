@@ -1,0 +1,31 @@
+G_{4,3} : 37 sommets, p=1000003, |H|=108 (sommets 18 x couleurs 6), journal=oui
+d=1 : orbites de taille 1 = 5, inconnues = 6, lignes = 37, rang = 5, arène = 5, journal = 0, réfutation = non [0.0 s]
+d=2 : orbites de taille 2 = 95, inconnues = 101, lignes = 180, rang = 55, arène = 100, journal = 0, réfutation = non [0.0 s]
+d=3 : orbites de taille 3 = 2025, inconnues = 2126, lignes = 3325, rang = 1739, arène = 3570, journal = 0, réfutation = non [0.0 s]
+d=4 : orbites de taille 4 = 41269, inconnues = 43395, lignes = 68850, rang = 35938, arène = 112702, journal = 12577, réfutation = non [0.3 s]
+d=5 : orbites de taille 5 = 681376, inconnues = 724771, lignes = 1361877, rang = 675044, arène = 2588054, journal = 493021, réfutation = non [5.9 s]
+d=6 : orbites de taille 6 = 8948341, inconnues = 9673112, lignes = 21804032, rang = 9283143, arène = 35409112, journal = 6246751, réfutation = non [132.4 s]
+d=7 : orbites de taille 7 = 3517384, inconnues = 13190496, lignes = 5886479, rang = 12407391, arène = 44498874, journal = 6978939, réfutation = OUI [157.8 s]
+RÉSULTAT : réfutation de degré 7 sur F_1000003 (lignes de taille d'alpha <= 6)
+EXTRACTION : 2892 lignes d'origine de coefficient non nul [0.2 s]
+certificat écrit : sorties/cert_G43_p1000003_d7.bin
+CONTRÔLE INTERNE : somme y*L = 1 * e[vide], 0 autres coordonnées non nulles
+[158.0 s]
+      158.09 real       151.47 user         2.65 sys
+           701956096  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              325111  page reclaims
+                   5  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1797  voluntary context switches
+              146676  involuntary context switches
+       1506746106023  instructions retired
+        505175393156  cycles elapsed
+          1286801136  peak memory footprint

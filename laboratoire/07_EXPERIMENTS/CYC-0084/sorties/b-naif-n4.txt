@@ -1,0 +1,5 @@
+  naif n=4 j=1: |E_j|=70 etats=64 0.0s
+  naif n=4 j=2: |E_j|=526 etats=3216 0.0s
+  naif n=4 j=3: |E_j|=3000 etats=159480 0.6s
+  naif n=4 j=4: |E_j|=13624 etats=0 23.2s
+{0: 6, 1: 70, 2: 526, 3: 3000, 4: 13624}

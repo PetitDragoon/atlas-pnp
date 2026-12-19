@@ -1,0 +1,16 @@
+m = 2 :
+  (1 - d) (x) (1 - d) : rang restreint aux produits = 3
+  (1 - d) (x) (2 - d) : rang restreint aux produits = 4
+  (1 - d) (x) (1+i - d) : rang restreint aux produits = 4
+  (1 - d) (x) (1-i - d) : rang restreint aux produits = 4
+  (2 - d) (x) (2 - d) : rang restreint aux produits = 3
+  (2 - d) (x) (1+i - d) : rang restreint aux produits = 4
+  (2 - d) (x) (1-i - d) : rang restreint aux produits = 4
+  (1+i - d) (x) (1+i - d) : rang restreint aux produits = 3
+  (1+i - d) (x) (1-i - d) : rang restreint aux produits = 4
+  (1-i - d) (x) (1-i - d) : rang restreint aux produits = 3
+m = 3 :
+  (1 - d) (x) (1 - d) (x) (1 - d) : rang restreint = 5
+  (1 - d) (x) (1 - d) (x) (2 - d) : rang restreint = 6
+  (1 - d) (x) (1 - d) (x) (1+i - d) : rang restreint = 6
+[execution interrompue volontairement apres ces deux lignes m = 3 : enumeration trop longue au-dela de 6 produits]

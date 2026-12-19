@@ -1,0 +1,10 @@
+{
+  "pertinence": "Relier la jointure de deux prises du compteur à une question de complexité uniforme.",
+  "nouveaute": "Compléter C-103 et C-167 par les effectifs imposés de deux sorties et une entrée toujours satisfaisable. Priorité historique non revendiquée.",
+  "faisabilite": "Les tables d'une porte binaire se vérifient exhaustivement et leurs extensions se composent.",
+  "verifiabilite": "Preuve des multiplicités, comparaison aux modèles CNF, critique du coût et lemme Lean.",
+  "progres_attendu": "Décider si résoudre toutes les coïncidences promises suffirait à décider 3-SAT.",
+  "temoin_de_progres": "Réduction explicite et deux instances à mêmes marges mais coïncidences différentes.",
+  "plafond_appels": 7,
+  "niveau_vise": 3
+}

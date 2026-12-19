@@ -1,0 +1,8 @@
+55 lignes ; énoncés numérotés couverts 32/32
+ligne 9 ([programme de branchement des suites de clows]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 25 (Definition 5.1 (Homogeneous circuits)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 38 (right heavy circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 39 (Definition 5.9 (gate quotients)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 40 (proof-tree) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 42 (Definition 5.10 (Frontier)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 43 (Observation 5.11) : code MSC 68Q05 inexistant, remplacé par ?

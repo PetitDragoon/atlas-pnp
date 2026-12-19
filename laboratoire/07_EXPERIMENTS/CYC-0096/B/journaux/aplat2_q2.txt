@@ -1,0 +1,1 @@
+q=2 : 65536 tenseurs, 3328 gardés

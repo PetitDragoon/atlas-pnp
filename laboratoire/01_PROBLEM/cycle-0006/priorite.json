@@ -1,0 +1,10 @@
+{
+  "pertinence": "Passer du bon arbre fourni à un choix effectif à partir des clauses.",
+  "nouveaute": "Vérifier le choix effectif et son contre-exemple dans le modèle de frontières du laboratoire. Les techniques de résolution et de décomposition sont classiques.",
+  "faisabilite": "Réemployer les formules de contrôle et les oracles de CYC-0004.",
+  "verifiabilite": "Contrôler directement la permutation des feuilles et les restrictions des modèles. Comparer familles, mélanges et renommages.",
+  "progres_attendu": "Une règle reproductible, ses garanties et une famille qui sépare le coût du choix du coût du calcul.",
+  "temoin_de_progres": "Plan construit sans métadonnées, compteurs reproductibles et minoration sur la règle exacte.",
+  "plafond_appels": 6,
+  "niveau_vise": 3
+}

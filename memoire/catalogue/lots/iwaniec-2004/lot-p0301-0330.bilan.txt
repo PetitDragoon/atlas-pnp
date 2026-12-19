@@ -1,0 +1,2 @@
+120 lignes ; énoncés numérotés couverts 6/6
+ligne 2 ([réduction à la courbe du discriminant]) : type « transformation » hors liste

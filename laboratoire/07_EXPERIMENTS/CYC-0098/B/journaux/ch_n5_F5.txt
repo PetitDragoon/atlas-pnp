@@ -1,0 +1,5 @@
+ch n=5 p=5 D=10 : 1423729 termes -> sorties/I6_ch_F5_D10.cert.json (53.6 s)
+python3 -I certificats.py ch 5 5  47.43s user 3.90s system 95% cpu 53.807 total
+sorties/I6_ch_F5_D10.cert.json : n=5 corps=F5 termes=1423729 deg max g*f=10 (borne 10) somme==1 : True
+VÉRIFIÉ
+python3 -I verifier.py sorties/I6_ch_F5_D10.cert.json  17.76s user 1.69s system 96% cpu 20.168 total

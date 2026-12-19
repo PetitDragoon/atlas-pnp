@@ -1,0 +1,1 @@
+( for T in W4 U3; do; for K in 2 3 5 7 1000003 Q; do; /usr/bin/time -p python)  1.94s user 0.02s system 4% cpu 47.537 total

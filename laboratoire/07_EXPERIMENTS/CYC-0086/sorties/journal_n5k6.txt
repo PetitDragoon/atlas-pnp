@@ -1,0 +1,13 @@
+# CYC-0086 · expérience du rédacteur · complément n = 5, k = 6
+  [B2 n=5] niveau 0: 1 orbites d états ; coûts connus jusqu à 1 (56 normales) ; 0.0 s
+  [B2 n=5] niveau 1: 2 orbites d états ; coûts connus jusqu à 2 (626 normales) ; 0.1 s
+  [B2 n=5] niveau 2: 15 orbites d états ; coûts connus jusqu à 3 (6411 normales) ; 0.5 s
+  [B2 n=5] niveau 3: 174 orbites d états ; coûts connus jusqu à 4 (61324 normales) ; 5.7 s
+  [B2 n=5] niveau 4: 3292 orbites d états ; coûts connus jusqu à 5 (558944 normales) ; 9.9 s
+  [B2 n=5] k=2: 5 orbites, |E=_k| = 1140, circuits normalisés énumérés 9 (0.0 s)
+  [B2 n=5] k=3: 20 orbites, |E=_k| = 11570, circuits normalisés énumérés 70 (0.0 s)
+  [B2 n=5] k=4: 93 orbites, |E=_k| = 109826, circuits normalisés énumérés 672 (0.4 s)
+  [B2 n=5] k=5: 389 orbites, |E=_k| = 995240, circuits normalisés énumérés 3638 (2.3 s)
+  [B2 n=5] k=6: 1988 orbites, |E=_k| = 8430800, circuits normalisés énumérés 38911 (53.0 s)
+  [B2 n=5] durée 66.1 s
+## Durée totale 66.9 s

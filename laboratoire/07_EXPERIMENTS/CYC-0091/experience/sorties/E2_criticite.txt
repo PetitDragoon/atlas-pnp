@@ -1,0 +1,11 @@
+G_{4,3} 3-coloriable : False
+  privé du sommet z : 3-coloriable = True
+  privé du sommet (0, 0) : 3-coloriable = True
+  privé du sommet (0, 1) : 3-coloriable = True
+  privé du sommet (0, 2) : 3-coloriable = True
+  privé du sommet (0, 3) : 3-coloriable = True
+  privé de l'arête (0, 1) : 3-coloriable = True
+  privé de l'arête (0, 10) : 3-coloriable = True
+  privé de l'arête (9, 19) : 3-coloriable = True
+  privé de l'arête (18, 28) : 3-coloriable = True
+  privé de l'arête (27, 36) : 3-coloriable = True

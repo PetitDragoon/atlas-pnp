@@ -1,0 +1,6 @@
+101 lignes ; énoncés numérotés couverts 40/40
+ligne 16 (threshold-of-parities circuit) : code MSC 94C10 inexistant, remplacé par ?
+ligne 17 (Definition 5.7) : code MSC 94C10 inexistant, remplacé par ?
+ligne 23 (Corollary 5.11) : code MSC 94C10 inexistant, remplacé par ?
+ligne 28 (Corollary 5.13) : code MSC 94C10 inexistant, remplacé par ?
+ligne 29 (small DNFs) : code MSC 94C10 inexistant, remplacé par ?

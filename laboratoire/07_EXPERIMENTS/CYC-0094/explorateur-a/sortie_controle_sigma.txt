@@ -1,0 +1,53 @@
+graine = 94
+(1) Lemme B, polynômes fonctionnels de degré <= D
+  p=2 n=2 D=3: sommes de support fausses 0/160 ; cases du motif fausses 25/160
+  p=2 n=2 D=4: sommes de support fausses 0/160 ; cases du motif fausses 20/160
+  p=2 n=3 D=4: sommes de support fausses 0/320 ; cases du motif fausses 9/320
+  p=2 n=3 D=6: sommes de support fausses 0/320 ; cases du motif fausses 4/320
+  p=3 n=2 D=3: sommes de support fausses 0/160 ; cases du motif fausses 33/160
+  p=3 n=2 D=4: sommes de support fausses 0/160 ; cases du motif fausses 22/160
+  p=3 n=3 D=4: sommes de support fausses 0/320 ; cases du motif fausses 13/320
+  p=3 n=3 D=6: sommes de support fausses 0/320 ; cases du motif fausses 7/320
+(2) Format toy à sommes de support : coefficient de X^mu = arbres validés par support
+  p=2 n=2 D=3 palette=1 h=7: écarts 0/16 ; degrés en X présents [5] ; noeuds max 5 (2D-1 = 5)
+  p=2 n=2 D=4 palette=1 h=10: écarts 0/16 ; degrés en X présents [5] ; noeuds max 7 (2D-1 = 7)
+  p=2 n=2 D=3 palette=2 h=32: écarts 0/272 ; degrés en X présents [3, 5] ; noeuds max 5 (2D-1 = 5)
+  p=2 n=3 D=4 palette=1 h=12: écarts 0/0 ; degrés en X présents [] ; noeuds max 7 (2D-1 = 7)
+  p=2 n=3 D=5 palette=1 h=16: écarts 0/0 ; degrés en X présents [] ; noeuds max 9 (2D-1 = 9)
+  p=3 n=2 D=3 palette=1 h=7: écarts 0/4 ; degrés en X présents [3] ; noeuds max 5 (2D-1 = 5)
+  p=3 n=2 D=4 palette=1 h=10: écarts 0/44 ; degrés en X présents [3, 7] ; noeuds max 7 (2D-1 = 7)
+  p=3 n=2 D=3 palette=2 h=32: écarts 0/408 ; degrés en X présents [3, 5] ; noeuds max 5 (2D-1 = 5)
+  p=3 n=3 D=4 palette=1 h=12: écarts 0/0 ; degrés en X présents [] ; noeuds max 7 (2D-1 = 7)
+  p=3 n=3 D=5 palette=1 h=16: écarts 0/336 ; degrés en X présents [9] ; noeuds max 9 (2D-1 = 9)
+  p=10007 n=2 D=3 palette=1 h=7: écarts 0/20 ; degrés en X présents [3, 5] ; noeuds max 5 (2D-1 = 5)
+  p=10007 n=2 D=4 palette=1 h=10: écarts 0/80 ; degrés en X présents [3, 5, 7] ; noeuds max 7 (2D-1 = 7)
+  p=10007 n=2 D=3 palette=2 h=32: écarts 0/472 ; degrés en X présents [3, 5] ; noeuds max 5 (2D-1 = 5)
+  p=10007 n=3 D=4 palette=1 h=12: écarts 0/136 ; degrés en X présents [5, 7] ; noeuds max 7 (2D-1 = 7)
+  p=10007 n=3 D=5 palette=1 h=16: écarts 0/808 ; degrés en X présents [5, 7, 9] ; noeuds max 9 (2D-1 = 9)
+(3) Spécialisation et identité de rejeu à poids scalaires (G de degré 2)
+  p=2 n=2 D=3: Y^Sigma(a) = sommes de support de P_a 25/25 ; identité exacte 25/25 ; échecs si L tronqué à (2n-1)deg G : 0/25
+  p=2 n=2 D=4: Y^Sigma(a) = sommes de support de P_a 25/25 ; identité exacte 25/25 ; échecs si L tronqué à (2n-1)deg G : 0/25
+  p=2 n=3 D=4: Y^Sigma(a) = sommes de support de P_a 25/25 ; identité exacte 25/25 ; échecs si L tronqué à (2n-1)deg G : 0/25
+  p=3 n=2 D=3: Y^Sigma(a) = sommes de support de P_a 25/25 ; identité exacte 25/25 ; échecs si L tronqué à (2n-1)deg G : 0/25
+  p=3 n=2 D=4: Y^Sigma(a) = sommes de support de P_a 25/25 ; identité exacte 25/25 ; échecs si L tronqué à (2n-1)deg G : 3/25
+  p=3 n=3 D=4: Y^Sigma(a) = sommes de support de P_a 25/25 ; identité exacte 25/25 ; échecs si L tronqué à (2n-1)deg G : 0/25
+  p=10007 n=2 D=3: Y^Sigma(a) = sommes de support de P_a 25/25 ; identité exacte 25/25 ; échecs si L tronqué à (2n-1)deg G : 23/25
+  p=10007 n=2 D=4: Y^Sigma(a) = sommes de support de P_a 25/25 ; identité exacte 25/25 ; échecs si L tronqué à (2n-1)deg G : 25/25
+  p=10007 n=3 D=4: Y^Sigma(a) = sommes de support de P_a 25/25 ; identité exacte 25/25 ; échecs si L tronqué à (2n-1)deg G : 20/25
+(4) Homogénéisation tronquée au degré formel
+  p=2: restitution exacte 60/60 ; degré syntaxique > degré formel dans 59/60
+  p=3: restitution exacte 60/60 ; degré syntaxique > degré formel dans 59/60
+  p=5: restitution exacte 60/60 ; degré syntaxique > degré formel dans 59/60
+(5) Budget pour D = n^(1+eps) (exposants de n ; marge < 0 : tient)
+  lecture log2, tau=1e-07 : eps_max (l. 1077) = 6.633e-08 = 0.6633 tau
+    eps=0.00 tau : contrainte la plus serrée l.1077 longueur, terme 2^-T W, marge -6.63e-08 ; toutes tiennent : True
+    eps=0.50 tau : contrainte la plus serrée l.1077 longueur, terme 2^-T W, marge -1.63e-08 ; toutes tiennent : True
+    eps=0.66 tau : contrainte la plus serrée l.1077 longueur, terme 2^-T W, marge -3.33e-10 ; toutes tiennent : True
+    eps=0.70 tau : contrainte la plus serrée l.1077 longueur, terme 2^-T W, marge +3.67e-09 ; toutes tiennent : False
+  lecture ln, tau=1e-07 : eps_max (l. 1077) = 3.565e-08 = 0.3565 tau
+    eps=0.00 tau : contrainte la plus serrée l.1077 longueur, terme 2^-T W, marge -3.56e-08 ; toutes tiennent : True
+    eps=0.50 tau : contrainte la plus serrée l.1077 longueur, terme 2^-T W, marge +1.44e-08 ; toutes tiennent : False
+    eps=0.66 tau : contrainte la plus serrée l.1077 longueur, terme 2^-T W, marge +3.04e-08 ; toutes tiennent : False
+    eps=0.70 tau : contrainte la plus serrée l.1077 longueur, terme 2^-T W, marge +3.44e-08 ; toutes tiennent : False
+  l.1292 : (2D-1) R r <= L = r^2 exige log2(2D) <= n^rho - log2 R : sans effet pour D = poly(n)
+  D = 2n (eps -> 0) : marge l.1077 = -6.63e-08 (+ log_n 2 -> 0)

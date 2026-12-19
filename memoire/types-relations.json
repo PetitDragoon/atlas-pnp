@@ -1,0 +1,42 @@
+{
+  "réfute": {
+    "sens": "A contredit ou réfute une affirmation de B",
+    "debut": ["réfute", "contredit", "infirme"],
+    "partout": ["réfute", "contredit", "infirme"]
+  },
+  "remplace": {
+    "sens": "A remplace une méthode, un outil ou un résultat de B",
+    "debut": ["remplace"],
+    "partout": ["remplace"]
+  },
+  "prolonge": {
+    "sens": "A étend B à un cadre plus large, le renforce ou le complète",
+    "debut": ["prolonge", "étend", "généralise", "renforce", "complète", "ajoute", "clôt", "traite", "raffine"]
+  },
+  "résout": {
+    "sens": "A obtient ce qui manquait ou bloquait dans B",
+    "debut": ["résout", "retrouve", "récupère", "compile", "décide", "reconnaît", "retire", "masque",
+              "démontre", "établit", "explique"]
+  },
+  "éprouve": {
+    "sens": "A teste, vérifie ou rejoue B",
+    "debut": ["éprouve", "teste", "vérifie", "rejoue", "certifie", "implémente"]
+  },
+  "précise": {
+    "sens": "A mesure, borne ou délimite un point de B",
+    "debut": ["précise", "borne", "quantifie", "situe", "isole", "distingue", "sépare", "mesure",
+              "calcule", "compte", "décompose", "identifie", "sélectionne", "déduit", "exprime"]
+  },
+  "s'appuie sur": {
+    "sens": "A réutilise une méthode ou un résultat de B",
+    "debut": ["s'appuie", "utilise", "applique", "emploie", "reprend", "réemploie", "met", "relève", "compose"]
+  },
+  "compare": {
+    "sens": "A met B en regard d'un autre résultat, sans en dépendre",
+    "debut": ["compare", "rapproche", "relie", "montre", "laisse"]
+  },
+  "éclaire": {
+    "sens": "A illustre ou motive B",
+    "debut": ["éclaire", "illustre", "motive", "justifie"]
+  }
+}

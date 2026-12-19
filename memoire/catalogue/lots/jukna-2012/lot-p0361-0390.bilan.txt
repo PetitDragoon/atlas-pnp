@@ -1,0 +1,16 @@
+161 lignes ; énoncés numérotés couverts 9/9
+ligne 12 (output-majority circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 42 ((d,w,k)-circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 44 ([niveau auxiliaire de portes unaires]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 60 (counting gates MODp) : code MSC 2010 94C10 remplacé par 94C11
+ligne 61 (AC[p] circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 67 ([codage des bits par des signes]) : type « transformation » hors liste
+ligne 73 ([réalisation des fonctions symétriques par des seuils]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 75 : 10 cellules, écartée
+ligne 78 (depth-2 symmetric (r,s)-circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 105 (symmetric circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 108 ([codage binaire par répétition des fils]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 109 ([représentation d’une porte symétrique par des poids entiers]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 126 (DeMorgan rules) : type « transformation » hors liste
+ligne 136 (circuits with arbitrary gates) : code MSC 2010 94C10 remplacé par 94C11
+ligne 154 ([mise en trois couches d’un circuit de profondeur deux]) : code MSC 2010 94C10 remplacé par 94C11

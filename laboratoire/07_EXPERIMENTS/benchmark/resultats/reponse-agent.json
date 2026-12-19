@@ -1,0 +1,29 @@
+{
+  "occurrences": {
+    "verdict": "faux",
+    "certificat": {
+      "comptes": [5, 4, 6, 3, 3]
+    }
+  },
+  "parite": {
+    "verdict": "vrai",
+    "certificat": {
+      "par_xy": [0, 1, 1, 2],
+      "par_t": [3, 1]
+    }
+  },
+  "projections": {
+    "verdict": "faux",
+    "certificat": {
+      "realisables": ["001", "010", "100", "111"],
+      "temoin": "000"
+    }
+  },
+  "intersection": {
+    "verdict": "vrai",
+    "certificat": {
+      "base": ["10100", "00011"],
+      "rangs": [3, 3, 4]
+    }
+  }
+}

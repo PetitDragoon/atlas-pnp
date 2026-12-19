@@ -1,0 +1,8 @@
+paires canoniques : 1182
+paires canoniques : 1182
+paires canoniques : 1182
+paires canoniques : 1182
+m=7 n=3 mode=red tranche=2/4 max|D|=2 histo: 0:68982525 1:436 2:135 ; point max : {} {0} {} {0} {0} {2,4}
+m=7 n=3 mode=red tranche=3/4 max|D|=2 histo: 0:68982552 1:438 2:106 ; point max : {} {0} {} {0} {0} {2}
+m=7 n=3 mode=red tranche=0/4 max|D|=2 histo: 0:68982544 1:437 2:115 ; point max : {} {0} {} {0} {0} {1,4}
+m=7 n=3 mode=red tranche=1/4 max|D|=2 histo: 0:68982532 1:434 2:130 ; point max : {} {0} {} {0} {0} {1}

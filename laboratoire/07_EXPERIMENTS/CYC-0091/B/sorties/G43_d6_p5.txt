@@ -1,0 +1,13 @@
+G_{4,3} : 37 sommets, p = 5, |H| = 108 (premier, ordre premier à p : décision exacte)
+d=1 : orbites de taille d = 5, inconnues = 6, lignes ajoutées = 37, rang = 5, arène = 5, réfutation = non  [0.0 s]
+d=2 : orbites de taille d = 95, inconnues = 101, lignes ajoutées = 180, rang = 55, arène = 100, réfutation = non  [0.0 s]
+d=3 : orbites de taille d = 2025, inconnues = 2126, lignes ajoutées = 3325, rang = 1739, arène = 3570, réfutation = non  [0.0 s]
+d=4 : orbites de taille d = 41269, inconnues = 43395, lignes ajoutées = 68850, rang = 35938, arène = 112702, réfutation = non  [0.2 s]
+d=5 : orbites de taille d = 681376, inconnues = 724771, lignes ajoutées = 1361877, rang = 675044, arène = 2586437, réfutation = non  [6.5 s]
+d=6 : orbites de taille d = 8948341, inconnues = 9673112, lignes ajoutées = 21804032, rang = 9283143, arène = 35366957, réfutation = non  [137.5 s]
+DESIGN de degré 6 sur F_5 : 23238301 équations revérifiées, 0 fausses ; lambda(vide) = 1
+RÉSULTAT : d_NS >= 7 sur F_5 (certificat : design invariant vérifié)
+[213.1 s]
+real 213.21
+user 117.59
+sys 4.53

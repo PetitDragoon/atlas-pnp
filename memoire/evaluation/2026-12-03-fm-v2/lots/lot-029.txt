@@ -1,0 +1,62 @@
+=== fiches/openai-math-280/README.md
+
+- **Fournit** — objet : polynôme d’inclusion-exclusion de la multiplicité de violation $k$ ; propriété : $1-k+\binom{k}{2}-\binom{k}{3}$ est l’indicatrice de $k=0$, donc sa somme sur les mots légaux compte exactement les solutions ; cadre : mots binaires sur un cercle de six lampes, chaque mot légal violant au plus trois clauses supplémentaires ; MSC : 05A — ancrage : « Le polynôme d’inclusion-exclusion de degré trois vaut un pour zéro violation et zéro pour les multiplicités 1, 2 et 3. »
+
+=== fiches/openai-math-281/README.md
+
+- **Fournit** — objet : fonction de partition $Z$ du double allumage ; propriété : pour $s$ états de double allumage, $Z=K+(4K-1)s$, donc toute estimation comprise entre $Z/2$ et $2Z$ dépasse $2K$ exactement lorsque $s>0$ ; cadre : montage à $K=2^{r+1}$ états, de poids $4K$ si les deux lampes sont allumées et de poids $1$ sinon ; MSC : 68Q — ancrage : « Ainsi, même une estimation $\widehat Z$ garantie entre $Z/2$ et $2Z$ décide la coïncidence par le test strict $\widehat Z>2K$. »
+
+=== fiches/openai-math-282/README.md
+
+- **Fournit** — objet : masque affine interpolant une table booléenne ; propriété : les valeurs $p_0,p_1,\ldots,p_n$ aux pivots déterminent l’unique masque $h(x)=p_0+\sum_{i=1}^n(p_i+p_0)x_i$ qui les reproduit ; cadre : table sur le cube binaire, pivots à l’origine et aux $n$ vecteurs de la base canonique, calcul modulo deux ; MSC : 06E — ancrage : « Si ces valeurs sont \(p_0,p_1,\ldots,p_n\), l’unique fonction affine qui les reproduit vaut \(h(x)=p_0+\sum_i(p_i+p_0)x_i\), calculée modulo deux. »
+
+=== fiches/openai-math-283/README.md
+
+- **Fournit** — objet : somme des indices binaires des mots d’un support visible ; propriété : le cardinal et les marges de chaque bit déterminent cette somme, et la somme du support attendu diminuée de celle du support observé donne l’indice du mot omis ; cadre : ordre des bits fixé, support attendu connu et support observé obtenu par une unique omission ; MSC : 05A — ancrage : « En numérotant les mots, la somme des indices du support attendu moins celle du support observé est exactement l’indice manquant. »
+
+=== fiches/openai-math-284/README.md
+
+- **Fournit** — objet : recherche par requêtes d’un mot omis dans un support de parité gardée ; propriété : un oracle d’appartenance cohérent permet de retrouver le mot omis avec probabilité au moins $2/3$ en $O(\sqrt N)$ appels, sans faux signal sur le support intact ; cadre : modèle connu de $N=3\cdot2^{b-2}$ mots sur $b\ge4$ bits, dont le support est intact ou privé d’un seul mot ; MSC : 68Q — ancrage : « retrouve le mot omis avec probabilité au moins $2/3$ en $O(\sqrt N)$ appels et ne signale jamais de mot absent sur le modèle intact. »
+- **Manque** — objet : oracle de prolongeabilité d’un mot visible ; propriété : borner le temps nécessaire pour réaliser à partir des clauses une requête qui teste en superposition l’existence d’une affectation des variables privées ; cadre : recherche quantique d’une omission unique lorsque le bloc est donné par ses clauses ; MSC : 68Q — ancrage : « Le coût de construire cet oracle de prolongeabilité depuis les clauses reste à établir. »
+
+=== fiches/openai-math-285/README.md
+
+- **Fournit** — objet : variance de la proportion de bits à un après masquage affine ; propriété : elle vaut exactement $1/(4q)$ sur $q$ adresses distinctes, donc $1/32$ sur les huit sommets d’un cube de dimension trois ; cadre : table booléenne fixée, $q\ge1$, pente et terme constant du masque uniformes et indépendants ; MSC : 60C — ancrage : « La moyenne des signes a donc une variance $1/q$, et la proportion de bits à 1, égale à la moitié de un moins cette moyenne, a une variance $1/(4q)$. »
+
+=== fiches/openai-math-286/README.md
+
+- **Fournit** — objet : orbite d’un profil de paires de bits sous permutation des entrées observées ; propriété : tous les profils de l’orbite ont le même nombre de fonctions antécédentes, donc un seul décompte par orbite suffit ; cadre : fonctions booléennes distinctes sur $n\ge4$ entrées, budget fixé de $m\ge0$ portes, permutations des $\lfloor(n-2)/2\rfloor$ entrées observées ; MSC : 05A — ancrage : « Deux profils qui se déduisent l’un de l’autre par permutation ont le même nombre de fonctions antécédentes. »
+- **Manque** — objet : distribution des types de profils parmi les fonctions de petit circuit ; propriété : déterminer le nombre de fonctions réalisant chaque type pour comparer les masses de deux orbites distinctes ; cadre : budget de portes fixé, fonctions distinctes regroupées selon le profil de leurs entrées observées à permutation près ; MSC : 68Q — ancrage : « La fréquence de ces types parmi les fonctions de petit circuit »
+
+=== fiches/openai-math-287/README.md
+
+- **Fournit** — objet : prolongement des états intérieurs d’un chemin de contraintes de parité ; propriété : l’état initial ajouté modulo deux à la somme des bits d’arête de chaque préfixe donne l’unique prolongement, compatible avec le port final exactement lorsque la différence des ports égale la parité du chemin ; cadre : segment reconnu, arêtes ordonnées, mot public et état initial fixés ; MSC : 05C — ancrage : « Chaque état est le premier bit augmenté de la somme modulo deux des différences du préfixe. »
+
+=== fiches/openai-math-288/README.md
+
+- **Fournit** — objet : moyenne par translation du produit de l’indicatrice de basculement et du signe de parité d’une face ; propriété : elle vaut $(j/8)w(F)$, où $j$ compte les adresses dont le basculement augmente le coût minimal d’une porte et $w(F)$ est le signe de parité moyen des faces ; cadre : translations uniformes du cube, trois entrées distinguées, fonctions de coût minimal $M\ge n$ sur $n\ge4$ entrées ayant moins de $p$ entrées forçantes avec $2\le p\le n-2$ ; MSC : 68Q — ancrage : « La moyenne du produit de l’indicateur de passage et du signe vaut alors $(j/8)w(F)$. »
+
+=== fiches/openai-math-289/README.md
+
+- **Fournit** — objet : projections minimales non nulles de l’algèbre des matrices diagonales commutant avec la matrice d’adjacence ; propriété : ce sont exactement les indicatrices des composantes connexes, donc un renommage les permute et un pont entre deux composantes fusionne les blocs correspondants ; cadre : graphe fini reliant deux variables privées lorsqu’elles figurent dans une même clause ; MSC : 05C — ancrage : « Les projections minimales non nulles sont exactement les indicatrices des composantes individuelles. »
+
+=== fiches/openai-math-290/README.md
+
+- **Fournit** — objet : table des nombres de prolongements d’un port de parité ; propriété : la moyenne de l’indicatrice de satisfaction sur chaque fibre, multipliée par quatre, donne trois prolongements au port zéro et deux au port un ; cadre : clauses $h\lor u$ et $h\lor v$ partageant le même bit $h$, port $p=u\oplus v$, quatre triplets par fibre ; MSC : 05A — ancrage : « Le laboratoire trouve trois triplets pour $p=0$ et deux pour $p=1$. »
+
+=== fiches/openai-math-291/README.md
+
+- **Fournit** — objet : probabilité conditionnelle d’allumage de chacune des deux lampes ; propriété : elle vaut $1/2$ après restriction à tout sous-ensemble non vide des réglages sources ; cadre : deux prolongements équiprobables par réglage, un pour chaque valeur de la première lampe, la seconde copiant ou inversant la première selon la valeur de la formule ; MSC : 60C — ancrage : « chaque lampe reste équilibrée après restriction à n’importe quel sous-ensemble de réglages sources. »
+- **Manque** — objet : moyenne conjointe des indicatrices d’allumage des deux lampes prescrites ; propriété : déterminer efficacement à partir des clauses si cette moyenne est nulle ou atteint au moins $1/(2N)$ ; cadre : $N=2^n$ réglages sources et $2N$ prolongements équiprobables, avec une lampe de chaque valeur dans chaque paire de prolongements pour chacune des deux marges ; MSC : 68Q — ancrage : « La coïncidence dépend d’une moyenne conjointe que les seules marges ne fixent pas. »
+
+=== fiches/openai-math-292/README.md
+
+- **Fournit** — objet : noyau du laplacien du graphe des translations d’un tore fini ; propriété : il se compose des fonctions constantes sur chaque translaté du sous-espace engendré par les pas conservés, et sa dimension est le nombre de ces translatés ; cadre : fonctions complexes sur $\mathbb F_p^2$ pour $p$ premier impair, pas connus après annulation des coordonnées d’ancre ; MSC : 05C — ancrage : « Les fonctions d’énergie nulle sont donc constantes sur chaque classe et leur espace a pour dimension le nombre de classes. »
+
+=== fiches/openai-math-293/README.md
+
+- **Fournit** — objet : indicatrices des orbites du sous-groupe engendré par les pas conservés ; propriété : prolongée par zéro hors du tore, chacune appartient au noyau de la matrice d’incidence et distingue son orbite de toutes les autres ; cadre : tore $(\mathbb Z/p\mathbb Z)^2$ pour $p$ premier impair, équations de parité sur le corps à deux éléments et couches de translation connues ; MSC : 05C — ancrage : « L’indicatrice d’une orbite, prolongée par zéro hors du tore, satisfait aussi les autres lignes de la matrice. »
+
+=== fiches/openai-math-294/README.md
+
+- **Fournit** — objet : couplage du graphe biparti d’incidence entre clauses et blocs de lampes ; propriété : le calcul des traces donne $|U|\le|N(U)|$ pour tout ensemble de clauses $U$ et son ensemble de blocs voisins $N(U)$, ce qui garantit un couplage saturant toutes les clauses ; cadre : cercle d’au moins cinq lampes partitionné en paires avec un bloc de trois si la taille est impaire, clauses sur trois positions à supports disjoints ; MSC : 05C — ancrage : « Le couplage associe alors chaque clause à un bloc distinct, sous les hypothèses de capacité et de disjonction du cycle. »

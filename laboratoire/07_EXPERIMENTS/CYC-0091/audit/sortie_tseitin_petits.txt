@@ -1,0 +1,24 @@
+G*_{1,1} : 6 faces, 12 arêtes, seuil t = 6 : atteint ; états de bord <= t stockés : 46
+  => W = 6, d_NS(Ts2(G*_{1,1})) = 10
+G*_{1,2} : 9 faces, 18 arêtes, seuil t = 6 : atteint ; états de bord <= t stockés : 84
+  => W = 6, d_NS(Ts2(G*_{1,2})) = 10
+G*_{1,3} : 12 faces, 24 arêtes, seuil t = 6 : atteint ; états de bord <= t stockés : 122
+  => W = 6, d_NS(Ts2(G*_{1,3})) = 10
+G*_{2,1} : 10 faces, 20 arêtes, seuil t = 8 : atteint ; états de bord <= t stockés : 322
+  => W = 8, d_NS(Ts2(G*_{2,1})) = 12
+G*_{2,2} : 15 faces, 30 arêtes, seuil t = 10 : atteint ; états de bord <= t stockés : 2346
+  => W = 10, d_NS(Ts2(G*_{2,2})) = 14
+G*_{2,3} : 20 faces, 40 arêtes, seuil t = 10 : atteint ; états de bord <= t stockés : 3718
+  => W = 10, d_NS(Ts2(G*_{2,3})) = 14
+G*_{2,4} : 25 faces, 50 arêtes, seuil t = 10 : atteint ; états de bord <= t stockés : 5340
+  => W = 10, d_NS(Ts2(G*_{2,4})) = 14
+G*_{3,1} : 14 faces, 28 arêtes, seuil t = 10 : atteint ; états de bord <= t stockés : 2144
+  => W = 10, d_NS(Ts2(G*_{3,1})) = 14
+G*_{3,2} : 21 faces, 42 arêtes, seuil t = 12 : atteint ; états de bord <= t stockés : 18650
+  => W = 12, d_NS(Ts2(G*_{3,2})) = 16
+G*_{4,1} : 18 faces, 36 arêtes, seuil t = 10 : atteint ; états de bord <= t stockés : 3476
+  => W = 10, d_NS(Ts2(G*_{4,1})) = 14
+G*_{5,1} : 22 faces, 44 arêtes, seuil t = 10 : atteint ; états de bord <= t stockés : 5128
+  => W = 10, d_NS(Ts2(G*_{5,1})) = 14
+        1.67 real         0.42 user         0.36 sys
+           262144000  maximum resident set size

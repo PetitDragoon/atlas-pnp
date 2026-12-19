@@ -1,0 +1,28 @@
+111 lignes ; énoncés numérotés couverts 1/2
+ligne 83 ([circuit de majorité sur trois bits]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 84 (circuit (or a straight line program)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 84 (circuit (or a straight line program)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 85 ([représentation d’un circuit par un graphe]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 86 (size of the circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 87 (depth of the circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 88 (formula) : code MSC 2010 94C10 remplacé par 94C11
+ligne 89 (leafsize) : code MSC 2010 94C10 remplacé par 94C11
+ligne 90 (DeMorgan circuits) : code MSC 2010 94C10 remplacé par 94C11
+ligne 91 (monotone circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 92 ([report des négations aux entrées]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 93 (Probabilistic circuits) : code MSC 2010 94C10 remplacé par 94C11
+ligne 96 (Theorem 1.6 (Adleman 1977)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 98 (stop-circuits (non-branching programs with conditional stop)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 98 (stop-circuits (non-branching programs with conditional stop)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 101 (average time of a boolean function) : code MSC 2010 94C10 remplacé par 94C11
+ligne 102 ([comparaison du temps moyen et de la taille]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 104 ([borne de taille par le nombre de variables effectives]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 105 (Example 1.7) : code MSC 2010 94C10 remplacé par 94C11
+ligne 106 ([calcul non monotone par arrêt conditionnel]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 107 ([séparation des temps moyens selon la base]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 109 (Nondeterministic branching programs) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 109 (Nondeterministic branching programs) : code MSC 2010 94C10 remplacé par 94C11
+ligne 110 (size of a program) : code MSC 2010 94C10 remplacé par 94C11
+ligne 110 (size of a program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 111 (monotone n.b.p.) : code MSC 2010 94C10 remplacé par 94C11
+ligne 112 (Theorem 1.8 (Markov 1962)) : code MSC 2010 94C10 remplacé par 94C11

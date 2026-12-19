@@ -1,0 +1,19 @@
+Grille auxiliaire: 5 croisements, premier cercle n=25172.
+  K33 premier oracle entier: 3673 bits, SHA-256 ff43ef054bf0fbd6b8b3d9ee5d8d93e0ef71176a3ad54e01fd457c30cde2c0a1.
+K33: modèles=5, croisements=1, CNF plane=17/43, copies=101, égalités=84, ordres opposés=84, clauses finales=413, s=835, appels=1671, n=5414..8372114, témoin supplémentaire n=8377124.
+  Comptes modulo 219602, borne indépendante 2^17, période de U=54, 9 contractions distinctes, premiers résidus=[30027, 1737, 55333, 213833, 178855, 181455, 109219, 8311, 5].
+  Empreinte des valeurs, contrôle supplémentaire compris: 036cf7110b9c00d0c490ca675c5224ae17d98bf0904d866c2f129cb052b99d9b
+contradiction: modèles=0, croisements=0, CNF plane=1/2, copies=2, égalités=1, ordres opposés=1, clauses finales=8, s=16, appels=33, n=104..3176, témoin supplémentaire n=3272.
+  Entiers complets. Premier compte 71 bits, dernier compte requis 2204 bits.
+  Empreinte des valeurs, contrôle supplémentaire compris: 6c244ce95b72726d29db052b27ec4c28a07a66eee0a009ca903e413358a953c4
+K32: modèles=6, croisements=0, CNF plane=3/2, copies=6, égalités=3, ordres opposés=3, clauses finales=20, s=36, appels=73, n=240..15792, témoin supplémentaire n=16008.
+  Entiers complets. Premier compte 163 bits, dernier compte requis 10960 bits.
+  Empreinte des valeurs, contrôle supplémentaire compris: 60fc70e78ebdb928de91f1d68e9e9655ba63222dcf6c43101b674c3c2f97f91c
+K32-ordre-fautif: modèles=6, croisements=0, CNF plane=3/2, copies=6, égalités=3, ordres opposés=0, clauses finales=20, s=36, appels=73, n=240..15792, témoin supplémentaire n=16008.
+  Entiers complets. Premier compte 163 bits, dernier compte requis 10960 bits.
+  Empreinte des valeurs, contrôle supplémentaire compris: f6f7fdd25d157b6b7682ae19f6cd2c507c51718b2bccbecdd2b584316a04e097
+  Première alternance fautive à k=1: ([94, 208, 214], [100, 220, 226], [94, 100, 208, 220])
+repetition-isolee: modèles=4, croisements=0, CNF plane=2/1, copies=2, égalités=0, ordres opposés=0, clauses finales=5, s=10, appels=21, n=68..1268, témoin supplémentaire n=1328.
+  Entiers complets. Premier compte 47 bits, dernier compte requis 880 bits.
+  Empreinte des valeurs, contrôle supplémentaire compris: 7bd006dade0001ea0e0debd37b9c56796e2e71752d874cb27e18e5c7801dbceb
+1876 cercles, 1802 planaires, 7009076868 fenêtres, empreinte 7724808189681467568

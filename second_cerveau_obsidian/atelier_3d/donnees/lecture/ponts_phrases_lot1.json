@@ -1,0 +1,182 @@
+[
+ {
+  "rang": 1,
+  "a": "3 - Veille OpenAI Math/openai-math-092.md",
+  "b": "3 - Veille OpenAI Math/openai-math-329.md",
+  "verdict": "evident",
+  "raison_verdict": "Les deux manuscrits traitent le recouvrement d’un corps convexe par des translatés (densité en n log n, entropie de recouvrement et dualité), mais leurs transferts visent des cycles différents, CYC-0008 et CYC-0034 contre CYC-0037.",
+  "phrase": "Les deux notes semblent décrire le même objet géométrique, le nombre de translatés nécessaires pour recouvrir un corps convexe, l’une par une densité optimale, l’autre par l’échec d’une dualité d’entropie.",
+  "usage": "Regrouper les familles 092 et 329 sous un thème de recouvrement ; aucun rapprochement entre leurs cycles ne ressort."
+ },
+ {
+  "rang": 2,
+  "a": "3 - Veille OpenAI Math/openai-math-033.md",
+  "b": "3 - Veille OpenAI Math/openai-math-034.md",
+  "verdict": "evident",
+  "raison_verdict": "La famille 034 pose en hypothèse l’inégalité de sous-additivité logarithmique d’Iitaka que la famille 033 annonce établie (M1, corollaire 6.2) ; même objet, et deux verdicts sans appui pour le comptage des fibres.",
+  "phrase": "Les deux notes semblent s’enchaîner : 033 énonce la sous-additivité logarithmique d’Iitaka, 034 en fait l’hypothèse de son abondance kählérienne, et chacune bute sur les effectifs exacts des fibres booléennes.",
+  "usage": "Noter la dépendance de 034 envers 033 ; côté projet, rapprocher leurs deux tests de fibres, cycle 2 et CYC-0037."
+ },
+ {
+  "rang": 3,
+  "a": "1 - Fiches de fond/45-reperer-le-bloc-cache.md",
+  "b": "2 - Constatations du laboratoire/2026-11-28-plusieurs-fils-du-compteur.md",
+  "verdict": "evident",
+  "raison_verdict": "Même témoin (bloc de 19 clauses, ports 1, 8, 21 et 28, garde 21) et même série de repérage du compteur ; la fiche 45 cite elle-même comme limite les variables internes utilisées à l’extérieur.",
+  "phrase": "Les deux notes semblent être deux étapes du même repérage du compteur de parité gardée : par ses portes dans un décor irrégulier, puis quand deux fils intérieurs alimentent aussi le décor.",
+  "usage": "Compléter la filiation de la fiche 45 vers le complément de CYC-0014, qui lève l’hypothèse de fils intérieurs privés."
+ },
+ {
+  "rang": 4,
+  "a": "3 - Veille OpenAI Math/openai-math-001.md",
+  "b": "3 - Veille OpenAI Math/openai-math-032.md",
+  "verdict": "evident",
+  "raison_verdict": "Le corollaire 6.4 de la famille 001 s’appuie sur le théorème de Hodge CM cité [OAI26], qui est le M1 de la famille 032 ; les deux fiches refont en outre le même test des deux lampes de CYC-0018.",
+  "phrase": "Les deux notes semblent liées par une dépendance directe : la rationalité de Milne invoque le théorème de Hodge pour les variétés à multiplication complexe, et chacune échoue au même test de coïncidence des lampes.",
+  "usage": "Tracer la dépendance de 001 envers 032 et mutualiser le test de CYC-0018 ; aucun appui P/NP n’en ressort."
+ },
+ {
+  "rang": 5,
+  "a": "3 - Veille OpenAI Math/openai-math-157.md",
+  "b": "3 - Veille OpenAI Math/openai-math-184.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de coloration de graphes appliquées à la même étape de CYC-0037, l’attribution d’un bloc distinct à chaque clause, par chemins disjoints (157) ou par retrait glouton (184).",
+  "phrase": "Les deux notes semblent certifier la même étape du cycle 37, le couplage entre clauses et blocs, par deux voies : des chemins disjoints qui redonnent Hall, un retrait glouton qui s’arrête sur un K4.",
+  "usage": "Comparer les deux certificats du couplage de CYC-0037 et rappeler qu’aucun ne compte les modèles du cercle."
+ },
+ {
+  "rang": 6,
+  "a": "1 - Fiches de fond/45-reperer-le-bloc-cache.md",
+  "b": "2 - Constatations du laboratoire/2026-11-28-un-fil-du-compteur-sert-au-decor.md",
+  "verdict": "evident",
+  "raison_verdict": "Même compteur de 19 clauses et même série ; la fiche 45 signale comme limite les variables internes utilisées à l’extérieur, cas que la fiche du fil partagé éprouve en passant par la fiche 47.",
+  "phrase": "Les deux notes semblent éprouver la même hypothèse d’isolement du compteur : la fiche 45 la suppose pour repérer le bloc, l’autre montre qu’oublier un fil partagé admet un réglage impossible.",
+  "usage": "Rattacher la limite annoncée en fiche 45 à l’expérience à une liaison ; relie les fiches 44 à 47 au complément de CYC-0014."
+ },
+ {
+  "rang": 7,
+  "a": "3 - Veille OpenAI Math/openai-math-166.md",
+  "b": "3 - Veille OpenAI Math/openai-math-167.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines du problème des distances d’Erdős ; toutes deux touchent les collisions de CYC-0017 par des comptages de paires, l’une avec une minoration sans effet, l’autre pour la convention de tirage avec remise.",
+  "phrase": "Les deux notes semblent tirer du même problème de distances deux contrôles voisins : lire les paires de même longueur comme des collisions, avec une minoration inutilisable d’un côté, une convention de tirage de l’autre.",
+  "usage": "Réunir les deux lectures des collisions de CYC-0017 issues des distances ; simple vérification, sans borne aux grandes tailles."
+ },
+ {
+  "rang": 8,
+  "a": "3 - Veille OpenAI Math/openai-math-011.md",
+  "b": "3 - Veille OpenAI Math/openai-math-012.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines sur les facteurs premiers d’entiers décalés (p−1, puis n et n+1), avec la même valeur de Dickman ρ(2) et le même verdict sans appui.",
+  "phrase": "Les deux notes semblent étudier la même friabilité d’entiers voisins, gouvernée par la loi de Dickman, et conclure pareillement qu’une fréquence limite ne décide rien sur une formule donnée.",
+  "usage": "Regrouper 011 et 012 sous un thème de lois limites arithmétiques ; aucun usage direct pour les cycles 17, 18 ou 22."
+ },
+ {
+  "rang": 9,
+  "a": "3 - Veille OpenAI Math/openai-math-217.md",
+  "b": "3 - Veille OpenAI Math/openai-math-227.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles sur le même modèle de Sherrington–Kirkpatrick, toutes deux transférées aux collisions de CYC-0017 qui opposent une fonction lue à deux origines et deux fonctions indépendantes.",
+  "phrase": "Les deux notes semblent éclairer le même écart du cycle 17 : 217 l’écrit comme une somme de variances de fréquences, 227 calcule la collision par translation à temps fini et son témoin extrême.",
+  "usage": "Associer l’identité de centrage de 217 au calcul à temps fini de 227 pour chiffrer l’écart entre les deux tirages de CYC-0017."
+ },
+ {
+  "rang": 10,
+  "a": "1 - Fiches de fond/49-parite-par-groupes-de-portes.md",
+  "b": "3 - Veille OpenAI Math/openai-math-274.md",
+  "verdict": "evident",
+  "raison_verdict": "La famille 274 décrit déjà en texte la règle de CYC-0014 (74 clauses reconnues, 117 en échec) que la fiche 49 consolide, sans lien vers elle, et juge le transfert de la borne quantique sans appui.",
+  "phrase": "Les deux notes semblent parler de la même parité vue par deux modèles : reconnue dans des clauses par groupes de portes, ou hors d’atteinte des circuits quantiques de profondeur constante.",
+  "usage": "Ajouter le lien manquant de 274 vers la fiche 49 ; la borne QAC⁰ ne renforce pas le détecteur de clauses."
+ },
+ {
+  "rang": 11,
+  "a": "3 - Veille OpenAI Math/openai-math-071.md",
+  "b": "3 - Veille OpenAI Math/openai-math-079.md",
+  "verdict": "evident",
+  "raison_verdict": "Objets mathématiques différents (domaines circulaires, équation des ondes) mais même cible annoncée dès les titres, la somme des carrés des masses de CYC-0017, recalculée avec les mêmes effectifs 8 360 et 5 264.",
+  "phrase": "Les deux notes semblent fournir deux contrôles du même second moment des collisions du cycle 17 : un encadrement par histogramme partiel, et une lecture par signes aléatoires qui annule les termes croisés.",
+  "usage": "Relier 079 à la fiche 52 comme l’est déjà 071 ; combiner les deux contrôles reste à tester aux grandes tailles."
+ },
+ {
+  "rang": 12,
+  "a": "3 - Veille OpenAI Math/openai-math-035.md",
+  "b": "3 - Veille OpenAI Math/openai-math-036.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de géométrie birationnelle sur la semi-amplitude et l’abondance (dimension numérique un dans les deux), confrontées au même test des deux lampes de CYC-0018.",
+  "phrase": "Les deux notes semblent poser la même question, quand la positivité d’un diviseur adjoint donne des sections, et constater qu’un prédicat toujours vrai ou une classe d’équivalence efface l’état 11 cherché.",
+  "usage": "Réunir les deux leçons pour CYC-0018 : un invariant utile doit distinguer deux montages de mêmes marges."
+ },
+ {
+  "rang": 13,
+  "a": "3 - Veille OpenAI Math/openai-math-378.md",
+  "b": "4 - Dépôts extérieurs/45ck-p-np-research.md",
+  "verdict": "fort",
+  "raison_verdict": "La fiche 45ck note que la signature d’un îlot H471 ne garde que l’existence d’un prolongement ; la famille 378 chiffre cette perte sur CYC-0038 (12 modèles réduits à 8) et donne la table pondérée qui la répare.",
+  "phrase": "Les deux notes semblent décrire la même limite : remplacer un bloc par sa relation de bord conserve la satisfaisabilité mais perd les multiplicités, que le produit des comptes par mot de ports rétablit.",
+  "usage": "Éprouver les îlots H471 avec la table pondérée de CYC-0038 ; relie les dépôts extérieurs, la famille 378 et les fiches 19 et 62."
+ },
+ {
+  "rang": 14,
+  "a": "3 - Veille OpenAI Math/openai-math-036.md",
+  "b": "3 - Veille OpenAI Math/openai-math-056.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines du programme des modèles minimaux : 036 s’appuie sur des programmes qui terminent, 056 traite la terminaison des flips en dimension quatre ; les cycles confrontés diffèrent (18 et 29).",
+  "phrase": "Les deux notes semblent partager le même objet, l’existence et la terminaison d’un programme des modèles minimaux, et le même constat : aucune borne en bits sur le nombre ou le coût des étapes.",
+  "usage": "Regrouper 036 et 056 sous un thème de modèles minimaux ; aucun usage pour les cycles 18 et 29 ne ressort."
+ },
+ {
+  "rang": 15,
+  "a": "2 - Constatations du laboratoire/2026-11-28-pequalnp-circuits-coupures-et-parites.md",
+  "b": "3 - Veille OpenAI Math/openai-math-112.md",
+  "verdict": "fort",
+  "raison_verdict": "Les deux fiches butent au même endroit : un minorant obtenu en portes ET, OU et NON (taille exacte ou profondeur trois) ne passe pas à la base B₂ à cause du XOR, et toutes deux chiffrent ce qu’une CNF étroite représente après projection.",
+  "phrase": "Les deux notes semblent isoler le même obstacle de transfert vers Gap-MCSP, le XOR à une seule porte, et la même limite des CNF étroites pour représenter une relation projetée, avec ou sans variables auxiliaires.",
+  "usage": "Consigner un obstacle commun pour CYC-0005, 0009 et 0027 ; rapprocher le bord gardé de CYC-0008 du seuil d’auxiliaires d’Open Goat."
+ },
+ {
+  "rang": 16,
+  "a": "3 - Veille OpenAI Math/openai-math-234.md",
+  "b": "3 - Veille OpenAI Math/openai-math-281.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de verres de spins appliquant la même somme pondérée au cycle 18 : un poids 2 dont l’effet s’efface (234), un poids 4K qui donne un seuil robuste (281).",
+  "phrase": "Les deux notes semblent tester la même fonction de partition sur les deux lampes : avec un poids fixe le signal disparaît, avec un poids proportionnel au nombre d’états une estimation à facteur deux décide.",
+  "usage": "Réunir les deux calculs en une consigne pour CYC-0018 : le poids du double allumage doit croître avec le nombre d’états."
+ },
+ {
+  "rang": 17,
+  "a": "3 - Veille OpenAI Math/openai-math-012.md",
+  "b": "3 - Veille OpenAI Math/openai-math-021.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines de théorie des nombres sur les facteurs premiers d’entiers consécutifs, sans appui P/NP ; côté laboratoire, le seul point commun est que marges ou effectifs par paires ne fixent pas l’événement conjoint.",
+  "phrase": "Les deux notes semblent opposer la même indépendance arithmétique entre premiers distincts aux dépendances imposées par un câblage, où marges et intersections par paires laissent indécise l’existence d’un témoin.",
+  "usage": "Lien surtout thématique ; au mieux, rapprocher les témoins de CYC-0018 et de CYC-0032 sur l’insuffisance des statistiques d’ordre bas."
+ },
+ {
+  "rang": 18,
+  "a": "3 - Veille OpenAI Math/openai-math-083.md",
+  "b": "3 - Veille OpenAI Math/openai-math-086.md",
+  "verdict": "evident",
+  "raison_verdict": "Deux familles voisines sur des transformées de Hilbert ; leurs transferts portent sur deux étapes différentes autour des profils cubiques, la variation totale de CYC-0017 et la parité d’un cube sous masque quadratique de CYC-0011.",
+  "phrase": "Les deux notes semblent emprunter à l’analyse harmonique deux outils pour les profils cubiques : une affinité de Hellinger qui certifie la distance à l’uniforme, une différence d’ordre trois qui annule tout masque quadratique.",
+  "usage": "Relier les contrôles de CYC-0011 et de CYC-0017 sur les profils cubiques ; leur fréquence reste ouverte dans les deux fiches."
+ },
+ {
+  "rang": 19,
+  "a": "2 - Constatations du laboratoire/2026-11-28-pequalnp-circuits-coupures-et-parites.md",
+  "b": "4 - Dépôts extérieurs/45ck-p-np-research.md",
+  "verdict": "fort",
+  "raison_verdict": "Les deux analyses de projets extérieurs décrivent ce qu’une table doit garder à une coupure : rang exact d’une table de comptage chez Open Goat, signatures d’existence des îlots chez H471 ; le lien repose sur une section de chaque fiche.",
+  "phrase": "Les deux notes semblent traiter la même question, quelle information conserver à une frontière, l’une en comptage par le rang d’une table, l’autre en existence par les ensembles exacts de clauses satisfaites.",
+  "usage": "Confronter les tables d’îlots H471 au rang par unions de voisinages ; relie les dépôts extérieurs aux fiches 16 et 19."
+ },
+ {
+  "rang": 20,
+  "a": "2 - Constatations du laboratoire/2026-11-28-blocs-disjoints-trouver-et-compter.md",
+  "b": "2 - Constatations du laboratoire/2026-11-28-cercle-cache-et-regles-transversales.md",
+  "verdict": "evident",
+  "raison_verdict": "Même objet (cercle de lampes et clauses supplémentaires) dans deux cycles d’une même série : CYC-0029 signale 2ᵗ états sur des clauses disjointes pourtant faciles, CYC-0037 les traite par un couplage de Hall.",
+  "phrase": "Les deux notes semblent se répondre : les paires de lampes opposées servent à cacher une 3-SAT quelconque dans un cercle, puis à construire en temps polynomial un réglage quand les clauses sont disjointes.",
+  "usage": "Ajouter une relation de CYC-0037 vers CYC-0029 : le couplage lève l’explosion du résumé sur clauses disjointes ; le comptage général reste ouvert."
+ }
+]

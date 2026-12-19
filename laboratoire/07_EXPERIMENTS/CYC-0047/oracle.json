@@ -1,0 +1,696 @@
+{
+  "petites_tailles": [
+    {
+      "r": 1,
+      "h": 1,
+      "graine": null,
+      "sha256_dimacs": "d871b6b9b63054b65c28ddc62616918bfe403aa97a6cd457e99791e0f204642f",
+      "ports": [
+        1,
+        2
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 16,
+      "mots": 4,
+      "oui": 3,
+      "table_brute_ordre_lexicographique": "0111"
+    },
+    {
+      "r": 1,
+      "h": 1,
+      "graine": 47,
+      "sha256_dimacs": "d117d3fc67a60714da2c056ec2d0091255b862c6c2e45f1997e1070ec7144e95",
+      "ports": [
+        4,
+        2
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 16,
+      "mots": 4,
+      "oui": 3,
+      "table_brute_ordre_lexicographique": "0111"
+    },
+    {
+      "r": 1,
+      "h": 1,
+      "graine": 1047,
+      "sha256_dimacs": "b525e20993db973bd8a4197cb9688c19e2c4515a326d48faad50ec8b5bab5f7b",
+      "ports": [
+        -3,
+        -4
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 16,
+      "mots": 4,
+      "oui": 3,
+      "table_brute_ordre_lexicographique": "1011"
+    },
+    {
+      "r": 1,
+      "h": 2,
+      "graine": null,
+      "sha256_dimacs": "da3e3bbd15277c8ed120cd60ebca8d49a12167fdff47d10a829b2744e527a810",
+      "ports": [
+        1,
+        2
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 256,
+      "mots": 4,
+      "oui": 3,
+      "table_brute_ordre_lexicographique": "0111"
+    },
+    {
+      "r": 1,
+      "h": 2,
+      "graine": 47,
+      "sha256_dimacs": "41ff0766b0f4c557eff1e78f69fe6f21a23b72f0b7dc6fce9b45524ac0559d60",
+      "ports": [
+        7,
+        2
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 256,
+      "mots": 4,
+      "oui": 3,
+      "table_brute_ordre_lexicographique": "0111"
+    },
+    {
+      "r": 1,
+      "h": 2,
+      "graine": 1047,
+      "sha256_dimacs": "03c46ca4509e32afa8419f6a697ef3805f2b77024f51d3cf6a06d2c7efbdbaf9",
+      "ports": [
+        -5,
+        -1
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 256,
+      "mots": 4,
+      "oui": 3,
+      "table_brute_ordre_lexicographique": "1011"
+    },
+    {
+      "r": 1,
+      "h": 3,
+      "graine": null,
+      "sha256_dimacs": "6cfdf1753355292ebcafc1252d465a1778f153540054d64060b51356bd4d6084",
+      "ports": [
+        1,
+        2
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 65536,
+      "mots": 4,
+      "oui": 3,
+      "table_brute_ordre_lexicographique": "0111"
+    },
+    {
+      "r": 1,
+      "h": 3,
+      "graine": 47,
+      "sha256_dimacs": "f114da927ddf9bdcff0ff3a237f8d494d57871f93652969c2bc18e29473a79b2",
+      "ports": [
+        -15,
+        11
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 65536,
+      "mots": 4,
+      "oui": 3,
+      "table_brute_ordre_lexicographique": "0111"
+    },
+    {
+      "r": 1,
+      "h": 3,
+      "graine": 1047,
+      "sha256_dimacs": "32c2a6ed08f003a81a7f38aa4542f216c1b7ae425fe32482fb261c03674a8d36",
+      "ports": [
+        -9,
+        -11
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 65536,
+      "mots": 4,
+      "oui": 3,
+      "table_brute_ordre_lexicographique": "1011"
+    },
+    {
+      "r": 2,
+      "h": 1,
+      "graine": null,
+      "sha256_dimacs": "0a3861d989bd2633df917c0811232fe8f514442482c14f2cc5439bbc0b374f66",
+      "ports": [
+        1,
+        2,
+        3
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 128,
+      "mots": 8,
+      "oui": 5,
+      "table_brute_ordre_lexicographique": "00110111"
+    },
+    {
+      "r": 2,
+      "h": 1,
+      "graine": 47,
+      "sha256_dimacs": "dc3a6f064c6e7a81b9280971e797613641ea3d20ce3a0a2e95a12a835c282428",
+      "ports": [
+        6,
+        2,
+        -7
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 128,
+      "mots": 8,
+      "oui": 5,
+      "table_brute_ordre_lexicographique": "00110111"
+    },
+    {
+      "r": 2,
+      "h": 1,
+      "graine": 1047,
+      "sha256_dimacs": "b0025f4b5aad2241b3815ef623f6e5ab75e172514a08d3409ccd8649c73688c5",
+      "ports": [
+        -5,
+        -2,
+        -7
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 128,
+      "mots": 8,
+      "oui": 5,
+      "table_brute_ordre_lexicographique": "00101111"
+    },
+    {
+      "r": 2,
+      "h": 2,
+      "graine": null,
+      "sha256_dimacs": "02c8fb9f596c37f45f8249a85ee39d224f658ec1a924040900ed067ad9a1580e",
+      "ports": [
+        1,
+        2,
+        3
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 32768,
+      "mots": 8,
+      "oui": 5,
+      "table_brute_ordre_lexicographique": "00110111"
+    },
+    {
+      "r": 2,
+      "h": 2,
+      "graine": 47,
+      "sha256_dimacs": "d28d4216bdedab63e895862b06fa1316f8131ed99c2436d70bdb0122463aaf76",
+      "ports": [
+        -3,
+        -13,
+        14
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 32768,
+      "mots": 8,
+      "oui": 5,
+      "table_brute_ordre_lexicographique": "00110111"
+    },
+    {
+      "r": 2,
+      "h": 2,
+      "graine": 1047,
+      "sha256_dimacs": "feac24d1881d6bc3c06472a002814526f32e5ce1c6b477e612632a326631d484",
+      "ports": [
+        -10,
+        1,
+        -4
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 32768,
+      "mots": 8,
+      "oui": 5,
+      "table_brute_ordre_lexicographique": "00101111"
+    },
+    {
+      "r": 3,
+      "h": 1,
+      "graine": null,
+      "sha256_dimacs": "82cb58a6a36118f10e699a9da0c2413f2287752e546e2ae8b697d89dfe69cf74",
+      "ports": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 1024,
+      "mots": 16,
+      "oui": 8,
+      "table_brute_ordre_lexicographique": "0000011100110111"
+    },
+    {
+      "r": 3,
+      "h": 1,
+      "graine": 47,
+      "sha256_dimacs": "197673cc0d2c303453f5e77e74a9f135ff453475835c7e0482d336496de95c27",
+      "ports": [
+        -1,
+        10,
+        9,
+        3
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 1024,
+      "mots": 16,
+      "oui": 8,
+      "table_brute_ordre_lexicographique": "0000011100110111"
+    },
+    {
+      "r": 3,
+      "h": 1,
+      "graine": 1047,
+      "sha256_dimacs": "ab84a7f1babb9154a8e80c8f166f1bbb9e196164e92d4e668dd032100d074da1",
+      "ports": [
+        10,
+        -1,
+        -9,
+        8
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 1024,
+      "mots": 16,
+      "oui": 8,
+      "table_brute_ordre_lexicographique": "0000101000111111"
+    }
+  ],
+  "temoins": {
+    "triangle": {
+      "clauses": [
+        [
+          1,
+          -3,
+          4
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          -2,
+          3
+        ]
+      ],
+      "sha256_dimacs": "f0df0fb404ac35fc480408213bb4c37489bbeadad42266c2378b773724269f02",
+      "ports": [
+        4
+      ],
+      "voies_dans_le_domaine": [
+        "D"
+      ],
+      "affectations_totales_testees": 16,
+      "mots": 2,
+      "oui": 2,
+      "table_brute_ordre_lexicographique": "11"
+    },
+    "aretes_paralleles_et_branche": {
+      "clauses": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -3
+        ]
+      ],
+      "sha256_dimacs": "421ab79cc94755de2650d7c5131ca42b5354857570a9ee78cc98d173e12513f2",
+      "ports": [
+        4
+      ],
+      "voies_dans_le_domaine": [
+        "D"
+      ],
+      "affectations_totales_testees": 16,
+      "mots": 2,
+      "oui": 2,
+      "table_brute_ordre_lexicographique": "11"
+    },
+    "cycle_et_arbre_sans_public": {
+      "clauses": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          -3
+        ],
+        [
+          5
+        ],
+        [
+          -5
+        ]
+      ],
+      "sha256_dimacs": "3bae9b2a22667f1c6ab94c7e9d29d3d86763fc5a88a2f5e7635ae4ebfb02b95d",
+      "ports": [
+        4
+      ],
+      "voies_dans_le_domaine": [
+        "D"
+      ],
+      "affectations_totales_testees": 32,
+      "mots": 2,
+      "oui": 0,
+      "table_brute_ordre_lexicographique": "00"
+    },
+    "deux_cycles": {
+      "clauses": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          -1,
+          -2,
+          -3
+        ]
+      ],
+      "sha256_dimacs": "43942edaa40fb47f906b258676d40f223bad6533d7a61bc81d796507288fd770",
+      "ports": [],
+      "voies_dans_le_domaine": [
+        "D"
+      ],
+      "affectations_totales_testees": 8,
+      "mots": 1,
+      "oui": 1,
+      "table_brute_ordre_lexicographique": "1"
+    },
+    "signes_identiques": {
+      "clauses": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "sha256_dimacs": "139098746dcb0c2fbf2ca679aa3685151ae36a54f2e527a67cb0cbac1606bed4",
+      "ports": [],
+      "voies_dans_le_domaine": [],
+      "affectations_totales_testees": 2,
+      "mots": 1,
+      "oui": 1,
+      "table_brute_ordre_lexicographique": "1"
+    },
+    "trois_occurrences": {
+      "clauses": [
+        [
+          1
+        ],
+        [
+          -1
+        ],
+        [
+          1
+        ]
+      ],
+      "sha256_dimacs": "9c3a297e17c04e18dedfdcea9a92ef36d28bb13d3d22a7fb610c76dc5733a5c5",
+      "ports": [],
+      "voies_dans_le_domaine": [],
+      "affectations_totales_testees": 2,
+      "mots": 1,
+      "oui": 0,
+      "table_brute_ordre_lexicographique": "0"
+    },
+    "meme_clause": {
+      "clauses": [
+        [
+          1,
+          -1
+        ]
+      ],
+      "sha256_dimacs": "d2798e466687916ae49247337b7fccb1bedfbfd0264da86249fb5ab50f3001eb",
+      "ports": [],
+      "voies_dans_le_domaine": [],
+      "affectations_totales_testees": 2,
+      "mots": 1,
+      "oui": 1,
+      "table_brute_ordre_lexicographique": "1"
+    },
+    "une_occurrence": {
+      "clauses": [
+        [
+          1
+        ]
+      ],
+      "sha256_dimacs": "6642f3ff4fae6f869a53f303bc768802cec0a16af731686c6bf03f342cf0489e",
+      "ports": [],
+      "voies_dans_le_domaine": [],
+      "affectations_totales_testees": 2,
+      "mots": 1,
+      "oui": 1,
+      "table_brute_ordre_lexicographique": "1"
+    },
+    "clause_vide": {
+      "clauses": [
+        []
+      ],
+      "sha256_dimacs": "69ee12c3118a428a28f674ec24e362b721e0611c800f65afbcb8a48e778c1394",
+      "ports": [],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 1,
+      "mots": 1,
+      "oui": 0,
+      "table_brute_ordre_lexicographique": "0"
+    },
+    "aucune_clause": {
+      "clauses": [],
+      "sha256_dimacs": "e160232d0ce8816f12ecdcdc7bb0e939b55fb5ca43414ae6077dfa3989655732",
+      "ports": [],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 1,
+      "mots": 1,
+      "oui": 1,
+      "table_brute_ordre_lexicographique": "1"
+    },
+    "arbre_sans_public": {
+      "clauses": [
+        [
+          1
+        ],
+        [
+          -1
+        ]
+      ],
+      "sha256_dimacs": "ac42a371b5a124286c410ed5dfa2e3be7ee7d5b1feac6f08e7e1715f0c3669a8",
+      "ports": [],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 2,
+      "mots": 1,
+      "oui": 0,
+      "table_brute_ordre_lexicographique": "0"
+    },
+    "clause_publique_isolee": {
+      "clauses": [
+        [
+          -1
+        ]
+      ],
+      "sha256_dimacs": "99af1056674aeaec970f41a7b1c1e423275126519641fcbed8b2cf95099f4794",
+      "ports": [
+        -1
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 2,
+      "mots": 2,
+      "oui": 1,
+      "table_brute_ordre_lexicographique": "01"
+    },
+    "tautologie_projetée": {
+      "clauses": [
+        [
+          2,
+          1
+        ],
+        [
+          -2,
+          -1
+        ]
+      ],
+      "sha256_dimacs": "2dae3877e40b28ff965cb8f51102c373828b0cac4cd206c1b024f8601c8259f7",
+      "ports": [
+        1
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 4,
+      "mots": 2,
+      "oui": 2,
+      "table_brute_ordre_lexicographique": "11"
+    },
+    "doublons_publics_et_clauses": {
+      "clauses": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256_dimacs": "eae710faf8dd66e41b892ed0dcc60437a1394aa782dbf14e76834950b973ef2a",
+      "ports": [
+        1
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 2,
+      "mots": 2,
+      "oui": 1,
+      "table_brute_ordre_lexicographique": "01"
+    },
+    "noms_disperses": {
+      "clauses": [
+        [
+          234569,
+          -999911,
+          -999911
+        ],
+        [
+          -234569,
+          13
+        ],
+        [
+          -999911,
+          999911
+        ]
+      ],
+      "sha256_dimacs": "25cc9715d4a527aad388baf5016f06cbf968bc764d614e755f8ed5080a5a8320",
+      "ports": [
+        -13,
+        999911
+      ],
+      "voies_dans_le_domaine": [
+        "P",
+        "D"
+      ],
+      "affectations_totales_testees": 8,
+      "mots": 4,
+      "oui": 3,
+      "table_brute_ordre_lexicographique": "1110"
+    }
+  },
+  "petits_mots": 132,
+  "petites_affectations_totales": 299184,
+  "mots_des_temoins": 24,
+  "principal": {
+    "fichier": "arbres-r9-h5.cnf",
+    "sha256_dimacs": "72b47ccd1f914fcff3907c3d275cf8218235cec8f3953c1910e1d2dfd2194dee",
+    "ports": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "solveur": "CaDiCaL 2.1.2",
+    "mode": "Un cube INCCNF par mot, processus indépendant",
+    "mots": 1024,
+    "oui": 144,
+    "non": 880,
+    "modeles_sat_verifies_sur_les_clauses_et_le_cube": 144,
+    "sha256_verdicts_un_octet_par_mot_ordre_lexicographique": "541a97d652bfccd578e12a95ea39e8695750ee1969eccc83d7383bd4f0182cdd",
+    "accords": {
+      "P": 1024,
+      "D": 1024
+    }
+  }
+}

@@ -1,0 +1,6 @@
+témoin W4 dims [2, 2, 2, 2] corps F_2 ; r = 2 termes ; 16 variables ; 7 poids de graduation
+  P_2 (degré <= 8) : 60 colonnes, 57 lignes, RÉSOLUBLE, 0.00s
+  certificat : 13 termes, degré max 8, vérifié par développement : True (0.00s)
+  témoin dual (Q_1) : support 5 monômes ; vérifié par force brute sur 15504 produits m*f, deg m <= 3 : True (0.03s)
+RESULTAT W4 F_2 D=8 (multiplicateurs 4)
+TEMPS 0.03

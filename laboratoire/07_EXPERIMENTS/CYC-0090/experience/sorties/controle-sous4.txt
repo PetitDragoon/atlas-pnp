@@ -1,0 +1,5 @@
+  sous-famille 0, plantee r=4 (9, 21, 43, 44) : r=1 : force brute 0, recherche 0, egaux True ; r=2 : force brute 0, recherche 0, egaux True ; r=3 : force brute 0, recherche 0, egaux True ; r=4 : force brute 1, recherche 1, egaux True | brute 295.0 s, recherche 0.5 s -> OK
+  sous-famille 1, plantee r=4 (7, 18, 33, 53) : r=1 : force brute 0, recherche 0, egaux True ; r=2 : force brute 0, recherche 0, egaux True ; r=3 : force brute 0, recherche 0, egaux True ; r=4 : force brute 3, recherche 3, egaux True | brute 379.3 s, recherche 0.4 s -> OK
+  sous-famille 2, plantee r=4 (0, 16, 39, 56) : r=1 : force brute 0, recherche 0, egaux True ; r=2 : force brute 0, recherche 0, egaux True ; r=3 : force brute 0, recherche 0, egaux True ; r=4 : force brute 1, recherche 1, egaux True | brute 434.0 s, recherche 0.5 s -> OK
+VERDICT sous4 : OK
+python3 -B controles.py sous4 3  800.75s user 9.83s system 73% cpu 18:29.74 total

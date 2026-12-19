@@ -1,0 +1,4 @@
+base F_3 : 157761 tenseurs à aplatissements de rang <= 2
+  rang <= 2                                               120897
+  rang > 2, contraction vers W3 sur F_{(base)^1}          36864
+  exemple k=1 : 0110100000000000 ; mode 3, phi (1, 0)

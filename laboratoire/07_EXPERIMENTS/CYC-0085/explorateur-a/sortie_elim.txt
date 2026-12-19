@@ -1,0 +1,3 @@
+n=4 : lemme E, violations = 0, cas de coin (non x_i, C(G)=1) = 18, cas G = x_1 (C(G)=0) = 2
+n=4 : conséquence E' (h = x_S, 1 dans S), tests = 1744, violations = 0
+n=4 : coûts atteints par les fonctions qui ignorent x_1 : [0, 1, 2, 3, 4]

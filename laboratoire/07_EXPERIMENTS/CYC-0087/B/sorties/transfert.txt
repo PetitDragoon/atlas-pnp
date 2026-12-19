@@ -1,0 +1,10 @@
+r=1 : degré d'appartenance (<= 3 ou None) : K_m + K_{m+1} -> 3, W - K_m -> 3, W + K_m -> None, W - K_{m+1} -> None, W + K_{m+1} -> 3
+      valeurs de K sur les états : [-3, 3]
+r=2 : degré d'appartenance (<= 3 ou None) : K_m + K_{m+1} -> 3, W - K_m -> 3, W + K_m -> None, W - K_{m+1} -> None, W + K_{m+1} -> 3
+      valeurs de K sur les états : [-3, 3]
+r=3 : degré d'appartenance (<= 3 ou None) : K_m + K_{m+1} -> 3, W - K_m -> 3, W + K_m -> None, W - K_{m+1} -> None, W + K_{m+1} -> 3
+      valeurs de K sur les états : [-9, -3, 3, 9]
+r=4 : degré d'appartenance (<= 3 ou None) : K_m + K_{m+1} -> 3, W - K_m -> 3, W + K_m -> None, W - K_{m+1} -> None, W + K_{m+1} -> 3
+      valeurs de K sur les états : [-9, -3, 3, 9]
+D_col(1) sur Q exact = 4
+D_col(2) sur Q exact = 4

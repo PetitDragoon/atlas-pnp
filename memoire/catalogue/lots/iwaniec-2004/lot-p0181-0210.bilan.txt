@@ -1,0 +1,2 @@
+113 lignes ; énoncés numérotés couverts 7/7
+ligne 38 ([développement additif d’un caractère primitif]) : type « transformation » hors liste

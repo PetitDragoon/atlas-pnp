@@ -1,0 +1,550 @@
+{
+  "petits": [
+    {
+      "t": 0,
+      "oui": false,
+      "n": 3,
+      "m": 4,
+      "compte": 0,
+      "fibres_non_vides": 7
+    },
+    {
+      "t": 0,
+      "oui": true,
+      "n": 3,
+      "m": 4,
+      "compte": 1,
+      "fibres_non_vides": 7
+    },
+    {
+      "t": 1,
+      "oui": false,
+      "n": 6,
+      "m": 7,
+      "compte": 0,
+      "fibres_non_vides": 25
+    },
+    {
+      "t": 1,
+      "oui": true,
+      "n": 6,
+      "m": 7,
+      "compte": 2,
+      "fibres_non_vides": 25
+    },
+    {
+      "t": 2,
+      "oui": false,
+      "n": 9,
+      "m": 10,
+      "compte": 0,
+      "fibres_non_vides": 92
+    },
+    {
+      "t": 2,
+      "oui": true,
+      "n": 9,
+      "m": 10,
+      "compte": 4,
+      "fibres_non_vides": 92
+    },
+    {
+      "t": 3,
+      "oui": false,
+      "n": 12,
+      "m": 13,
+      "compte": 0,
+      "fibres_non_vides": 340
+    },
+    {
+      "t": 3,
+      "oui": true,
+      "n": 12,
+      "m": 13,
+      "compte": 8,
+      "fibres_non_vides": 340
+    }
+  ],
+  "stricts": [
+    {
+      "n": 15,
+      "m": 18,
+      "solutions": 0,
+      "residu": 0,
+      "fibres": 284,
+      "sha256": "771e35c833df36e3df4a664f2e16db20438d217bb3a081528a6d20e6822ffead"
+    },
+    {
+      "n": 15,
+      "m": 18,
+      "solutions": 1024,
+      "residu": 0,
+      "fibres": 293,
+      "sha256": "3c6f1d08af572042dea3614c6f635f8e7c8457b4f902c71d113f32e171e35293"
+    }
+  ],
+  "noyaux": 29212,
+  "noyaux_aux_comptes_exacts_egaux": 10412,
+  "controles_relevement": [
+    {
+      "cas_oui": false,
+      "ell": 1,
+      "lignes": [],
+      "residu": 0,
+      "exact": 64,
+      "bits_max_somme_des_coefficients_par_point": 1
+    },
+    {
+      "cas_oui": false,
+      "ell": 1,
+      "lignes": [
+        3,
+        5,
+        19
+      ],
+      "residu": 0,
+      "exact": 6,
+      "bits_max_somme_des_coefficients_par_point": 4
+    },
+    {
+      "cas_oui": false,
+      "ell": 1,
+      "lignes": [
+        127
+      ],
+      "residu": 0,
+      "exact": 32,
+      "bits_max_somme_des_coefficients_par_point": 4
+    },
+    {
+      "cas_oui": false,
+      "ell": 1,
+      "lignes": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "residu": 0,
+      "exact": 0,
+      "bits_max_somme_des_coefficients_par_point": 0
+    },
+    {
+      "cas_oui": false,
+      "ell": 2,
+      "lignes": [],
+      "residu": 0,
+      "exact": 64,
+      "bits_max_somme_des_coefficients_par_point": 1
+    },
+    {
+      "cas_oui": false,
+      "ell": 2,
+      "lignes": [
+        3,
+        5,
+        19
+      ],
+      "residu": 2,
+      "exact": 6,
+      "bits_max_somme_des_coefficients_par_point": 10
+    },
+    {
+      "cas_oui": false,
+      "ell": 2,
+      "lignes": [
+        127
+      ],
+      "residu": 0,
+      "exact": 32,
+      "bits_max_somme_des_coefficients_par_point": 11
+    },
+    {
+      "cas_oui": false,
+      "ell": 2,
+      "lignes": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "residu": 0,
+      "exact": 0,
+      "bits_max_somme_des_coefficients_par_point": 0
+    },
+    {
+      "cas_oui": false,
+      "ell": 3,
+      "lignes": [],
+      "residu": 0,
+      "exact": 64,
+      "bits_max_somme_des_coefficients_par_point": 1
+    },
+    {
+      "cas_oui": false,
+      "ell": 3,
+      "lignes": [
+        3,
+        5,
+        19
+      ],
+      "residu": 6,
+      "exact": 6,
+      "bits_max_somme_des_coefficients_par_point": 15
+    },
+    {
+      "cas_oui": false,
+      "ell": 3,
+      "lignes": [
+        127
+      ],
+      "residu": 0,
+      "exact": 32,
+      "bits_max_somme_des_coefficients_par_point": 19
+    },
+    {
+      "cas_oui": false,
+      "ell": 3,
+      "lignes": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "residu": 0,
+      "exact": 0,
+      "bits_max_somme_des_coefficients_par_point": 0
+    },
+    {
+      "cas_oui": false,
+      "ell": 4,
+      "lignes": [],
+      "residu": 0,
+      "exact": 64,
+      "bits_max_somme_des_coefficients_par_point": 1
+    },
+    {
+      "cas_oui": false,
+      "ell": 4,
+      "lignes": [
+        3,
+        5,
+        19
+      ],
+      "residu": 6,
+      "exact": 6,
+      "bits_max_somme_des_coefficients_par_point": 21
+    },
+    {
+      "cas_oui": false,
+      "ell": 4,
+      "lignes": [
+        127
+      ],
+      "residu": 0,
+      "exact": 32,
+      "bits_max_somme_des_coefficients_par_point": 26
+    },
+    {
+      "cas_oui": false,
+      "ell": 4,
+      "lignes": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "residu": 0,
+      "exact": 0,
+      "bits_max_somme_des_coefficients_par_point": 0
+    },
+    {
+      "cas_oui": false,
+      "ell": 7,
+      "lignes": [],
+      "residu": 64,
+      "exact": 64,
+      "bits_max_somme_des_coefficients_par_point": 1
+    },
+    {
+      "cas_oui": false,
+      "ell": 7,
+      "lignes": [
+        3,
+        5,
+        19
+      ],
+      "residu": 6,
+      "exact": 6,
+      "bits_max_somme_des_coefficients_par_point": 38
+    },
+    {
+      "cas_oui": false,
+      "ell": 7,
+      "lignes": [
+        127
+      ],
+      "residu": 32,
+      "exact": 32,
+      "bits_max_somme_des_coefficients_par_point": 50
+    },
+    {
+      "cas_oui": false,
+      "ell": 7,
+      "lignes": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "residu": 0,
+      "exact": 0,
+      "bits_max_somme_des_coefficients_par_point": 0
+    },
+    {
+      "cas_oui": true,
+      "ell": 1,
+      "lignes": [],
+      "residu": 0,
+      "exact": 64,
+      "bits_max_somme_des_coefficients_par_point": 1
+    },
+    {
+      "cas_oui": true,
+      "ell": 1,
+      "lignes": [
+        3,
+        5,
+        19
+      ],
+      "residu": 0,
+      "exact": 12,
+      "bits_max_somme_des_coefficients_par_point": 5
+    },
+    {
+      "cas_oui": true,
+      "ell": 1,
+      "lignes": [
+        127
+      ],
+      "residu": 0,
+      "exact": 32,
+      "bits_max_somme_des_coefficients_par_point": 3
+    },
+    {
+      "cas_oui": true,
+      "ell": 1,
+      "lignes": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "residu": 0,
+      "exact": 2,
+      "bits_max_somme_des_coefficients_par_point": 2
+    },
+    {
+      "cas_oui": true,
+      "ell": 2,
+      "lignes": [],
+      "residu": 0,
+      "exact": 64,
+      "bits_max_somme_des_coefficients_par_point": 1
+    },
+    {
+      "cas_oui": true,
+      "ell": 2,
+      "lignes": [
+        3,
+        5,
+        19
+      ],
+      "residu": 0,
+      "exact": 12,
+      "bits_max_somme_des_coefficients_par_point": 12
+    },
+    {
+      "cas_oui": true,
+      "ell": 2,
+      "lignes": [
+        127
+      ],
+      "residu": 0,
+      "exact": 32,
+      "bits_max_somme_des_coefficients_par_point": 10
+    },
+    {
+      "cas_oui": true,
+      "ell": 2,
+      "lignes": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "residu": 2,
+      "exact": 2,
+      "bits_max_somme_des_coefficients_par_point": 8
+    },
+    {
+      "cas_oui": true,
+      "ell": 3,
+      "lignes": [],
+      "residu": 0,
+      "exact": 64,
+      "bits_max_somme_des_coefficients_par_point": 1
+    },
+    {
+      "cas_oui": true,
+      "ell": 3,
+      "lignes": [
+        3,
+        5,
+        19
+      ],
+      "residu": 4,
+      "exact": 12,
+      "bits_max_somme_des_coefficients_par_point": 18
+    },
+    {
+      "cas_oui": true,
+      "ell": 3,
+      "lignes": [
+        127
+      ],
+      "residu": 0,
+      "exact": 32,
+      "bits_max_somme_des_coefficients_par_point": 18
+    },
+    {
+      "cas_oui": true,
+      "ell": 3,
+      "lignes": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "residu": 2,
+      "exact": 2,
+      "bits_max_somme_des_coefficients_par_point": 13
+    },
+    {
+      "cas_oui": true,
+      "ell": 4,
+      "lignes": [],
+      "residu": 0,
+      "exact": 64,
+      "bits_max_somme_des_coefficients_par_point": 1
+    },
+    {
+      "cas_oui": true,
+      "ell": 4,
+      "lignes": [
+        3,
+        5,
+        19
+      ],
+      "residu": 12,
+      "exact": 12,
+      "bits_max_somme_des_coefficients_par_point": 24
+    },
+    {
+      "cas_oui": true,
+      "ell": 4,
+      "lignes": [
+        127
+      ],
+      "residu": 0,
+      "exact": 32,
+      "bits_max_somme_des_coefficients_par_point": 25
+    },
+    {
+      "cas_oui": true,
+      "ell": 4,
+      "lignes": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "residu": 2,
+      "exact": 2,
+      "bits_max_somme_des_coefficients_par_point": 18
+    },
+    {
+      "cas_oui": true,
+      "ell": 7,
+      "lignes": [],
+      "residu": 64,
+      "exact": 64,
+      "bits_max_somme_des_coefficients_par_point": 1
+    },
+    {
+      "cas_oui": true,
+      "ell": 7,
+      "lignes": [
+        3,
+        5,
+        19
+      ],
+      "residu": 12,
+      "exact": 12,
+      "bits_max_somme_des_coefficients_par_point": 42
+    },
+    {
+      "cas_oui": true,
+      "ell": 7,
+      "lignes": [
+        127
+      ],
+      "residu": 32,
+      "exact": 32,
+      "bits_max_somme_des_coefficients_par_point": 48
+    },
+    {
+      "cas_oui": true,
+      "ell": 7,
+      "lignes": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "residu": 2,
+      "exact": 2,
+      "bits_max_somme_des_coefficients_par_point": 34
+    }
+  ]
+}

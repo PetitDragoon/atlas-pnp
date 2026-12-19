@@ -1,0 +1,27 @@
+{
+  "famille": "004",
+  "modele_demande": "gpt-6.2-astra",
+  "effort_demande": "ultra",
+  "execution": "agent du chat",
+  "session": "/root/famille004",
+  "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "etat": "fiche déposée",
+  "usage": null,
+  "consigne_sha256": "d56cca7a5ac626338ffce0b6257d8ea039f432f0d3cb1ec409c5e6379a6b54c5",
+  "debut_epoch": 1795868740.149248,
+  "tentatives_anterieures": [
+    {
+      "famille": "004",
+      "modele_demande": "gpt-6.2-astra",
+      "effort_demande": "ultra",
+      "etat": "à examiner",
+      "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "consigne_sha256": "d56cca7a5ac626338ffce0b6257d8ea039f432f0d3cb1ec409c5e6379a6b54c5",
+      "session": "session-anonyme",
+      "duree_s": 12.12,
+      "motif": "You’ve hit your usage limit. Visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 5th, 2026 1:38 AM. {'message': 'You’ve hit your usage limit. Visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 5th, 2026 1:38 AM.'}"
+    }
+  ],
+  "fiche_sha256": "0664ec411e7533fbb7d4fbc432a9dea1a83d953bb1d8488cc45e65c4a34a9375",
+  "duree_observee_s": 127
+}

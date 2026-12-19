@@ -1,0 +1,227 @@
+{
+ "J01": {
+  "origine": "leurre",
+  "numero": 6,
+  "score": null
+ },
+ "J02": {
+  "origine": "leurre",
+  "numero": 40,
+  "score": null
+ },
+ "J03": {
+  "origine": "candidat",
+  "numero": 25,
+  "score": 0.03279
+ },
+ "J04": {
+  "origine": "candidat",
+  "numero": 10,
+  "score": 0.03279
+ },
+ "J05": {
+  "origine": "candidat",
+  "numero": 21,
+  "score": 0.03279
+ },
+ "J06": {
+  "origine": "candidat",
+  "numero": 44,
+  "score": 0.03279
+ },
+ "J07": {
+  "origine": "candidat",
+  "numero": 42,
+  "score": 0.03279
+ },
+ "J08": {
+  "origine": "candidat",
+  "numero": 28,
+  "score": 0.03279
+ },
+ "J09": {
+  "origine": "leurre",
+  "numero": 39,
+  "score": null
+ },
+ "J10": {
+  "origine": "candidat",
+  "numero": 13,
+  "score": 0.03279
+ },
+ "J11": {
+  "origine": "candidat",
+  "numero": 23,
+  "score": 0.03279
+ },
+ "J12": {
+  "origine": "leurre",
+  "numero": 16,
+  "score": null
+ },
+ "J13": {
+  "origine": "candidat",
+  "numero": 5,
+  "score": 0.03279
+ },
+ "J14": {
+  "origine": "candidat",
+  "numero": 11,
+  "score": 0.03279
+ },
+ "J15": {
+  "origine": "candidat",
+  "numero": 18,
+  "score": 0.03279
+ },
+ "J16": {
+  "origine": "candidat",
+  "numero": 14,
+  "score": 0.03279
+ },
+ "J17": {
+  "origine": "leurre",
+  "numero": 8,
+  "score": null
+ },
+ "J18": {
+  "origine": "leurre",
+  "numero": 15,
+  "score": null
+ },
+ "J19": {
+  "origine": "leurre",
+  "numero": 30,
+  "score": null
+ },
+ "J20": {
+  "origine": "leurre",
+  "numero": 17,
+  "score": null
+ },
+ "J21": {
+  "origine": "candidat",
+  "numero": 45,
+  "score": 0.03279
+ },
+ "J22": {
+  "origine": "candidat",
+  "numero": 1,
+  "score": 0.03279
+ },
+ "J23": {
+  "origine": "leurre",
+  "numero": 41,
+  "score": null
+ },
+ "J24": {
+  "origine": "candidat",
+  "numero": 4,
+  "score": 0.03279
+ },
+ "J25": {
+  "origine": "candidat",
+  "numero": 43,
+  "score": 0.03279
+ },
+ "J26": {
+  "origine": "leurre",
+  "numero": 20,
+  "score": null
+ },
+ "J27": {
+  "origine": "candidat",
+  "numero": 7,
+  "score": 0.03279
+ },
+ "J28": {
+  "origine": "candidat",
+  "numero": 37,
+  "score": 0.03279
+ },
+ "J29": {
+  "origine": "candidat",
+  "numero": 22,
+  "score": 0.03279
+ },
+ "J30": {
+  "origine": "leurre",
+  "numero": 33,
+  "score": null
+ },
+ "J31": {
+  "origine": "candidat",
+  "numero": 2,
+  "score": 0.03279
+ },
+ "J32": {
+  "origine": "candidat",
+  "numero": 36,
+  "score": 0.03279
+ },
+ "J33": {
+  "origine": "leurre",
+  "numero": 32,
+  "score": null
+ },
+ "J34": {
+  "origine": "candidat",
+  "numero": 31,
+  "score": 0.03279
+ },
+ "J35": {
+  "origine": "candidat",
+  "numero": 12,
+  "score": 0.03279
+ },
+ "J36": {
+  "origine": "leurre",
+  "numero": 26,
+  "score": null
+ },
+ "J37": {
+  "origine": "candidat",
+  "numero": 24,
+  "score": 0.03279
+ },
+ "J38": {
+  "origine": "candidat",
+  "numero": 9,
+  "score": 0.03279
+ },
+ "J39": {
+  "origine": "candidat",
+  "numero": 27,
+  "score": 0.03279
+ },
+ "J40": {
+  "origine": "candidat",
+  "numero": 34,
+  "score": 0.03279
+ },
+ "J41": {
+  "origine": "candidat",
+  "numero": 35,
+  "score": 0.03279
+ },
+ "J42": {
+  "origine": "leurre",
+  "numero": 3,
+  "score": null
+ },
+ "J43": {
+  "origine": "leurre",
+  "numero": 29,
+  "score": null
+ },
+ "J44": {
+  "origine": "candidat",
+  "numero": 19,
+  "score": 0.03279
+ },
+ "J45": {
+  "origine": "candidat",
+  "numero": 38,
+  "score": 0.03279
+ }
+}

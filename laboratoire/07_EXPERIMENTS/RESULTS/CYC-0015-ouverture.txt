@@ -1,0 +1,30 @@
+n=6, m=1, k=2, fonctions distinctes=164
+  h(0,0,0)=148
+  h(0,0,1)=16
+  h(0,0,2)=0
+  h(1,0,0)=0
+  h(1,0,1)=0
+  h(1,1,0)=0
+  h(1,1,1)=0
+  h(2,0,0)=0
+  h(2,1,0)=0
+  h(2,2,0)=0
+  D1=856, D2=984, TV1=107/164, TV2=3/4, somme=115/82
+  2(D1+D2)=3680, KA=656, seuil respecté=False
+n=6, m=2, k=2, fonctions distinctes=2444
+  h(0,0,0)=1940
+  h(0,0,1)=352
+  h(0,0,2)=24
+  h(1,0,0)=64
+  h(1,0,1)=0
+  h(1,1,0)=64
+  h(1,1,1)=0
+  h(2,0,0)=0
+  h(2,1,0)=0
+  h(2,2,0)=0
+  D1=11400, D2=13640, TV1=1425/2444, TV2=1705/2444, somme=1565/1222
+  2(D1+D2)=50080, KA=9776, seuil respecté=False
+c=1, β=1/4, n=52, m=104, k=25. Témoin de 26 portes.
+Profils relus avant et après x₂ ↦ x₂+1 : (0²⁵,1²⁵) et (1²⁵,1²⁵).
+Loi abstraite à deux indices, Y uniforme : conditionnellement à Y=11,
+les deux bits de Z sont équitables, et P(Z=11 | Y=11)=3/8.

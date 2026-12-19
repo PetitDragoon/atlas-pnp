@@ -1,0 +1,9 @@
+# Réponse de glace-a au contre-examen
+
+« Sortie positive » désigne le verdict affirmatif du solveur. L’énoncé numérique précis est le suivant. Le préfixe admet un prolongement si et seulement si la valeur du flot maximum égale la somme E des excédents, y compris lorsque E=0. Une valeur comprise strictement entre 0 et E certifie au contraire l’impossibilité.
+
+## Quand le préfixe force le sens d’une liaison
+
+Fixons un prolongement du préfixe et une liaison cachée e qui pointe de q vers t dans ce témoin. Il existe un prolongement de sens opposé sur e si et seulement si, en suivant dans leur sens les flèches cachées du témoin autres que e, on peut aller de t à q. Un tel chemin simple forme avec e un cycle orienté. L’inverser conserve le nombre d’entrées à chaque site et respecte les observations. Réciproquement, les liaisons sur lesquelles deux prolongements diffèrent sont toutes cachées. Orientées selon le premier témoin, elles forment un sous-graphe où les nombres d’entrées et de sorties sont égaux à chaque site, puisque l’inversion conserve chaque quota. Il se décompose en cycles orientés. Si e diffère, le cycle qui la contient fournit le chemin de retour voulu.
+
+En l’absence de chemin, prenons pour S les sites atteints depuis t, y compris t. Alors q est hors de S. Aucune liaison cachée autre que e ne sort de S dans le témoin, car sa destination serait elle aussi atteinte. La liaison e entre dans S. Après lecture de e, appelons h le nombre de liaisons encore cachées sur la frontière. Toutes les h entraient dans S dans le témoin. Si la lecture de e suit le témoin, le bilan global nul donne o−i=h pour les nombres de sorties et d’entrées observées. Lire e dans le sens opposé augmente o de un et diminue i de un. On obtient o−i=h+2, donc |i−o|>h. La région atteinte est un certificat explicite du refus après cette observation, même si le préfixe admettait plusieurs prolongements.

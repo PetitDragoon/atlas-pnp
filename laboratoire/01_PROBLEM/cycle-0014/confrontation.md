@@ -1,0 +1,5 @@
+# Confrontation
+
+A propose de réunir toutes les clauses touchant une paire privée et de contrôler la projection exacte sur trois ports. B fixe les ports puis recherche des composantes connexes de variables privées, avec un contrôle par table sur un intérieur borné. C traite d’abord les paquets affines déjà explicites et propose une énumération sur le résidu s’il est suffisamment petit. A et B justifient une lecture de la relation locale sans orienter les fils. Les petits témoins de refus des enveloppes ne suffisent pas à réfuter le compilateur de secours de CYC-0012.
+
+La règle retenue fixe trois ports et autorise un intérieur logarithmique. Les remplacements sont choisis en un seul balayage et doivent porter sur des ensembles disjoints de clauses. Le SHA-256 du texte avant les campagnes est `988df20f2af14873543c2b71f155e7d986b97d7121bf9e0ee04a87080961d617`. La direction met à l’épreuve une obstruction où deux variables privées supplémentaires apparaissent dans le voisinage de chaque ancien fil. Les trois enveloppes proviennent de contextes distincts de la même famille de modèles.

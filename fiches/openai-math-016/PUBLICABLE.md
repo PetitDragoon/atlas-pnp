@@ -1,0 +1,12 @@
+# Intersections atypiques dans les variétés abéliennes et dans A₂
+
+Quelles intersections exceptionnelles peuvent apparaître en nombre infini dans les situations abéliennes de Zilber–Pink ?
+
+## Résultats annoncés dans les prépublications
+
+- Pour une variété abélienne sur un corps de nombres et une sous-variété géométrique irréductible, le premier texte annonce la finitude des sous-variétés atypiques maximales, l’atypicité étant mesurée dans le plus petit translaté de torsion contenant la sous-variété. [The abelian Zilber–Pink conjecture, théorème 1.1, p. 2 du PDF (voir aussi le résumé p. 1)](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Abelian-Zilber-Pink-Conjecture-September-24-2026/paper.pdf#page=2)
+- Pour une courbe algébrique Hodge-générique de A₂ définie sur les nombres algébriques, le deuxième obtient la finitude des points où la surface abélienne est isogène à un produit de courbes elliptiques dont un facteur au moins est à multiplication complexe. [The E×CM component of Zilber–Pink for curves in A2, théorème 1.1, p. 1 du PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-E-times-CM-Component-of-Zilber-Pink-for-Curves-in-A2-September-24-2026/paper.pdf#page=1)
+- Le troisième obtient sur ces courbes la finitude des points où l’algèbre rationnelle de tous les endomorphismes géométriques est une algèbre de quaternions à division indéfinie sur ℚ. [Quaternionic division points on curves in the Siegel threefold, théorème 1.1, p. 2 du PDF (voir aussi le résumé p. 1)](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Quaternionic-Division-Points-on-Curves-in-the-Siegel-Threefold-September-24-2026/paper.pdf#page=2)
+- Le quatrième traite les surfaces isogènes au carré d’une courbe elliptique sans multiplication complexe. En combinant les trois cas, il annonce la conjecture pour les courbes dans A₂ sur les nombres algébriques. [Elliptic squares and Zilber–Pink for curves in A2, théorème 1.1, p. 2 du PDF (voir aussi le résumé p. 1)](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Elliptic-Squares-and-Zilber-Pink-for-Curves-in-A2-September-24-2026/paper.pdf#page=2)
+
+**Vérification documentaire.** Chaque résultat présenté a été rapproché du texte de la prépublication à la page indiquée.

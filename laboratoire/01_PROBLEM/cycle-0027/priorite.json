@@ -1,0 +1,11 @@
+{
+  "pertinence": "Le passage adjacent est l’une des six contributions exactes au biais de C-208. La taille initiale se trouve dans la population dominante dont le solde est encore inconnu.",
+  "nouveaute": "Suivre simultanément les coûts minimaux de F et de F⊕x₁x₂x₃. Les précédents mesuraient l’ensemble de la frontière ou les petites tailles.",
+  "faisabilite": "Un petit noyau de fonctions peut être énuméré exhaustivement. L’adjonction de variables et les symétries de coût offrent deux moyens d’atteindre un point du calendrier.",
+  "verifiabilite": "Les extrémités et leurs tailles se contrôlent séparément. Le seuil se teste par l’inégalité entière 576kΔ₀₁²≤V_M².",
+  "progres_attendu": "Certifier des orientations à une longueur du calendrier et isoler un mécanisme qui borne un solde relatif. Tout transfert à C-208 doit comptabiliser les cinq autres passages aux mêmes longueurs.",
+  "temoin_de_progres": "Paire aux deux tailles démontrées, compensation certifiée dans un secteur identifiable ou borne sur les orientations relativement à la boule entière.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations indépendantes à l’ouverture, puis cinq appels disponibles pour les étapes de confrontation et de vérification."
+}

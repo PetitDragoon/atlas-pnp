@@ -1,0 +1,17 @@
+{
+  "binaires_exhaustives": {
+    "formules": 256,
+    "sondes": 2304,
+    "conflits": 1857
+  },
+  "cas_cibles": {
+    "sondes": 8,
+    "conflits": 6
+  },
+  "mixtes_aleatoires": {
+    "graine": 28001,
+    "formules": 400,
+    "sondes": 4800,
+    "conflits": 2675
+  }
+}

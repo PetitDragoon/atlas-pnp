@@ -1,0 +1,119 @@
+CYC-0094 · expérience du rédacteur · graine 94 · Python stdlib · sortie déterministe
+K1 · lemme B : somme des coefficients de support S_x = c_x pour P juste sur le cube, deg P <= D
+  p=2 n=2 D=3 : justes sur le cube 12/12 ; sommes de support justes 48/48 ; (B0) 48/48 ; cases du motif fausses (lecture de degré n) 21/48
+  p=2 n=2 D=4 : justes sur le cube 12/12 ; sommes de support justes 48/48 ; (B0) 48/48 ; cases du motif fausses (lecture de degré n) 18/48
+  p=2 n=3 D=4 : justes sur le cube 12/12 ; sommes de support justes 96/96 ; (B0) 96/96 ; cases du motif fausses (lecture de degré n) 18/96
+  p=2 n=3 D=6 : justes sur le cube 12/12 ; sommes de support justes 96/96 ; (B0) 96/96 ; cases du motif fausses (lecture de degré n) 23/96
+  p=2 n=4 D=6 : justes sur le cube 6/6 ; sommes de support justes 96/96 ; (B0) 96/96 ; cases du motif fausses (lecture de degré n) 11/96
+  p=3 n=2 D=3 : justes sur le cube 12/12 ; sommes de support justes 48/48 ; (B0) 48/48 ; cases du motif fausses (lecture de degré n) 29/48
+  p=3 n=2 D=4 : justes sur le cube 12/12 ; sommes de support justes 48/48 ; (B0) 48/48 ; cases du motif fausses (lecture de degré n) 18/48
+  p=3 n=3 D=4 : justes sur le cube 12/12 ; sommes de support justes 96/96 ; (B0) 96/96 ; cases du motif fausses (lecture de degré n) 28/96
+  p=3 n=3 D=6 : justes sur le cube 12/12 ; sommes de support justes 96/96 ; (B0) 96/96 ; cases du motif fausses (lecture de degré n) 25/96
+  p=3 n=4 D=6 : justes sur le cube 6/6 ; sommes de support justes 96/96 ; (B0) 96/96 ; cases du motif fausses (lecture de degré n) 12/96
+  p=5 n=2 D=3 : justes sur le cube 12/12 ; sommes de support justes 48/48 ; (B0) 48/48 ; cases du motif fausses (lecture de degré n) 31/48
+  p=5 n=2 D=4 : justes sur le cube 12/12 ; sommes de support justes 48/48 ; (B0) 48/48 ; cases du motif fausses (lecture de degré n) 27/48
+  p=5 n=3 D=4 : justes sur le cube 12/12 ; sommes de support justes 96/96 ; (B0) 96/96 ; cases du motif fausses (lecture de degré n) 34/96
+  p=5 n=3 D=6 : justes sur le cube 12/12 ; sommes de support justes 96/96 ; (B0) 96/96 ; cases du motif fausses (lecture de degré n) 26/96
+  p=5 n=4 D=6 : justes sur le cube 6/6 ; sommes de support justes 96/96 ; (B0) 96/96 ; cases du motif fausses (lecture de degré n) 13/96
+K2 · théorème 0 : pliage tronqué par spécialisations à 0 et 1, poids triangulaires
+  poids : Somme_(m=j..k) C(n-j,m-j) w_m = 1 sur Z, n <= 30, 0 <= j <= k <= n : 5455/5455
+  action de Phi_i sur Z_(i,0)^a Z_(i,1)^b (pur -> degré 1, mixte ou vide -> 0) : 32/32
+  p=2 n=2 k=1 : cases justes 24/24 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=2 n=3 k=1 : cases justes 48/48 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=2 n=3 k=2 : cases justes 48/48 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=2 n=4 k=2 : cases justes 96/96 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=2 n=4 k=3 : cases justes 96/96 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=3 n=2 k=1 : cases justes 24/24 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=3 n=3 k=1 : cases justes 48/48 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=3 n=3 k=2 : cases justes 48/48 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=3 n=4 k=2 : cases justes 96/96 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=3 n=4 k=3 : cases justes 96/96 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=5 n=2 k=1 : cases justes 24/24 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=5 n=3 k=1 : cases justes 48/48 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=5 n=3 k=2 : cases justes 48/48 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=5 n=4 k=2 : cases justes 96/96 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  p=5 n=4 k=3 : cases justes 96/96 ; égalité avec la forme Prod(Phi_i - Id) 6/6 ; témoin k+1 blocs (deg n+k+1) lu c_0 - 1 : True
+  forme renforcée p=2 n=3 k=1 : cases justes 48/48 ; tirages de degré > n+k : 6/6
+  forme renforcée p=2 n=3 k=2 : cases justes 48/48 ; tirages de degré > n+k : 6/6
+  forme renforcée p=2 n=4 k=2 : cases justes 96/96 ; tirages de degré > n+k : 6/6
+  forme renforcée p=3 n=3 k=1 : cases justes 48/48 ; tirages de degré > n+k : 6/6
+  forme renforcée p=3 n=3 k=2 : cases justes 48/48 ; tirages de degré > n+k : 6/6
+  forme renforcée p=3 n=4 k=2 : cases justes 96/96 ; tirages de degré > n+k : 6/6
+K3 · homogénéisation tronquée au degré D (annulation forcée) et couverture par la palette
+  p=2 D=3 : composantes <= D exactes 10/10 ; somme = [C] 10/10 ; palette en un même point de F_p 10/10 ; degré syntaxique > D >= degré formel : 10/10
+  p=2 D=4 : composantes <= D exactes 10/10 ; somme = [C] 10/10 ; palette en un même point de F_p 10/10 ; degré syntaxique > D >= degré formel : 10/10
+  p=2 D=5 : composantes <= D exactes 10/10 ; somme = [C] 10/10 ; palette en un même point de F_p 10/10 ; degré syntaxique > D >= degré formel : 10/10
+  p=3 D=3 : composantes <= D exactes 10/10 ; somme = [C] 10/10 ; palette en un même point de F_p 10/10 ; degré syntaxique > D >= degré formel : 10/10
+  p=3 D=4 : composantes <= D exactes 10/10 ; somme = [C] 10/10 ; palette en un même point de F_p 10/10 ; degré syntaxique > D >= degré formel : 10/10
+  p=3 D=5 : composantes <= D exactes 10/10 ; somme = [C] 10/10 ; palette en un même point de F_p 10/10 ; degré syntaxique > D >= degré formel : 10/10
+  p=5 D=3 : composantes <= D exactes 10/10 ; somme = [C] 10/10 ; palette en un même point de F_p 10/10 ; degré syntaxique > D >= degré formel : 10/10
+  p=5 D=4 : composantes <= D exactes 10/10 ; somme = [C] 10/10 ; palette en un même point de F_p 10/10 ; degré syntaxique > D >= degré formel : 10/10
+  p=5 D=5 : composantes <= D exactes 10/10 ; somme = [C] 10/10 ; palette en un même point de F_p 10/10 ; degré syntaxique > D >= degré formel : 10/10
+  degré formel quelconque, troncature à D = 3 : composantes <= 3 exactes 12/12
+K4 · format par sommes de support Y^Sigma (arbres d'analyse filtrés par support)
+  p=2 n=2 D=4 palette 1/degré (h=10) : 1424 arbres ; noeuds = 2k-1 : True (max 7 = 2D-1 : True) ; comptes par (x, mu) = coefficients symboliques : sur Z True (80 coefficients), mod p True (16 non nuls) ; degrés en X présents [3, 5, 7] ; somme des a^mu filtrés = somme de support 12/12 ; rembourrage homogène 2D-1 : True
+  p=3 n=2 D=4 palette 1/degré (h=10) : 1424 arbres ; noeuds = 2k-1 : True (max 7 = 2D-1 : True) ; comptes par (x, mu) = coefficients symboliques : sur Z True (80 coefficients), mod p True (44 non nuls) ; degrés en X présents [3, 5, 7] ; somme des a^mu filtrés = somme de support 12/12 ; rembourrage homogène 2D-1 : True
+  p=5 n=2 D=3 palette 2/degré (h=32) : 2112 arbres ; noeuds = 2k-1 : True (max 5 = 2D-1 : True) ; comptes par (x, mu) = coefficients symboliques : sur Z True (472 coefficients), mod p True (472 non nuls) ; degrés en X présents [3, 5] ; somme des a^mu filtrés = somme de support 12/12 ; rembourrage homogène 2D-1 : True
+  p=5 n=3 D=4 palette 1/degré (h=12) : 6912 arbres ; noeuds = 2k-1 : True (max 7 = 2D-1 : True) ; comptes par (x, mu) = coefficients symboliques : sur Z True (136 coefficients), mod p True (136 non nuls) ; degrés en X présents [5, 7] ; somme des a^mu filtrés = somme de support 24/24 ; rembourrage homogène 2D-1 : True
+  p=7 n=3 D=4 palette 1/degré (h=12) : 6912 arbres ; noeuds = 2k-1 : True (max 7 = 2D-1 : True) ; comptes par (x, mu) = coefficients symboliques : sur Z True (136 coefficients), mod p True (136 non nuls) ; degrés en X présents [5, 7] ; somme des a^mu filtrés = somme de support 24/24 ; rembourrage homogène 2D-1 : True
+  p=2 n=2 D=5 palette 1/degré (h=14) : 15760 arbres ; noeuds = 2k-1 : True (max 9 = 2D-1 : True) ; comptes par (x, mu) = coefficients symboliques : sur Z True (304 coefficients), mod p True (128 non nuls) ; degrés en X présents [3, 5, 7, 9] ; somme des a^mu filtrés = somme de support 12/12 ; rembourrage homogène 2D-1 : True
+  poids scalaires (p=3, n=2, D=3, deg G <= 2) : Somme_mu [X^mu]G(Y^Sigma(X)) a^mu = G(Y^Sigma(a)) 6/6
+  identification de bout en bout (circuit juste sur le cube, deg <= D, annulation syntaxique) : Y^Sigma_x(a) = c_x 80/80
+K5 · témoins de l'énoncé
+  p=2 n=2 : T2 (deg n+1) juste sur le cube True, case (0..0) lue c_0 - 1 True, sommes de support justes True, Q_1 juste True ; f_n(Z^2) (deg 2n) juste True, motif nul True, sommes de support justes True, Q_n juste True, Q_(n-1) faux sur les 1 cases non nulles True
+  p=2 n=3 : T2 (deg n+1) juste sur le cube True, case (0..0) lue c_0 - 1 True, sommes de support justes True, Q_1 juste True ; f_n(Z^2) (deg 2n) juste True, motif nul True, sommes de support justes True, Q_n juste True, Q_(n-1) faux sur les 4 cases non nulles True
+  p=2 n=4 : T2 (deg n+1) juste sur le cube True, case (0..0) lue c_0 - 1 True, sommes de support justes True, Q_1 juste True ; f_n(Z^2) (deg 2n) juste True, motif nul True, sommes de support justes True, Q_n juste True, Q_(n-1) faux sur les 6 cases non nulles True
+  p=3 n=2 : T2 (deg n+1) juste sur le cube True, case (0..0) lue c_0 - 1 True, sommes de support justes True, Q_1 juste True ; f_n(Z^2) (deg 2n) juste True, motif nul True, sommes de support justes True, Q_n juste True, Q_(n-1) faux sur les 4 cases non nulles True
+  p=3 n=3 : T2 (deg n+1) juste sur le cube True, case (0..0) lue c_0 - 1 True, sommes de support justes True, Q_1 juste True ; f_n(Z^2) (deg 2n) juste True, motif nul True, sommes de support justes True, Q_n juste True, Q_(n-1) faux sur les 5 cases non nulles True
+  p=3 n=4 : T2 (deg n+1) juste sur le cube True, case (0..0) lue c_0 - 1 True, sommes de support justes True, Q_1 juste True ; f_n(Z^2) (deg 2n) juste True, motif nul True, sommes de support justes True, Q_n juste True, Q_(n-1) faux sur les 9 cases non nulles True
+  p=5 n=2 : T2 (deg n+1) juste sur le cube True, case (0..0) lue c_0 - 1 True, sommes de support justes True, Q_1 juste True ; f_n(Z^2) (deg 2n) juste True, motif nul True, sommes de support justes True, Q_n juste True, Q_(n-1) faux sur les 4 cases non nulles True
+  p=5 n=3 : T2 (deg n+1) juste sur le cube True, case (0..0) lue c_0 - 1 True, sommes de support justes True, Q_1 juste True ; f_n(Z^2) (deg 2n) juste True, motif nul True, sommes de support justes True, Q_n juste True, Q_(n-1) faux sur les 7 cases non nulles True
+  p=5 n=4 : T2 (deg n+1) juste sur le cube True, case (0..0) lue c_0 - 1 True, sommes de support justes True, Q_1 juste True ; f_n(Z^2) (deg 2n) juste True, motif nul True, sommes de support justes True, Q_n juste True, Q_(n-1) faux sur les 14 cases non nulles True
+K6 · marges d'exposant pour D = n^(1+eps) (rationnels exacts ; T = floor(tau log2 n), l. 213, 834)
+  contraintes toujours vraies pour D polynomial : l. 1292 (Rr(2D-1) <= L, soit 2D-1 <= r/R, exponentiel) ; l. 290-296 (c0 s D^2 <= M pour sigma' < sigma) ; l. 803-804 (t polynomial en nr)
+  tau=1/10000000 (polylogs absorbés dans n^(xi/100) (l. 836-838)) : eps_max exact = 199/3000000000 = 199/300 tau ; dichotomie [6.63333e-08, 6.63333e-08] ; première contrainte cassée : l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 6.63333e-08 (0.6633 tau) · marge à eps = 0 : n^6.633e-08 · démontré sous H1★ · l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 0.08 (8e+05 tau) · marge à eps = 0 : n^0.08 · inférence d'échelle · l. 1216 : profils r n^(0,82+eps) dans le grand livre r n^0,90
+      seuil 0.13 (1.3e+06 tau) · marge à eps = 0 : n^0.13 · inférence d'échelle · l. 1087-1095, 1225 : reconstruction r n^(0,82+eps) <= r n^0,95
+      seuil 0.146987 (1.47e+06 tau) · marge à eps = 0 : n^0.147 · inférence d'échelle · l. 1116-1121 : étiquetage <= r n^0,95
+      seuil 0.2 (2e+06 tau) · marge à eps = 0 : n^0.2 · démontré sous H1★ · l. 1072-1078, second terme : O(V0) = Õ(r n^(0,8+eps)) = o(X0)
+      indépendante de eps (tient) · l. 1271 : terme Õ(X0) sous la limite r n^(1-xi/2)/2
+  tau=1/10000000 (rho pris après eps (surcoût n^(O(rho)) -> 0)) : eps_max exact = 1/15000000 = 2/3 tau ; dichotomie [6.66667e-08, 6.66667e-08] ; première contrainte cassée : l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 6.66667e-08 (0.6667 tau) · marge à eps = 0 : n^6.667e-08 · démontré sous H1★ · l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 0.08 (8e+05 tau) · marge à eps = 0 : n^0.08 · inférence d'échelle · l. 1216 : profils r n^(0,82+eps) dans le grand livre r n^0,90
+      seuil 0.13 (1.3e+06 tau) · marge à eps = 0 : n^0.13 · inférence d'échelle · l. 1087-1095, 1225 : reconstruction r n^(0,82+eps) <= r n^0,95
+      seuil 0.146987 (1.47e+06 tau) · marge à eps = 0 : n^0.147 · inférence d'échelle · l. 1116-1121 : étiquetage <= r n^0,95
+      seuil 0.2 (2e+06 tau) · marge à eps = 0 : n^0.2 · démontré sous H1★ · l. 1072-1078, second terme : O(V0) = Õ(r n^(0,8+eps)) = o(X0)
+      indépendante de eps (tient) · l. 1271 : terme Õ(X0) sous la limite r n^(1-xi/2)/2
+  tau=1/1000 (polylogs absorbés dans n^(xi/100) (l. 836-838)) : eps_max exact = 199/300000 = 199/300 tau ; dichotomie [0.000663333, 0.000663333] ; première contrainte cassée : l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 0.000663333 (0.6633 tau) · marge à eps = 0 : n^0.0006633 · démontré sous H1★ · l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 0.0799967 (80 tau) · marge à eps = 0 : n^0.08 · inférence d'échelle · l. 1216 : profils r n^(0,82+eps) dans le grand livre r n^0,90
+      seuil 0.129997 (130 tau) · marge à eps = 0 : n^0.13 · inférence d'échelle · l. 1087-1095, 1225 : reconstruction r n^(0,82+eps) <= r n^0,95
+      seuil 0.146984 (147 tau) · marge à eps = 0 : n^0.147 · inférence d'échelle · l. 1116-1121 : étiquetage <= r n^0,95
+      seuil 0.199663 (199.7 tau) · marge à eps = 0 : n^0.1997 · démontré sous H1★ · l. 1072-1078, second terme : O(V0) = Õ(r n^(0,8+eps)) = o(X0)
+      indépendante de eps (tient) · l. 1271 : terme Õ(X0) sous la limite r n^(1-xi/2)/2
+  tau=1/1000 (rho pris après eps (surcoût n^(O(rho)) -> 0)) : eps_max exact = 1/1500 = 2/3 tau ; dichotomie [0.000666667, 0.000666667] ; première contrainte cassée : l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 0.000666667 (0.6667 tau) · marge à eps = 0 : n^0.0006667 · démontré sous H1★ · l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 0.08 (80 tau) · marge à eps = 0 : n^0.08 · inférence d'échelle · l. 1216 : profils r n^(0,82+eps) dans le grand livre r n^0,90
+      seuil 0.13 (130 tau) · marge à eps = 0 : n^0.13 · inférence d'échelle · l. 1087-1095, 1225 : reconstruction r n^(0,82+eps) <= r n^0,95
+      seuil 0.146987 (147 tau) · marge à eps = 0 : n^0.147 · inférence d'échelle · l. 1116-1121 : étiquetage <= r n^0,95
+      seuil 0.199667 (199.7 tau) · marge à eps = 0 : n^0.1997 · démontré sous H1★ · l. 1072-1078, second terme : O(V0) = Õ(r n^(0,8+eps)) = o(X0)
+      indépendante de eps (tient) · l. 1271 : terme Õ(X0) sous la limite r n^(1-xi/2)/2
+  tau=1/100 (polylogs absorbés dans n^(xi/100) (l. 836-838)) : eps_max exact = 199/30000 = 199/300 tau ; dichotomie [0.00663333, 0.00663333] ; première contrainte cassée : l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 0.00663333 (0.6633 tau) · marge à eps = 0 : n^0.006633 · démontré sous H1★ · l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 0.0799667 (7.997 tau) · marge à eps = 0 : n^0.07997 · inférence d'échelle · l. 1216 : profils r n^(0,82+eps) dans le grand livre r n^0,90
+      seuil 0.129967 (13 tau) · marge à eps = 0 : n^0.13 · inférence d'échelle · l. 1087-1095, 1225 : reconstruction r n^(0,82+eps) <= r n^0,95
+      seuil 0.146954 (14.7 tau) · marge à eps = 0 : n^0.147 · inférence d'échelle · l. 1116-1121 : étiquetage <= r n^0,95
+      seuil 0.196633 (19.66 tau) · marge à eps = 0 : n^0.1966 · démontré sous H1★ · l. 1072-1078, second terme : O(V0) = Õ(r n^(0,8+eps)) = o(X0)
+      indépendante de eps (tient) · l. 1271 : terme Õ(X0) sous la limite r n^(1-xi/2)/2
+  tau=1/100 (rho pris après eps (surcoût n^(O(rho)) -> 0)) : eps_max exact = 1/150 = 2/3 tau ; dichotomie [0.00666667, 0.00666667] ; première contrainte cassée : l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 0.00666667 (0.6667 tau) · marge à eps = 0 : n^0.006667 · démontré sous H1★ · l. 1074-1078, premier terme : 2^(-T) Õ(rD) = o(X0)
+      seuil 0.08 (8 tau) · marge à eps = 0 : n^0.08 · inférence d'échelle · l. 1216 : profils r n^(0,82+eps) dans le grand livre r n^0,90
+      seuil 0.13 (13 tau) · marge à eps = 0 : n^0.13 · inférence d'échelle · l. 1087-1095, 1225 : reconstruction r n^(0,82+eps) <= r n^0,95
+      seuil 0.146987 (14.7 tau) · marge à eps = 0 : n^0.147 · inférence d'échelle · l. 1116-1121 : étiquetage <= r n^0,95
+      seuil 0.196667 (19.67 tau) · marge à eps = 0 : n^0.1967 · démontré sous H1★ · l. 1072-1078, second terme : O(V0) = Õ(r n^(0,8+eps)) = o(X0)
+      indépendante de eps (tient) · l. 1271 : terme Õ(X0) sous la limite r n^(1-xi/2)/2
+  contrefactuel non retenu (T = floor(tau ln n)) : premier terme -> eps < 0.3565 tau (ln 2 approché à 1e-9)
+  remarque non démontrée (xi = tau/100, modification des constantes) : premier terme -> eps < 0.9899 tau
+  cible D = 2n : rapport (premier terme)/X0 <= 4 n^(-199/3000000000) -> 0 ; D = 2n <= n^(1+eps) dès que n^eps >= 2
+BILAN : 10097 contrôles, 0 échecs

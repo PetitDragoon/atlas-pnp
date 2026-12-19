@@ -1,0 +1,20 @@
+{
+  "enonce": "Pour toute fonction monotone non nulle et tout DAG signé exact de S portes, le minimum monotone M vérifie M+1 ≤ (S+1)χ, où χ est le nombre chromatique des conflits des traces choisies sur les minimaux. Pour F₂, F₃ et G sous la justification commune de CYC-0099, χ ≤ 2^t binom(n,t).",
+  "domaine": "ET et OU binaires, partage libre, un choix par minimal. Marquage intégral ou par chemins opposés dans l’union syntaxique. Un même ensemble d’au plus t coordonnées pour toutes les occurrences marquées d’une trace.",
+  "cycle": "CYC-0099",
+  "qualification": {
+    "statut": "etabli",
+    "auteur": "Astra3",
+    "justification": "Une couleur admet une prescription commune. Un conflit restauré bifurquerait à un ET et serait marqué. Un exemplaire du DAG suffit par couleur.",
+    "reference": "CYC-0099, preuve, critique et réponse de l’auteur, contrôlées par l’audit interne.",
+    "pieces": [
+      "depot:CYC-0099/demonstration",
+      "depot:CYC-0099/critique",
+      "laboratoire/05_PROOFS/CRITICISM/CYC-0099-reponse.md",
+      "depot:CYC-0099/experience",
+      "depot:CYC-0099/formalisation",
+      "depot:CYC-0099/audit"
+    ]
+  },
+  "hypothese": "HYP-0076"
+}

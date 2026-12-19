@@ -1,0 +1,87 @@
+n=M=4 p=2 V=13624 S_M=10624 K_2=0 8V=108992
+groupe d effectif w+ w0 w- somme_w d*somme_w observe_111_origine_0
+0 0 368 256 0 112 144 0 0
+0 1 864 96 96 672 -576 -576 -72
+0 2 1968 960 192 816 144 288 36
+0 3 1056 192 768 96 96 288 36
+0 4 2736 1008 1632 96 912 3648 456
+0 5 1536 768 768 0 768 3840 480
+0 6 672 288 384 0 288 1728 216
+0 7 0 0 0 0 0 0 0
+0 8 144 144 0 0 144 1152 144
+total 0: delta=1296 delta/V=162/1703
+1 0 16 16 0 0 16 0 0
+1 1 0 0 0 0 0 0 0
+1 2 304 16 0 288 -272 -544 -68
+1 3 480 96 384 0 96 288 36
+1 4 384 96 288 0 96 384 48
+1 5 96 0 96 0 0 0 0
+1 6 0 0 0 0 0 0 0
+1 7 0 0 0 0 0 0 0
+1 8 0 0 0 0 0 0 0
+total 1: delta=16 delta/V=2/1703
+D 0 384 272 0 112 160 0 0
+D 1 864 96 96 672 -576 -576 -72
+D 2 2272 976 192 1104 -128 -256 -32
+D 3 1536 288 1152 96 192 576 72
+D 4 3120 1104 1920 96 1008 4032 504
+D 5 1632 768 864 0 768 3840 480
+D 6 672 288 384 0 288 1728 216
+D 7 0 0 0 0 0 0 0
+D 8 144 144 0 0 144 1152 144
+total D: delta=1312 delta/V=164/1703
+U 0 0 0 0 0 0 0 0
+U 1 0 0 0 0 0 0 0
+U 2 0 0 0 0 0 0 0
+U 3 0 0 0 0 0 0 0
+U 4 0 0 0 0 0 0 0
+U 5 0 0 0 0 0 0 0
+U 6 0 0 0 0 0 0 0
+U 7 0 0 0 0 0 0 0
+U 8 0 0 0 0 0 0 0
+total U: delta=0 delta/V=0
+R 0 384 272 0 112 160 0 0
+R 1 864 96 96 672 -576 -576 -72
+R 2 2272 976 192 1104 -128 -256 -32
+R 3 1536 288 1152 96 192 576 72
+R 4 3120 1104 1920 96 1008 4032 504
+R 5 1632 768 864 0 768 3840 480
+R 6 672 288 384 0 288 1728 216
+R 7 0 0 0 0 0 0 0
+R 8 144 144 0 0 144 1152 144
+total R: delta=1312 delta/V=164/1703
+Identité vérifiée pour 4 triples × 8 adresses × 2 origines, par groupe et degré.
+cube D: classes=256 octets/classe=256 denominateur=108992 somme_d=35840 somme_abs_rho_d=17600 somme_abs_rho_K=17600 somme_rho_signee=10496
+  critere_6_abs_rho_K_le_N=True classes=142 non_vides=118 sources=4728 borne=0 solde=0
+  critere_6_abs_rho_K_le_N=False classes=114 non_vides=114 sources=5896 borne=17600 solde=10496
+  octets_signes_par_classe=0 numerateurs=[-17600,17600] centre=0 rayon=17600 rayon_sur_8V=275/1703
+  octets_signes_par_classe=64 numerateurs=[-10392,15528] centre=2568 rayon=12960 rayon_sur_8V=405/3406
+  octets_signes_par_classe=128 numerateurs=[-3552,14048] centre=5248 rayon=8800 rayon_sur_8V=275/3406
+  octets_signes_par_classe=192 numerateurs=[3312,12544] centre=7928 rayon=4616 rayon_sur_8V=577/13624
+  octets_signes_par_classe=256 numerateurs=[10496,10496] centre=10496 rayon=0 rayon_sur_8V=0
+cube U: classes=256 octets/classe=256 denominateur=108992 somme_d=0 somme_abs_rho_d=0 somme_abs_rho_K=0 somme_rho_signee=0
+  critere_6_abs_rho_K_le_N=True classes=256 non_vides=0 sources=0 borne=0 solde=0
+  critere_6_abs_rho_K_le_N=False classes=0 non_vides=0 sources=0 borne=0 solde=0
+  octets_signes_par_classe=0 numerateurs=[0,0] centre=0 rayon=0 rayon_sur_8V=0
+  octets_signes_par_classe=64 numerateurs=[0,0] centre=0 rayon=0 rayon_sur_8V=0
+  octets_signes_par_classe=128 numerateurs=[0,0] centre=0 rayon=0 rayon_sur_8V=0
+  octets_signes_par_classe=192 numerateurs=[0,0] centre=0 rayon=0 rayon_sur_8V=0
+  octets_signes_par_classe=256 numerateurs=[0,0] centre=0 rayon=0 rayon_sur_8V=0
+cube R: classes=256 octets/classe=256 denominateur=108992 somme_d=35840 somme_abs_rho_d=17600 somme_abs_rho_K=17600 somme_rho_signee=10496
+  critere_6_abs_rho_K_le_N=True classes=142 non_vides=118 sources=4728 borne=0 solde=0
+  critere_6_abs_rho_K_le_N=False classes=114 non_vides=114 sources=5896 borne=17600 solde=10496
+  octets_signes_par_classe=0 numerateurs=[-17600,17600] centre=0 rayon=17600 rayon_sur_8V=275/1703
+  octets_signes_par_classe=64 numerateurs=[-10392,15528] centre=2568 rayon=12960 rayon_sur_8V=405/3406
+  octets_signes_par_classe=128 numerateurs=[-3552,14048] centre=5248 rayon=8800 rayon_sur_8V=275/3406
+  octets_signes_par_classe=192 numerateurs=[3312,12544] centre=7928 rayon=4616 rayon_sur_8V=577/13624
+  octets_signes_par_classe=256 numerateurs=[10496,10496] centre=10496 rayon=0 rayon_sur_8V=0
+code P connu p=2: sources=24 messages_ordonnes=48 images_distinctes=24 multiplicite_ordre=2 collisions_hors_echange_final=0 substitutions_deux_consommateurs=48
+code P connu p=3: sources=48 messages_ordonnes=288 images_distinctes=144 multiplicite_ordre=2 collisions_hors_echange_final=0 substitutions_deux_consommateurs=288
+code P connu p=4: sources=96 messages_ordonnes=2304 images_distinctes=1152 multiplicite_ordre=2 collisions_hors_echange_final=0 substitutions_deux_consommateurs=2304
+Greffe n=7: source de coût 5, zéro contrôle, w=1 ; 256 corrections distinctes sans contrôle, de signe égal à la parité de leur octet ; 240 dépendent de w et exigent ≥6 portes, dont 128 impaires ; les deux adresses x=y=1 ont des partenaires de coût exact 6.
+n=49 M=49 p=20 d=9 h=18 t=9 r_fond=27 bits_descriptions=270 limite=512 j_min=19 triples=1710 incidences_min=3420 q=18424 k=23 difference_quadratique=9345175424
+  borne_U=2185956041/94036101120000 borne_Kp=1/2432902008176640000 seuil≈0.008688100585711448444923 seuil/2-borne_U-borne_Kp≈0.004320804369056623621768
+  intervalle_suffisant_reste≈[-0.008664854661912348255262,0.008664854661912347844230]
+n=52 M=104 p=20 d=10 h=20 t=10 r_fond=82 bits_descriptions=1001 limite=1024 j_min=73 triples=1900 incidences_min=3800 q=22100 k=25 difference_quadratique=12507590000
+  borne_U=70514711/680804352000 borne_Kp=1/2432902008176640000 seuil≈0.008333333333333333333333 seuil/2-borne_U-borne_Kp≈0.004063091078771481942830
+  intervalle_suffisant_reste≈[-0.008229757745438149020528,0.008229757745438148609496]

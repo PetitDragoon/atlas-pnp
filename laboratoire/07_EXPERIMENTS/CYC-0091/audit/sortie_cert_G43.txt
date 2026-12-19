@@ -1,0 +1,9 @@
+G_{4,3} : 37 sommets, 72 arêtes ; |H| = 108 ; 2892 lignes ; ppcm des dénominateurs L = 1
+monômes distincts : propres 349948 (dont constante), impropres 185706 ; degré max 7
+monômes propres non constants de coefficient non nul : 0
+coefficient de 1 (×L) : 108 ; c = 108 ; facteurs premiers à inverser : [2, 2, 3, 3, 3] et ceux de L
+VERDICT : réfutation NS de degré <= 7 sur tout corps où 108 est inversible
+temps 1.6 s
+        1.70 real         1.47 user         0.09 sys
+           187170816  maximum resident set size
+           196117056  peak memory footprint

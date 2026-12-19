@@ -1,0 +1,180 @@
+{
+ "source": "Stepanov 1969",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Stepanov - Number of points of a hyperelliptic curve (1969).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine",
+ "lignes": [
+  {
+   "Outil": "Символ Лежандра",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Le symbole de Legendre est seulement nommé ; les trois valeurs viennent de la partition voisine."
+  },
+  {
+   "Outil": "Кривая (1)",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Courbe y² = f(x), n ≥ 3 impair, p > 9n² : conforme."
+  },
+  {
+   "Outil": "Выразить интересующую нас величину",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "I_p = 2I_1 + I_0 : conforme."
+  },
+  {
+   "Outil": "Индукция",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Simple usage de la récurrence dans une preuve."
+  },
+  {
+   "Outil": "Переход коэффициентов (4)–(6)",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Formules de passage (4)–(6) : conforme."
+  },
+  {
+   "Outil": "Три категории элементов поля",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Trois catégories et I_1 + I_0 + I_(−1) = p : conforme (pages 1–2)."
+  },
+  {
+   "Outil": "Неравенство (25)",
+   "Page": "11",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sens juste, mais la majoration explicite (25), lisible, est différée."
+  },
+  {
+   "Outil": "Многочлен S₀(x)",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "S_0 avec 1 − f^((p−1)/2) : conforme."
+  },
+  {
+   "Outil": "Неравенство (24)",
+   "Page": "11",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sens juste, mais la minoration explicite (24), lisible, est différée."
+  },
+  {
+   "Outil": "Метод тригонометрических сумм",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "motif": "Simple citation de Davenport et Mordell."
+  },
+  {
+   "Outil": "Оценки степеней (22), (23)",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Bornes de degré (22) et (23) : conforme."
+  },
+  {
+   "Outil": "Равенства (8), (9)",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Récurrence (8) et formule diagonale (9) : conforme."
+  },
+  {
+   "Outil": "Неравенства (21)",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Inégalités (21) et parité de n séparant les degrés : conforme."
+  },
+  {
+   "Outil": "ЛЕММА 1",
+   "Page": "2",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Multiplicité 2m juste, mais la borne de degré et la condition m ≤ √(p/3n), lisibles, sont différées."
+  },
+  {
+   "Outil": "Критерий кратности корня",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Juste, mais la page ne fait que renvoyer à Bourbaki : le critère est restitué de mémoire."
+  },
+  {
+   "Outil": "Система (20)",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Système homogène (20) : conforme."
+  },
+  {
+   "Outil": "Рекуррентные соотношения (13)",
+   "Page": "7",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Récurrence (13) : conforme."
+  },
+  {
+   "Outil": "ЛЕММА 2",
+   "Page": "10",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sens juste, mais la borne de degré et la condition m ≤ √(p/3n), lisibles, sont différées."
+  },
+  {
+   "Outil": "Теорема Хассе",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Hasse : |I_p − p| < 2√p pour n = 3 : conforme."
+  },
+  {
+   "Outil": "Выбор параметра («Возьмем m»)",
+   "Page": "11",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "m = [√(p/3n)] donne l'erreur √(3n)·n·√p : conforme."
+  }
+ ],
+ "compte": {
+  "juste": 16,
+  "imprécise": 4,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 3,
+  "total": 20,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

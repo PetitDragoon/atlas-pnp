@@ -1,0 +1,5 @@
+234 lignes ; énoncés numérotés couverts 0/0
+ligne 31 ([réduction de l’équation d’une courbe elliptique]) : type « transformation » hors liste
+ligne 117 ([approximation de l’exponentielle à l’origine]) : type « approximation » hors liste
+ligne 204 (Mellin transform) : type « transformation » hors liste
+ligne 223 (continuity principle) : code MSC 80A20 inexistant, remplacé par ?

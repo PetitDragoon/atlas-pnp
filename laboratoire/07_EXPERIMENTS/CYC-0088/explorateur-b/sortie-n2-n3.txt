@@ -1,0 +1,77 @@
+n = 2, graine = 88, table c = {(0, 0): 4, (0, 1): 2, (1, 0): 3, (1, 1): 2}
+
+== C_syn  (syntaxique) : 25 portes, degré formel 2
+  [Z (car. 0)] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0): 4, (0, 1): 2, (1, 0): 3, (1, 1): 2}) | Q4 motif de ML = c : True
+  [F_2] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0): 0, (0, 1): 0, (1, 0): 1, (1, 1): 0}) | Q4 motif de ML = c : True
+  [F_3] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0): 1, (0, 1): 2, (1, 0): 0, (1, 1): 2}) | Q4 motif de ML = c : True
+  [E] décalages l. 522 (circuit, cible) mod 1000003 : [(326305, 326305), (256789, 256789), (360221, 360221)]
+  [E] décalages l. 522 (circuit, cible) dans GF(256)  : [(171, 171), (161, 161), (103, 103)]
+
+== C_0    (carrés sur le groupe 1) : 25 portes, degré formel 3
+  [Z (car. 0)] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0): 0, (0, 1): 0, (1, 0): 0, (1, 1): 0}) | Q4 motif de ML = c : True
+  [F_2] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0): 0, (0, 1): 0, (1, 0): 0, (1, 1): 0}) | Q4 motif de ML = c : True
+  [F_3] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0): 0, (0, 1): 0, (1, 0): 0, (1, 1): 0}) | Q4 motif de ML = c : True
+  [E] décalages l. 522 (circuit, cible) mod 1000003 : [(0, 326305), (0, 256789), (0, 360221)]
+  [E] décalages l. 522 (circuit, cible) dans GF(256)  : [(0, 171), (0, 161), (0, 103)]
+
+== C'     (C_syn + (Z10^2-Z10)Z20..Zn0) : 31 portes, degré formel 3
+  [Z (car. 0)] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0): 3, (0, 1): 2, (1, 0): 3, (1, 1): 2}) | Q4 motif de ML = c : True
+  [F_2] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0): 1, (0, 1): 0, (1, 0): 1, (1, 1): 0}) | Q4 motif de ML = c : True
+  [F_3] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0): 0, (0, 1): 2, (1, 0): 0, (1, 1): 2}) | Q4 motif de ML = c : True
+  [E] décalages l. 522 (circuit, cible) mod 1000003 : [(267256, 326305), (782389, 256789), (275050, 360221)]
+  [E] décalages l. 522 (circuit, cible) dans GF(256)  : [(199, 171), (211, 161), (81, 103)]
+
+== C_kill (C_syn + élément de I, [C]_n = 0) : 57 portes, degré formel 3
+  [Z (car. 0)] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0): 0, (0, 1): 0, (1, 0): 0, (1, 1): 0}) | Q4 motif de ML = c : True
+  [F_2] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0): 0, (0, 1): 0, (1, 0): 0, (1, 1): 0}) | Q4 motif de ML = c : True
+  [F_3] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0): 0, (0, 1): 0, (1, 0): 0, (1, 1): 0}) | Q4 motif de ML = c : True
+  [E] décalages l. 522 (circuit, cible) mod 1000003 : [(0, 326305), (0, 256789), (0, 360221)]
+  [E] décalages l. 522 (circuit, cible) dans GF(256)  : [(0, 171), (0, 161), (0, 103)]
+
+== C_ord  (C_syn + (Z10^2-Z10)^(n+1)) : 31 portes, degré formel 6
+  [Z (car. 0)] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0): 4, (0, 1): 2, (1, 0): 3, (1, 1): 2}) | Q4 motif de ML = c : True
+  [F_2] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0): 0, (0, 1): 0, (1, 0): 1, (1, 1): 0}) | Q4 motif de ML = c : True
+  [F_3] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0): 1, (0, 1): 2, (1, 0): 0, (1, 1): 2}) | Q4 motif de ML = c : True
+  [E] décalages l. 522 (circuit, cible) mod 1000003 : [(326305, 326305), (256789, 256789), (360221, 360221)]
+  [E] décalages l. 522 (circuit, cible) dans GF(256)  : [(171, 171), (161, 161), (103, 103)]
+
+Constat 1 (m = 1), 20 essais aléatoires : vérifié
+
+n = 3, graine = 7, table c = {(0, 0, 0): 3, (0, 0, 1): 2, (0, 1, 0): 4, (0, 1, 1): 1, (1, 0, 0): 1, (1, 0, 1): 5, (1, 1, 0): 1, (1, 1, 1): 3}
+
+== C_syn  (syntaxique) : 65 portes, degré formel 3
+  [Z (car. 0)] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0, 0): 3, (0, 0, 1): 2, (0, 1, 0): 4, (0, 1, 1): 1, (1, 0, 0): 1, (1, 0, 1): 5, (1, 1, 0): 1, (1, 1, 1): 3}) | Q4 motif de ML = c : True
+  [F_2] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0, 0): 1, (0, 0, 1): 0, (0, 1, 0): 0, (0, 1, 1): 1, (1, 0, 0): 1, (1, 0, 1): 1, (1, 1, 0): 1, (1, 1, 1): 1}) | Q4 motif de ML = c : True
+  [F_3] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0, 0): 0, (0, 0, 1): 2, (0, 1, 0): 1, (0, 1, 1): 1, (1, 0, 0): 1, (1, 0, 1): 2, (1, 1, 0): 1, (1, 1, 1): 0}) | Q4 motif de ML = c : True
+  [E] décalages l. 522 (circuit, cible) mod 1000003 : [(160766, 160766), (974409, 974409), (473643, 473643)]
+  [E] décalages l. 522 (circuit, cible) dans GF(256)  : [(208, 208), (222, 222), (66, 66)]
+
+== C_0    (carrés sur le groupe 1) : 61 portes, degré formel 4
+  [Z (car. 0)] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0, 0): 0, (0, 0, 1): 0, (0, 1, 0): 0, (0, 1, 1): 0, (1, 0, 0): 0, (1, 0, 1): 0, (1, 1, 0): 0, (1, 1, 1): 0}) | Q4 motif de ML = c : True
+  [F_2] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0, 0): 0, (0, 0, 1): 0, (0, 1, 0): 0, (0, 1, 1): 0, (1, 0, 0): 0, (1, 0, 1): 0, (1, 1, 0): 0, (1, 1, 1): 0}) | Q4 motif de ML = c : True
+  [F_3] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0, 0): 0, (0, 0, 1): 0, (0, 1, 0): 0, (0, 1, 1): 0, (1, 0, 0): 0, (1, 0, 1): 0, (1, 1, 0): 0, (1, 1, 1): 0}) | Q4 motif de ML = c : True
+  [E] décalages l. 522 (circuit, cible) mod 1000003 : [(0, 160766), (0, 974409), (0, 473643)]
+  [E] décalages l. 522 (circuit, cible) dans GF(256)  : [(0, 208), (0, 222), (0, 66)]
+
+== C'     (C_syn + (Z10^2-Z10)Z20..Zn0) : 73 portes, degré formel 4
+  [Z (car. 0)] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0, 0): 2, (0, 0, 1): 2, (0, 1, 0): 4, (0, 1, 1): 1, (1, 0, 0): 1, (1, 0, 1): 5, (1, 1, 0): 1, (1, 1, 1): 3}) | Q4 motif de ML = c : True
+  [F_2] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0, 0): 0, (0, 0, 1): 0, (0, 1, 0): 0, (0, 1, 1): 1, (1, 0, 0): 1, (1, 0, 1): 1, (1, 1, 0): 1, (1, 1, 1): 1}) | Q4 motif de ML = c : True
+  [F_3] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0, 0): 2, (0, 0, 1): 2, (0, 1, 0): 1, (0, 1, 1): 1, (1, 0, 0): 1, (1, 0, 1): 2, (1, 1, 0): 1, (1, 1, 1): 0}) | Q4 motif de ML = c : True
+  [E] décalages l. 522 (circuit, cible) mod 1000003 : [(410260, 160766), (410333, 974409), (711628, 473643)]
+  [E] décalages l. 522 (circuit, cible) dans GF(256)  : [(179, 208), (230, 222), (187, 66)]
+
+== C_kill (C_syn + élément de I, [C]_n = 0) : 145 portes, degré formel 4
+  [Z (car. 0)] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0, 0): 0, (0, 0, 1): 0, (0, 1, 0): 0, (0, 1, 1): 0, (1, 0, 0): 0, (1, 0, 1): 0, (1, 1, 0): 0, (1, 1, 1): 0}) | Q4 motif de ML = c : True
+  [F_2] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0, 0): 0, (0, 0, 1): 0, (0, 1, 0): 0, (0, 1, 1): 0, (1, 0, 0): 0, (1, 0, 1): 0, (1, 1, 0): 0, (1, 1, 1): 0}) | Q4 motif de ML = c : True
+  [F_3] fonctionnel sur le cube : True | Q2 [C]_n = f_n : False | Q1 motif de [C]_n = c : False (Q1 = {(0, 0, 0): 0, (0, 0, 1): 0, (0, 1, 0): 0, (0, 1, 1): 0, (1, 0, 0): 0, (1, 0, 1): 0, (1, 1, 0): 0, (1, 1, 1): 0}) | Q4 motif de ML = c : True
+  [E] décalages l. 522 (circuit, cible) mod 1000003 : [(0, 160766), (0, 974409), (0, 473643)]
+  [E] décalages l. 522 (circuit, cible) dans GF(256)  : [(0, 208), (0, 222), (0, 66)]
+
+== C_ord  (C_syn + (Z10^2-Z10)^(n+1)) : 72 portes, degré formel 8
+  [Z (car. 0)] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0, 0): 3, (0, 0, 1): 2, (0, 1, 0): 4, (0, 1, 1): 1, (1, 0, 0): 1, (1, 0, 1): 5, (1, 1, 0): 1, (1, 1, 1): 3}) | Q4 motif de ML = c : True
+  [F_2] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0, 0): 1, (0, 0, 1): 0, (0, 1, 0): 0, (0, 1, 1): 1, (1, 0, 0): 1, (1, 0, 1): 1, (1, 1, 0): 1, (1, 1, 1): 1}) | Q4 motif de ML = c : True
+  [F_3] fonctionnel sur le cube : True | Q2 [C]_n = f_n : True | Q1 motif de [C]_n = c : True (Q1 = {(0, 0, 0): 0, (0, 0, 1): 2, (0, 1, 0): 1, (0, 1, 1): 1, (1, 0, 0): 1, (1, 0, 1): 2, (1, 1, 0): 1, (1, 1, 1): 0}) | Q4 motif de ML = c : True
+  [E] décalages l. 522 (circuit, cible) mod 1000003 : [(160766, 160766), (974409, 974409), (473643, 473643)]
+  [E] décalages l. 522 (circuit, cible) dans GF(256)  : [(208, 208), (222, 222), (66, 66)]
+
+Constat 1 (m = 1), 20 essais aléatoires : vérifié

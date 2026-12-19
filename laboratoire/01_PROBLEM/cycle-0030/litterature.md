@@ -1,0 +1,3 @@
+# Sources primaires
+
+La construction de départ et ses paramètres sont dans [le texte cité par le demandeur](../../07_EXPERIMENTS/CYC-0019/par_litteral.md) et [le générateur](../../07_EXPERIMENTS/CYC-0019/tore.py). Le masque à deux noms partagés par zone est défini dans [masques.py](../../07_EXPERIMENTS/CYC-0021/masques.py). La [preuve de CYC-0028](../../05_PROOFS/DRAFTS/CYC-0028.md) sépare le test exact du résidu binaire, la matrice finale et le témoin sur occurrences. Le [certificat historique](../../07_EXPERIMENTS/CYC-0025/alphabet.md) concerne le DIMACS de 71 noms. Le test d'incompatibilité des binaires utilise les composantes fortement connexes. [Aspvall, Plass et Tarjan, 1979](https://doi.org/10.1016/0020-0190(79)90002-4)

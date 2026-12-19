@@ -1,0 +1,20 @@
+portes H, S, CZ sur F_2^4 : 36720 termes x 14 portes, 0 images hors de l'ensemble
+classe du K numero 0 : ['0', '0', '0', '1'], orbite 60 (a un scalaire pres), terme elementaire : True, contient 10 des 60 contractions
+classe du K numero 4 : ['0', '0', '1', '2'], orbite 720 (a un scalaire pres), terme elementaire : False, contient 7 des 60 contractions
+classe du K numero 6 : ['0', '0', '1i', '(1+1i)'], orbite 720 (a un scalaire pres), terme elementaire : False, contient 12 des 60 contractions
+classe du K numero 20 : ['1', '1', '1', '2'], orbite 1920 (a un scalaire pres), terme elementaire : False, contient 1 des 60 contractions
+classe du K numero 21 : ['-1', '-1', '-1', '0'], orbite 960 (a un scalaire pres), terme elementaire : False, contient 2 des 60 contractions
+classe du K numero 22 : ['1i', '1i', '1i', '(1+1i)'], orbite 1920 (a un scalaire pres), terme elementaire : False, contient 1 des 60 contractions
+classe du K numero 23 : ['-1i', '-1i', '-1i', '(1-1i)'], orbite 1920 (a un scalaire pres), terme elementaire : False, contient 1 des 60 contractions
+classe du K numero 26 : ['0', '1i', '1', '(1+1i)'], orbite 480 (a un scalaire pres), terme elementaire : False, contient 2 des 60 contractions
+classe du K numero 28 : ['1', '2', '2', '4'], orbite 5760 (a un scalaire pres), terme elementaire : False, contient 1 des 60 contractions
+classe du K numero 33 : ['1', '2', '0', '2'], orbite 2880 (a un scalaire pres), terme elementaire : False, contient 2 des 60 contractions
+classe du K numero 35 : ['-1', '-2', '-2', '-2'], orbite 1920 (a un scalaire pres), terme elementaire : False, contient 1 des 60 contractions
+classe du K numero 36 : ['1i', '(1+1i)', '2i', '(2+2i)'], orbite 11520 (a un scalaire pres), terme elementaire : False, contient 4 des 60 contractions
+classe du K numero 40 : ['-1i', '(1-1i)', '0', '2'], orbite 5760 (a un scalaire pres), terme elementaire : False, contient 4 des 60 contractions
+classe du K numero 42 : ['1i', '(-1+1i)', '2i', '2i'], orbite 5760 (a un scalaire pres), terme elementaire : False, contient 2 des 60 contractions
+classe du K numero 43 : ['-1i', '(-1-1i)', '-2i', '-2i'], orbite 5760 (a un scalaire pres), terme elementaire : False, contient 2 des 60 contractions
+classe du K numero 52 : ['-1', '(-1+1i)', '(-1+1i)', '2i'], orbite 5760 (a un scalaire pres), terme elementaire : False, contient 4 des 60 contractions
+classe du K numero 56 : ['1', '(1+1i)', '(1+1i)', '(2+2i)'], orbite 5760 (a un scalaire pres), terme elementaire : False, contient 1 des 60 contractions
+classe du K numero 57 : ['-1', '(-1+1i)', '(-1-1i)', '0'], orbite 2880 (a un scalaire pres), terme elementaire : False, contient 2 des 60 contractions
+classe du K numero 59 : ['1', '(1-1i)', '(1-1i)', '(2-2i)'], orbite 5760 (a un scalaire pres), terme elementaire : False, contient 1 des 60 contractions

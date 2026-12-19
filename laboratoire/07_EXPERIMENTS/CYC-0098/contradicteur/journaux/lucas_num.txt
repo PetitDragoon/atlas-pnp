@@ -1,0 +1,7 @@
+(p,n)=(2,2) N=3 K=2 c=1 : E == R mod q ? True ; coefficients C(N-|S|,c) mod p : [1, 0] -> E ≡ -s^K mod p
+(p,n)=(2,6) N=7 K=4 c=3 : E == R mod q ? True ; coefficients C(N-|S|,c) mod p : [1, 0, 0, 0] -> E ≡ -s^K mod p
+(p,n)=(3,7) N=8 K=6 c=2 : E == R mod q ? True ; coefficients C(N-|S|,c) mod p : [1, 0, 0] -> E ≡ -s^K mod p
+(p,n)=(5,7) N=8 K=5 c=3 : E == R mod q ? True ; coefficients C(N-|S|,c) mod p : [1, 0, 0, 0] -> E ≡ -s^K mod p
+(p,n)=(2,14) N=15 K=8 c=7 : E == R mod q ? True ; coefficients C(N-|S|,c) mod p : [1, 0, 0, 0, 0, 0, 0, 0] -> E ≡ -s^K mod p
+(p,n)=(3,16) N=17 K=9 c=8 : E == R mod q ? True ; coefficients C(N-|S|,c) mod p : [1, 0, 0, 0, 0, 0, 0, 0, 0] -> E ≡ -s^K mod p
+# CONTROLE NEGATIF (binomial C(N-|S|,c-1)) : (p,n)=(3,7) N=8 K=6 c=2 : E == R mod q ? False ; coefficients C(N-|S|,c) mod p : [1, 0, 0] -> E ≡ -s^K mod p

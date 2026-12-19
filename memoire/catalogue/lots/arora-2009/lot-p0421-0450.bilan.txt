@@ -1,0 +1,3 @@
+118 lignes ; énoncés numérotés couverts 8/8
+ligne 59 ([approximation du sinus aux petits angles]) : type « approximation » hors liste
+ligne 111 (second order logic) : code MSC 03B15 inexistant, remplacé par ?

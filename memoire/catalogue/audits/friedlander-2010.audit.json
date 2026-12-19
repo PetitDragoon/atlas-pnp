@@ -1,0 +1,241 @@
+{
+ "source": "Friedlander 2010",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Opera De Cribro (John Friedlander, Henryk Iwaniec).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "[sommation de la série des puissances entières]",
+   "Page": "93",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Somme Σ (nx)^n/n! = 1/(1-u) avec u e^(-u) = x pour |x| < 1/e, puis somme des valeurs en x et -x isolant les termes pairs : conforme."
+  },
+  {
+   "Outil": "Proposition 2.1",
+   "Page": "38",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Proposition 2.1 conforme : x log 2 + O(log x) < ψ(x) < x log 4 + O((log x)²) pour x ≥ 2."
+  },
+  {
+   "Outil": "[changement de variables pour la forme minorante]",
+   "Page": "130",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Changement de variables (7.108) y_d = μ(d)/h(d) Σ_{m ≡ 0 (d)} g(m)ρ_m, puis page 131 même support d ≤ x et Σ h(d) y_d = 1 (7.112) : conforme."
+  },
+  {
+   "Outil": "Corollary 11.4",
+   "Page": "216",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Corollaire 11.4 conforme : M(s) = exp(-s log s - s log log s + s log eκ + O(s log log s/log s)) sous (s + O(1))M(s) = κ ∫_{s-1}^s M."
+  },
+  {
+   "Outil": "Dirichlet involution",
+   "Page": "192",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Involution de Dirichlet : échange du module q avec (n - a)/q, conditions de la tranche devenant des bornes sur n ≡ a (mod r), r ≤ (x - a)/Q : conforme à la page."
+  },
+  {
+   "Outil": "Lemma 11.2",
+   "Page": "215",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 11.2 conforme : (s + O(1))M(s) ≤ κ ∫_{s-1}^s M entraîne M(s) ≤ b m(s) pour s grand, b grande constante positive."
+  },
+  {
+   "Outil": "Lemma 5.1",
+   "Page": "65",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Les trois inégalités (5.45), (5.46), (5.47) sont rendues fidèlement (K V(z) puis V(z) devant l'intégrale, bords (K-1)h(z)V(z) et (1-1/K)h(z)V(y), puis κ∫h/(w log w) + h(z) log K) ; appeler K « constante de dimension » est un raccourci."
+  },
+  {
+   "Outil": "Theorem 18.4",
+   "Page": "379",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 18.4 conforme : Σ_{p ≤ x} c_p ≪ ε π(x), constante absolue, sous (18.9) avec D = x^(1/2-ε), (18.10) avec y = x^(1/3-ε) et w = x^((log log x)^-3), ε log x ≥ 1."
+  },
+  {
+   "Outil": "[fonctions supérieure et inférieure du crible linéaire]",
+   "Page": "256",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Système (12.1)-(12.2) du crible linéaire conforme : sF = 2e^γ sur [1, 3], sf = 0 en 2, (sF)' = f(s-1) pour s > 3, (sf)' = F(s-1) pour s > 2."
+  },
+  {
+   "Outil": "[borne sur le support des poids du crible linéaire]",
+   "Page": "96",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Borne |{d ∈ D±, d | P(z)}| ≪ e^(-s) D (log D)^(-2) pour 3 ≤ z ≤ √D conforme ; elle est annoncée ici et démontrée au chapitre 12."
+  },
+  {
+   "Outil": "[poids additif non négatif]",
+   "Page": "69",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Poids additifs (5.69) w(d) = Σ_{p|d} w(p), w(p) ≥ 0 : conforme."
+  },
+  {
+   "Outil": "[comparaison des fonctions de diviseurs aux puissances premières]",
+   "Page": "437",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "τ_r(p^α) = binomial(α + r - 1, r - 1) ≤ (α + 1)^(r-1), d'où τ_r(n) ≤ τ(n)^(r-1) : conforme."
+  },
+  {
+   "Outil": "[lissage logarithmique des seuils]",
+   "Page": "372",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Opérateur I_h(Y, Z) moyennant y sur [Y, eY] et z sur [Z, eZ] en mesure logarithmique ; page 373, coupure rendue logarithmique et séparation des variables à facteurs bornés près : conforme."
+  },
+  {
+   "Outil": "Theorem 14.1",
+   "Page": "299",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Majoration (14.25) B(x) - B(x - y) ≤ c√2 y/√(log y) + O(y/(log y)^(2/3)) bien rendue, mais le facteur √2, lisible sur la page, est laissé en « [à compléter] »."
+  },
+  {
+   "Outil": "remainder of level Q",
+   "Page": "307",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Reste de niveau Q (14.53) E(x, Q) = Σ_{q ≤ Q} max_{(a,q)=1} max_{y ≤ x} |E(y; q, a)| : conforme."
+  },
+  {
+   "Outil": "Linnik’s theorem",
+   "Page": "474",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème de Linnik (24.1) p_min(q, a) ≪ q^L pour q > 1, (a, q) = 1, L et constante absolus : conforme."
+  },
+  {
+   "Outil": "[suite criblée des valeurs linéaires divisées par c]",
+   "Page": "504",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Suite (ap + b)/c avec ap + b ≡ c (mod 2c), éléments premiers à 2ab, g(p) = 1/(p-1) si p ∤ c et 1/p si p | c : conforme."
+  },
+  {
+   "Outil": "Corollary 23.3",
+   "Page": "466",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Corollaire 23.3 conforme : R ≪ [GNV^-2 + min(GTV^-2, G³TNV^-6)](log NT)^18, constante absolue."
+  },
+  {
+   "Outil": "Corollary 6.30",
+   "Page": "108",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Corollaire 6.30 conforme : pour 0 < α < 2, Σ (q_{n+1} - q_n)^α ≪ x (log x)^(α-1) sur les entiers sans facteur premier < x^(1/200), constante dépendant de α."
+  },
+  {
+   "Outil": "Theorem A.3",
+   "Page": "511",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème A.3 conforme : M_g(x) ≫ Π_{p ≤ x}(1 + g(p)), constante dépendant de a et b ; le « [à compléter] » derrière (A.6) ne retire rien, la page ne fait que citer (A.6)."
+  }
+ ],
+ "compte": {
+  "juste": 19,
+  "imprécise": 1,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

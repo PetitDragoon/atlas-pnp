@@ -1,0 +1,32 @@
+arité 1 : 1 quadruplets, 1 polymorphismes avec f(0…0) = 0 (autant par négation)
+   coordonnées dominantes : {1: 1} · plus petit ensemble dont l'annulation force 0 : {1: 1}
+   {'dominée par aucune coordonnée': 0, 'forme d ∨ (c ∧ g)': 1, 'autre, avec coordonnée dominante': 0}
+arité 2 : 4 quadruplets, 3 polymorphismes avec f(0…0) = 0 (autant par négation)
+   coordonnées dominantes : {1: 2, 2: 1} · plus petit ensemble dont l'annulation force 0 : {1: 2, 2: 1}
+   {'dominée par aucune coordonnée': 0, 'forme d ∨ (c ∧ g)': 3, 'autre, avec coordonnée dominante': 0}
+arité 3 : 21 quadruplets, 15 polymorphismes avec f(0…0) = 0 (autant par négation)
+   coordonnées dominantes : {1: 12, 2: 3} · plus petit ensemble dont l'annulation force 0 : {1: 3, 2: 12}
+   {'dominée par aucune coordonnée': 0, 'forme d ∨ (c ∧ g)': 15, 'autre, avec coordonnée dominante': 0}
+arité 4 : 113 quadruplets, 158 polymorphismes avec f(0…0) = 0 (autant par négation)
+   coordonnées dominantes : {0: 4, 1: 148, 2: 6} · plus petit ensemble dont l'annulation force 0 : {1: 4, 2: 142, 3: 12}
+   {'dominée par aucune coordonnée': 4, 'forme d ∨ (c ∧ g)': 146, 'autre, avec coordonnée dominante': 8}
+arité 5 : 6891 polymorphismes normalisés
+contrôle du solveur, arité 4 : 158 solutions, toutes valides : True
+contrôle du solveur, arité 5 : 6891 solutions, toutes valides : True
+symétrie par blocs (1, 2) : True
+symétrie par blocs (2, 3) : True
+symétrie par blocs (3, 4) : False
+symétrie par blocs (4, 5) : True
+d ∨ (c ∧ parité de 1 variables) : polymorphisme True, arguments essentiels 3
+d ∨ (c ∧ parité de 2 variables) : polymorphisme True, arguments essentiels 4
+d ∨ (c ∧ parité de 3 variables) : polymorphisme True, arguments essentiels 5
+d ∨ (c ∧ parité de 4 variables) : polymorphisme True, arguments essentiels 6
+h = [a + b + c > t] : polymorphisme True, coordonnées dominantes []
+au moins deux parmi cinq : polymorphisme True ; parmi six : False
+Recherche de contre-exemples (« aucun » = la propriété vaut pour tous les polymorphismes normalisés de cette arité)
+arité 4 (227 clauses, 0 s) · H : deux uns forcent 1 : aucun · coordonnée dominante : CONTRE-EXEMPLE · un 1, ou un 1 et un 0, force 1 : aucun · deux zéros forcent 0 : CONTRE-EXEMPLE · affectation fixante de taille ≤ 2 : aucun · au plus trois singletons vrais : aucun
+arité 5 (1203 clauses, 0 s) · H : deux uns forcent 1 : aucun · coordonnée dominante : CONTRE-EXEMPLE · un 1, ou un 1 et un 0, force 1 : CONTRE-EXEMPLE · deux zéros forcent 0 : CONTRE-EXEMPLE · affectation fixante de taille ≤ 2 : aucun · au plus trois singletons vrais : aucun
+arité 6 (6319 clauses, 0 s) · H : deux uns forcent 1 : aucun · coordonnée dominante : CONTRE-EXEMPLE · un 1, ou un 1 et un 0, force 1 : CONTRE-EXEMPLE · deux zéros forcent 0 : CONTRE-EXEMPLE · affectation fixante de taille ≤ 2 : aucun · au plus trois singletons vrais : aucun
+arité 7 (32903 clauses, 2 s) · H : deux uns forcent 1 : aucun · coordonnée dominante : CONTRE-EXEMPLE · un 1, ou un 1 et un 0, force 1 : CONTRE-EXEMPLE · deux zéros forcent 0 : CONTRE-EXEMPLE · affectation fixante de taille ≤ 2 : aucun · au plus trois singletons vrais : aucun
+arité 8 (170067 clauses, 24 s) · H : deux uns forcent 1 : aucun · coordonnée dominante : CONTRE-EXEMPLE · un 1, ou un 1 et un 0, force 1 : CONTRE-EXEMPLE · deux zéros forcent 0 : CONTRE-EXEMPLE · affectation fixante de taille ≤ 2 : aucun · au plus trois singletons vrais : aucun
+arité 9 (873643 clauses, 159 s) · H : deux uns forcent 1 : aucun · au plus trois singletons vrais : aucun

@@ -1,0 +1,24 @@
+Instances A (F_i = X) : k, Q, R | m* = ceil(k(Q-R)/Q) certifié | somme | témoin sans perte | horaires
+  k=2 Q=2 R=1 | min max rho = 1 (formule 1), certifié True, rho_t = [1, 1] | min somme = 2 | sans perte : True | horaires rho_t = [2, 2]
+  k=3 Q=2 R=1 | min max rho = 2 (formule 2), certifié True, rho_t = [1, 2] | min somme = 3 | sans perte : True | horaires rho_t = [3, 3]
+  k=4 Q=2 R=1 | min max rho = 2 (formule 2), certifié True, rho_t = [2, 2] | min somme = 4 | sans perte : True | horaires rho_t = [4, 4]
+  k=4 Q=3 R=1 | min max rho = 3 (formule 3), certifié True, rho_t = [2, 3, 3] | min somme = 8 | sans perte : True | horaires rho_t = [4, 4, 4]
+  k=4 Q=3 R=2 | min max rho = 2 (formule 2), certifié True, rho_t = [0, 2, 2] | min somme = 4 | sans perte : True | horaires rho_t = [4, 4, 4]
+  k=5 Q=4 R=2 | min max rho = 3 (formule 3), certifié True, rho_t = [2, 2, 3, 3] | min somme = 10 | sans perte : True | horaires rho_t = [5, 5, 5, 5]
+  k=6 Q=4 R=3 | min max rho = 2 (formule 2), certifié True, rho_t = [1, 1, 2, 2] | min somme = 6 | sans perte : True | horaires rho_t = [6, 6, 6, 6]
+  k=3 Q=5 R=2 | min max rho = 2 (formule 2), certifié True, rho_t = [1, 2, 2, 2, 2] | min somme = 9 | sans perte : True | horaires rho_t = [3, 3, 3, 3, 3]
+Instances B (motifs aléatoires) : k, Q, R, motifs | m*(R) | m*(R-1) | horaires (paramètre R) | somme* | somme horaires
+  k=5 Q=3 R=2 F=[[1, 3], [3], [1, 3], [1, 3], [1, 2, 3]] | 1 | 2 | 4 [4, 1, 4] | 1 | 9 | certifiés True True
+  k=4 Q=2 R=1 F=[[2], [1, 2], [1], [2]] | 1 | 3 | 3 [2, 3] | 1 | 5 | certifiés True True
+  k=2 Q=4 R=2 F=[[3, 4], [1]] | 0 | 1 | 1 [0, 0, 1, 1] | 0 | 2 | certifiés True True
+  k=4 Q=4 R=2 F=[[1, 2, 3, 4], [1, 2, 4], [1, 2, 3, 4], [1, 2, 3, 4]] | 2 | 3 | 4 [4, 4, 3, 4] | 7 | 15 | certifiés True True
+  k=5 Q=4 R=2 F=[[3, 4], [1, 2, 3], [1, 2, 3, 4], [2], [2, 4]] | 1 | 2 | 3 [2, 3, 3, 3] | 3 | 11 | certifiés True True
+  k=4 Q=5 R=2 F=[[1, 2, 5], [3, 4, 5], [1, 2, 3, 4, 5], [1, 2, 3, 4]] | 2 | 3 | 3 [3, 3, 3, 3, 3] | 7 | 15 | certifiés True True
+  k=4 Q=5 R=3 F=[[1, 3], [2, 3, 4], [1, 2, 3, 4, 5], [1, 3, 5]] | 1 | 1 | 3 [2, 2, 3, 2, 2] | 2 | 11 | certifiés True True
+  k=2 Q=3 R=2 F=[[2, 3], [2]] | 0 | 1 | 1 [0, 1, 1] | 0 | 2 | certifiés True True
+  k=3 Q=3 R=2 F=[[1, 2, 3], [1, 2, 3], [2]] | 1 | 2 | 2 [2, 2, 2] | 2 | 6 | certifiés True True
+  k=3 Q=2 R=2 F=[[1], [1], [1, 2]] | 0 | 1 | 1 [1, 1] | 0 | 2 | certifiés True True
+  k=5 Q=6 R=1 F=[[2, 3, 5], [2, 3, 4], [2, 3, 4, 5, 6], [2, 3, 4, 5], [1, 2, 3, 5]] | 3 | 5 | 5 [1, 5, 5, 3, 4, 1] | 14 | 19 | certifiés True True
+  k=4 Q=3 R=2 F=[[1, 2], [1, 2], [2], [1, 2, 3]] | 1 | 2 | 3 [3, 3, 1] | 1 | 7 | certifiés True True
+  60 instances B ; horaires strictement au-dessus du modèle de même degré (R-1) pour max rho : 26
+C4 : SUCCES

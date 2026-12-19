@@ -1,0 +1,7 @@
+177 lignes ; énoncés numérotés couverts 23/23
+ligne 49 (Monotone circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 52 (Multilinear circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 62 (Bounded-depth circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 67 (Non-commutative circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 161 (Minimal polynomials of algebraic numbers) : code MSC 12Y05 inexistant, remplacé par ?
+ligne 162 (Polynomial factorization over rationals) : code MSC 12Y05 inexistant, remplacé par ?

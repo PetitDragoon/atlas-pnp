@@ -1,0 +1,9 @@
+G_{5,3} : 45 sommets, 88 arêtes ; |H| = 132 ; 3266 lignes ; ppcm des dénominateurs L = 3
+monômes distincts : propres 473254 (dont constante), impropres 268785 ; degré max 7
+monômes propres non constants de coefficient non nul : 0
+coefficient de 1 (×L) : 396 ; c = 132 ; facteurs premiers à inverser : [2, 2, 3, 3, 11] et ceux de L
+VERDICT : réfutation NS de degré <= 7 sur tout corps où 132 est inversible
+temps 2.2 s
+        2.33 real         2.04 user         0.15 sys
+           264339456  maximum resident set size
+           296239752  peak memory footprint

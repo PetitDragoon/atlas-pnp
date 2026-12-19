@@ -1,0 +1,2 @@
+# Obligations
+Pour une descente, valider le motif partiel de chaque règle, les supports et leur directivité pas à pas, la baisse bien fondée entre extrémités et la couverture du domaine restant. Pour une séparation vérifier l’invariant pour chaque mouvement légal ou un ensemble clos de configurations. Un invariant du seul sous-graphe de préparation ou une absence de sortie sur une profondeur fixée ne sépare pas la fibre. Toute réduction des états doit conserver la lecture ou être contrôlée après relèvement.

@@ -1,0 +1,165 @@
+cadical 3.1.0 ; kissat 4.0.4
+== n=3 formule complète
+clauses distinctes=1, après subsomption=1
+n=3 variables=2 clauses=2 matrices_enumerees=91 clauses_vraies=89
+0.21
+0.00
+n=3 pliée=True idempotente=True cyclique=True
+symétrie=oui (aucune matrice à colonnes dans A n'annule les cinq lignes)
+n=3 : 2 fonctions pliées, idempotentes et cycliques ; 1 symétrie(s)
+   majorité 00010111
+7d254404ffcf6cffbbe48b5a6140870be59d3a09c1c360615ab2554f25b460cc  full3.cnf
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  full3.lrat
+== n=5 formule complète
+clauses distinctes=13, après subsomption=7
+n=5 variables=4 clauses=8 matrices_enumerees=2275 clauses_vraies=2101
+0.01
+0.00
+n=5 pliée=True idempotente=True cyclique=True
+symétrie=oui (aucune matrice à colonnes dans A n'annule les cinq lignes)
+n=5 : 8 fonctions pliées, idempotentes et cycliques ; 1 symétrie(s)
+   majorité 00000001000101110001011101111111
+f7514810d507b5a6367d58b8951d0e04f6e38570a165a5fac79fd01df4b56d4e  full5.cnf
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  full5.lrat
+== n=7 formule complète
+clauses distinctes=1794, après subsomption=211
+n=7 variables=10 clauses=212 matrices_enumerees=67171 clauses_vraies=51131
+0.01
+0.00
+n=7 pliée=True idempotente=True cyclique=True
+symétrie=oui (aucune matrice à colonnes dans A n'annule les cinq lignes)
+n=7 : 512 fonctions pliées, idempotentes et cycliques ; 1 symétrie(s)
+   majorité 00000000000000010000000100010111000000010001011100010111011111110000000100010111000101110111111100010111011111110111111111111111
+13501e7a21c5efc412d2cc25f2458331d693e72908c139f0e676c12fce91d809  full7.cnf
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  full7.lrat
+== n=9 formule complète
+clauses distinctes=180397, après subsomption=27437
+n=9 variables=30 clauses=27438 matrices_enumerees=2142595 clauses_vraies=1140943
+0.12
+0.01
+VERIFIE : 27438 clauses initiales, 117 ajouts, 1276 suppressions
+VERIFIE (cycle 71) : 27438 clauses, 117 ajouts
+59c140b8d6aabfd929cb43bd5f5b92218ada108d80134ea2d9ea5824d2b57585  full9.cnf
+a1fd2b1964fbac858f270af3c0d92a39e3e0a655b09f959d55b45f45a1a500e8  full9.lrat
+== n=11 formule complète
+clauses distinctes=8962856, après subsomption=4940691
+n=11 variables=94 clauses=4940692 matrices_enumerees=71340451 clauses_vraies=25263309
+12.13
+1.41
+VERIFIE : 4940692 clauses initiales, 72 ajouts, 1 suppressions
+VERIFIE (cycle 71) : 4940692 clauses, 72 ajouts
+41fbca53fd38c613b246636731cdb9556d5f3d01029fdd205af8be44db976f60  full11.cnf
+8ec17ae2276a1f0ebbd97469cc3fff896297fb1eff9b08d02cb9fae76ae257f9  full11.lrat
+== n=9 famille des triangles
+n=9 variables=30 clauses=482 (avant subsomption 683) matrices=5137 plafonnees=0 temps=0.0s
+0.06
+s UNSATISFIABLE
+0.01
+code cadical 20
+36b192ad9602ef8d5317230a1da5f1f7eac71393f0dcd3b772a1cf6374995ffc  tr9.cnf
+afeed41bb437eb354e3711e1e329a0e9dd50ab1c0b35fdbc98a8c33ed3c7ab94  tr9.mat
+noyau : 8 clauses sur 482
+s UNSATISFIABLE
+VERIFIE : 8 clauses initiales, 5 ajouts, 4 suppressions
+VERIFIE (cycle 71) : 8 clauses, 5 ajouts
+CLAUSES CONFORMES : n=9, 30 variables, 8 clauses
+0.03
+== n=11 famille des triangles
+n=11 variables=94 clauses=3571 (avant subsomption 3785) matrices=15709 plafonnees=0 temps=0.0s
+0.01
+s UNSATISFIABLE
+0.01
+code cadical 20
+4666f5ed72c5ef93eecbe9c1a708091b99e3555e7ef2c37d7b86799cf70734b6  tr11.cnf
+56c90d30288c007762f28e0b7fedb1121bb9c72f9a820702d1c936ccacc4679d  tr11.mat
+noyau : 22 clauses sur 3571
+s UNSATISFIABLE
+VERIFIE : 22 clauses initiales, 14 ajouts, 0 suppressions
+VERIFIE (cycle 71) : 22 clauses, 14 ajouts
+CLAUSES CONFORMES : n=11, 94 variables, 22 clauses
+0.04
+== n=13 famille des triangles
+n=13 variables=316 clauses=17131 (avant subsomption 17634) matrices=62073 plafonnees=0 temps=0.0s
+0.03
+s UNSATISFIABLE
+0.01
+code cadical 20
+ebccabd56f1b0f60f87b5d6a1e6d9cca28f10b467e18161d65d7fa7d8304efa0  tr13.cnf
+9647eb9d0e6aee03ab7a8cccaa6f33177d6fcdd5ecc832891460066f789de792  tr13.mat
+noyau : 25 clauses sur 17131
+s UNSATISFIABLE
+VERIFIE : 25 clauses initiales, 16 ajouts, 0 suppressions
+VERIFIE (cycle 71) : 25 clauses, 16 ajouts
+CLAUSES CONFORMES : n=13, 316 variables, 25 clauses
+0.05
+== n=15 famille des triangles
+n=15 variables=1096 clauses=57260 (avant subsomption 60235) matrices=254885 plafonnees=0 temps=0.1s
+0.10
+s UNSATISFIABLE
+0.04
+code cadical 20
+40f9806b9726a7d54a7b9591306c4d47489b84add478011b656fd0267cc38393  tr15.cnf
+35f441b4314e4250059e3ff4731343faccdd156b32e4420523737748144b625b  tr15.mat
+noyau : 29 clauses sur 57260
+s UNSATISFIABLE
+VERIFIE : 29 clauses initiales, 23 ajouts, 8 suppressions
+VERIFIE (cycle 71) : 29 clauses, 23 ajouts
+CLAUSES CONFORMES : n=15, 1096 variables, 29 clauses
+0.07
+== n=17 famille des triangles
+n=17 variables=3856 clauses=375537 (avant subsomption 378192) matrices=1089953 plafonnees=0 temps=0.6s
+0.62
+s UNSATISFIABLE
+0.12
+code cadical 20
+25148bd3c250e074159e29c1815875643433e5b7a4357045d6fc34b1031b616b  tr17.cnf
+2dabb809a473bb3460472940659c9ef0471940d73cf8fdca114e759de73c003d  tr17.mat
+noyau : 31 clauses sur 375537
+s UNSATISFIABLE
+VERIFIE : 31 clauses initiales, 21 ajouts, 0 suppressions
+VERIFIE (cycle 71) : 31 clauses, 21 ajouts
+CLAUSES CONFORMES : n=17, 3856 variables, 31 clauses
+0.22
+== n=19 famille des triangles
+n=19 variables=13798 clauses=1798840 (avant subsomption 1804977) matrices=4852713 plafonnees=0 temps=3.3s
+3.29
+s UNSATISFIABLE
+0.47
+code cadical 20
+154fc19373cee65e7984721ea25b73b1f5dad0e10859088b7c17b4ba3e0bed47  tr19.cnf
+0b34262fd076060d62b10d0b9105f9514e4ce75f28bd9e8bf1eefb07def45409  tr19.mat
+noyau : 35 clauses sur 1798840
+s UNSATISFIABLE
+VERIFIE : 35 clauses initiales, 28 ajouts, 1 suppressions
+VERIFIE (cycle 71) : 35 clauses, 28 ajouts
+CLAUSES CONFORMES : n=19, 13798 variables, 35 clauses
+0.71
+== n=21 famille des triangles
+n=21 variables=49940 clauses=6889859 (avant subsomption 6944551) matrices=20515765 plafonnees=0 temps=12.6s
+12.59
+s UNSATISFIABLE
+1.82
+code cadical 20
+71e20be26cae5e88630c81ca21339a442c9fa698923b56d375cda60b4398d4a1  tr21.cnf
+1fc223d56cc6b80cfbafe7235fd23e39e29813e1ad368f4d44e0446ce0e07714  tr21.mat
+noyau : 20 clauses sur 6889859
+s UNSATISFIABLE
+VERIFIE : 20 clauses initiales, 16 ajouts, 7 suppressions
+VERIFIE (cycle 71) : 20 clauses, 16 ajouts
+CLAUSES CONFORMES : n=21, 49940 variables, 20 clauses
+2.95
+== n=23 famille des triangles
+n=23 variables=182362 clauses=42283253 (avant subsomption 42320861) matrices=102877861 plafonnees=0 temps=97.3s
+97.50
+s UNSATISFIABLE
+34.02
+code cadical 20
+427ccdf8fd081091347ed925b31e6980fde0b2cea52f0abe3f20157f9d8d0dbc  tr23.cnf
+2ecd3377c42ba873b0b1c4f04b18a0dd6ea88c06ccd61b463d57132634993794  tr23.mat
+noyau : 39 clauses sur 42283253
+s UNSATISFIABLE
+VERIFIE : 39 clauses initiales, 33 ajouts, 1 suppressions
+VERIFIE (cycle 71) : 39 clauses, 33 ajouts
+CLAUSES CONFORMES : n=23, 182362 variables, 39 clauses
+14.96
+fin

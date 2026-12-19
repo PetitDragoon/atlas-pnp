@@ -1,0 +1,11 @@
+{
+  "pertinence": "Distinguer un plafond à longueur fixée de la portée de C-090 quantifiée sur β.",
+  "nouveaute": "Transfert par une face et comparaison des deux modèles de lecteurs.",
+  "faisabilite": "La restriction, les planchers et le dénombrement se vérifient directement.",
+  "verifiabilite": "Contre-audit des deux parités de la longueur, des avantages et des paramètres de la proposition 63.",
+  "progres_attendu": "Atteindre conditionnellement un même exposant de magnification ou démontrer où il manque.",
+  "temoin_de_progres": "Une inégalité explicite entre taille du séparateur court et budget du test long.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations, rédaction, contradiction, formalisation et audit indépendants, avec une marge de correction."
+}

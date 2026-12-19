@@ -1,0 +1,7 @@
+# Obligations et tests adverses
+
+1. **Projection existentielle.** Prouver par élimination successive que la représentation conserve exactement les mots de bord prolongeables. Traiter les variables privées, les niveaux éventuellement sautés, la multiplicité des extensions et les terminaux constants. Comparer au dénombrement exhaustif sur les petits blocs.
+2. **Identifiabilité.** Pour chaque choix inconnu de g, a et p, établir comment retrouver la garde lorsque le support est complet ou qu’un unique mot manque. Justifier n ≥ 4 et suivre la perte sur chacun des deux types de tranches. Attaquer une règle qui pourrait sélectionner une coordonnée de données après une suppression.
+3. **Certification.** Une fois le modèle candidat proposé, décider si les supports coïncident, si un mot du modèle manque ou si la relation sort de la classe. Localiser exactement le mot absent dans l’ordre fourni. Attaquer le contrôle avec deux trous, un intrus ou un échange à cardinal constant.
+4. **Coût.** Produire des observables reproductibles pour projection et comparaison à tailles croissantes. Une borne mesurée sur une représentation donnée ne contrôle pas toutes les 3-CNF ayant le même bord. Repérer les dépendances à l’ordre et à la taille des intermédiaires.
+5. **Portée.** Vérifier la correspondance avec la fiche 43 et la garantie sur les relations de bord, y compris après renommage. Documenter l’apport et les conditions d’une amélioration sur l’énumération historique.

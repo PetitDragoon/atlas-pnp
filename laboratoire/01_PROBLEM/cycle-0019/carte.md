@@ -1,0 +1,2 @@
+# Obligations
+Exclure les noms du bord de toute affectation partielle. Compter le coût de chercher un domaine, tester ses valeurs, supprimer les clauses touchées et recommencer. Établir sur quels blocs le choix aveugle est forcé. Construire un exemple qui distingue taille minimale d’une autarcie, existence d’une autarcie et reconnaissance de la parité. Vérifier le verdict de secours, la frontière et l’existence d’un modèle.

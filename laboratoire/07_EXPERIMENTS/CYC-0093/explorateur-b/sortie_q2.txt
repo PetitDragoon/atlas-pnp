@@ -1,0 +1,25 @@
+F1 · L8 : plongement des horaires
+  600 couples : ||v_x||^2 = Q et ||v_x - v_y||^2 = 2 dist(x,y) (avant division par Q) ; type négatif contrôlé
+F2 · théorème B2 : partition aléatoire et potentiel, contrôle exact
+  50 cas (X, s, R) contrôlés exactement ; plus petit rapport espérance/borne = 1.000
+F3 · L11 : cube binaire recopié
+  arcs et B' identiques pour k = 2, 3 et b = 2, 3 : c_X(R) = c(2, k, ceil(R/b)) sur tout corps
+  table (bornes acquises du cycle 89 : x/4 <= ln(4^k/c) <= 96,3 x, x = R'^2/k, sqrt k <= R' <= k) :
+    k=log2 N   t     R'=ceil(tk)   c/N^2 <=          fraction des paires à dist >= Q/4
+       16   0.250       4        7.788e-01        0.9894
+       16   0.500       8        3.679e-01        0.9894
+       64   0.125       8        7.788e-01        1.0000
+       64   0.250      16        3.679e-01        1.0000
+       64   0.500      32        1.832e-02        1.0000
+      256   0.125      32        3.679e-01        1.0000
+      256   0.250      64        1.832e-02        1.0000
+      256   0.500     128        1.125e-07        1.0000
+     1024   0.125     128        1.832e-02        1.0000
+     1024   0.250     256        1.125e-07        1.0000
+     1024   0.500     512        1.604e-28        1.0000
+F4 · toutes les clauses ont le même horaire
+  B' sans arc et c_X(R) = |B'| = #{v : dist(a_v, d) >= R} (r=3,4)
+F5 · L12' : sous-code glouton (ensemble R-séparé C, ordre mu) : acyclique
+  416 cas
+
+Tous les contrôles de q2 : OK (58.3 s)

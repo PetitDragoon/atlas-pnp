@@ -1,0 +1,5 @@
+complexe n = 4 termes h : 36720 désaccords : 0
+réel n = 4 termes h : 4320 désaccords : 0
+is_stab sur les 36720 termes : True
+échantillon aléatoire : 200000 vecteurs, désaccords is_stab : 0
+timeout 1500 python3 -B test_prolongement.py 4 >  2>&1  148.47s user 35.05s system 31% cpu 9:51.16 total

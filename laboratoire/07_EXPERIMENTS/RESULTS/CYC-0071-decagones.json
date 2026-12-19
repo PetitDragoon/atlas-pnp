@@ -1,0 +1,72 @@
+{
+  "cycle": "CYC-0071",
+  "verdict": "Toute orientation de la fibre étiquetée de période 4 sous la lecture 0 de A vers B rejoint P. Tout cycle simple caché dirigé admet une simulation exacte, quelle que soit sa longueur.",
+  "graphe": {
+    "periode": 4,
+    "sites": 128,
+    "liaisons": 256,
+    "lecture": {
+      "liaison": 0,
+      "sens": "A vers B"
+    },
+    "reference_hex": "3333333333333333333333333333333333333333333333333333333333333333",
+    "supports_natifs": {
+      "6": 250,
+      "8": 653
+    },
+    "decagones_caches": 5166
+  },
+  "par_corde_ou_passage": {
+    "corde_cachee": 2389,
+    "orbite_marquee_de_CYC_0056": 4,
+    "decagones_sans_paire_de_supports": 375,
+    "cnf_historique_sha256": "5c5d9ffed080189fc7fd5627310bafb9ad912eef29e2b492dac8d30fcb5c5682",
+    "ajouts_rup_historique": 506876
+  },
+  "normalisation": {
+    "gardes": 53987,
+    "gardes_par_longueur": {
+      "1": 903,
+      "2": 23894,
+      "3": 18752,
+      "4": 8614,
+      "5": 1824
+    },
+    "poids_egal_mot_diminue": 22961,
+    "poids_diminue": 31026,
+    "variables": 256,
+    "clauses": 55013,
+    "cnf_sha256": "0c85ba361db2dd4079962da88cc966e2480dc6eb6d6126fa1dc82635e501ce81",
+    "regles_compressees_sha256": "47b2de9aa0593ebc16983acaeaa309471039e1904cac480f14ef3759e0393532",
+    "trace_monolithique": {
+      "ajouts_rup": 3340329,
+      "octets": 812223433,
+      "sha256": "1e0a0da728c91e4bf3ede255a55d7c7d2b9a0c3eef8f87d9cbdc7ffa751f5037"
+    },
+    "partition": {
+      "branches": 256,
+      "ajouts_rup": 7025597,
+      "suppressions": 7160937,
+      "octets_de_traces": 1335787562,
+      "compteurs_sha256": "890ce5852c7e6e7c6a9a72e2995594b6186cb89be85a108d15531c36dd77636f"
+    }
+  },
+  "temoin_sans_paire": {
+    "cycle": [
+      1,
+      12,
+      13,
+      8,
+      9,
+      4,
+      7,
+      193,
+      192,
+      3
+    ],
+    "etat_hex": "3333333333333339333333333333333a333333333333333a36653666555366c3",
+    "distance_exacte": 7,
+    "pas_par_normalisation": 31
+  },
+  "portee": "Toutes les orientations complètes du graphe et de la lecture indiqués. La hauteur optimale au poids huit demeure en attente."
+}

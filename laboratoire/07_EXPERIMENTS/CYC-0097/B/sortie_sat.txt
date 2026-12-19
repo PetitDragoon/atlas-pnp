@@ -1,0 +1,21 @@
+== L13 : cas limites (points aléatoires, 30 par semi-anneau) ==
+formule vide           r=0 v=0 sat=True |A∩B|=1 G≠H en un point cohérent=True écarts=0
+clause vide            r=0 v=0 sat=False |A∩B|=0 G≠H en un point cohérent=None écarts=0
+clause vide + autre    r=1 v=1 sat=False |A∩B|=0 G≠H en un point cohérent=None écarts=0
+tautologie             r=2 v=1 sat=True |A∩B|=2 G≠H en un point cohérent=True écarts=0
+variable répétée       r=3 v=2 sat=True |A∩B|=3 G≠H en un point cohérent=True écarts=0
+clauses répétées       r=4 v=2 sat=True |A∩B|=3 G≠H en un point cohérent=True écarts=0
+contradiction x, ¬x    r=2 v=1 sat=False |A∩B|=0 G≠H en un point cohérent=None écarts=0
+x∨x∨x, ¬x              r=4 v=1 sat=False |A∩B|=0 G≠H en un point cohérent=None écarts=0
+
+== L13 et L14 : formules aléatoires, r ≤ 7 ==
+B        {'formules': 60, 'ecarts': 0, 'extractions': 219, 'echecs': 0, 'tests_max_moins_v': 0, 'noncoh': 0}
+Lambda   {'formules': 60, 'ecarts': 0, 'extractions': 222, 'echecs': 0, 'tests_max_moins_v': 0, 'noncoh': 24}
+Pi3      {'formules': 60, 'ecarts': 0, 'extractions': 312, 'echecs': 0, 'tests_max_moins_v': 0, 'noncoh': 21}
+P(Z3)    {'formules': 60, 'ecarts': 0, 'extractions': 175, 'echecs': 0, 'tests_max_moins_v': 0, 'noncoh': 39}
+P(Z7)    {'formules': 60, 'ecarts': 0, 'extractions': 301, 'echecs': 0, 'tests_max_moins_v': 0, 'noncoh': 31}
+B3xZmax  {'formules': 60, 'ecarts': 0, 'extractions': 410, 'echecs': 0, 'tests_max_moins_v': 0, 'noncoh': 125}
+
+== Sans commutativité : Mat2(B), circuit de P_F par variable contre la somme ordonnée ==
+points où le circuit factorisé diffère de P_F : 73/200
+points où le circuit commutatif de H diffère de H : 62/200

@@ -1,0 +1,241 @@
+{
+ "source": "Jacquet 1985",
+ "fichier": "bibliotheque/07-formes-automorphes-et-theta/Jacquet-Lai - A relative trace formula (1985).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "lignes": [
+  {
+   "Outil": "[décomposition d’un sous-corps quadratique après extension des scalaires]",
+   "Page": "13",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la preuve du lemme (3) : T ⊗ E est un corps si T n'est pas isomorphe à E, sinon somme de deux copies de E, avec un seul tel élément dans Q."
+  },
+  {
+   "Outil": "Iwasawa decomposition",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle aux deux formules d'intégration de la page ; l'usage p. 27 (variables du compact traitées comme paramètres) est confirmé dans le texte extrait."
+  },
+  {
+   "Outil": "[classification sur l’algèbre à division]",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à (4.5) ; l'hypothèse que M'(E) reste une algèbre à division est l'hypothèse (1) de la page 2 du texte."
+  },
+  {
+   "Outil": "Iwasawa decomposition",
+   "Page": "32",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à l'usage de la décomposition d'Iwasawa pour les intégrales en x et y ; le recollement en intégrale sur Z(F_A)\\G(F_A) est bien en p. 33 (texte extrait)."
+  },
+  {
+   "Outil": "Lemma (6.3.1)",
+   "Page": "26",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au lemme (6.3.1) ; les étiquettes « terme unipotent régulier » et « correction de troncature » sont une lecture correcte de (5.i) et (4.i)."
+  },
+  {
+   "Outil": "[factorisation de la période aux places de division]",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à (3.2) : restriction de B à u ⊗ V_D proportionnelle au produit des C_v, bases duales, réduction à Π tr πv(hv), non-annulation p. 10."
+  },
+  {
+   "Outil": "[expression spectrale du noyau d’Eisenstein]",
+   "Page": "57",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Structure fidèle (somme sur χ et paires (α,β), finitude, convergence uniforme sur les compacts), mais la normalisation 1/4π, lisible, est laissée [à compléter] et la condition χ trivial sur E∞⁺ est omise."
+  },
+  {
+   "Outil": "LEMMA (7.2.11)",
+   "Page": "38",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Énoncé fidèle sur le principe, mais le facteur L(2s,χ²)/L(1−2s,χ̄²)·ε(2s,χ²,ψF), lisible sur la page, est laissé [à compléter] ; l'usage de Tate p. 39 est confirmé."
+  },
+  {
+   "Outil": "elliptic (4.1)",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la définition : elliptique si hors de G(F)P(E)G(F)."
+  },
+  {
+   "Outil": "[convolution isolant une série discrète réelle]",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la preuve du lemme (3.3) : hv = (a−b)*(a+b), a de type χn, b bi-invariante par K0, indépendance des caractères et égalité F_a = F_b."
+  },
+  {
+   "Outil": "[factorisation de l’opérateur d’entrelacement normalisé]",
+   "Page": "64",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle : R(s,χ) s'identifie au produit tensoriel des R(s,χu) locaux."
+  },
+  {
+   "Outil": "Tamagawa measure",
+   "Page": "56",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle : mesures de Tamagawa sur L× et A par formes invariantes, compact maximal de volume un presque partout, c_v = 1."
+  },
+  {
+   "Outil": "[factorisation du groupe de base par le tore et le sous-groupe triangulaire]",
+   "Page": "44",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à G(F) = L×P(F) avec P(F) ∩ L× = F×."
+  },
+  {
+   "Outil": "LEMMA (7.6.13)",
+   "Page": "46",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au lemme (13) : J(s,χ)h fonction élémentaire de s, égale à vol(K_F) dans le cas non ramifié précisé."
+  },
+  {
+   "Outil": "PROPOSITION",
+   "Page": "69",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la proposition finale (au moins deux places décomposées, intégrales orbitales hyperboliques nulles, intégrale de K_r − K_eis nulle)."
+  },
+  {
+   "Outil": "[limites successives pour Ksp]",
+   "Page": "68",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle : limite en c1 à c2 fixé, puis développement ∫∫K_sp + o(1) quand c2 → ∞, repris p. 69."
+  },
+  {
+   "Outil": "Lemma (4.3.3)",
+   "Page": "15",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au lemme (4.3.3)."
+  },
+  {
+   "Outil": "[dépliage d’une somme sous l’intégrale]",
+   "Page": "32",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au dépliage de la preuve du lemme (2) (intégrale sur Z(F_A)A(F)\\G(F_A)) ; l'usage p. 50 sur les deux sommes est confirmé dans le texte extrait."
+  },
+  {
+   "Outil": "LEMMA (9.2.3)",
+   "Page": "58",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Le lemme se réduit ici à « une égalité d'intégrales impropres [à compléter] » : l'identité ∫F(y)/y² dy = ∫F'(y)/y dy, lisible, manque, et c'est tout le contenu du lemme."
+  },
+  {
+   "Outil": "[décomposition du noyau doublement tronqué]",
+   "Page": "26",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle : T1T2K s'écrit K_s + K_e + les deux différences (6.2.5.i)−(6.2.4.i) et (6.2.5.ii)−(6.2.4.ii) ; le lemme (6.2.2) est en p. 25."
+  }
+ ],
+ "compte": {
+  "juste": 17,
+  "imprécise": 3,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

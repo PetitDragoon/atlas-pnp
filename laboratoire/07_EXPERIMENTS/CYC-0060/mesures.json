@@ -1,0 +1,261 @@
+{
+  "petits": {
+    "acceptes": 531,
+    "refuses": 1955,
+    "affectations_par_fichier": 32,
+    "ordres_non_orientes_par_fichier": 12
+  },
+  "variantes": {
+    "origine": {
+      "oracle": 24,
+      "strict": 24,
+      "exception": 24
+    },
+    "autre_paire": {
+      "oracle": 24,
+      "strict": 24,
+      "exception": 24
+    },
+    "perte_par_remplacement": {
+      "oracle": 21,
+      "strict": "paire_absente",
+      "exception": 21
+    },
+    "perte_par_suppression": {
+      "oracle": 20,
+      "strict": "arite_du_reste",
+      "exception": 20
+    },
+    "absorbee_fenetre": {
+      "oracle": 24,
+      "strict": 24,
+      "exception": 24
+    },
+    "deux_polarites_petale": {
+      "oracle": 20,
+      "strict": 20,
+      "exception": 20
+    },
+    "deux_uniformes_hors_cercle": {
+      "oracle": 22,
+      "strict": "nombre_de_fenetres",
+      "exception": "nombre_de_fenetres"
+    },
+    "deux_dissidentes": {
+      "oracle": 18,
+      "strict": "paire_absente",
+      "exception": "paire_absente"
+    },
+    "doublons_et_tautologie": {
+      "oracle": 24,
+      "strict": 24,
+      "exception": 24
+    }
+  },
+  "croissance": [
+    {
+      "n": 12,
+      "t": 4,
+      "supports": 12,
+      "transferts": 3,
+      "bits": 9
+    },
+    {
+      "n": 44,
+      "t": 20,
+      "supports": 44,
+      "transferts": 3,
+      "bits": 31
+    },
+    {
+      "n": 164,
+      "t": 80,
+      "supports": 164,
+      "transferts": 3,
+      "bits": 114
+    },
+    {
+      "n": 644,
+      "t": 320,
+      "supports": 644,
+      "transferts": 3,
+      "bits": 447
+    }
+  ],
+  "temoin": {
+    "supports_opposes": 44,
+    "ordre": [
+      1,
+      2,
+      39,
+      16,
+      40,
+      42,
+      6,
+      9,
+      11,
+      18,
+      35,
+      19,
+      21,
+      20,
+      15,
+      5,
+      10,
+      13,
+      30,
+      26,
+      36,
+      29,
+      43,
+      31,
+      27,
+      14,
+      8,
+      34,
+      32,
+      22,
+      12,
+      37,
+      4,
+      24,
+      3,
+      41,
+      28,
+      7,
+      33,
+      17,
+      38,
+      23,
+      44,
+      25
+    ],
+    "supplementaires": [
+      [
+        1,
+        10,
+        15
+      ],
+      [
+        3,
+        10,
+        15
+      ],
+      [
+        4,
+        10,
+        15
+      ],
+      [
+        6,
+        10,
+        15
+      ],
+      [
+        8,
+        10,
+        15
+      ],
+      [
+        10,
+        11,
+        15
+      ],
+      [
+        10,
+        12,
+        15
+      ],
+      [
+        10,
+        15,
+        21
+      ],
+      [
+        10,
+        15,
+        27
+      ],
+      [
+        10,
+        15,
+        28
+      ],
+      [
+        10,
+        15,
+        30
+      ],
+      [
+        10,
+        15,
+        32
+      ],
+      [
+        10,
+        15,
+        33
+      ],
+      [
+        10,
+        15,
+        35
+      ],
+      [
+        10,
+        15,
+        36
+      ],
+      [
+        10,
+        15,
+        38
+      ],
+      [
+        10,
+        15,
+        39
+      ],
+      [
+        10,
+        15,
+        40
+      ],
+      [
+        10,
+        15,
+        43
+      ],
+      [
+        10,
+        15,
+        44
+      ]
+    ],
+    "statut": "COMPTE_CERTIFIE",
+    "centre": [
+      10,
+      15
+    ],
+    "exception": null,
+    "modeles": 1217693243,
+    "termes": [
+      {
+        "signe": 1,
+        "valeur": 1568397606,
+        "transfert": true
+      },
+      {
+        "signe": -1,
+        "valeur": 350704367,
+        "transfert": true
+      },
+      {
+        "signe": 1,
+        "valeur": 4,
+        "transfert": true
+      }
+    ],
+    "transferts": 3
+  }
+}

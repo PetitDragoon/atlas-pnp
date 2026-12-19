@@ -1,0 +1,53 @@
+[
+  {
+    "n": 3,
+    "clauses": 3,
+    "largeur_minimale": 2,
+    "compte_par_symetrie": 45,
+    "compte_direct": 45,
+    "cotes_controles": 6,
+    "cles_positives_verifiees": 24,
+    "triangle_une_clause": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "triangle_deux_clauses": [
+      5,
+      6,
+      6,
+      8
+    ],
+    "triangle_cles_sans_prive": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "n": 4,
+    "clauses": 6,
+    "largeur_minimale": 3,
+    "compte_par_symetrie": 545,
+    "compte_direct": 545,
+    "cotes_controles": 62,
+    "cles_positives_verifiees": 592
+  },
+  {
+    "n": 5,
+    "clauses": 10,
+    "largeur_minimale": 4,
+    "compte_par_symetrie": 12625,
+    "compte_direct": 12625,
+    "cotes_controles": 1022,
+    "cles_positives_verifiees": 23664
+  },
+  {
+    "n": 6,
+    "clauses": 15,
+    "largeur_minimale": 4,
+    "compte_par_symetrie": 564929,
+    "compte_direct": 564929
+  }
+]

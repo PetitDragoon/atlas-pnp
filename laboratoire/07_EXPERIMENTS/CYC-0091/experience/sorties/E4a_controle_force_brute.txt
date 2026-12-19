@@ -1,0 +1,12 @@
+(1,1) V=6 coupe équilibrée min (force brute) = 6, bissection = 6
+(1,2) V=9 coupe équilibrée min (force brute) = 6, bissection = 6
+(2,1) V=10 coupe équilibrée min (force brute) = 6, bissection = 8
+(1,3) V=12 coupe équilibrée min (force brute) = 6, bissection = 6
+(3,1) V=14 coupe équilibrée min (force brute) = 8, bissection = 10
+(2,2) V=15 coupe équilibrée min (force brute) = 8, bissection = 10
+(4,1) V=18 coupe équilibrée min (force brute) = 8, bissection = 10
+(2,3) V=20 coupe équilibrée min (force brute) = 8, bissection = 10
+(3,2) V=21 coupe équilibrée min (force brute) = 8, bissection = 10
+real 40.17
+user 15.22
+sys 1.05

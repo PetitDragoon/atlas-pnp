@@ -1,0 +1,2 @@
+114 lignes ; énoncés numérotés couverts 4/6
+ligne 2 (transcript) : code MSC 68Q05 inexistant, remplacé par ?

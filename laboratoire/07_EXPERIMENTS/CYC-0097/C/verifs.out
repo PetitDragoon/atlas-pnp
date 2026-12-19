@@ -1,0 +1,26 @@
+Zmax [-2,2], n=1: désaccords avec la description = 0
+Zmax [-2,2], n=2: désaccords avec la description = 0
+B: max|D| sans masque / sans carrés : n=1 (2, 1), n=2 (4, 1)
+C3: max|D| sans masque / sans carrés : n=1 (2, 1), n=2 (4, 1)
+B2: max|D| sans masque / sans carrés : n=1 (2, 2), n=2 (4, 2)
+Lambda: max|D| sans masque / sans carrés : n=1 (2, 2), n=2 (4, 4)
+Pi3: max|D| sans masque / sans carrés : n=1 (2, 2), n=2 (4, 4)
+P(Z3): max|D| sans masque / sans carrés : n=1 (2, 2), n=2 (4, 4)
+Zmax sans carrés, z=(-1,...), n=1: |D''|=2, avec carrés |D|=0
+Zmax sans carrés, z=(-1,...), n=2: |D''|=4, avec carrés |D|=0
+Zmax sans carrés, z=(-1,...), n=3: |D''|=8, avec carrés |D|=0
+B^3, n=2 : max|D| = 3 (attendu min(K,4))
+B^4, n=2 : max|D| = 4 (attendu min(K,4))
+P(Z), n=1, poids 3^i : |D|=2 / N=2, valeurs G_a toutes distinctes et != H : True
+P(Z), n=2, poids 3^i : |D|=4 / N=4, valeurs G_a toutes distinctes et != H : True
+P(Z), n=3, poids 3^i : |D|=8 / N=8, valeurs G_a toutes distinctes et != H : True
+P(Z), n=4, poids 3^i : |D|=16 / N=16, valeurs G_a toutes distinctes et != H : True
+Fano et triples réalisés exactement dans B^3, n=3 : True
+B: H par récurrence et D par sous-cubes conformes (n<=4, 1200 points) ; tests <= 1+2n|D|
+C3: H par récurrence et D par sous-cubes conformes (n<=4, 1200 points) ; tests <= 1+2n|D|
+B2: H par récurrence et D par sous-cubes conformes (n<=4, 1200 points) ; tests <= 1+2n|D|
+Lambda: H par récurrence et D par sous-cubes conformes (n<=4, 1200 points) ; tests <= 1+2n|D|
+Pi3: H par récurrence et D par sous-cubes conformes (n<=4, 1200 points) ; tests <= 1+2n|D|
+P(Z3): H par récurrence et D par sous-cubes conformes (n<=4, 1200 points) ; tests <= 1+2n|D|
+Zmax: H par récurrence et D par sous-cubes conformes (n<=4, 1200 points) ; tests <= 1+2n|D|
+B^3: H par récurrence et D par sous-cubes conformes (n<=4, 1200 points) ; tests <= 1+2n|D|

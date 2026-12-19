@@ -1,0 +1,1 @@
+{"RMAX": 20, "cas": 1600, "cas_sous_r_plus_s_moins_1": 832, "desaccords_somme": 0, "desaccords_unipotent": 0}

@@ -1,0 +1,4 @@
+p=5 n=5 N=6 K=5 : Psi a 6690 monômes (0.0 s)
+  multiplicateurs : 40603 termes (0.7 s)
+  sum g f = 4 (mod 5) ; normalisé par 4 (0.9 s)
+  écrit audit/cles/B_p5_n5_regen.json (40603 termes)

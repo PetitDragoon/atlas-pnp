@@ -1,0 +1,8 @@
+essai 0 mode 0 solutions 1 plantée retrouvée True
+essai 1 mode 1 solutions 1 plantée retrouvée True
+essai 2 mode 2 solutions 1 plantée retrouvée True
+essai 3 mode 0 solutions 1 plantée retrouvée True
+essai 4 mode 1 solutions 1 plantée retrouvée True
+essai 5 mode 2 solutions 1 plantée retrouvée True
+retrouvées 6 sur 6
+timeout 2400 python3 -B controle_r23.py  219.21s user 4.43s system 67% cpu 5:29.43 total

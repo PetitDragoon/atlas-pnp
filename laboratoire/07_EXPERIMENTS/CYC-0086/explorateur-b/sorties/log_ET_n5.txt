@@ -1,0 +1,15 @@
+  n=5 niveau 1: etats lus 1, normales de cout 1: 40, etats suivants 1, 0.1s
+  n=5 niveau 2: etats lus 1, normales de cout 2: 320, etats suivants 7, 0.0s
+  n=5 niveau 3: etats lus 7, normales de cout 3: 2210, etats suivants 60, 0.3s
+  n=5 niveau 4: etats lus 60, normales de cout 4: 12872, etats suivants 888, 2.0s
+  n=5 niveau 5: etats lus 888, normales de cout 5: 70840, etats suivants 17954, 25.5s
+  n=5 niveau 6: etats lus 17954, normales de cout 6: 331410, etats suivants 0, 1.8s
+etats : [1, 1, 7, 60, 888, 17954]  (30.1s)
+n=5 k=2: orbites 2, normales 320, |E=_k| = 640  (0.7s)
+n=5 k=3: orbites 7, normales 2210, |E=_k| = 4420  (0.5s)
+n=5 k=4: orbites 21, normales 12872, |E=_k| = 25744  (0.5s)
+n=5 k=5: orbites 55, normales 70840, |E=_k| = 141680  (0.8s)
+n=5 k=6: orbites 198, normales 331410, |E=_k| = 662820  (1.8s)
+n=5 k=7: orbites 667, normales 1535524, |E=_k| = 3071048  (11.8s)
+total 47.1s
+fini

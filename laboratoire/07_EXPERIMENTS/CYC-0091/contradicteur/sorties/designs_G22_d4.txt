@@ -1,0 +1,8 @@
+G_{2,2} d=4 corps=3 |H|=20 : 98614 colorations, 5291 orbites, 8751 équations réduites, rang 4811 ; design trouvé ; vérifié sur 165331 équations non réduites : True [3.0 s]
+   temps mur 3.08 s ; mémoire max 48 Mo
+G_{2,2} d=4 corps=5 |H|=60 : 98614 colorations, 1828 orbites, 3113 équations réduites, rang 1619 ; design trouvé ; vérifié sur 165331 équations non réduites : True [3.9 s]
+   temps mur 3.96 s ; mémoire max 44 Mo
+G_{2,2} d=4 corps=1000003 |H|=60 : 98614 colorations, 1828 orbites, 3113 équations réduites, rang 1619 ; design trouvé ; vérifié sur 165331 équations non réduites : True [3.9 s]
+   temps mur 3.90 s ; mémoire max 44 Mo
+G_{2,2} d=4 corps=Q |H|=60 : 98614 colorations, 1828 orbites, 3113 équations réduites, rang 1619 ; design trouvé ; vérifié sur 165331 équations non réduites : True ; ppcm des dénominateurs = 12 [4.6 s]
+   temps mur 4.63 s ; mémoire max 45 Mo

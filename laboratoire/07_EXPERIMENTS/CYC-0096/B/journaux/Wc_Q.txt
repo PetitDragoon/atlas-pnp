@@ -1,0 +1,7 @@
+témoin Wc dims [2, 2, 3] corps Q ; r = 2 termes ; 14 variables ; 6 poids de graduation
+  P_2 (degré <= 6) : 33 colonnes, 34 lignes, incompatible, 0.00s
+  P_3 (degré <= 9) : 187 colonnes, 124 lignes, RÉSOLUBLE, 0.01s
+  certificat : 26 termes, degré max 9, vérifié par développement : True ; dénominateur commun 1 (0.00s)
+  témoin dual (Q_2) : support 19 monômes ; vérifié par force brute sur 139536 produits m*f, deg m <= 5 : True ; dénominateur commun 2 (0.26s)
+RESULTAT Wc Q D=9 (multiplicateurs 6)
+TEMPS 0.27

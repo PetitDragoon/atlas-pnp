@@ -1,0 +1,10 @@
+{
+  "pertinence": "Décider la minimalité laissée ouverte par CYC-0026.",
+  "nouveaute": "Certificat exhaustif propre au graphe entier de période quatre.",
+  "faisabilite": "Examiner des petites coupes et contrôler par flot et propagation.",
+  "verifiabilite": "Rejouer la preuve finie, les cardinalités et les masques sur le générateur.",
+  "progres_attendu": "Minimum démontré ou bornes et rangs effectivement exclus.",
+  "temoin_de_progres": "Certificat de coupe et contrôle indépendant d’exhaustivité.",
+  "plafond_appels": 12,
+  "niveau_vise": 3
+}

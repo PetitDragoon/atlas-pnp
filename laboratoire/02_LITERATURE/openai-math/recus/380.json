@@ -1,0 +1,11 @@
+{
+  "famille": "380",
+  "modele_demande": "gpt-6.2-astra",
+  "effort_demande": "ultra",
+  "execution": "agent du chat",
+  "session": "/root/famille380",
+  "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "etat": "fiche déposée",
+  "usage": null,
+  "fiche_sha256": "44f97e8e0e0ae5990b6fa33900d2382c6601126d06cda67ed2c937c886c42d0d"
+}

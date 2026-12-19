@@ -1,0 +1,2 @@
+formules : 128  écarts portes / identités / satisfaisabilité / extraction / boîte noire : 0 0 0 0 0  extractions : 1923
+3-FNC stricte m=2, r=6 : (11, 19, 37)

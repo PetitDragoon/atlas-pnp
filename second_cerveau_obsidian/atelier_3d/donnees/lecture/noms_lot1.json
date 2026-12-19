@@ -1,0 +1,162 @@
+[
+ {
+  "id": 0,
+  "nom": "SAT structuré, parités et circuits",
+  "description": "Cœur du carnet : classes de SAT décidables par coupure, quota ou parité gardée, circuits et dépôts extérieurs. Groupe large, nom de compromis ; en bordure, les barrières classiques (relativisation, complexité des preuves) et la notice du coffre.",
+  "notes_lues": [
+   "4 - Dépôts extérieurs/45ck-p-np-research.md",
+   "2 - Constatations du laboratoire/2026-11-28-pequalnp-circuits-coupures-et-parites.md",
+   "3 - Veille OpenAI Math/openai-math-378.md",
+   "1 - Fiches de fond/43-cristallographie-tomographie-et-sat.md",
+   "2 - Constatations du laboratoire/2026-11-28-deux-voisins-apres-coupure.md",
+   "1 - Fiches de fond/49-parite-par-groupes-de-portes.md",
+   "2 - Constatations du laboratoire/2026-11-28-plusieurs-fils-du-compteur.md",
+   "2 - Constatations du laboratoire/2026-11-28-garantie-decoupage-et-quota.md",
+   "4 - Dépôts extérieurs/DominicBreuker-p_versus_np.md",
+   "2 - Constatations du laboratoire/2026-11-28-cercle-cache-et-regles-transversales.md",
+   "Lisez-moi.md",
+   "1 - Fiches de fond/02-relativisation.md",
+   "1 - Fiches de fond/09-complexite-preuves.md"
+  ]
+ },
+ {
+  "id": 1,
+  "nom": "Analyse, géométrie métrique et collisions",
+  "description": "Veille d’analyse et de géométrie (Kakeya, ondes, Bochner–Riesz, plongements Lp, distances) servant aux seconds moments et aux collisions de profils cubiques. Groupe hétérogène ; en bordure, automates et théorie des nombres.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-140.md",
+   "3 - Veille OpenAI Math/openai-math-071.md",
+   "3 - Veille OpenAI Math/openai-math-074.md",
+   "3 - Veille OpenAI Math/openai-math-079.md",
+   "3 - Veille OpenAI Math/openai-math-084.md",
+   "3 - Veille OpenAI Math/openai-math-094.md",
+   "3 - Veille OpenAI Math/openai-math-240.md",
+   "3 - Veille OpenAI Math/openai-math-166.md",
+   "3 - Veille OpenAI Math/openai-math-078.md",
+   "3 - Veille OpenAI Math/openai-math-331.md",
+   "3 - Veille OpenAI Math/openai-math-129.md",
+   "3 - Veille OpenAI Math/openai-math-024.md",
+   "3 - Veille OpenAI Math/openai-math-026.md"
+  ]
+ },
+ {
+  "id": 2,
+  "nom": "Groupes, représentations et topologie algébrique",
+  "description": "Veille d’algèbre : groupes finis ou infinis, représentations, homologie, problème du mot, rapprochés des parités, cycles XOR et comptages signés du laboratoire. En bordure, premiers de Gauss et tresses, sans appui établi.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-202.md",
+   "3 - Veille OpenAI Math/openai-math-255.md",
+   "3 - Veille OpenAI Math/openai-math-205.md",
+   "3 - Veille OpenAI Math/openai-math-310.md",
+   "3 - Veille OpenAI Math/openai-math-305.md",
+   "3 - Veille OpenAI Math/openai-math-009.md",
+   "3 - Veille OpenAI Math/openai-math-256.md",
+   "3 - Veille OpenAI Math/openai-math-253.md",
+   "3 - Veille OpenAI Math/openai-math-198.md",
+   "3 - Veille OpenAI Math/openai-math-250.md",
+   "3 - Veille OpenAI Math/openai-math-028.md",
+   "3 - Veille OpenAI Math/openai-math-008.md",
+   "3 - Veille OpenAI Math/openai-math-316.md"
+  ]
+ },
+ {
+  "id": 3,
+  "nom": "Retrouver et certifier un mot manquant",
+  "description": "Veille proche de l’informatique théorique (End-of-Line, traces, identités polynomiales, dérandomisation, hiérarchie de comptage), surtout rattachée au mot manquant de CYC-0013. En bordure, jeu Maker–Breaker, fractions égyptiennes, permanent contre déterminant.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-136.md",
+   "3 - Veille OpenAI Math/openai-math-182.md",
+   "3 - Veille OpenAI Math/openai-math-122.md",
+   "3 - Veille OpenAI Math/openai-math-116.md",
+   "3 - Veille OpenAI Math/openai-math-203.md",
+   "3 - Veille OpenAI Math/openai-math-103.md",
+   "3 - Veille OpenAI Math/openai-math-243.md",
+   "3 - Veille OpenAI Math/openai-math-141.md",
+   "3 - Veille OpenAI Math/openai-math-104.md",
+   "3 - Veille OpenAI Math/openai-math-153.md",
+   "3 - Veille OpenAI Math/openai-math-187.md",
+   "3 - Veille OpenAI Math/openai-math-025.md",
+   "3 - Veille OpenAI Math/openai-math-108.md"
+  ]
+ },
+ {
+  "id": 4,
+  "nom": "Physique statistique et modèles de spins",
+  "description": "Veille de probabilités sur réseaux : amas FK, Ising, XY, Potts, percolation, verres de spins, rapprochés des fermetures par parité et des coupes de glace. En bordure, multiplicités d’algèbre commutative et QAOA.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-223.md",
+   "3 - Veille OpenAI Math/openai-math-215.md",
+   "3 - Veille OpenAI Math/openai-math-216.md",
+   "3 - Veille OpenAI Math/openai-math-218.md",
+   "3 - Veille OpenAI Math/openai-math-234.md",
+   "3 - Veille OpenAI Math/openai-math-228.md",
+   "3 - Veille OpenAI Math/openai-math-149.md",
+   "3 - Veille OpenAI Math/openai-math-229.md",
+   "3 - Veille OpenAI Math/openai-math-213.md",
+   "3 - Veille OpenAI Math/openai-math-227.md",
+   "3 - Veille OpenAI Math/openai-math-193.md",
+   "3 - Veille OpenAI Math/openai-math-194.md",
+   "3 - Veille OpenAI Math/openai-math-281.md"
+  ]
+ },
+ {
+  "id": 5,
+  "nom": "Graphes, couplages et glace Ih",
+  "description": "Veille de théorie des graphes (colorations, couplages, degrés prescrits, Ramsey, croisements) appuyant les témoins par Hall de CYC-0037 et la glace. En bordure, les fiches du laboratoire sur les orientations de glace Ih.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-157.md",
+   "3 - Veille OpenAI Math/openai-math-131.md",
+   "3 - Veille OpenAI Math/openai-math-113.md",
+   "3 - Veille OpenAI Math/openai-math-184.md",
+   "3 - Veille OpenAI Math/openai-math-120.md",
+   "3 - Veille OpenAI Math/openai-math-170.md",
+   "3 - Veille OpenAI Math/openai-math-165.md",
+   "3 - Veille OpenAI Math/openai-math-161.md",
+   "3 - Veille OpenAI Math/openai-math-173.md",
+   "3 - Veille OpenAI Math/openai-math-318.md",
+   "2 - Constatations du laboratoire/2026-11-28-glace-minimum-huit-periode-quatre.md",
+   "2 - Constatations du laboratoire/2026-11-28-glace-apres-propagation.md",
+   "2 - Constatations du laboratoire/2026-11-28-glace-quatrieme-coupe.md"
+  ]
+ },
+ {
+  "id": 6,
+  "nom": "Géométrie algébrique et kählérienne",
+  "description": "Veille de géométrie algébrique complexe : modèles minimaux, abondance, Hodge, Langlands géométrique, variétés kählériennes. Presque toutes concluent qu’aucun appui n’est établi pour P contre NP ; la bordure reste dans le même domaine.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-036.md",
+   "3 - Veille OpenAI Math/openai-math-068.md",
+   "3 - Veille OpenAI Math/openai-math-056.md",
+   "3 - Veille OpenAI Math/openai-math-058.md",
+   "3 - Veille OpenAI Math/openai-math-033.md",
+   "3 - Veille OpenAI Math/openai-math-032.md",
+   "3 - Veille OpenAI Math/openai-math-014.md",
+   "3 - Veille OpenAI Math/openai-math-052.md",
+   "3 - Veille OpenAI Math/openai-math-051.md",
+   "3 - Veille OpenAI Math/openai-math-034.md",
+   "3 - Veille OpenAI Math/openai-math-338.md",
+   "3 - Veille OpenAI Math/openai-math-043.md",
+   "3 - Veille OpenAI Math/openai-math-066.md"
+  ]
+ },
+ {
+  "id": 7,
+  "nom": "Gap-MCSP, tables masquées, biais cubique",
+  "description": "Fiches et constatations sur Gap-MCSP : tables masquées, quotient affine, biais et collisions du profil cubique, solde du passage de M à M+1 portes. En bordure, preuves naturelles et promesse de magnification.",
+  "notes_lues": [
+   "2 - Constatations du laboratoire/2026-11-28-orientations-49-50.md",
+   "1 - Fiches de fond/38-quotient-et-tests-tables-masquees.md",
+   "2 - Constatations du laboratoire/2026-11-28-solde-du-passage-au-rayon-prescrit.md",
+   "1 - Fiches de fond/36-distinction-tables-masquees-gap-mcsp.md",
+   "2 - Constatations du laboratoire/2026-11-28-biais-cubique-et-paires.md",
+   "1 - Fiches de fond/40-masque-quadratique-du-quotient-affine.md",
+   "1 - Fiches de fond/52-collisions-du-profil-cubique.md",
+   "1 - Fiches de fond/27-gap-mcsp-portes-non-affines.md",
+   "2 - Constatations du laboratoire/2026-11-28-surcout-et-composantes-xor-des-pivots.md",
+   "2 - Constatations du laboratoire/2026-11-28-masse-relative-et-somme-signee.md",
+   "1 - Fiches de fond/03-preuves-naturelles.md",
+   "1 - Fiches de fond/25-promesse-magnification.md",
+   "2 - Constatations du laboratoire/2026-11-28-solde-signe-et-selecteurs-biaises.md"
+  ]
+ }
+]

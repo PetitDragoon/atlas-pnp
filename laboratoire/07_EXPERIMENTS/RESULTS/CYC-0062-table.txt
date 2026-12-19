@@ -1,0 +1,96 @@
+Constantes d'essai : B=4, p=3, A=1.0, b=2, δ=0.5, k=2. D_n = 2^⌊n/4⌋.
+
+T(V) = 2^(A·V/√log V)·V^b
+  n=2^250  ensemble vide
+  n=2^260 S_T=2^253.996              S_T/ordre=0.0010
+  n=2^300 S_T=2^296.881              S_T/ordre=0.0066
+  n=2^400 S_T=2^398.436              S_T/ordre=0.0169
+  n=2^600 S_T=2^599.511              S_T/ordre=0.0291
+  n=2^900 S_T=2^900.227              S_T/ordre=0.0390
+
+T(V) = 2^(V/log V)
+  n=2^8   ensemble vide
+  n=2^10  ensemble vide
+  n=2^12  ensemble vide
+  n=2^14  S_T=0                      S_T/ordre=0.0000
+  n=2^16  S_T=11931                  S_T/ordre=0.0114
+  n=2^18  S_T=94955                  S_T/ordre=0.0201
+  n=2^20  S_T=567217                 S_T/ordre=0.0270
+
+T(V) = 2^(V^δ), δ=1/2
+  n=2^8   S_T=1024                   S_T/ordre=0.0156
+  n=2^10  S_T=20480                  S_T/ordre=0.0195
+  n=2^12  S_T=344064                 S_T/ordre=0.0205
+  n=2^14  S_T=5570560                S_T/ordre=0.0208
+  n=2^16  S_T=89391104               S_T/ordre=0.0208
+  n=2^18  S_T=1431306240             S_T/ordre=0.0208
+  n=2^20  S_T=22905094144            S_T/ordre=0.0208
+
+T(V) = 2^((log V)^k), k=2
+  n=2^8   ensemble vide
+  n=2^10  log2 S_T=14.322         log2 S_T/ordre=0.8951
+  n=2^12  log2 S_T=30.415         log2 S_T/ordre=0.9505
+  n=2^14  log2 S_T=62.415         log2 S_T/ordre=0.9752
+  n=2^16  log2 S_T=126.415        log2 S_T/ordre=0.9876
+  n=2^18  log2 S_T=254.415        log2 S_T/ordre=0.9938
+  n=2^20  log2 S_T=510.415        log2 S_T/ordre=0.9969
+
+T(V) = V^k, k=2
+  n=2^8   log2 S_T=21.333         log2 S_T/ordre=1.0000
+  n=2^10  log2 S_T=85.333         log2 S_T/ordre=1.0000
+  n=2^12  log2 S_T=341.333        log2 S_T/ordre=1.0000
+  n=2^14  log2 S_T=1365.333       log2 S_T/ordre=1.0000
+  n=2^16  log2 S_T=5461.333       log2 S_T/ordre=1.0000
+  n=2^18  log2 S_T=21845.333      log2 S_T/ordre=1.0000
+  n=2^20  log2 S_T=87381.333      log2 S_T/ordre=1.0000
+
+T(V) = 2^V (aucun gain)
+  n=2^8   ensemble vide
+  n=2^10  ensemble vide
+  n=2^12  ensemble vide
+  n=2^14  ensemble vide
+  n=2^16  ensemble vide
+  n=2^18  ensemble vide
+  n=2^20  ensemble vide
+
+=== Définition de la démonstration : U_T(n) = max{v ≤ 2^n : T(v) ≤ 2^n}, S_T = ⌊U_T/K⌋ ===
+
+T(V) = 2^(A·V/√log V)·V^b
+  n=256       U_T=730                    U_T/ordre=1.0082
+  n=4096      U_T=15160                  U_T/ordre=1.0684
+  n=65536     U_T=278568                 U_T/ordre=1.0627
+  n=1048576   U_T=4944512                U_T/ordre=1.0544
+  n=16777216  U_T=86137522               U_T/ordre=1.0480
+
+T(V) = 2^(V/log V)
+  n=256       U_T=2950                   U_T/ordre=1.4404
+  n=4096      U_T=65536                  U_T/ordre=1.3333
+  n=65536     U_T=1333442                U_T/ordre=1.2717
+  n=1048576   U_T=25817900               U_T/ordre=1.2311
+  n=16777216  U_T=484031501              U_T/ordre=1.2021
+
+T(V) = 2^(V^δ), δ=1/2
+  n=256       U_T=65536                  U_T/ordre=1.0000
+  n=4096      U_T=16777216               U_T/ordre=1.0000
+  n=65536     U_T=4294967296             U_T/ordre=1.0000
+  n=1048576   U_T=1099511627776          U_T/ordre=1.0000
+  n=16777216  U_T=281474976710656        U_T/ordre=1.0000
+
+T(V) = 2^((log V)^k), k=2
+  n=64        log2 U_T=8.000        log2 U_T/ordre=1.0000
+  n=256       log2 U_T=16.000       log2 U_T/ordre=1.0000
+  n=1024      log2 U_T=32.000       log2 U_T/ordre=1.0000
+  n=4096      log2 U_T=64.000       log2 U_T/ordre=1.0000
+
+T(V) = V^k, k=2
+  n=64        log2 U_T=32.000       log2 U_T/ordre=1.0000
+  n=256       log2 U_T=128.000      log2 U_T/ordre=1.0000
+  n=1024      log2 U_T=512.000      log2 U_T/ordre=1.0000
+  n=4096      log2 U_T=2048.000     log2 U_T/ordre=1.0000
+
+T(V) = 2^V (aucun gain)
+  n=256       U_T=256                    U_T/ordre=1.0000
+  n=4096      U_T=4096                   U_T/ordre=1.0000
+  n=65536     U_T=65536                  U_T/ordre=1.0000
+  n=1048576   U_T=1048576                U_T/ordre=1.0000
+  n=16777216  U_T=16777216               U_T/ordre=1.0000

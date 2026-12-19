@@ -1,0 +1,359 @@
+CYC-0082 · explorateur B · résultats bruts (2 décembre 2026)
+Machine partagée (12 cœurs) avec d'autres calculs ; durées indicatives. Programmes : laboratoire/07_EXPERIMENTS/CYC-0082/b/
+
+===== recompte.py (O1)
+arité 3 : 7 symétries pliées et idempotentes, dont 7 unates (0.0 s)
+arité 4 : 56 symétries pliées et idempotentes, dont 52 unates (0.0 s)
+arité 5 : 1046 symétries pliées et idempotentes, dont 851 unates (5.3 s)
+majorité d'arité 3 : symétrie
+majorité d'arité 5 : symétrie
+majorité d'arité 7 : symétrie
+majorité d'arité 9 : non
+majorité d'arité 11 : non
+majorité d'arité 13 : non
+majorité d'arité 15 : non calculé ici
+majorité d'arité 17 : non calculé ici
+majorité d'arité 19 : non calculé ici
+majorité d'arité 21 : non calculé ici
+
+===== arité 6 (retour arrière sur les clauses)
+arite 6 : 46816 symetries, 5550 clauses pliees 37 s
+python3 -B -c   36.39s user 0.31s system 99% cpu 36.769 total
+
+===== majorite_perdue.py (O1)
+n = 9 : c = (1, 1, 3, 0, 2, 2) (ordre 00111, 01011, 01100, 01101, 10001, 10010), lignes [4, 4, 4, 4, 4] <= 4
+n = 11 : c = (1, 1, 3, 1, 2, 3) (ordre 00111, 01011, 01100, 01101, 10001, 10010), lignes [5, 5, 5, 5, 5] <= 5
+n = 13 : c = (1, 1, 3, 2, 2, 4) (ordre 00111, 01011, 01100, 01101, 10001, 10010), lignes [6, 6, 6, 6, 6] <= 6
+n = 15 : c = (1, 1, 3, 3, 2, 5) (ordre 00111, 01011, 01100, 01101, 10001, 10010), lignes [7, 7, 7, 7, 7] <= 7
+n = 17 : c = (1, 1, 3, 4, 2, 6) (ordre 00111, 01011, 01100, 01101, 10001, 10010), lignes [8, 8, 8, 8, 8] <= 8
+n = 19 : c = (1, 1, 3, 5, 2, 7) (ordre 00111, 01011, 01100, 01101, 10001, 10010), lignes [9, 9, 9, 9, 9] <= 9
+n = 21 : c = (1, 1, 3, 6, 2, 8) (ordre 00111, 01011, 01100, 01101, 10001, 10010), lignes [10, 10, 10, 10, 10] <= 10
+n = 23 : c = (1, 1, 3, 7, 2, 9) (ordre 00111, 01011, 01100, 01101, 10001, 10010), lignes [11, 11, 11, 11, 11] <= 11
+n = 25 : c = (1, 1, 3, 8, 2, 10) (ordre 00111, 01011, 01100, 01101, 10001, 10010), lignes [12, 12, 12, 12, 12] <= 12
+n = 3 : aucun multiensemble
+n = 5 : aucun multiensemble
+n = 7 : aucun multiensemble
+
+===== exemples.py
+majorité 3 : symétrie=True · Inf uniformes [0.5, 0.5, 0.5] · Shapley ['1/3', '1/3', '1/3'] · fixation 2
+majorité 5 : symétrie=True · Inf uniformes [0.375, 0.375, 0.375, 0.375, 0.375] · Shapley ['1/5', '1/5', '1/5', '1/5', '1/5'] · fixation 3
+majorité 7 : symétrie=True · Inf uniformes [0.3125, 0.3125, 0.3125, 0.3125, 0.3125, 0.3125, 0.3125] · Shapley ['1/7', '1/7', '1/7', '1/7', '1/7', '1/7', '1/7'] · fixation 4
+arité 5 : 195 symétries non unates ; nombre de coordonnées non monotones -> effectif : {1: 75, 2: 60, 3: 60}
+   premier exemple (ordre d'énumération) : table 00011001000000001111111101100111, coordonnées non monotones [1, 2]
+anti-parité de x1,x2,x3 corrigée en 0 et 1 (arité 5) : symétrie=True · Inf uniformes [0.875, 0.875, 0.875, 0.125, 0.125] · Shapley ['3/5', '3/5', '3/5', '2/5', '2/5'] · fixation 3
+   coordonnées non monotones : [1, 2, 3]
+majorité 5 + 1 coordonnée fictive (arité 6) : symétrie=True · Inf uniformes [0.375, 0.375, 0.375, 0.375, 0.375, 0.0] · Shapley ['1/5', '1/5', '1/5', '1/5', '1/5', '0'] · fixation 3
+
+===== mesures.py 5 (O2)
+arité 5 : 1046 symétries (2 s)
+  p=0.5  : influence maximale minimale 0.3750 ; influence totale maximale 2.8750 ; nombre maximal de coordonnées d'influence >= δ : δ=0.1: 5, δ=0.2: 5, δ=0.3: 5, δ=0.4: 3
+           témoin minmax 01110001000100001111011101110001 · fixation 3 · unate True · recontrôle True · influences [0.375, 0.375, 0.375, 0.375, 0.375]
+           témoin maxtot 01000011001111001100001100111101 · unate False · recontrôle True · influences [0.125, 0.875, 0.875, 0.875, 0.125]
+  p=0.3  : influence maximale minimale 0.2646 ; influence totale maximale 2.7518 ; nombre maximal de coordonnées d'influence >= δ : δ=0.1: 5, δ=0.2: 5, δ=0.3: 5, δ=0.4: 3
+           témoin minmax 00000001000101110001011101111111 · fixation 3 · unate True · recontrôle True · influences [0.2646, 0.2646, 0.2646, 0.2646, 0.2646]
+           témoin maxtot 01000011001111001100001100111101 · unate False · recontrôle True · influences [0.2482, 0.7518, 0.7518, 0.7518, 0.2482]
+  p=0.1  : influence maximale minimale 0.0486 ; influence totale maximale 2.9686 ; nombre maximal de coordonnées d'influence >= δ : δ=0.1: 5, δ=0.2: 5, δ=0.3: 5, δ=0.4: 4
+           témoin minmax 00000001000101110001011101111111 · fixation 3 · unate True · recontrôle True · influences [0.0486, 0.0486, 0.0486, 0.0486, 0.0486]
+           témoin maxtot 01111111000000001111111100000001 · unate True · recontrôle True · influences [0.6562, 0.6562, 0.6562, 0.3438, 0.6562]
+  Phi    : influence maximale minimale 0.2000 ; influence totale maximale 2.6000 ; nombre maximal de coordonnées d'influence >= δ : δ=0.1: 5, δ=0.2: 5, δ=0.3: 5, δ=0.4: 4
+           témoin minmax 00000001000101110001011101111111 · fixation 3 · unate True · recontrôle True · influences [0.2, 0.2, 0.2, 0.2, 0.2]
+           témoin maxtot 01000011001111001100001100111101 · unate False · recontrôle True · influences [0.4, 0.6, 0.6, 0.6, 0.4]
+
+===== mesures.py 6 (O2)
+arité 6 : 46816 symétries (54 s)
+  p=0.5  : influence maximale minimale 0.3750 ; influence totale maximale 3.0000 ; nombre maximal de coordonnées d'influence >= δ : δ=0.1: 6, δ=0.2: 6, δ=0.3: 5, δ=0.4: 5
+           témoin minmax 0000000000000011000000110011111100000011001111110011111111111111 · fixation 3 · unate True · recontrôle True · influences [0.0, 0.375, 0.375, 0.375, 0.375, 0.375]
+           témoin maxtot 0001011010010110100101101001011010010110100101101001011010010111 · unate False · recontrôle True · influences [0.9375, 0.9375, 0.9375, 0.0625, 0.0625, 0.0625]
+  p=0.3  : influence maximale minimale 0.2646 ; influence totale maximale 3.0000 ; nombre maximal de coordonnées d'influence >= δ : δ=0.1: 6, δ=0.2: 6, δ=0.3: 6, δ=0.4: 4
+           témoin minmax 0000000000000011000000110011111100000011001111110011111111111111 · fixation 3 · unate True · recontrôle True · influences [0.0, 0.2646, 0.2646, 0.2646, 0.2646, 0.2646]
+           témoin maxtot 0001011010010110100101101001011010010110100101101001011010010111 · unate False · recontrôle True · influences [0.8295, 0.8295, 0.8295, 0.1705, 0.1705, 0.1705]
+  p=0.1  : influence maximale minimale 0.0486 ; influence totale maximale 3.3620 ; nombre maximal de coordonnées d'influence >= δ : δ=0.1: 6, δ=0.2: 6, δ=0.3: 6, δ=0.4: 6
+           témoin minmax 0000000000000011000000110011111100000011001111110011111111111111 · fixation 3 · unate True · recontrôle True · influences [0.0, 0.0486, 0.0486, 0.0486, 0.0486, 0.0486]
+           témoin maxtot 0010101010101010101010101010101010101010101010101010101010101011 · unate True · recontrôle True · influences [0.4095, 0.5905, 0.5905, 0.5905, 0.5905, 0.5905]
+  Phi    : influence maximale minimale 0.2000 ; influence totale maximale 3.0000 ; nombre maximal de coordonnées d'influence >= δ : δ=0.1: 6, δ=0.2: 6, δ=0.3: 6, δ=0.4: 5
+           témoin minmax 0000000000000011000000110011111100000011001111110011111111111111 · fixation 3 · unate True · recontrôle True · influences [0.0, 0.2, 0.2, 0.2, 0.2, 0.2]
+           témoin maxtot 0001011010010110100101101001011010010110100101101001011010010111 · unate False · recontrôle True · influences [0.6667, 0.6667, 0.6667, 0.3333, 0.3333, 0.3333]
+  mineurs 2-à-1 (arité 6 -> 3, 15 appariements) : pour toute coordonnée i d'influence uniforme >= 0.2 (164790 couples (f, i)), proportion minimale d'appariements où Inf_pi(i)[f^pi] >= 0.2 : 0.200 (témoin 0000000000000010000000100010101100101011101111111011111111111111, i = 0)
+  répartition : [0.2, 0.267, 0.333, 0.4, 0.467, 0.533, 0.6, 0.667, 0.733, 0.8, 0.867, 0.933] ...
+
+===== extremes.py minmax/maxtot 5, 6 (contrôle croisé SAT contre énumération)
+arité 5 : plus petite borne commune des influences uniformes = 3/8 = 0.3750
+   témoin : recontrôle=True unate=True · Inf uniformes [0.375, 0.375, 0.375, 0.375, 0.375] (max 0.3750, total 1.8750) · Shapley max 0.5333 total 2.2000
+      table 01111111000101110001011100000001
+arité 6 : plus petite borne commune des influences uniformes = 6/16 = 0.3750
+   témoin : recontrôle=True unate=False · Inf uniformes [0.375, 0.375, 0.375, 0.375, 0.375, 0.0] (max 0.3750, total 1.8750) · Shapley max 0.2333 total 1.1333
+      table 0000000101000111000111010111111100000001010001110001110101111111
+arité 5 : plus grande influence uniforme totale = 23/8 = 2.8750
+   témoin : recontrôle=True unate=False · Inf uniformes [0.125, 0.875, 0.125, 0.875, 0.875] (max 0.8750, total 2.8750) · Shapley max 0.6000 total 2.6000
+      table 01001100001100110011001111001101
+arité 6 : plus grande influence uniforme totale = 48/16 = 3.0000
+   témoin : recontrôle=True unate=False · Inf uniformes [0.9375, 0.0625, 0.0625, 0.9375, 0.0625, 0.9375] (max 0.9375, total 3.0000) · Shapley max 0.6667 total 3.0000
+      table 0010101001010101101010100101010101010101101010100101010110101011
+
+===== extremes.py minmax 7
+   n=7 K=16 (Inf <= 0.5000) : SAT (1 tours, 47761 clauses, 2 s)
+   n=7 K=8 (Inf <= 0.2500) : UNSAT (1 tours, 47761 clauses, 15 s)
+   n=7 K=12 (Inf <= 0.3750) : SAT (1 tours, 47761 clauses, 16 s)
+   n=7 K=10 (Inf <= 0.3125) : SAT (1 tours, 47761 clauses, 16 s)
+   n=7 K=9 (Inf <= 0.2812) : UNSAT (1 tours, 47761 clauses, 36 s)
+arité 7 : plus petite borne commune des influences uniformes = 10/32 = 0.3125
+   témoin : recontrôle=True unate=True · Inf uniformes [0.3125, 0.3125, 0.3125, 0.3125, 0.25, 0.25, 0.25] (max 0.3125, total 2.0000) · Shapley max 0.4429 total 2.5429
+      table 01111111111111110000011101110111000101010011111100000101001101110001001101011111000000110101011100010001000111110000000000000001
+
+===== extremes.py maxtot 7
+   n=7 T=112 (total >= 3.5000) : UNSAT (1 tours, 47761 clauses, 83 s)
+   n=7 T=56 (total >= 1.7500) : SAT (1 tours, 47761 clauses, 84 s)
+   n=7 T=84 (total >= 2.6250) : SAT (1 tours, 47761 clauses, 84 s)
+   n=7 T=98 (total >= 3.0625) : UNSAT (1 tours, 47761 clauses, 204 s)
+   n=7 T=91 (total >= 2.8438) : SAT (1 tours, 47761 clauses, 206 s)
+   n=7 T=94 (total >= 2.9375) : SAT (1 tours, 47761 clauses, 209 s)
+   n=7 T=96 (total >= 3.0000) : SAT (1 tours, 47761 clauses, 211 s)
+   n=7 T=97 (total >= 3.0312) : SAT (1 tours, 47761 clauses, 214 s)
+arité 7 : plus grande influence uniforme totale = 97/32 = 3.0312
+   témoin : recontrôle=True unate=False · Inf uniformes [0.0312, 0.0312, 0.0312, 0.9688, 0.0312, 0.9688, 0.9688] (max 0.9688, total 3.0312) · Shapley max 0.7143 total 3.2857
+      table 01111111000000001111111100000000000000001111111100000000111111110000000011111111000000001111111111111111000000001111111100000001
+
+===== cibles.py minmax 8 19
+      tour 1 : 368256 clauses de symétrie, 0 violations
+minmax n=8 borne=19/64 = 0.2969 : SAT (1 tours, 15 s)
+   témoin : recontrôle=True unate=True · Inf uniformes [0.0156, 0.2969, 0.2969, 0.2969, 0.2969, 0.2656, 0.2656, 0.2656] (max 0.2969, total 2.0000) · Shapley max 0.4071 total 2.7571
+      table 0111111111111111111111111111111100000000001111110011111100111111000000110011001100001111111111110000000000110011000011110011111100000011000011110011001111111111000000000000111100110011001111110000001100000011000000111111111100000000000000000000000000000001
+
+===== fixation.py 5 2 / 7 3 / 9 4
+arité 5, sans affectation fixante de taille <= 2 : SAT (1 tours)
+   témoin : recontrôle=True unate=False · Inf uniformes [0.875, 0.875, 0.125, 0.125, 0.875] (max 0.8750, total 2.8750) · Shapley max 0.6000 total 2.6000
+      table 00011001100110010110011001100111
+   plus petite affectation fixante recalculée : 3 ; symétrique (ne dépend que du poids) : False
+arité 7, sans affectation fixante de taille <= 3 : SAT (1 tours)
+   témoin : recontrôle=True unate=True · Inf uniformes [0.3125, 0.3125, 0.3125, 0.3125, 0.3125, 0.3125, 0.3125] (max 0.3125, total 2.1875) · Shapley max 0.4571 total 2.6571
+      table 00001000100011101000111011101111100011101110111111101111111111110000000000001000000010001000111000001000100011101000111011101111
+   plus petite affectation fixante recalculée : 4 ; symétrique (ne dépend que du poids) : False
+arité 9, sans affectation fixante de taille <= 4 : SAT (1 tours)
+   témoin : recontrôle=True unate=True · Inf uniformes [0.2734, 0.2734, 0.2734, 0.2734, 0.2734, 0.2734, 0.2734, 0.2734, 0.2734] (max 0.2734, total 2.4609) · Shapley max 0.2579 total 2.0952
+      table 00010111011111110111111111111111000000010001011100010111011111110000000100010111000101110111111100000000000000010000000100010111000000010001011100010111011111110000000000000001000000010001011100000000000000010000000100010111000000000000000000000000000000010111111111111111111111111111111100010111011111110111111111111111000101110111111101111111111111110000000100010111000101110111111100010111011111110111111111111111000000010001011100010111011111110000000100010111000101110111111100000000000000010000000100010111
+   plus petite affectation fixante recalculée : 5 ; symétrique (ne dépend que du poids) : False
+
+===== deux_a_un.py (arité 8)
+majorité 7 + 1 fictive : symétrie=True unate=True
+   p=0.5 : coordonnées d'influence >= 0.2 : {0: (0.3125, 0.8571428571428571), 1: (0.3125, 0.8571428571428571), 2: (0.3125, 0.8571428571428571), 3: (0.3125, 0.8571428571428571), 4: (0.3125, 0.8571428571428571), 5: (0.3125, 0.8571428571428571), 6: (0.3125, 0.8571428571428571)} ; proportion minimale d'appariements où l'influence reste >= 0.1 : 0.857
+   Phi : coordonnées d'influence >= 0.1 : {0: (0.1429, 0.8571428571428571), 1: (0.1429, 0.8571428571428571), 2: (0.1429, 0.8571428571428571), 3: (0.1429, 0.8571428571428571), 4: (0.1429, 0.8571428571428571), 5: (0.1429, 0.8571428571428571), 6: (0.1429, 0.8571428571428571)} ; proportion minimale d'appariements où l'influence reste >= 0.05 : 0.857
+dictateur : symétrie=True unate=True
+   p=0.5 : coordonnées d'influence >= 0.2 : {0: (1.0, 1.0)} ; proportion minimale d'appariements où l'influence reste >= 0.1 : 1.000
+   Phi : coordonnées d'influence >= 0.1 : {0: (1.0, 1.0)} ; proportion minimale d'appariements où l'influence reste >= 0.05 : 1.000
+anti-parité de 3 coordonnées, corrigée en 0 et 1 : symétrie=True unate=False
+   p=0.5 : coordonnées d'influence >= 0.2 : {0: (0.9844, 1.0), 1: (0.9844, 1.0), 2: (0.9844, 1.0)} ; proportion minimale d'appariements où l'influence reste >= 0.1 : 1.000
+   Phi : coordonnées d'influence >= 0.1 : {0: (0.75, 1.0), 1: (0.75, 1.0), 2: (0.75, 1.0), 3: (0.25, 1.0), 4: (0.25, 1.0), 5: (0.25, 1.0), 6: (0.25, 1.0), 7: (0.25, 1.0)} ; proportion minimale d'appariements où l'influence reste >= 0.05 : 1.000
+témoin SAT graine 0 : symétrie=True unate=False
+   p=0.5 : coordonnées d'influence >= 0.2 : {0: (0.375, 0.8380952380952381), 1: (0.3438, 0.6952380952380952), 3: (0.375, 0.8380952380952381), 6: (0.3438, 0.6190476190476191), 7: (0.3125, 0.5619047619047619)} ; proportion minimale d'appariements où l'influence reste >= 0.1 : 0.562
+   Phi : coordonnées d'influence >= 0.1 : {0: (0.5095, 0.8380952380952381), 1: (0.4619, 0.6952380952380952), 2: (0.1238, 0.6761904761904762), 3: (0.5095, 0.8380952380952381), 5: (0.2619, 0.6857142857142857), 6: (0.3048, 0.6190476190476191), 7: (0.2905, 0.5619047619047619)} ; proportion minimale d'appariements où l'influence reste >= 0.05 : 0.562
+témoin SAT graine 1 : symétrie=True unate=False
+   p=0.5 : coordonnées d'influence >= 0.2 : {0: (0.2188, 0.6571428571428571), 2: (0.2188, 0.6571428571428571), 3: (0.2188, 0.7142857142857143), 6: (0.7812, 1.0), 7: (0.2188, 0.7142857142857143)} ; proportion minimale d'appariements où l'influence reste >= 0.1 : 0.657
+   Phi : coordonnées d'influence >= 0.1 : {0: (0.181, 0.6571428571428571), 1: (0.2857, 0.7333333333333333), 2: (0.181, 0.6571428571428571), 3: (0.2143, 0.7142857142857143), 5: (0.2857, 0.7333333333333333), 6: (0.819, 1.0), 7: (0.2143, 0.7142857142857143)} ; proportion minimale d'appariements où l'influence reste >= 0.05 : 0.657
+témoin SAT graine 2 : symétrie=True unate=True
+   p=0.5 : coordonnées d'influence >= 0.2 : {0: (0.3594, 0.8666666666666667), 2: (0.3594, 0.8666666666666667), 4: (0.3281, 0.6095238095238096), 6: (0.3906, 0.6952380952380952)} ; proportion minimale d'appariements où l'influence reste >= 0.1 : 0.610
+   Phi : coordonnées d'influence >= 0.1 : {0: (0.469, 0.8666666666666667), 1: (0.3357, 0.7714285714285715), 2: (0.469, 0.8666666666666667), 3: (0.1643, 0.7142857142857143), 4: (0.331, 0.6095238095238096), 5: (0.25, 0.780952380952381), 6: (0.3643, 0.6952380952380952), 7: (0.3357, 0.7714285714285715)} ; proportion minimale d'appariements où l'influence reste >= 0.05 : 0.610
+témoin SAT graine 3 : symétrie=True unate=True
+   p=0.5 : coordonnées d'influence >= 0.2 : {0: (0.4688, 1.0), 2: (0.2188, 0.6857142857142857), 4: (0.3438, 0.7428571428571429), 5: (0.4062, 0.8857142857142857), 7: (0.2812, 0.8)} ; proportion minimale d'appariements où l'influence reste >= 0.1 : 0.686
+   Phi : coordonnées d'influence >= 0.1 : {0: (0.6429, 1.0), 1: (0.1238, 0.7428571428571429), 2: (0.4095, 0.6857142857142857), 4: (0.2571, 0.7428571428571429), 5: (0.5762, 0.8857142857142857), 7: (0.1905, 0.8)} ; proportion minimale d'appariements où l'influence reste >= 0.05 : 0.686
+témoin SAT graine 4 : symétrie=True unate=False
+   p=0.5 : coordonnées d'influence >= 0.2 : {1: (0.2656, 0.7428571428571429), 3: (0.3594, 0.8952380952380953), 5: (0.2031, 0.6952380952380952), 6: (0.4844, 0.9809523809523809), 7: (0.3906, 0.7523809523809524)} ; proportion minimale d'appariements où l'influence reste >= 0.1 : 0.695
+   Phi : coordonnées d'influence >= 0.1 : {1: (0.2357, 0.7428571428571429), 2: (0.25, 0.7428571428571429), 3: (0.4976, 0.8952380952380953), 4: (0.331, 0.8), 5: (0.169, 0.6952380952380952), 6: (0.5976, 0.9809523809523809), 7: (0.3357, 0.7523809523809524)} ; proportion minimale d'appariements où l'influence reste >= 0.05 : 0.695
+témoin SAT graine 5 : symétrie=True unate=True
+   p=0.5 : coordonnées d'influence >= 0.2 : {1: (0.2656, 0.8476190476190476), 2: (0.2656, 0.8476190476190476), 3: (0.2656, 0.9619047619047619), 6: (0.2344, 0.580952380952381), 7: (0.6094, 0.8666666666666667)} ; proportion minimale d'appariements où l'influence reste >= 0.1 : 0.581
+   Phi : coordonnées d'influence >= 0.1 : {0: (0.25, 0.8285714285714286), 1: (0.4167, 0.8476190476190476), 2: (0.4167, 0.8476190476190476), 3: (0.45, 0.9619047619047619), 4: (0.3167, 0.8095238095238095), 5: (0.1167, 0.8095238095238095), 6: (0.25, 0.580952380952381), 7: (0.4833, 0.8666666666666667)} ; proportion minimale d'appariements où l'influence reste >= 0.05 : 0.581
+
+===== blocs.py sym 3 41 puis 43..57 (O4)
+symétrique, arité 3 : SAT (0 clauses, 1 tours, 0 s) table 0011
+symétrique, arité 5 : SAT (0 clauses, 1 tours, 0 s) table 000111
+symétrique, arité 7 : SAT (0 clauses, 1 tours, 0 s) table 00001111
+symétrique, arité 9 : UNSAT (10 clauses, 4 tours, 0 s)
+symétrique, arité 11 : UNSAT (21 clauses, 4 tours, 0 s)
+symétrique, arité 13 : UNSAT (28 clauses, 4 tours, 0 s)
+symétrique, arité 15 : UNSAT (59 clauses, 4 tours, 0 s)
+symétrique, arité 17 : UNSAT (83 clauses, 4 tours, 1 s)
+symétrique, arité 19 : UNSAT (107 clauses, 4 tours, 1 s)
+symétrique, arité 21 : UNSAT (197 clauses, 4 tours, 2 s)
+symétrique, arité 23 : UNSAT (251 clauses, 4 tours, 3 s)
+symétrique, arité 25 : UNSAT (301 clauses, 4 tours, 4 s)
+symétrique, arité 43 : UNSAT (1371 clauses, 4 tours, 26 s)
+symétrique, arité 45 : UNSAT (1743 clauses, 4 tours, 53 s)
+symétrique, arité 47 : UNSAT (4225 clauses, 6 tours, 92 s)
+symétrique, arité 49 : UNSAT (4486 clauses, 6 tours, 141 s)
+symétrique, arité 51 : UNSAT (2439 clauses, 4 tours, 202 s)
+symétrique, arité 53 : UNSAT (5248 clauses, 6 tours, 281 s)
+symétrique, arité 55 : UNSAT (5410 clauses, 6 tours, 382 s)
+symétrique, arité 57 : UNSAT (4976 clauses, 6 tours, 495 s)
+symétrique, arité 59 : UNSAT (5863 clauses, 7 tours, 627 s)
+
+===== blocs.py deux 2 10 puis 11.. (O4)
+blocs (2, 3) : SAT (0 clauses, 1 tours, 0 s)
+      .##  k2=3
+      .##  k2=2
+      ..#  k2=1
+      ..#  k2=0
+blocs (3, 4) : SAT (0 clauses, 1 tours, 0 s)
+      ..##  k2=4
+      ..##  k2=3
+      ..##  k2=2
+      ..##  k2=1
+      ..##  k2=0
+blocs (4, 5) : SAT (103 clauses, 6 tours, 0 s)
+      ....#  k2=5
+      ....#  k2=4
+      ...##  k2=3
+      ..###  k2=2
+      .####  k2=1
+      .####  k2=0
+blocs (5, 6) : SAT (0 clauses, 1 tours, 0 s)
+      ...###  k2=6
+      ...###  k2=5
+      ...###  k2=4
+      ...###  k2=3
+      ...###  k2=2
+      ...###  k2=1
+      ...###  k2=0
+blocs (6, 7) : SAT (703 clauses, 7 tours, 0 s)
+      ......#  k2=7
+      ......#  k2=6
+      .....##  k2=5
+      ....###  k2=4
+      ...####  k2=3
+      ..#####  k2=2
+      .######  k2=1
+      .######  k2=0
+blocs (7, 8) : SAT (0 clauses, 1 tours, 0 s)
+      ....####  k2=8
+      ....####  k2=7
+      ....####  k2=6
+      ....####  k2=5
+      ....####  k2=4
+      ....####  k2=3
+      ....####  k2=2
+      ....####  k2=1
+      ....####  k2=0
+blocs (8, 9) : UNSAT (2691 clauses, 9 tours, 1 s)
+blocs (9, 10) : UNSAT (5611 clauses, 12 tours, 1 s)
+blocs (10, 11) : UNSAT (7588 clauses, 10 tours, 2 s)
+blocs (11, 12) : UNSAT (11209 clauses, 12 tours, 2 s)
+blocs (12, 13) : UNSAT (17638 clauses, 10 tours, 3 s)
+blocs (13, 14) : UNSAT (37783 clauses, 21 tours, 10 s)
+blocs (14, 15) : UNSAT (21073 clauses, 11 tours, 13 s)
+blocs (15, 16) : UNSAT (42701 clauses, 17 tours, 18 s)
+blocs (16, 17) : UNSAT (41830 clauses, 17 tours, 32 s)
+blocs (17, 18) : UNSAT (91031 clauses, 34 tours, 60 s)
+blocs (18, 19) : UNSAT (75132 clauses, 29 tours, 94 s)
+blocs (19, 20) : UNSAT (121203 clauses, 43 tours, 155 s)
+blocs (20, 21) : UNSAT (65653 clauses, 23 tours, 191 s)
+blocs (21, 22) : UNSAT (127210 clauses, 46 tours, 297 s)
+blocs (22, 23) : UNSAT (118484 clauses, 41 tours, 398 s)
+blocs (23, 24) : UNSAT (148958 clauses, 53 tours, 581 s)
+
+===== grille.py 3 12 10 (O4) : S = existe, U = n'existe pas, -- = pliage impossible
+(3,3):S (3,4):S (3,5):S (3,6):S (3,7):S (3,8):S (3,9):S (3,10):S (3,11):S (3,12):S (3,13):S [0 s]
+(4,4):-- (4,5):S (4,6):-- (4,7):S (4,8):-- (4,9):S (4,10):-- (4,11):S (4,12):-- (4,13):S (4,14):-- [1 s]
+(5,5):S (5,6):S (5,7):S (5,8):S (5,9):S (5,10):S (5,11):S (5,12):S (5,13):S (5,14):S (5,15):S [1 s]
+(6,6):-- (6,7):S (6,8):-- (6,9):U (6,10):-- (6,11):U (6,12):-- (6,13):U (6,14):-- (6,15):U (6,16):-- [3 s]
+(7,7):S (7,8):S (7,9):S (7,10):S (7,11):S (7,12):S (7,13):S (7,14):S (7,15):S (7,16):S (7,17):S [3 s]
+(8,8):-- (8,9):U (8,10):-- (8,11):U (8,12):-- (8,13):U (8,14):-- (8,15):U (8,16):-- (8,17):U (8,18):-- [8 s]
+(9,9):U (9,10):U (9,11):U (9,12):U (9,13):U (9,14):U (9,15):U (9,16):U (9,17):U (9,18):U (9,19):U [23 s]
+(10,10):-- (10,11):U (10,12):-- (10,13):U (10,14):-- (10,15):U (10,16):-- (10,17):U (10,18):-- (10,19):U (10,20):-- [31 s]
+(11,11):U (11,12):U (11,13):U (11,14):U (11,15):U (11,16):U (11,17):U (11,18):U (11,19):U (11,20):U (11,21):U [64 s]
+(12,12):-- (12,13):U (12,14):-- (12,15):U (12,16):-- (12,17):U (12,18):-- (12,19):U (12,20):-- (12,21):U (12,22):-- [80 s]
+
+===== verifie_blocs.py (O4/O9)
+(4,5) : SAT, recontrôle complet True, recontrôle par multiensembles True
+      ....#  k2=5
+      ....#  k2=4
+      ...##  k2=3
+      ..###  k2=2
+      .####  k2=1
+      .####  k2=0
+(5,6) non dégénérée : SAT, recontrôle complet True, recontrôle par multiensembles True
+      ....##  k2=6
+      ...###  k2=5
+      ...###  k2=4
+      ...###  k2=3
+      ...###  k2=2
+      ...###  k2=1
+      ..####  k2=0
+(6,7) : SAT, recontrôle complet parcours complet non lancé (arité > 11), recontrôle par multiensembles True
+      ......#  k2=7
+      ......#  k2=6
+      .....##  k2=5
+      ....###  k2=4
+      ...####  k2=3
+      ..#####  k2=2
+      .######  k2=1
+      .######  k2=0
+(7,8) : SAT, recontrôle complet parcours complet non lancé (arité > 11), recontrôle par multiensembles True
+      ....####  k2=8
+      ....####  k2=7
+      ....####  k2=6
+      ....####  k2=5
+      ....####  k2=4
+      ....####  k2=3
+      ....####  k2=2
+      ....####  k2=1
+      ....####  k2=0
+(7,8) non dégénérée : UNSAT par CaDiCaL (2132 clauses) ; provenance des clauses reconstruite : True ; Kissat sur le même système : UNSAT
+(8,9) : UNSAT par CaDiCaL (2691 clauses) ; provenance des clauses reconstruite : True ; Kissat sur le même système : UNSAT
+(9,10) : UNSAT par CaDiCaL (5611 clauses) ; provenance des clauses reconstruite : True ; Kissat sur le même système : UNSAT
+(10,11) : UNSAT par CaDiCaL (7588 clauses) ; provenance des clauses reconstruite : True ; Kissat sur le même système : UNSAT
+(6,9) : UNSAT par CaDiCaL (762 clauses) ; provenance des clauses reconstruite : True ; Kissat sur le même système : UNSAT
+(8,11) : UNSAT par CaDiCaL (3210 clauses) ; provenance des clauses reconstruite : True ; Kissat sur le même système : UNSAT
+
+===== majorites_signees.py 27
+   L(3, 0) : symétrie
+   L(2, 1) : symétrie
+   L(5, 0) : symétrie
+   L(4, 1) : symétrie
+   L(3, 2) : symétrie
+   L(7, 0) : symétrie
+   L(6, 1) : symétrie
+   L(5, 2) : symétrie
+   L(4, 3) : symétrie
+   L(6, 3) : symétrie
+   L(5, 4) : symétrie
+   L(6, 5) : symétrie
+majorités signées L(a, b) qui sont des symétries (a croissantes, b décroissantes), a + b <= 27 :
+   [(3, 0), (2, 1), (5, 0), (4, 1), (3, 2), (7, 0), (6, 1), (5, 2), (4, 3), (6, 3), (5, 4), (6, 5)]
+
+===== majorites_signees_preuve.py
+paires (a, b), 29 <= a + b, a <= 200, sans matrice violante explicite : aucune
+
+===== influences_blocs.py
+bloc (4,5) trouvé par SAT, arité 9 : Inf uniformes (bloc 1, bloc 2) = (0.2812, 0.2656) ; Shapley = (0.4802, 0.1841) ; Inf^(0.3) = (0.3432, 0.2451)
+bloc (6,7) trouvé par SAT, arité 13 : Inf uniformes (bloc 1, bloc 2) = (0.2261, 0.2251) ; Shapley = (0.3850, 0.1871) ; Inf^(0.3) = (0.2534, 0.2345)
+majorité signée L(6,3), arité 9 : Inf uniformes (bloc 1, bloc 2) = (0.2734, 0.2734) ; Shapley = (0.2579, 0.1825) ; Inf^(0.3) = (0.2854, 0.242)
+majorité signée L(5,4), arité 9 : Inf uniformes (bloc 1, bloc 2) = (0.2734, 0.2734) ; Shapley = (0.4063, 0.2579) ; Inf^(0.3) = (0.3029, 0.2854)
+majorité signée L(6,5), arité 11 : Inf uniformes (bloc 1, bloc 2) = (0.2461, 0.2461) ; Shapley = (0.3694, 0.2433) ; Inf^(0.3) = (0.2716, 0.2596)
+
+===== blocs.py deux 11 30 (relevé complet)
+blocs (11, 12) : UNSAT (11209 clauses, 12 tours, 2 s)
+blocs (12, 13) : UNSAT (17638 clauses, 10 tours, 3 s)
+blocs (13, 14) : UNSAT (37783 clauses, 21 tours, 10 s)
+blocs (14, 15) : UNSAT (21073 clauses, 11 tours, 13 s)
+blocs (15, 16) : UNSAT (42701 clauses, 17 tours, 18 s)
+blocs (16, 17) : UNSAT (41830 clauses, 17 tours, 32 s)
+blocs (17, 18) : UNSAT (91031 clauses, 34 tours, 60 s)
+blocs (18, 19) : UNSAT (75132 clauses, 29 tours, 94 s)
+blocs (19, 20) : UNSAT (121203 clauses, 43 tours, 155 s)
+blocs (20, 21) : UNSAT (65653 clauses, 23 tours, 191 s)
+blocs (21, 22) : UNSAT (127210 clauses, 46 tours, 297 s)
+blocs (22, 23) : UNSAT (118484 clauses, 41 tours, 398 s)
+blocs (23, 24) : UNSAT (148958 clauses, 53 tours, 581 s)
+blocs (24, 25) : UNSAT (162234 clauses, 54 tours, 783 s)
+blocs (25, 26) : UNSAT (183643 clauses, 62 tours, 959 s)
+blocs (26, 27) : UNSAT (63036 clauses, 23 tours, 1075 s)
+blocs (27, 28) : UNSAT (283698 clauses, 100 tours, 1390 s)
+blocs (28, 29) : UNSAT (143440 clauses, 51 tours, 1589 s)
+blocs (29, 30) : UNSAT (296682 clauses, 101 tours, 2084 s)
+blocs (30, 31) : UNSAT (275149 clauses, 96 tours, 2560 s)
+
+===== cibles.py minmax 9 34 (une symétrie d'arité 9 à influences uniformes toutes <= 0,2656 ?)
+minmax n=9 borne=34/128 = 0.2656 : INCONNU (1 tours, 1506 s)
+
+===== cibles.py maxtot 8 208 (une symétrie d'arité 8 d'influence totale >= 3,25 ?)
+maxtot n=8 borne=208/64 = 3.2500 : INCONNU (1 tours, 1515 s)
+
+===== reproduire.py (partie rapide) : 17 étapes, aucune erreur ; relevé dans le carnet de l'explorateur

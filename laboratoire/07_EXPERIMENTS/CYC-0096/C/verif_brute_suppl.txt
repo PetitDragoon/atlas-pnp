@@ -1,0 +1,4 @@
+W4_p0_K1.json corps Q temoin dual valide : refute tout certificat de degre <= 11 (3922512 produits mu*f_a testes, enumeration brute)
+W4_p3_K1.json corps F_3 temoin dual valide : refute tout certificat de degre <= 11 (3922512 produits mu*f_a testes, enumeration brute)
+I4_r3_p0_K2.json corps Q temoin dual valide : refute tout certificat de degre <= 7 (1900080 produits mu*f_a testes, enumeration brute)
+I4_r3_p5_K2.json corps F_5 temoin dual valide : refute tout certificat de degre <= 7 (1900080 produits mu*f_a testes, enumeration brute)

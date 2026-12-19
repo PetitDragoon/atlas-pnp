@@ -1,0 +1,10 @@
+{
+  "pertinence": "Déterminer si le support de décision évite le coût des tables denses observé dans CYC-0002.",
+  "nouveaute": "Les algorithmes de base et les bornes sur les OBDD sont classiques. La contribution recherchée est leur mise en correspondance avec une fusion réelle de l’arbre de SAT et des contrôles reproductibles.",
+  "faisabilite": "La résolution binaire et les petits ROBDD permettent de tester effectivement les deux opérations.",
+  "verifiabilite": "Énumérer indépendamment les états des petites frontières et vérifier le codage du témoin de projection.",
+  "progres_attendu": "Isoler un cas polynomial de compression et une étape précisément responsable d’une croissance superpolynomiale.",
+  "temoin_de_progres": "Une preuve et un test séparés pour la taille des supports, la conjonction et l’oubli.",
+  "plafond_appels": 6,
+  "niveau_vise": 3
+}

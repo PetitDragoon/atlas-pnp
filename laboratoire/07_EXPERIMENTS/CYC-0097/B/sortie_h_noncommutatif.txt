@@ -1,0 +1,4 @@
+n=1 points=256 écarts=0
+n=2 points=65536 écarts=0
+n=3 points=3000 écarts=0
+n=4 points=3000 écarts=0

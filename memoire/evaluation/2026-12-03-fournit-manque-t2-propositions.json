@@ -1,0 +1,680 @@
+{
+ "graine": 20261202,
+ "paires": [
+  {
+   "numero": 1,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-11-28-autarcies-par-occurrences-binaires",
+    "ligne": 32,
+    "texte": "Une condition permettant de retrouver le groupe sur d’autres formules lorsque des variables extérieures sont elles aussi absentes des clauses à deux termes."
+   },
+   "fournit": {
+    "fiche": "62-composantes-privees-et-projection-par-resolution",
+    "ligne": 30,
+    "texte": "Le groupe interne unique du bloc dans la famille à deux attaches, sous tout ajout de clauses à deux termes qui évitent ses variables internes."
+   }
+  },
+  {
+   "numero": 2,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-091/README",
+    "ligne": 32,
+    "texte": "Un codage fini des corps et une borne du temps nécessaire pour opérer sur ce codage."
+   },
+   "fournit": {
+    "fiche": "10-parites",
+    "ligne": 29,
+    "texte": "Une borne inférieure sur le nombre de lignes nécessaires au codage binaire du placement, même avec réutilisation des lignes et profondeur libre dans le système étudié."
+   }
+  },
+  {
+   "numero": 3,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "openai-math-156/README",
+    "ligne": 32,
+    "texte": "déterminer le nombre minimal exact de morceaux et la première dimension où la couverture peut échouer"
+   },
+   "fournit": {
+    "fiche": "openai-math-349/README",
+    "ligne": 43,
+    "texte": "Une borne de volume atteinte pour les immersions minimales fermées et connexes de la sphère ronde dont l’image n’est pas totalement géodésique."
+   }
+  },
+  {
+   "numero": 4,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-008/README",
+    "ligne": 32,
+    "texte": "Un choix intrinsèque des générateurs pour chaque poids impair."
+   },
+   "fournit": {
+    "fiche": "openai-math-347/README",
+    "ligne": 30,
+    "texte": "un compte exact des générateurs économisés en réunissant des profils finis de deux types de torsion avec des poids non négatifs"
+   }
+  },
+  {
+   "numero": 5,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-11-28-garantie-decoupage-et-quota",
+    "ligne": 32,
+    "texte": "Une construction en temps polynomial des réécritures et du découpage qui préserve la décision et borne le coût total pour toute entrée."
+   },
+   "fournit": {
+    "fiche": "2026-11-28-cercle-cache-et-regles-transversales",
+    "ligne": 30,
+    "texte": "Une décision en temps polynomial, ordre à retrouver compris, quand le nombre de clauses supplémentaires est au plus logarithmique en la longueur de l’entrée."
+   }
+  },
+  {
+   "numero": 6,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "openai-math-229/README",
+    "ligne": 32,
+    "texte": "Un critère de transmission qui couvre aussi le cas où chaque enfant recopie la couleur sans erreur."
+   },
+   "fournit": {
+    "fiche": "openai-math-374/README",
+    "ligne": 30,
+    "texte": "Une borne en racine cubique sur le changement moyen quadratique des destinations, mesuré après prise de la racine, pour une source uniforme sur un convexe et des cibles dans un même compact fixé."
+   }
+  },
+  {
+   "numero": 7,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "33-partitions-affines-tables-oui",
+    "ligne": 32,
+    "texte": "Une borne superlinéaire qui dépasse le plafond des deux quantités de comptage."
+   },
+   "fournit": {
+    "fiche": "08-comptage-bornes",
+    "ligne": 30,
+    "texte": "Une borne inférieure superlinéaire sur le nombre de portes binaires d’un même langage à une infinité de longueurs, grâce au temps de comptage à densité bornée."
+   }
+  },
+  {
+   "numero": 8,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "12-vp-vnp",
+    "ligne": 29,
+    "texte": "Un argument qui transporte la borne sur le calcul exact d’un polynôme vers la décision sur les entrées binaires en tenant compte des identités propres à ces entrées."
+   },
+   "fournit": {
+    "fiche": "64-recollement-des-blocs-et-decision-par-parite",
+    "ligne": 30,
+    "texte": "Une seule condition de parité sur les variables publiques du cercle lorsque chaque paire de ports est répétée un nombre impair de fois."
+   }
+  },
+  {
+   "numero": 9,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-11-28-glace-seuil-cycles-deux-orientations",
+    "ligne": 31,
+    "texte": "Un critère pour décider si des boucles d’au plus deux fois la période relient tous les états compatibles."
+   },
+   "fournit": {
+    "fiche": "2026-11-28-glace-fleche-forcee",
+    "ligne": 30,
+    "texte": "Un critère qui décide si une arête cachée peut prendre les deux sens dans un réseau compatible où chaque sommet garde son quota d’entrées."
+   }
+  },
+  {
+   "numero": 10,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "06-williams",
+    "ligne": 32,
+    "texte": "Un langage à témoins vérifiables en temps polynomial qui échappe à tous les circuits booléens généraux de taille polynomiale."
+   },
+   "fournit": {
+    "fiche": "khanukov-p-np2/README",
+    "ligne": 29,
+    "texte": "un langage vérifiable en temps polynomial avec certificat qui échappe aux circuits de taille polynomiale dans le modèle étudié, sous l’hypothèse que de tels circuits échouent à reconstruire les petites formules"
+   }
+  },
+  {
+   "numero": 11,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-024/README",
+    "ligne": 31,
+    "texte": "Un exemple dont le plus petit antécédent dépasse un multiple arbitrairement grand de sa valeur."
+   },
+   "fournit": {
+    "fiche": "openai-math-011/README",
+    "ligne": 30,
+    "texte": "Une borne inférieure sur le nombre d’antécédents, atteinte par une infinité de valeurs et pour chaque exposant strictement inférieur à un."
+   }
+  },
+  {
+   "numero": 12,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "45ck-p-np-research/README",
+    "ligne": 31,
+    "texte": "une caractérisation du coût de la reconnaissance lorsque les deux blocs peuvent partager des variables"
+   },
+   "fournit": {
+    "fiche": "63-etats-partages-et-verdict-conditionnel",
+    "ligne": 30,
+    "texte": "Une relation qui garde le verdict du bloc pour chaque choix des variables visibles et des états partagés quand le bloc coïncide avec une composante reconnue."
+   }
+  },
+  {
+   "numero": 13,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-11-28-masse-et-compensation-des-classes-fortes",
+    "ligne": 31,
+    "texte": "Le solde des classes restantes, pondéré par leur part dans l’ensemble des fonctions au budget fixé."
+   },
+   "fournit": {
+    "fiche": "2026-11-28-masse-relative-et-somme-signee",
+    "ligne": 29,
+    "texte": "Une borne sur la part des petites tailles et sur leur contribution signée dans l’ensemble des fonctions au budget entier, pour les grandes longueurs de chaque couple fixé."
+   }
+  },
+  {
+   "numero": 14,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "10-parites",
+    "ligne": 31,
+    "texte": "Une borne de longueur dont on puisse garantir la portée lorsqu’on élargit les règles de preuve."
+   },
+   "fournit": {
+    "fiche": "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits",
+    "ligne": 30,
+    "texte": "une borne inférieure sur la taille des circuits à une infinité de longueurs, sous une garantie de temps pour le solveur"
+   }
+  },
+  {
+   "numero": 15,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "68-sparsification-partition-et-recouvrement",
+    "ligne": 32,
+    "texte": "Une diminution du coût de traitement d’une feuille pour améliorer la borne totale au-delà du gain sur la taille de l’arbre."
+   },
+   "fournit": {
+    "fiche": "openai-math-018/README",
+    "ligne": 30,
+    "texte": "Un critère d’appartenance à un sous-groupe normal non central par les images d’un élément aux places retenues."
+   }
+  },
+  {
+   "numero": 16,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "2026-11-29-blocage-temoin-choisi-par-oracle",
+    "ligne": 55,
+    "texte": "une règle déterministe qui donne à chaque appel un bit du même calcul acceptant, avec un temps borné par une exponentielle dont l’exposant est linéaire en la longueur de l’entrée"
+   },
+   "fournit": {
+    "fiche": "2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits",
+    "ligne": 30,
+    "texte": "une borne inférieure sur la taille des circuits à une infinité de longueurs, sous une garantie de temps pour le solveur"
+   }
+  },
+  {
+   "numero": 17,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "openai-math-087/README",
+    "ligne": 32,
+    "texte": "Une caractérisation des fonctions qui atteignent le minimum du produit des deux intégrales."
+   },
+   "fournit": {
+    "fiche": "12-vp-vnp",
+    "ligne": 28,
+    "texte": "Une borne superpolynomiale annoncée sur le nombre de portes pour calculer exactement le polynôme des cycles passant une fois par chaque sommet, sur tout corps, ou le permanent, en caractéristique différente de deux."
+   }
+  },
+  {
+   "numero": 18,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-085/README",
+    "ligne": 32,
+    "texte": "La valeur optimale du facteur qui compare les deux intégrales de gradient."
+   },
+   "fournit": {
+    "fiche": "openai-math-325/README",
+    "ligne": 30,
+    "texte": "une borne optimale de facteur deux pour l’amplification d’un polynôme de matrice, uniforme en la taille de ses coefficients"
+   }
+  },
+  {
+   "numero": 19,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "05-circuits",
+    "ligne": 32,
+    "texte": "Un gain cumulé supérieur qui vaille pour toutes les configurations et laisse assez de paramètres indépendants pour poursuivre."
+   },
+   "fournit": {
+    "fiche": "25-promesse-magnification",
+    "ligne": 30,
+    "texte": "Un critère qui laisse la réponse libre à l’égalité au seuil supérieur lorsque les deux seuils sont distincts."
+   }
+  },
+  {
+   "numero": 20,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "openai-math-241/README",
+    "ligne": 32,
+    "texte": "des observations permettant de reconstituer les quatre suites compatibles avec l’addition dans le modèle de requêtes"
+   },
+   "fournit": {
+    "fiche": "67-selection-deterministe-des-controles",
+    "ligne": 30,
+    "texte": "Un contrôle qui conserve au plus onze seizièmes des fausses solutions encore admises sur une feuille où chacune viole la fraction garantie des clauses."
+   }
+  },
+  {
+   "numero": 21,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-043/README",
+    "ligne": 32,
+    "texte": "Une donnée calculable en temps polynomial dont une propriété détecte l’existence du témoin et se décide dans le même temps."
+   },
+   "fournit": {
+    "fiche": "09-complexite-preuves",
+    "ligne": 29,
+    "texte": "Un critère d’égalité entre une classe de problèmes à témoins vérifiables en temps polynomial et sa classe complémentaire, exprimé par la longueur des preuves dans un même système de vérification."
+   }
+  },
+  {
+   "numero": 22,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-11-28-biais-cubique-et-paires",
+    "ligne": 32,
+    "texte": "Une borne relative sur le déséquilibre des fonctions restantes aux longueurs demandées."
+   },
+   "fournit": {
+    "fiche": "openai-math-166/README",
+    "ligne": 38,
+    "texte": "une borne inférieure sur le nombre de longueurs de l’ensemble des paires, en fonction du nombre de points distincts et à dimension fixée"
+   }
+  },
+  {
+   "numero": 23,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-062/README",
+    "ligne": 31,
+    "texte": "Un codage fini et une borne sur le coût du calcul de l’identification."
+   },
+   "fournit": {
+    "fiche": "10-parites",
+    "ligne": 29,
+    "texte": "Une borne inférieure sur le nombre de lignes nécessaires au codage binaire du placement, même avec réutilisation des lignes et profondeur libre dans le système étudié."
+   }
+  },
+  {
+   "numero": 24,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-044/README",
+    "ligne": 32,
+    "texte": "Une borne sur le coût de présentation en fonction de la taille des données."
+   },
+   "fournit": {
+    "fiche": "2026-11-28-surcout-et-composantes-xor-des-pivots",
+    "ligne": 30,
+    "texte": "Une borne sur la proportion de fonctions de coût limité où au moins une des trois entrées choisies rencontre un petit bloc essentiel, pour le seuil de taille indiqué."
+   }
+  },
+  {
+   "numero": 25,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-11-28-glace-fleche-forcee",
+    "ligne": 32,
+    "texte": "Une vérification de la détection des orientations imposées au-delà des observations synthétiques du modèle sans défaut."
+   },
+   "fournit": {
+    "fiche": "openai-math-294/README",
+    "ligne": 30,
+    "texte": "Une même paire positive qui détecte un défaut d’additivité pour chaque mesure normalisée admettant le prolongement matriciel requis."
+   }
+  },
+  {
+   "numero": 26,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "2026-11-28-ecarts-de-degres-du-reste-cubique",
+    "ligne": 32,
+    "texte": "Une estimation à la même longueur des annulations entre groupes restants et de leur solde avec la contribution positive."
+   },
+   "fournit": {
+    "fiche": "openai-math-205/README",
+    "ligne": 30,
+    "texte": "un vecteur dont les permutations font apparaître tous les constituants dans le carré d’une partition en escalier"
+   }
+  },
+  {
+   "numero": 27,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-052/README",
+    "ligne": 32,
+    "texte": "Une garantie que le produit compatible existe déjà sur un revêtement fini."
+   },
+   "fournit": {
+    "fiche": "openai-math-057/README",
+    "ligne": 29,
+    "texte": "Un revêtement fini où deux lacets commutent, dans le cas compact spécial."
+   }
+  },
+  {
+   "numero": 28,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-011/README",
+    "ligne": 32,
+    "texte": "Une proportion limite pour chacune des deux parités du nombre de facteurs du voisin inférieur."
+   },
+   "fournit": {
+    "fiche": "openai-math-012/README",
+    "ligne": 30,
+    "texte": "Une fréquence limite de satisfaction simultanée de deux contraintes sur les facteurs premiers, pour deux entiers voisins et des exposants fixés."
+   }
+  },
+  {
+   "numero": 29,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "openai-math-190/README",
+    "ligne": 32,
+    "texte": "Un moyen de retrouver le chemin requis dans une matrice modifiée à partir de ses seules entrées."
+   },
+   "fournit": {
+    "fiche": "openai-math-181/README",
+    "ligne": 30,
+    "texte": "une partition en cycles seuls dont le nombre est au plus proportionnel au nombre de sommets dans un graphe simple non orienté sous la condition de degrés pairs"
+   }
+  },
+  {
+   "numero": 30,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "openai-math-234/README",
+    "ligne": 32,
+    "texte": "une borne d’erreur à taille finie assez fine pour détecter une seule configuration"
+   },
+   "fournit": {
+    "fiche": "openai-math-349/README",
+    "ligne": 43,
+    "texte": "Une borne de volume atteinte pour les immersions minimales fermées et connexes de la sphère ronde dont l’image n’est pas totalement géodésique."
+   }
+  },
+  {
+   "numero": 31,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-12-01-resolution-navier-stokes-explosion-avec-force-lisse",
+    "ligne": 31,
+    "texte": "un écoulement visqueux issu de données lisses dont la vitesse devient non bornée en temps fini sans poussée extérieure"
+   },
+   "fournit": {
+    "fiche": "openai-math-352/README",
+    "ligne": 36,
+    "texte": "Une donnée initiale lisse dont la courbure en un point diverge en temps fini avec une vitesse déterminée."
+   }
+  },
+  {
+   "numero": 32,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "openai-math-369/README",
+    "ligne": 32,
+    "texte": "Le nombre de mots communs à trois événements lorsque les comptes par paires coïncident."
+   },
+   "fournit": {
+    "fiche": "openai-math-104/README",
+    "ligne": 29,
+    "texte": "Un calcul des départs gagnants pour une moyenne de gains entiers sur un graphe explicite, en temps quasipolynomial en la taille binaire de l’entrée."
+   }
+  },
+  {
+   "numero": 33,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "openai-math-303/README",
+    "ligne": 31,
+    "texte": "Un critère qui permette de conclure au doublement d’une copie lorsque l’algèbre peut ne pas être exacte"
+   },
+   "fournit": {
+    "fiche": "openai-math-159/README",
+    "ligne": 30,
+    "texte": "une garantie de progression de toute longueur finie dans un ensemble d’entiers positifs sous divergence de la somme des inverses"
+   }
+  },
+  {
+   "numero": 34,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-11-28-contre-audit-du-budget-de-c238",
+    "ligne": 30,
+    "texte": "Une borne sur le solde signé à des longueurs arbitrairement grandes, avec toutes les contributions estimées à la même longueur."
+   },
+   "fournit": {
+    "fiche": "2026-11-28-masse-relative-et-somme-signee",
+    "ligne": 29,
+    "texte": "Une borne sur la part des petites tailles et sur leur contribution signée dans l’ensemble des fonctions au budget entier, pour les grandes longueurs de chaque couple fixé."
+   }
+  },
+  {
+   "numero": 35,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-11-28-blocs-disjoints-trouver-et-compter",
+    "ligne": 32,
+    "texte": "Un comptage exact et rapide de toutes les affectations du cycle pour toute disposition des clauses à supports disjoints."
+   },
+   "fournit": {
+    "fiche": "2026-11-28-cercle-cache-paire-signee",
+    "ligne": 30,
+    "texte": "Un compte exact des affectations sur un cycle d’au moins cinq variables dont l’ordre doit être retrouvé, lorsque les clauses supplémentaires ont deux littéraux signés en commun."
+   }
+  },
+  {
+   "numero": 36,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-12-01-resolution-riemann-par-releves-theta-iteres",
+    "ligne": 31,
+    "texte": "une moyenne sur plusieurs caractères pour compenser le coût cumulé des passages"
+   },
+   "fournit": {
+    "fiche": "openai-math-110/README",
+    "ligne": 30,
+    "texte": "Une règle aléatoire qui borne la distance totale moyenne des déplacements en ligne par comparaison au coût optimal pour une suite de demandes indépendante des tirages"
+   }
+  },
+  {
+   "numero": 37,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-036/README",
+    "ligne": 34,
+    "texte": "Une condition qui garantisse une section pour une puissance positive du fibré initial."
+   },
+   "fournit": {
+    "fiche": "openai-math-068/README",
+    "ligne": 30,
+    "texte": "Une section globale non nulle dans une puissance positive du fibré anticanonique sous la condition de courbure lisse."
+   }
+  },
+  {
+   "numero": 38,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-064/README",
+    "ligne": 34,
+    "texte": "Une borne sur le coût du codage des fibres et de la lecture du verdict selon la taille de l’entrée."
+   },
+   "fournit": {
+    "fiche": "2026-11-28-surcout-et-composantes-xor-des-pivots",
+    "ligne": 30,
+    "texte": "Une borne sur la proportion de fonctions de coût limité où au moins une des trois entrées choisies rencontre un petit bloc essentiel, pour le seuil de taille indiqué."
+   }
+  },
+  {
+   "numero": 39,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "openai-math-286/README",
+    "ligne": 35,
+    "texte": "Un encodage fini et une borne sur le coût de reconstruction de l’isomorphisme."
+   },
+   "fournit": {
+    "fiche": "43-cristallographie-tomographie-et-sat",
+    "ligne": 43,
+    "texte": "Une identification du fil qui active la contrainte dans le bloc fourni, sous observation de tous les choix possibles sur son bord."
+   }
+  },
+  {
+   "numero": 40,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "openai-math-271/README",
+    "ligne": 35,
+    "texte": "Une façon de découvrir les pas et de vérifier les signes sur les occurrences de départ."
+   },
+   "fournit": {
+    "fiche": "openai-math-091/README",
+    "ligne": 30,
+    "texte": "Une borne inférieure sur le volume du corps défini par interpolation géométrique des limites directionnelles de deux convexes à centre de symétrie commun."
+   }
+  },
+  {
+   "numero": 41,
+   "origine": "leurre",
+   "score": null,
+   "manque": {
+    "fiche": "openai-math-014/README",
+    "ligne": 32,
+    "texte": "Un dénombrement des fonctions distinctes pour chaque étiquette à coût fixé."
+   },
+   "fournit": {
+    "fiche": "openai-math-182/README",
+    "ligne": 30,
+    "texte": "une borne en puissance sur le nombre d’entiers retenus dans un intervalle sous l’interdiction de toute différence carrée non nulle"
+   }
+  },
+  {
+   "numero": 42,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "63-etats-partages-et-verdict-conditionnel",
+    "ligne": 32,
+    "texte": "Un critère qui distingue le bloc recherché lorsque deux copies présentent les mêmes variables visibles."
+   },
+   "fournit": {
+    "fiche": "25-promesse-magnification",
+    "ligne": 30,
+    "texte": "Un critère qui laisse la réponse libre à l’égalité au seuil supérieur lorsque les deux seuils sont distincts."
+   }
+  },
+  {
+   "numero": 43,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-11-29-resolution-eth-par-deformation-et-interpolation",
+    "ligne": 32,
+    "texte": "une décision en temps sous-exponentiel quand la largeur des clauses peut croître avec l’entrée"
+   },
+   "fournit": {
+    "fiche": "2026-11-28-cercle-cache-et-regles-transversales",
+    "ligne": 30,
+    "texte": "Une décision en temps polynomial, ordre à retrouver compris, quand le nombre de clauses supplémentaires est au plus logarithmique en la longueur de l’entrée."
+   }
+  },
+  {
+   "numero": 44,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "openai-math-040/README",
+    "ligne": 32,
+    "texte": "Une traduction de taille polynomiale et un invariant calculable dans cette borne qui distingue présence et absence d’un témoin."
+   },
+   "fournit": {
+    "fiche": "07-magnification",
+    "ligne": 30,
+    "texte": "Une implication qui exclut les circuits de taille polynomiale pour certains problèmes à témoins vérifiables en temps polynomial si la distinction entre les deux tailles promises exige la borne indiquée."
+   }
+  },
+  {
+   "numero": 45,
+   "origine": "candidat",
+   "score": 0.03279,
+   "manque": {
+    "fiche": "2026-11-28-parite-deux-clauses-impliquees",
+    "ligne": 31,
+    "texte": "Une reconnaissance qui conserve son verdict lorsque l’ajout d’une contrainte préserve toutes les solutions du bloc."
+   },
+   "fournit": {
+    "fiche": "63-etats-partages-et-verdict-conditionnel",
+    "ligne": 30,
+    "texte": "Une relation qui garde le verdict du bloc pour chaque choix des variables visibles et des états partagés quand le bloc coïncide avec une composante reconnue."
+   }
+  }
+ ]
+}

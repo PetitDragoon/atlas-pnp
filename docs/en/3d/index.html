@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second brain in 3D</title>
+<link rel="stylesheet" href="../../3d/style.css">
+
+<link rel="alternate" hreflang="fr" href="../../3d/">
+<link rel="stylesheet" href="../../lang.css">
+<script defer src="../../lang.js"></script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="etiquettes" aria-hidden="true"></div>
+<div id="infobulle" role="tooltip"></div>
+
+<div id="fallback" hidden>The 3D view requires WebGL. <a href="../">Browse notes and connections in 2D</a></div>
+<header id="entete">
+  <nav class="retour"><a href="../">← Second brain</a> &nbsp; · &nbsp; <a href="../carte/">Cycle map</a><a class="lang" href="../../3d/" hreflang="fr" lang="fr" aria-label="Lire en français" title="Lire en français"><span class="off">FR</span><span class="on">EN</span></a></nav>
+  <div class="marque">
+    <span class="sur"></span>
+    <h1>Second brain in 3D</h1>
+  </div>
+  <p id="chiffres" class="chiffres"></p>
+</header>
+
+<nav id="commandes" aria-label="Controls">
+  <div class="segment" role="radiogroup" aria-label="Visible links">
+    <button data-vue="explicites" role="radio">Editorial links</button>
+    <button data-vue="semantiques" role="radio">Similarity</button>
+    <button data-vue="tous" role="radio">Both</button>
+    <button data-vue="ponts" role="radio">Hidden bridges</button>
+  </div>
+
+  <div class="recherche">
+    <input id="recherche" type="search" placeholder="Search notes…  ( / )" autocomplete="off" spellcheck="false">
+    <ul id="resultats" class="liste-deroulante" role="listbox"></ul>
+    <button hidden style="display:none" id="mode-sens" class="mode" aria-pressed="false" title="Semantic search using a local bge-m3 model" >By meaning</button>
+  </div>
+
+  <div class="boutons">
+    <button id="b-filtres" class="discret" aria-expanded="false">Families</button>
+    <button id="b-chemin" class="discret" aria-expanded="false">Path</button>
+    <button id="b-top" class="discret" aria-expanded="false">Top 20 bridges</button>
+  </div>
+
+  <section id="p-filtres" class="tiroir" hidden>
+    <div class="tiroir-tete"><h2>Families and pillars</h2>
+      <span><button class="lien" id="f-tout">all</button> · <button class="lien" id="f-rien">none</button></span></div>
+    <div id="familles" class="puces"></div>
+    <label class="case"><input type="checkbox" id="f-hubs" checked> Show navigation notes (indexes, maps, logs)</label>
+  </section>
+
+  <section id="p-chemin" class="tiroir" hidden>
+    <div class="tiroir-tete"><h2>Path between two notes</h2></div>
+    <p class="aide">The shortest path in the combined graph excludes navigation notes. Editorial links have weight 1 and computed similarities have weight 1.3.</p>
+    <div class="recherche"><input id="ch-a" type="search" placeholder="From…" autocomplete="off"><ul class="liste-deroulante"></ul></div>
+    <div class="recherche"><input id="ch-b" type="search" placeholder="To…" autocomplete="off"><ul class="liste-deroulante"></ul></div>
+    <ol id="ch-etapes" class="etapes"></ol>
+  </section>
+</nav>
+
+<aside id="p-top" class="volet volet-gauche" hidden aria-label="Top 20 hidden bridges">
+  <div class="volet-tete"><h2>Top 20 hidden bridges</h2><button class="fermer" data-ferme="p-top" aria-label="Close">×</button></div>
+  <p class="aide">Machine-translated suggestions. Proposed links between similar notes from different sources with no editorial link or common neighbor. Each suggestion is a hypothesis based on reading both notes.</p>
+  <ol id="top-liste" class="top"></ol>
+</aside>
+
+<aside id="p-note" class="volet" hidden aria-label="Note">
+  <div class="volet-tete"><span id="n-parent" class="parent"></span><button class="fermer" data-ferme="p-note" aria-label="Close">×</button></div>
+  <h2 id="n-titre"></h2>
+  <div id="n-puces" class="puces petites"></div>
+  <small class="translation">Machine-translated excerpt</small>
+  <p id="n-extrait" class="extrait"></p>
+  <div class="actions">
+    <a id="n-obsidian" class="bouton-plein" href="#">Read note →</a>
+    <button id="n-centrer" class="discret">Center</button>
+    <button id="n-chemin" class="discret">Path from here</button>
+  </div>
+  <p id="n-chemin-fichier" class="chemin-fichier"></p>
+  <h3>Semantically similar notes</h3>
+  <ol id="n-voisins" class="voisins"></ol>
+  <h3>Editorial links <span id="n-nb-liens" class="compte"></span></h3>
+  <ul id="n-liens" class="liens"></ul>
+</aside>
+
+<footer id="legende" aria-label="Clusters">
+  <button id="b-legende" class="discret petit" aria-expanded="true">Clusters</button>
+  <ol id="groupes"></ol>
+</footer>
+
+<div id="aide-clavier">Drag to rotate · Right-drag to pan · Scroll to zoom · Click to open a note · Esc to clear</div>
+
+<script src="data.js"></script>
+<script src="../../3d/reseau.js"></script>
+</body>
+</html>

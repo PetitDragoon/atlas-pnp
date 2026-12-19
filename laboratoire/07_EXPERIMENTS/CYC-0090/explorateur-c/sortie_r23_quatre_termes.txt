@@ -1,0 +1,6 @@
+complexe
+étape 1 : terme 4 encore nul : 2 ; terme 4 non nul : 384
+après étape 2 (branche nulle) : 0
+après étape 2 (toutes branches) : 0
+solutions vérifiées : 0
+timeout 3000 python3 -B r23_quatre_termes.py > sortie_r23_quatre_termes.txt 2  114.50s user 10.95s system 43% cpu 4:47.79 total

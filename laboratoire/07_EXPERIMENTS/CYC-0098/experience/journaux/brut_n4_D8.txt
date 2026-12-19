@@ -1,0 +1,12 @@
+{"fichier": "pieces/A_p5_n4_D10_temoin.txt", "n": 4, "N": 5, "p": 5, "Dp": 8, "support": 1296, "L(1)": 4, "monomes_m": 9366819, "produits": 936681900, "echecs": 0, "verdict": "VERIFIE"}
+       17.83 real        17.62 user         0.13 sys
+{"fichier": "pieces/B_p5_n4_D10_temoin.txt", "n": 4, "N": 5, "p": 5, "Dp": 8, "support": 1296, "L(1)": 1, "monomes_m": 9366819, "produits": 936681900, "echecs": 0, "verdict": "VERIFIE"}
+       18.19 real        18.05 user         0.08 sys
+{"fichier": "pieces/C_p5_n4_D10_temoin.txt", "n": 4, "N": 5, "p": 5, "Dp": 8, "support": 1296, "L(1)": 4, "monomes_m": 9366819, "produits": 936681900, "echecs": 0, "verdict": "VERIFIE"}
+       18.09 real        17.96 user         0.09 sys
+{"fichier": "pieces/A_p0_n4_D10_temoin.txt", "n": 4, "N": 5, "p": 0, "Dp": 8, "support": 1296, "L(1)": 24, "monomes_m": 9366819, "produits": 936681900, "echecs": 0, "verdict": "VERIFIE"}
+       17.97 real        17.82 user         0.07 sys
+{"fichier": "pieces/B_p0_n4_D10_temoin.txt", "n": 4, "N": 5, "p": 0, "Dp": 8, "support": 1296, "L(1)": 24, "monomes_m": 9366819, "produits": 936681900, "echecs": 0, "verdict": "VERIFIE"}
+       18.37 real        18.21 user         0.08 sys
+{"fichier": "pieces/C_p0_n4_D10_temoin.txt", "n": 4, "N": 5, "p": 0, "Dp": 8, "support": 1296, "L(1)": 24, "monomes_m": 9366819, "produits": 936681900, "echecs": 0, "verdict": "VERIFIE"}
+       18.35 real        18.22 user         0.06 sys

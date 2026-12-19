@@ -1,0 +1,138 @@
+[
+  {
+    "longueur_par_rangee": 1,
+    "reglage_des_ports": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "nombre_de_clauses": 36,
+    "blocs_signales": 6,
+    "liaisons_de_la_cible": 2,
+    "prises_possibles": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "termes_pour_ce_reglage": [
+      [
+        10
+      ],
+      [
+        11
+      ]
+    ],
+    "reglages_exterieurs_possibles_avant_contraintes": 4,
+    "reglages_exterieurs_admis_par_la_formule": 3
+  },
+  {
+    "longueur_par_rangee": 2,
+    "reglage_des_ports": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "nombre_de_clauses": 58,
+    "blocs_signales": 8,
+    "liaisons_de_la_cible": 4,
+    "prises_possibles": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "termes_pour_ce_reglage": [
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "reglages_exterieurs_possibles_avant_contraintes": 16,
+    "reglages_exterieurs_admis_par_la_formule": 7
+  },
+  {
+    "longueur_par_rangee": 20,
+    "reglage_des_ports": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "nombre_de_clauses": 454,
+    "blocs_signales": 44,
+    "liaisons_de_la_cible": 40,
+    "prises_possibles": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "termes_pour_ce_reglage": [
+      [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ]
+    ],
+    "reglages_exterieurs_possibles_avant_contraintes": 1099511627776,
+    "reglages_exterieurs_admis_par_la_formule": 2097151
+  }
+]

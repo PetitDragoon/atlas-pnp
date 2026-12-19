@@ -1,0 +1,46 @@
+127 lignes ; énoncés numérotés couverts 6/7
+ligne 6 (branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 7 (switching network) : code MSC 2010 94C10 remplacé par 94C11
+ligne 12 ([dénombrement des réseaux de commutation]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 24 ([minoration de Grinchuk pour la majorité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 28 ([majoration de Krasulina pour la majorité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 31 (branching programs over large domains) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 33 ([taille optimale du réseau de parité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 34 ([taille série-parallèle de la parité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 35 (Theorem 15.4 (Rychkov 2009)) : code MSC 2010 94C10 remplacé par 94C11
+ligne 36 ([réseau en couches des sommes partielles]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 37 (Hansel’s result) : code MSC 2010 94C10 remplacé par 94C11
+ligne 38 ([réduction du comptage modulaire au seuil deux]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 39 (Proposition 1.10) : code MSC 2010 94C10 remplacé par 94C11
+ligne 41 (generalized DeMorgan formula) : code MSC 2010 94C10 remplacé par 94C11
+ligne 42 ([minoration en feuilles du comptage modulaire]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 43 ([coût de la négation d’un littéral généralisé]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 44 ([taille en feuilles d’une fonction niée]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 45 ([minoration en feuilles du test de divisibilité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 56 (length of a branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 57 (width of a branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 58 (Theorem 15.8 (Barrington 1989)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 59 (oblivious branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 60 ([représentation par une suite d’applications]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 62 (permuting branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 63 (σ-computes) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 65 (Claim 15.9 (Changing output)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 66 (Claim 15.10 (Negation)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 67 (Claim 15.11 (Computing AND)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 69 (w-PBP) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 70 (Theorem 15.13) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 71 ([conversion d’un programme à permutations en programme à sorties booléennes]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 72 ([simulation universelle par arbre de décision]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 86 ([test d’un code par sa matrice de contrôle]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 88 (computation path) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 89 (read-k times branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 90 (replication number) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 92 (read-once branching program (1-BP)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 93 ([taille à lecture unique et sous-arbres non isomorphes]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 106 (read-once nondeterministic branching program (1-NBP)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 107 ([majoration universelle de taille à lecture unique non déterministe]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 110 ([vérification non déterministe d’une adresse devinée]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 111 (null-path) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 112 (null-path-free programs) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 125 (weakly read-once) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 128 (Proposition 16.13) : code MSC 68Q05 inexistant, remplacé par ?

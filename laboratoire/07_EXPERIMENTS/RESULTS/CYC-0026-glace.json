@@ -1,0 +1,568 @@
+[
+  {
+    "periode": 4,
+    "sites": 128,
+    "liaisons": 256,
+    "region": [
+      3,
+      9,
+      10,
+      11,
+      34,
+      40,
+      42,
+      43
+    ],
+    "observations": [
+      [
+        4,
+        0
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        23,
+        1
+      ],
+      [
+        25,
+        0
+      ],
+      [
+        68,
+        1
+      ],
+      [
+        80,
+        1
+      ],
+      [
+        85,
+        1
+      ],
+      [
+        151,
+        0
+      ]
+    ],
+    "bord": {
+      "region": [
+        3,
+        9,
+        10,
+        11,
+        34,
+        40,
+        42,
+        43
+      ],
+      "entrantes": [],
+      "sortantes": [
+        4,
+        16,
+        23,
+        25,
+        68,
+        80,
+        85,
+        151
+      ],
+      "libres": [
+        9,
+        34,
+        38,
+        69,
+        82,
+        86
+      ],
+      "exces_sortant_minimal": 2
+    },
+    "liaisons_internes": 9,
+    "deductions": 0,
+    "tranches_historiques_verifiees": 12,
+    "tranches_quatrieme_coordonnee_verifiees": 4,
+    "quatrieme_coupe_de_parite": {
+      "entrantes": 4,
+      "sortantes": 0,
+      "libres": 60
+    },
+    "flot_accepte": false,
+    "chemins": [
+      [
+        10,
+        11,
+        42,
+        43
+      ],
+      [
+        10,
+        9,
+        40,
+        43
+      ],
+      [
+        10,
+        3,
+        34,
+        43
+      ]
+    ],
+    "bilans_par_niveau": {
+      "x": {
+        "0": {
+          "entrantes": 0,
+          "sortantes": 0,
+          "libres": 32
+        },
+        "1": {
+          "entrantes": 0,
+          "sortantes": 2,
+          "libres": 30
+        },
+        "2": {
+          "entrantes": 2,
+          "sortantes": 0,
+          "libres": 30
+        },
+        "3": {
+          "entrantes": 0,
+          "sortantes": 0,
+          "libres": 32
+        }
+      },
+      "y": {
+        "0": {
+          "entrantes": 0,
+          "sortantes": 0,
+          "libres": 32
+        },
+        "1": {
+          "entrantes": 0,
+          "sortantes": 0,
+          "libres": 32
+        },
+        "2": {
+          "entrantes": 0,
+          "sortantes": 0,
+          "libres": 32
+        },
+        "3": {
+          "entrantes": 0,
+          "sortantes": 0,
+          "libres": 32
+        }
+      },
+      "k": {
+        "0": {
+          "entrantes": 0,
+          "sortantes": 1,
+          "libres": 31
+        },
+        "1": {
+          "entrantes": 0,
+          "sortantes": 1,
+          "libres": 31
+        },
+        "2": {
+          "entrantes": 1,
+          "sortantes": 0,
+          "libres": 31
+        },
+        "3": {
+          "entrantes": 1,
+          "sortantes": 0,
+          "libres": 31
+        }
+      },
+      "j": {
+        "0": {
+          "entrantes": 0,
+          "sortantes": 0,
+          "libres": 32
+        },
+        "1": {
+          "entrantes": 4,
+          "sortantes": 0,
+          "libres": 28
+        },
+        "2": {
+          "entrantes": 0,
+          "sortantes": 4,
+          "libres": 28
+        },
+        "3": {
+          "entrantes": 0,
+          "sortantes": 0,
+          "libres": 32
+        }
+      }
+    },
+    "suppressions_unitaires_prolongeables": 8
+  },
+  {
+    "periode": 6,
+    "sites": 432,
+    "liaisons": 864,
+    "region": [
+      3,
+      13,
+      14,
+      15,
+      74,
+      84,
+      86,
+      87
+    ],
+    "observations": [
+      [
+        4,
+        0
+      ],
+      [
+        24,
+        0
+      ],
+      [
+        31,
+        1
+      ],
+      [
+        33,
+        0
+      ],
+      [
+        148,
+        1
+      ],
+      [
+        168,
+        1
+      ],
+      [
+        173,
+        1
+      ],
+      [
+        319,
+        0
+      ]
+    ],
+    "bord": {
+      "region": [
+        3,
+        13,
+        14,
+        15,
+        74,
+        84,
+        86,
+        87
+      ],
+      "entrantes": [],
+      "sortantes": [
+        4,
+        24,
+        31,
+        33,
+        148,
+        168,
+        173,
+        319
+      ],
+      "libres": [
+        9,
+        50,
+        54,
+        149,
+        170,
+        174
+      ],
+      "exces_sortant_minimal": 2
+    },
+    "liaisons_internes": 9,
+    "deductions": 0,
+    "tranches_historiques_verifiees": 18,
+    "tranches_quatrieme_coordonnee_verifiees": 6,
+    "quatrieme_coupe_de_parite": {
+      "entrantes": 4,
+      "sortantes": 0,
+      "libres": 212
+    },
+    "flot_accepte": false
+  },
+  {
+    "periode": 8,
+    "sites": 1024,
+    "liaisons": 2048,
+    "region": [
+      3,
+      17,
+      18,
+      19,
+      130,
+      144,
+      146,
+      147
+    ],
+    "observations": [
+      [
+        4,
+        0
+      ],
+      [
+        32,
+        0
+      ],
+      [
+        39,
+        1
+      ],
+      [
+        41,
+        0
+      ],
+      [
+        260,
+        1
+      ],
+      [
+        288,
+        1
+      ],
+      [
+        293,
+        1
+      ],
+      [
+        551,
+        0
+      ]
+    ],
+    "bord": {
+      "region": [
+        3,
+        17,
+        18,
+        19,
+        130,
+        144,
+        146,
+        147
+      ],
+      "entrantes": [],
+      "sortantes": [
+        4,
+        32,
+        39,
+        41,
+        260,
+        288,
+        293,
+        551
+      ],
+      "libres": [
+        9,
+        66,
+        70,
+        261,
+        290,
+        294
+      ],
+      "exces_sortant_minimal": 2
+    },
+    "liaisons_internes": 9,
+    "deductions": 0,
+    "tranches_historiques_verifiees": 24,
+    "tranches_quatrieme_coordonnee_verifiees": 8,
+    "quatrieme_coupe_de_parite": {
+      "entrantes": 4,
+      "sortantes": 0,
+      "libres": 508
+    },
+    "flot_accepte": false
+  },
+  {
+    "periode": 12,
+    "sites": 3456,
+    "liaisons": 6912,
+    "region": [
+      3,
+      25,
+      26,
+      27,
+      290,
+      312,
+      314,
+      315
+    ],
+    "observations": [
+      [
+        4,
+        0
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        55,
+        1
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        580,
+        1
+      ],
+      [
+        624,
+        1
+      ],
+      [
+        629,
+        1
+      ],
+      [
+        1207,
+        0
+      ]
+    ],
+    "bord": {
+      "region": [
+        3,
+        25,
+        26,
+        27,
+        290,
+        312,
+        314,
+        315
+      ],
+      "entrantes": [],
+      "sortantes": [
+        4,
+        48,
+        55,
+        57,
+        580,
+        624,
+        629,
+        1207
+      ],
+      "libres": [
+        9,
+        98,
+        102,
+        581,
+        626,
+        630
+      ],
+      "exces_sortant_minimal": 2
+    },
+    "liaisons_internes": 9,
+    "deductions": 0,
+    "tranches_historiques_verifiees": 36,
+    "tranches_quatrieme_coordonnee_verifiees": 12,
+    "quatrieme_coupe_de_parite": {
+      "entrantes": 4,
+      "sortantes": 0,
+      "libres": 1724
+    },
+    "flot_accepte": false
+  },
+  {
+    "periode": 16,
+    "sites": 8192,
+    "liaisons": 16384,
+    "region": [
+      3,
+      33,
+      34,
+      35,
+      514,
+      544,
+      546,
+      547
+    ],
+    "observations": [
+      [
+        4,
+        0
+      ],
+      [
+        64,
+        0
+      ],
+      [
+        71,
+        1
+      ],
+      [
+        73,
+        0
+      ],
+      [
+        1028,
+        1
+      ],
+      [
+        1088,
+        1
+      ],
+      [
+        1093,
+        1
+      ],
+      [
+        2119,
+        0
+      ]
+    ],
+    "bord": {
+      "region": [
+        3,
+        33,
+        34,
+        35,
+        514,
+        544,
+        546,
+        547
+      ],
+      "entrantes": [],
+      "sortantes": [
+        4,
+        64,
+        71,
+        73,
+        1028,
+        1088,
+        1093,
+        2119
+      ],
+      "libres": [
+        9,
+        130,
+        134,
+        1029,
+        1090,
+        1094
+      ],
+      "exces_sortant_minimal": 2
+    },
+    "liaisons_internes": 9,
+    "deductions": 0,
+    "tranches_historiques_verifiees": 48,
+    "tranches_quatrieme_coordonnee_verifiees": 16,
+    "quatrieme_coupe_de_parite": {
+      "entrantes": 4,
+      "sortantes": 0,
+      "libres": 4092
+    },
+    "flot_accepte": false
+  }
+]

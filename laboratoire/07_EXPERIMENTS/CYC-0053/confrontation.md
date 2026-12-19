@@ -1,0 +1,5 @@
+# Confrontation des trois explorations
+
+Les trois équipes décomposent le désaccord par la couche et le résidu de x+y aux sites A. Chacune observe que tout premier pas dans P nécessite de parcourir une période verticale ou une période en y. Ces rapports emploient le même mécanisme de preuve, dans trois contextes séparés de la même famille de modèles. A relie le résultat de connexité à la proposition 4.10 de Gioan. B propose un témoin horizontal extérieur, C et A une colonne verticale. Les témoins sont distincts et changent tous la liaison 4 que la famille du désaccord conserve. [A](a.md) · [B](b.md) · [C](c.md)
+
+Nous retenons le cycle vertical pour le certificat, la monotonie du premier pas pour exclure tous les détours, et la décomposition du désaccord pour la borne supérieure. Le contrôle par parcours en largeur retrouve directement sur le graphe caché le plus court cycle initial pour quatre périodes, indépendamment des formules géométriques. Le dénombrement des mots entiers vérifie l’injectivité et les quotas. Le seuil exact de la paire atteint le critère d’arrêt. La suffisance du même plafond pour toutes les orientations est une question distincte.

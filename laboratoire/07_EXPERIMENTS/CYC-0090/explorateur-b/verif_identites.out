@@ -1,0 +1,7 @@
+identite de parite, m = 2 : 16 valeurs, 0 ecarts, 3 termes reels
+identite de parite, m = 3 : 64 valeurs, 0 ecarts, 5 termes reels
+identite de parite, m = 4 : 256 valeurs, 0 ecarts, 9 termes reels
+identite de parite, m = 5 : 1024 valeurs, 0 ecarts, 17 termes reels
+contraction de C_3 (x) C_3 en (1-d)(x)(2-d) : 16 valeurs, 0 ecarts
+contraction de C_2^3 en (1,2)(x)(1,2)(x)C_2 : 16 valeurs, 0 ecarts
+(a-d)(x)(a-d) = (a^2-a/2) + (a/2) v(x)v + (1-2a) d(x)d : 0 ecarts

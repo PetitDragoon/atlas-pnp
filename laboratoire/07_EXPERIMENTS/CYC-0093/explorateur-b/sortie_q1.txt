@@ -1,0 +1,86 @@
+E1 · L1 : moyenne exacte sur tous les tirages xi
+  48 égalités exactes contrôlées
+E2 · L2 : borne <= plus grand acyclique <= couverture par cliques ; valeurs exactes
+  300 ensembles X contrôlés
+  témoin 1/36 : somme rho_2 = 27/128 = 0.2109, ceil = 1, c_X = 1 (exact, cycle 89)
+  r=2 Q=3 R=2 : somme rho_2 = 2.375, potentiel H = 7.000, c exact = 8
+  r=2 Q=4 R=3 : somme rho_2 = 1.562, potentiel H = 9.000, c exact = 10
+  r=2 Q=3 R=3 : somme rho_2 = 0.125, potentiel H = 1.000, c exact = 1
+  r=2 Q=4 R=4 : somme rho_2 = 0.062, potentiel H = 1.000, c exact = 1
+  r=2 Q=3 R=1 : somme rho_2 = 16.250, potentiel H = 22.000, c exact = 28
+  r=2 Q=4 R=1 : somme rho_2 = 73.812, potentiel H = 93.000, c exact = 120
+  code ternaire (9 mots, distance 2), R=2 : somme rho_2 = 5.344, c exact = 36
+E3 · L3 : rho_2(m+1, R) >= rho_2(m, R), et l'identité de l'écart
+  11627 couples (m, R) contrôlés
+E4 · L4 : e^{-R^2/m} >= rho_2(m,R) >= e^{-R^2/(m-R+1)}/(2 sqrt m), 1 <= R <= m
+  45150 couples (m, R), m <= 300, contrôlés (logarithmes en flottant de grands entiers exacts)
+  exposant effectif ln(1/rho_2)/(R^2/m) pour m = 1000 :
+    R=  32 : 2.4733   (borne basse de L4 : 5.0818)
+    R=  64 : 1.4884   (borne basse de L4 : 2.0797)
+    R= 128 : 1.1590   (borne basse de L4 : 1.3986)
+    R= 250 : 1.0600   (borne basse de L4 : 1.3979)
+    R= 500 : 1.0604   (borne basse de L4 : 2.0126)
+E5 · L5 : tirage équilibré (parties de taille floor(r/2))
+  (a) D·P[Y - Y' >= R] = moyenne équilibrée : 60 égalités exactes (r = 2..5, Q <= 5)
+  (a') chaque tirage équilibré donne exactement D·P[Y - Y' >= R] (énumération r=3,4 Q=2 ; r=2,3 Q=3)
+  (b) comparaison rho_pi(m,R) (équilibré) et rho_2(m,R) (indépendant), m <= 30 :
+    r=2 pi=1/2 : équilibré < indépendant dans 15/465 cas ; premiers : (m=2,R=1: 1/4 < 5/16), (m=4,R=1: 5/16 < 93/256), (m=6,R=1: 11/32 < 793/2048)
+    r=3 pi=1/3 : équilibré < indépendant dans 0/465 cas ; premiers : 
+    r=4 pi=1/3 : équilibré < indépendant dans 0/465 cas ; premiers : 
+    r=5 pi=3/10 : équilibré < indépendant dans 0/465 cas ; premiers : 
+    r=6 pi=3/10 : équilibré < indépendant dans 0/465 cas ; premiers : 
+    r=7 pi=2/7 : équilibré < indépendant dans 0/465 cas ; premiers : 
+    r=8 pi=2/7 : équilibré < indépendant dans 0/465 cas ; premiers : 
+  (c) exposant ln(1/rho)/(R^2/m) pour m = 400 (attendu : 1/(4 pi) pour l'équilibré, 1 pour l'indépendant)
+    r= 2 1/(4pi)=0.500 : R=40: 0.917 ; R=80: 0.638 ; R=120: 0.575
+    r= 3 1/(4pi)=0.750 : R=40: 1.215 ; R=80: 0.905 ; R=120: 0.838
+    r= 4 1/(4pi)=0.750 : R=40: 1.215 ; R=80: 0.905 ; R=120: 0.838
+    r= 6 1/(4pi)=0.833 : R=40: 1.307 ; R=80: 0.991 ; R=120: 0.923
+    r=10 1/(4pi)=0.900 : R=40: 1.380 ; R=80: 1.059 ; R=120: 0.991
+    indépendant R=40: 1.489
+    indépendant R=80: 1.161
+    indépendant R=120: 1.092
+  (d) borne explicite r = 2 : 19503 couples contrôlés
+E6 · L6 : K équilibrés
+  r=3 Q=12 |K|=60 : dist. moyenne/Q = 0.667 (>= 0.333), fraction dist >= ceil(Q/6) = 0.983 (>= 0.2)
+     (bornes divisées par |K|^2) R=1: L2=0.3943, L6=0.0625, th.19=0.0017 ; R=2: L2=0.2222, L6=0.0125, th.19=hors plage
+  r=3 Q=30 |K|=90 : dist. moyenne/Q = 0.667 (>= 0.333), fraction dist >= ceil(Q/6) = 0.989 (>= 0.2)
+     (bornes divisées par |K|^2) R=1: L2=0.4324, L6=0.0754, th.19=0.0007 ; R=2: L2=0.3143, L6=0.0344, th.19=hors plage ; R=5: L2=0.0768, L6=0.0002, th.19=hors plage
+  r=4 Q=24 |K|=80 : dist. moyenne/Q = 0.750 (>= 0.500), fraction dist >= ceil(Q/6) = 0.988 (>= 0.2)
+     (bornes divisées par |K|^2) R=1: L2=0.4286, L6=0.0727, th.19=0.0013 ; R=2: L2=0.3053, L6=0.0289, th.19=hors plage ; R=4: L2=0.1208, L6=0.0008, th.19=hors plage
+  r=5 Q=20 |K|=100 : dist. moyenne/Q = 0.800 (>= 0.600), fraction dist >= ceil(Q/6) = 0.990 (>= 0.2)
+     (bornes divisées par |K|^2) R=1: L2=0.4257, L6=0.0727, th.19=0.0019 ; R=2: L2=0.2955, L6=0.0289, th.19=hors plage ; R=4: L2=0.1072, L6=0.0008, th.19=hors plage
+  r=8 Q=16 |K|=80 : dist. moyenne/Q = 0.875 (>= 0.750), fraction dist >= ceil(Q/6) = 0.988 (>= 0.2)
+     (bornes divisées par |K|^2) R=1: L2=0.4202, L6=0.0688, th.19=0.0029 ; R=3: L2=0.1713, L6=0.0031, th.19=hors plage
+E7 · L7 : cube binaire recopié, k = 4 (N = 16 horaires), Q = 4, 8, 16, 64, 256
+  Q=  4 : t=1/4: R=1, R'=1, L2=73.8, c in [120,120] ; t=1/2: R=2, R'=2, L2=15.3, c in [37,48] ; t=3/4: R=3, R'=3, L2=1.56, c in [10,10] ; t=1: R=4, R'=4, L2=0.0625, c in [1,1]
+  Q=  8 : t=1/4: R=2, R'=1, L2=33.9, c in [120,120] ; t=1/2: R=4, R'=2, L2=2.22, c in [37,48] ; t=3/4: R=6, R'=3, L2=0.0491, c in [10,10] ; t=1: R=8, R'=4, L2=0.000244, c in [1,1]
+  Q= 16 : t=1/4: R=4, R'=1, L2=10.5, c in [120,120] ; t=1/2: R=8, R'=2, L2=0.107, c in [37,48] ; t=3/4: R=12, R'=3, L2=0.000158, c in [10,10] ; t=1: R=16, R'=4, L2=3.73e-09, c in [1,1]
+  Q= 64 : t=1/4: R=16, R'=1, L2=0.0967, c in [120,120] ; t=1/2: R=32, R'=2, L2=1.03e-07, c in [37,48] ; t=3/4: R=48, R'=3, L2=5.1e-18, c in [10,10] ; t=1: R=64, R'=4, L2=4.7e-38, c in [1,1]
+  Q=256 : t=1/4: R=64, R'=1, L2=1.37e-07, c in [120,120] ; t=1/2: R=128, R'=2, L2=7.96e-30, c in [37,48] ; t=3/4: R=192, R'=3, L2=4.44e-71, c in [10,10] ; t=1: R=256, R'=4, L2=1.19e-153, c in [1,1]
+  -> à t fixé, la borne L2 décroît comme e^{-t^2 Q} alors que c_X = c(2, 4, ceil(tk)) ne dépend pas de Q.
+E8 · grille des bornes de la question 1 : rho_2(m,R) exact et ses minorants (m, R)
+   m    R   rho_2 exact      L4 (2 sqrt m)     L4' (sans poly)   Hoeffding e^{-R^2/m}
+     16    1   4.3003e-01     1.1743e-01        4.0799e-04        9.3941e-01
+     16    2   2.9831e-01     9.5741e-02        4.0799e-04        7.7880e-01
+     16    4   1.0766e-01     3.6508e-02        4.0799e-04        3.6788e-01
+     16    8   3.5002e-03     1.0200e-04        nan        1.8316e-02
+     64    1   4.6481e-01     6.1531e-02        4.0799e-04        9.8450e-01
+     64    4   2.6813e-01     4.8080e-02        4.0799e-04        7.7880e-01
+     64    8   9.2341e-02     2.0335e-02        4.0799e-04        3.6788e-01
+     64   16   2.9626e-03     3.3644e-04        6.3321e-15        1.8316e-02
+     64   32   6.4209e-09     2.0873e-15        nan        1.1254e-07
+    256    1   4.8238e-01     3.1128e-02        4.0799e-04        9.9610e-01
+    256    8   2.5371e-01     2.4167e-02        4.0799e-04        7.7880e-01
+    256   16   8.5310e-02     1.0803e-02        4.0799e-04        3.6788e-01
+    256   32   2.6574e-03     3.2986e-04        6.3321e-15        1.8316e-02
+    256   64   8.4453e-09     1.8963e-11        1.2861e-56        1.1254e-07
+    256  128   4.9739e-31     2.1681e-57        nan        1.6038e-28
+   1024    1   4.9119e-01     1.5610e-02        4.0799e-04        9.9902e-01
+   1024   16   2.4667e-01     1.2124e-02        4.0799e-04        7.7880e-01
+   1024   32   8.1936e-02     5.5714e-03        4.0799e-04        3.6788e-01
+   1024  128   8.4118e-09     1.8251e-10        1.2861e-56        1.1254e-07
+   1024  256   3.6628e-30     1.5213e-39        2.1887e-223        1.6038e-28
+   1024  512   1.3662e-118     1.8556e-224        nan        6.6163e-112
+
+Tous les contrôles de q1 : OK (70.9 s)

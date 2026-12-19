@@ -1,0 +1,74 @@
+[
+ {
+  "rang": 5,
+  "a": "2 - Constatations du laboratoire/2026-12-15-traces-decision-et-conflits-de-lecture.md",
+  "b": "4 - Dépôts extérieurs/45ck-p-np-research.md",
+  "pilier_a": "2 - Constatations du laboratoire",
+  "pilier_b": "4 - Dépôts extérieurs",
+  "sim": 0.7943,
+  "score": 4.431000232696533
+ },
+ {
+  "rang": 10,
+  "a": "2 - Constatations du laboratoire/2026-12-07-resolution-seuils-et-limites-de-la-contraction-pour-3-sat.md",
+  "b": "3 - Veille OpenAI Math/openai-math-138.md",
+  "pilier_a": "2 - Constatations du laboratoire",
+  "pilier_b": "3 - Veille OpenAI Math",
+  "sim": 0.7791,
+  "score": 4.204999923706055
+ },
+ {
+  "rang": 12,
+  "a": "2 - Constatations du laboratoire/2026-12-03-resolution-parite-hors-de-ac0p-par-polynomes.md",
+  "b": "3 - Veille OpenAI Math/openai-math-274.md",
+  "pilier_a": "2 - Constatations du laboratoire",
+  "pilier_b": "3 - Veille OpenAI Math",
+  "sim": 0.7721,
+  "score": 4.060999870300293
+ },
+ {
+  "rang": 19,
+  "a": "1 - Fiches de fond/57-sondes-binaires-et-gardes-fraiches.md",
+  "b": "2 - Constatations du laboratoire/2026-11-28-autarcies-par-occurrences-binaires.md",
+  "pilier_a": "1 - Fiches de fond",
+  "pilier_b": "2 - Constatations du laboratoire",
+  "sim": 0.767,
+  "score": 3.859999895095825
+ },
+ {
+  "rang": 34,
+  "a": "3 - Veille OpenAI Math/openai-math-288.md",
+  "b": "3 - Veille OpenAI Math/openai-math-289.md",
+  "pilier_a": "3 - Veille OpenAI Math",
+  "pilier_b": "3 - Veille OpenAI Math",
+  "sim": 0.8248,
+  "score": 3.572000026702881
+ },
+ {
+  "rang": 35,
+  "a": "3 - Veille OpenAI Math/openai-math-217.md",
+  "b": "3 - Veille OpenAI Math/openai-math-281.md",
+  "pilier_a": "3 - Veille OpenAI Math",
+  "pilier_b": "3 - Veille OpenAI Math",
+  "sim": 0.825,
+  "score": 3.5360000133514404
+ },
+ {
+  "rang": 36,
+  "a": "3 - Veille OpenAI Math/openai-math-094.md",
+  "b": "3 - Veille OpenAI Math/openai-math-099.md",
+  "pilier_a": "3 - Veille OpenAI Math",
+  "pilier_b": "3 - Veille OpenAI Math",
+  "sim": 0.8277,
+  "score": 3.4519999027252197
+ },
+ {
+  "rang": 39,
+  "a": "3 - Veille OpenAI Math/openai-math-136.md",
+  "b": "3 - Veille OpenAI Math/openai-math-326.md",
+  "pilier_a": "3 - Veille OpenAI Math",
+  "pilier_b": "3 - Veille OpenAI Math",
+  "sim": 0.8286,
+  "score": 3.4159998893737793
+ }
+]

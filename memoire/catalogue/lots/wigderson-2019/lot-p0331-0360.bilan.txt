@@ -1,0 +1,4 @@
+78 lignes ; énoncés numérotés couverts 0/0
+ligne 4 (duality of program and data) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 65 (Church-Turing thesis) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 66 (“strong” or “feasible” Church-Turing thesis) : code MSC 68Q05 inexistant, remplacé par ?

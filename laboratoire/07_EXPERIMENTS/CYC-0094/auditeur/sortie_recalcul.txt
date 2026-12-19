@@ -1,0 +1,75 @@
+A · lemme B et lemme 4 (partie polynomiale) pour D > n
+  p=2 n=2 D=3 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 7/16
+  p=2 n=2 D=4 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 6/16
+  p=2 n=3 D=4 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 16/32
+  p=2 n=3 D=6 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 9/32
+  p=2 n=3 D=8 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 3/32
+  p=2 n=4 D=6 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 20/64
+  p=2 n=4 D=8 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 12/64
+  p=3 n=2 D=3 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 13/16
+  p=3 n=2 D=4 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 9/16
+  p=3 n=3 D=4 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 26/32
+  p=3 n=3 D=6 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 7/32
+  p=3 n=3 D=8 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 7/32
+  p=3 n=4 D=6 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 21/64
+  p=3 n=4 D=8 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 12/64
+  p=5 n=2 D=3 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 15/16
+  p=5 n=2 D=4 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 10/16
+  p=5 n=3 D=4 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 17/32
+  p=5 n=3 D=6 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 13/32
+  p=5 n=3 D=8 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 6/32
+  p=5 n=4 D=6 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 15/64
+  p=5 n=4 D=8 : 4 polynômes justes sur le cube ; sommes de support et lemme 4 justes ; cases du motif fausses (lecture de degré n) : 15/64
+B · théorème 0 : poids, pliage tronqué par substitutions, témoin, taille
+  (*) sur Z, n <= 40 : 12341 égalités contrôlées
+  p=2 n=2 k=1 : cases justes 12/12 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=2 n=3 k=1 : cases justes 24/24 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=2 n=3 k=2 : cases justes 24/24 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=2 n=4 k=1 : cases justes 48/48 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=2 n=4 k=2 : cases justes 48/48 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=2 n=4 k=3 : cases justes 48/48 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=3 n=2 k=1 : cases justes 12/12 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=3 n=3 k=1 : cases justes 24/24 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=3 n=3 k=2 : cases justes 24/24 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=3 n=4 k=1 : cases justes 48/48 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=3 n=4 k=2 : cases justes 48/48 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=3 n=4 k=3 : cases justes 48/48 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=5 n=2 k=1 : cases justes 12/12 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=5 n=3 k=1 : cases justes 24/24 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=5 n=3 k=2 : cases justes 24/24 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=5 n=4 k=1 : cases justes 48/48 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=5 n=4 k=2 : cases justes 48/48 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  p=5 n=4 k=3 : cases justes 48/48 ; témoin à k+1 blocs lu c_0 - 1 et relu juste par Q_(k+1)
+  f_n(Z^2), p = 2, 3, n = 2, 3 : motif nul, Q_n juste, Q_(n-1) nul sur toutes les cases
+  taille du théorème 0 (sigma=1/2, sigma'=2/5, c=9/10) : l'inégalité log2(O(s' n^2)) < n^sigma tient pour tout log2 n > 33 (contrôlé jusqu'à 2000)
+  taille du théorème 0 (sigma=1/10, sigma'=1/20, c=1/2) : l'inégalité log2(O(s' n^2)) < n^sigma tient pour tout log2 n > 85 (contrôlé jusqu'à 3999)
+  taille du théorème 0 (sigma=1/20, sigma'=1/40, c=99/100) : l'inégalité log2(O(s' n^2)) < n^sigma tient pour tout log2 n > 329 (contrôlé jusqu'à 3999)
+C · budget : longueur chargée et autres postes (rationnels exacts)
+  tau=1/10000000 kappa = xi/100 (lecture littérale) : B9 eps* = 199/3000000000 = 199/300 tau
+  tau=1/10000000 kappa -> 0 (rho après eps) : B9 eps* = 1/15000000 = 2/3 tau
+  tau=1/1000 kappa = xi/100 (lecture littérale) : B9 eps* = 199/300000 = 199/300 tau
+  tau=1/1000 kappa -> 0 (rho après eps) : B9 eps* = 1/1500 = 2/3 tau
+  tau=1/100 kappa = xi/100 (lecture littérale) : B9 eps* = 199/30000 = 199/300 tau
+  tau=1/100 kappa -> 0 (rho après eps) : B9 eps* = 1/150 = 2/3 tau
+  contrôle direct de B9 avec T = floor(tau log2 n), n = 2^L, tau = 1e-7, rho après eps (kappa = 0) :
+    eps = 2tau/3 - tau/100 : log2(premier terme / (X0/22)) -> L=1e+09: +3.46 ; L=1e+10: -5.54 ; L=1e+11: -95.5 ; L=1e+12: -996
+    eps = 2tau/3 + tau/100 : log2(premier terme / (X0/22)) -> L=1e+09: +5.46 ; L=1e+10: +14.5 ; L=1e+11: +104 ; L=1e+12: +1e+03
+  l. 1165-1172, 1228 : charge par paire (11/12)(1 + 2 gamma) X0/R < X0/R  <=>  gamma < 1/22 (exact)
+  récurrence d'époque normalisée : 2^(-T) Phi0 + reste, reste <= 1.0000 * cV <= 2cV (K0 in {2,3,8,64}, T <= 40) : le second terme est O(V0), comme à la l. 1077
+  autres postes (tau = 1e-7, kappa -> 0 ; R, C_*^T, 2^T <= n^(1e-7), l. 836) :
+    B10 l. 1072-1078, second terme O(V0) = r n^(0,8+eps) : eps* = 0.2 ; marge à eps = 0 : n^0.2
+    B13 l. 1088, reconstruction r n^(0,82+eps) <= r n^0,95 (prudent) : eps* = 0.13 ; marge à eps = 0 : n^0.13
+    B13 fin : R T V0 C_*^T = r n^(0,8+eps+2e-7) <= r n^0,95 : eps* = 0.1499998 ; marge à eps = 0 : n^0.15
+    B14 l. 1093-1095, 1216, profils r n^(0,82+eps) <= r n^0,90 : eps* = 0.08 ; marge à eps = 0 : n^0.08
+    B15 l. 1121, étiquetage R^128 n^0,003 V0 <= r n^0,95 : eps* = 0.1469872 ; marge à eps = 0 : n^0.147
+    B20 l. 1242-1248, descripteurs V0 n^0,001 <= r n^0,95 (partie en D) : eps* = 0.149 ; marge à eps = 0 : n^0.149
+    B21 l. 1271 : O~(X0) < r n^(1-xi/2)/2  <=>  kappa < xi/2 = 1/60000000 : indépendant de eps
+    B20, terme O(X0) des bits entre cellules : 1 - xi > 0,95, il ne tient pas sous r n^0,95 ; il entre dans le terme O~(X0) de la l. 1271 (réserve d'écriture)
+    B2 l. 316, 1292 : log2(R(2D-1)) = O(log n) <= n^rho = log2 r pour n grand (marge exponentielle)
+    B1 l. 290-296 : log2(c0 s (D+1)^2) = n^sigma' + O(log n) < n^sigma pour tout sigma' < sigma
+  (E), remarque « degré ~1,1 en t » : une croissance t^(1+delta), delta > 0, dépasse r n^0,95 dès que delta n^rho > 0,95 log2 n (t >= r = 2^(n^rho)) ; la remarque ne vaut que pour la part par processeur t/r (0,90/0,82 = 1.0976, 0,95/0,8 = 1.1875)
+  2tau/3 <= 6.667e-08 ; n^eps > 2 seulement pour log2 n > 1.5e+07
+  contrefactuel T = floor(tau ln n) (kappa = xi/100) : eps < 0.3565 tau
+  contrefactuel T = floor(tau ln n) (kappa -> 0) : eps < 0.3598 tau
+  cible D = 2n : log2[(2^(-T) 2n r)/X0] <= log2[4 n^(-2tau/3)] contrôlé pour log2 n = 1e9, 1e12
+BILAN : 16278 contrôles, 0 échecs

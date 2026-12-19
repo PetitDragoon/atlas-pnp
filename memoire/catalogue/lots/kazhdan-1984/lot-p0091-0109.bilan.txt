@@ -1,0 +1,2 @@
+42 lignes ; énoncés numérotés couverts 0/4
+ligne 8 : 12 cellules, écartée

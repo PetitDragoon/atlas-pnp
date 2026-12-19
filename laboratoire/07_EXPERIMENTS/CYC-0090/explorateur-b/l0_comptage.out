@@ -1,0 +1,8 @@
+n=1 compl : parametrise 6, definition 6, formule 6, ensembles egaux : True, 0.0 s
+n=1 reel  : parametrise 4, definition 4, formule 4, ensembles egaux : True, 0.0 s
+n=2 compl : parametrise 60, definition 60, formule 60, ensembles egaux : True, 0.0 s
+n=2 reel  : parametrise 24, definition 24, formule 24, ensembles egaux : True, 0.0 s
+n=3 compl : parametrise 1080, definition 1080, formule 1080, ensembles egaux : True, 0.0 s
+n=3 reel  : parametrise 240, definition 240, formule 240, ensembles egaux : True, 0.0 s
+n=4 compl : parametrise 36720, definition 36720, formule 36720, ensembles egaux : True, 6.5 s
+n=4 reel  : parametrise 4320, definition 4320, formule 4320, ensembles egaux : True, 0.4 s

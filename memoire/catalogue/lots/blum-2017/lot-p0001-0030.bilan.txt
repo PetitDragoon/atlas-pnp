@@ -1,0 +1,27 @@
+109 lignes ; énoncés numérotés couverts 0/0
+ligne 5 ([simulation d’une machine à un ruban par un réseau]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 23 (Ω-network) : code MSC 2010 94C10 remplacé par 94C11
+ligne 24 ([fonction calculée à un nœud]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 26 (monotone network) : code MSC 2010 94C10 remplacé par 94C11
+ligne 27 ([fonctions calculables par un réseau monotone]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 29 (standard network) : code MSC 2010 94C10 remplacé par 94C11
+ligne 30 ([report des négations aux entrées]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 36 (DNF representation) : code MSC 2010 94C10 remplacé par 94C11
+ligne 37 (CNF representation) : code MSC 2010 94C10 remplacé par 94C11
+ligne 40 (Theorem 1) : code MSC 2010 94C10 remplacé par 94C11
+ligne 52 (Theorem 2) : code MSC 2010 94C10 remplacé par 94C11
+ligne 54 (Theorem 3) : code MSC 2010 94C10 remplacé par 94C11
+ligne 55 (Method 1) : code MSC 2010 94C10 remplacé par 94C11
+ligne 56 (Method 2) : code MSC 2010 94C10 remplacé par 94C11
+ligne 57 (Method 3) : code MSC 2010 94C10 remplacé par 94C11
+ligne 58 ([suivi des portes de même valeur que la sortie]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 59 ([sous-réseau construisant un impliquant satisfait]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 60 ([sous-réseau construisant une clause falsifiée]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 61 (current front) : code MSC 2010 94C10 remplacé par 94C11
+ligne 70 ([construction des approximateurs porte par porte]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 105 (reduced DNF representation) : code MSC 2010 94C10 remplacé par 94C11
+ligne 106 (reduced CNF representation) : code MSC 2010 94C10 remplacé par 94C11
+ligne 107 ([réduction après construction des formes exactes]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 108 (Theorem 5) : code MSC 2010 94C10 remplacé par 94C11
+ligne 109 ([fonction calculée par les formes réduites de sortie]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 110 ([approximation des formes réduites d’un réseau standard]) : code MSC 2010 94C10 remplacé par 94C11

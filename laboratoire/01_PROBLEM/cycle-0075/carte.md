@@ -1,0 +1,2 @@
+# Obligations
+Contrôler les 864 étiquettes, les deux quotas, la lecture et le minimum de P. Un cycle caché doit être simple et entièrement dirigé au même instant. Un modèle doit être vérifié contre les incidences réelles, indépendamment de la recherche. Un verdict négatif sur l’existence d’un état bloqué demande une réfutation sur toute la fibre, avec preuve de la légitimité de chaque contrainte. Un état bloqué isolé et un autre état P suffisent à la minoration quatorze par bipartition.

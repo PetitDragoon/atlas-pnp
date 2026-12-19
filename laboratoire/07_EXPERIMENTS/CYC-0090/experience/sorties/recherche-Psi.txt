@@ -1,0 +1,8 @@
+Cible Psi sur F_2^3 ; valeurs aux points 0..7 : [0, 3, 3, 3, 0, 4, 4, 4]
+  r=1 : 1080 termes testes, 0 ecriture(s) ; r=2 : 1080 images Q(g), 0 ecriture(s) ; 0.0 s
+  r=3 : 1080 termes g1, 582660 images, 65520 paires candidates (65520 liees, 0 hors du span), jokers nuls 0, replis exacts 0 ; 0 ecriture(s) ; 0.4 s
+Niveau r=1 : 0 ecriture(s)
+Niveau r=2 : 0 ecriture(s)
+Niveau r=3 : 0 ecriture(s)
+Temps total 0.4 s
+python3 -B executer.py Psi 3  2.68s user 0.27s system 654% cpu 0.451 total

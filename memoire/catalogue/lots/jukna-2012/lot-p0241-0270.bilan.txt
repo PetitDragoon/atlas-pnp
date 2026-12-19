@@ -1,0 +1,10 @@
+122 lignes ; énoncés numérotés couverts 4/5
+ligne 6 (span program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 11 (dual acceptance condition (8.2)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 13 (canonical span program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 14 (Lemma 8.2) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 15 (Proposition 8.3) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 17 (parity branching program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 67 (monotone dependency program) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 69 (monotone circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 116 (multilinear) : code MSC 68Q05 inexistant, remplacé par ?

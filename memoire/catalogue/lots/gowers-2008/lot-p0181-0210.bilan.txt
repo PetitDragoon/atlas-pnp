@@ -1,0 +1,3 @@
+267 lignes ; énoncés numérotés couverts 0/0
+ligne 89 ([Catégories de morphismes continus ou de classes d’homotopie]) : code MSC 18B30 inexistant, remplacé par ?
+ligne 209 (Hodge duality) : type « transformation » hors liste

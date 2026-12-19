@@ -1,0 +1,56 @@
+== 𝒵 = S^{2n} (exhaustif), valeurs exactes ==
+S, n, q : κ_q, C_q/N, erreur de décision (jeu exact), (1−κ)/(2−κ), erreur de restitution (jeu exact), (N−C)/(N+1)
+B        n=1 q=1 : κ=1/2 C/N=1/2 déc=1/3 formule=1/3 OK | rest=1/3 borne=1/3 =
+B        n=1 q=2 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+B        n=1 q=3 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+B        n=2 q=1 : κ=1/4 C/N=1/4 déc=3/7 formule=3/7 OK | rest=3/5 borne=3/5 =
+B        n=2 q=2 : κ=1/2 C/N=1/2 déc=1/3 formule=1/3 OK | rest=2/5 borne=2/5 =
+B        n=2 q=3 : κ=3/4 C/N=3/4 déc=1/5 formule=1/5 OK | rest=1/5 borne=1/5 =
+C3       n=1 q=1 : κ=1/2 C/N=1/2 déc=1/3 formule=1/3 OK | rest=1/3 borne=1/3 =
+C3       n=1 q=2 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+C3       n=1 q=3 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+C3       n=2 q=1 : κ=1/4 C/N=1/4 déc=3/7 formule=3/7 OK | rest=3/5 borne=3/5 =
+C3       n=2 q=2 : κ=1/2 C/N=1/2 déc=1/3 formule=1/3 OK | rest=2/5 borne=2/5 =
+C3       n=2 q=3 : κ=3/4 C/N=3/4 déc=1/5 formule=1/5 OK | rest=1/5 borne=1/5 =
+B2       n=1 q=1 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+B2       n=1 q=2 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+B2       n=1 q=3 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+B2       n=2 q=1 : κ=1/2 C/N=1/2 déc=1/3 formule=1/3 OK | rest=2/5 borne=2/5 =
+B2       n=2 q=2 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+B2       n=2 q=3 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+Lambda   n=1 q=1 : κ=1/2 C/N=1/2 déc=1/3 formule=1/3 OK | rest=1/3 borne=1/3 =
+Lambda   n=1 q=2 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+Lambda   n=1 q=3 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+Lambda   n=2 q=1 : κ=1/4 C/N=1/4 déc=3/7 formule=3/7 OK | rest=3/5 borne=3/5 =
+Lambda   n=2 q=2 : κ=1/2 C/N=1/2 déc=1/3 formule=1/3 OK | rest=2/5 borne=2/5 =
+Lambda   n=2 q=3 : κ=3/4 C/N=3/4 déc=1/5 formule=1/5 OK | rest=1/5 borne=1/5 =
+Pi3      n=1 q=1 : κ=1 C/N=1 déc=0 formule=0 OK | rest=1/3 borne=0 >
+Pi3      n=1 q=2 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+Pi3      n=1 q=3 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+Pi3      n=2 q=1 : κ=1/2 C/N=1/2 déc=1/3 formule=1/3 OK | rest=3/5 borne=2/5 >
+Pi3      n=2 q=2 : κ=1 C/N=1 déc=0 formule=0 OK | rest=1/5 borne=0 >
+Pi3      n=2 q=3 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+P(Z3)    n=1 q=1 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+P(Z3)    n=1 q=2 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+P(Z3)    n=1 q=3 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+P(Z3)    n=2 q=1 : κ=1/2 C/N=1/2 déc=1/3 formule=1/3 OK | rest=2/5 borne=2/5 =
+P(Z3)    n=2 q=2 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+P(Z3)    n=2 q=3 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+Mat2(B)  n=1 q=1 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+Mat2(B)  n=1 q=2 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+Mat2(B)  n=1 q=3 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+Mat2(B)  n=2 q=1 : κ=1/2 C/N=1/2 déc=1/3 formule=1/3 OK | rest=2/5 borne=2/5 =
+Mat2(B)  n=2 q=2 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+Mat2(B)  n=2 q=3 : κ=1 C/N=1 déc=0 formule=0 OK | rest=0 borne=0 =
+
+== L10 sans symétrie : n = 1, 𝒵 = un seul point ==
+B, Z={(0,1)} : κ=0 C=1 C/N=1/2 déc=1/2 (1−C/N)/(2−C/N)=1/3 formule κ=1/2
+
+== L9 sur des 𝒵 non symétriques tirés au hasard (graine 97) ==
+cas testés=420 écarts à (1−κ)/(2−κ)=0
+
+== L11 sans symétrie ni injectivité : 𝒵 réduits dans Pi3, n = 1 ==
+Z=[([0], [1])] q=1 κ=1 C=2 rest=1/2 borne (N−C)/(N+1)=0
+Z=[([0], [1])] q=2 κ=1 C=2 rest=1/2 borne (N−C)/(N+1)=0
+Z=[([0], [1]), ([1], [0])] q=1 κ=1 C=2 rest=1/2 borne (N−C)/(N+1)=0
+Z=[([0], [1]), ([1], [0])] q=2 κ=1 C=2 rest=1/2 borne (N−C)/(N+1)=0

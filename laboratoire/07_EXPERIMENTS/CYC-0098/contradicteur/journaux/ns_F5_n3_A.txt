@@ -1,0 +1,5 @@
+p=5 n=3 N=4 libre A=[[4, 4, 1, 4], [1, 3, 1, 1], [0, 0, 4, 0], [2, 4, 1, 4]]
+  D=2: aucun certificat (generateurs 16, pivots 16, 0.0 s)
+  D=4: aucun certificat (generateurs 784, pivots 664, 0.0 s)
+  D=6: aucun certificat (generateurs 17872, pivots 12512, 0.3 s)
+  D=8: CERTIFICAT (generateurs 49069, pivots 35949, 0.8 s)

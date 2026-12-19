@@ -1,0 +1,3 @@
+   rang >= 4 certifié (10.5 s) ; test du rang 4 sur 5 processus
+   candidats mod P : 36514712 ; écritures exactes en 4 termes : 0 ; durée 880 s
+12 (x) 12 (x) 34 : rang complexe >= 5 (certifié) ; écriture None

@@ -1,0 +1,8 @@
+74 lignes ; énoncés numérotés couverts 36/36
+ligne 7 ([nombre d’arêtes d’un circuit binaire]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 41 (diagonal depth-3 circuits) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 47 (rank-r ΣΠΣ circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 50 (monotone circuit over R) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 51 (Definition 8.4 (Formal Monomials)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 52 (Definition 8.5 (Monotone circuits)) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 59 (ΣΠ[d]Σ circuits) : code MSC 68Q05 inexistant, remplacé par ?

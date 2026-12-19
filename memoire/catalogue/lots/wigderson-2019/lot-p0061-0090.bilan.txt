@@ -1,0 +1,8 @@
+150 lignes ; énoncés numérotés couverts 18/19
+ligne 89 (universal algorithm) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 92 (oracle) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 98 (Boolean circuit) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 102 ([simulation d’une machine de Turing par des circuits]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 103 (uniform family) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 107 ([fonctions indécidables à circuits de taille linéaire]) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 130 (monotone circuits) : code MSC 68Q05 inexistant, remplacé par ?

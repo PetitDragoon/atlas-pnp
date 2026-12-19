@@ -1,0 +1,11 @@
+{
+  "pertinence": "Le budget nN croît plus vite que toute constante fois N. Le test porte sur chaque porte distincte de DAG B₂ généraux, sans limite de profondeur ni de partage.",
+  "nouveaute": "Le transfert par tables faciles est documenté. Le choix de la loi sur les tables distinctes de Eₘ suivie d’un masque affine, et son contrôle contre les circuits généraux, sont la question du cycle. Aucune priorité bibliographique revendiquée.",
+  "faisabilite": "Le support et la masse uniforme sont vérifiables séparément. Les tailles jouets permettent une recherche exacte de distingueurs. L’indistinguabilité asymptotique exige une idée supplémentaire et peut être réfutée pour cette loi.",
+  "verifiabilite": "Le calcul à paramètres fixés se ramène à des nombres entiers. Un DAG adverse peut être évalué sur les deux distributions et sa taille totale vérifiée.",
+  "progres_attendu": "Obtenir une preuve, une famille de distingueurs réfutant le lemme ou une réduction démontrée avec l’obligation distributionnelle ouverte identifiée précisément.",
+  "temoin_de_progres": "DAG et masses d’acceptation reproductibles, ou preuve du contrôle de l’avantage avec ses quantificateurs.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations au jalon d’ouverture. Cinq interventions prévues si le cycle est repris, pour la rédaction, la contradiction, le retour au rédacteur, la lecture de formalisation et l’audit."
+}

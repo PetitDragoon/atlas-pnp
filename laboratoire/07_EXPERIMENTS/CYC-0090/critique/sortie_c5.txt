@@ -1,0 +1,6 @@
+gardées ['a', 'c', 'd'] ; formes {'b': 'som', 'e': 'som_i'} ; contraction [(0, 1), (0, 2), (2, 2), (2, 2), (1, 1), (2, 2), (2, 2), (2, 2)]
+gardées ['a', 'c', 'e'] ; formes {'b': 'som', 'd': 'som_i'} ; contraction [(0, 1), (0, 2), (2, 2), (2, 2), (1, 1), (2, 2), (2, 2), (2, 2)]
+gardées ['b', 'c', 'd'] ; formes {'a': 'som', 'e': 'som_i'} ; contraction [(0, 1), (0, 2), (2, 2), (2, 2), (1, 1), (2, 2), (2, 2), (2, 2)]
+gardées ['b', 'c', 'e'] ; formes {'a': 'som', 'd': 'som_i'} ; contraction [(0, 1), (0, 2), (2, 2), (2, 2), (1, 1), (2, 2), (2, 2), (2, 2)]
+norme^2 = 47 ; borne de Hadamard (ordre <= 4) : 47 * 8^3 = 24064 < P = 1000000009 : True
+code du rédacteur : rang 1 : 0 ; écritures à 2 termes : 0 ; à 3 termes : 0 => rang > 3 : True

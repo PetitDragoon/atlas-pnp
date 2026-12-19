@@ -1,0 +1,83 @@
+Tailles exactes sur quatre entrées (coût,effectif) : [(0, 6), (1, 64), (2, 456), (3, 2474), (4, 10624), (5, 24184), (6, 25008), (7, 2720)]
+Inconnues après le coût 6 : 2720. Constructions à 7 : 2720. Comptabilité : 65536 tables distinctes ; coût maximal 7.
+
+n=M=4 p=2 k=1 V=13624 8V=108992 |S|=10624 contrôles=0 blocs soustraits=0 |R|=10624.
+groupe | classes | N | Σρ·pairs | Σρ·impairs | ΣρC | Σ|ρ|K | masse sur V
+fortes + | 102 | 5608 | 13664 | 3168 | 10496 | 16832 | 701/1703
+fortes 0 | 12 | 288 | 384 | 384 | 0 | 768 | 36/1703
+fortes − | 0 | 0 | 0 | 0 | 0 | 0 | 0
+faibles | 142 | 4728 | 0 | 0 | 0 | 0 | 591/1703
+toutes fortes | 114 | 5896 | 14048 | 3552 | 10496 | 17600 | 737/1703
+Incidences pondérées avant signes=17600, perte interne=7104, variation entre classes=10496, perte interclasses=0, solde=10496.
+Sur 8V : capacité=275/1703, perte interne=111/1703, variation=164/1703, perte interclasses=0, Z_panel=164/1703, gain de largeur=550/1703.
+Reste fort hors énumération : 0. La somme est exacte.
+
+n=M=49 p=20 k=23 ; noyau q=6, r non constant (r=1,…,254).
+Les colonnes brutes se multiplient par m, puis se divisent par V49 (sources) ou 8V49 (scores).
+groupe | classes | N | Σρ·pairs | Σρ·impairs | ΣρC | Σ|ρ|K | masse sur V
+fortes + | 60 | 8704 | 4448 | 960 | 3488 | 5408 | 8704·m/V49
+fortes 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0·m/V49
+fortes − | 12 | 1488 | 384 | 480 | -96 | 864 | 1488·m/V49
+faibles | 182 | 14816 | 0 | 0 | 0 | 0 | 14816·m/V49
+toutes fortes | 72 | 10192 | 4832 | 1440 | 3392 | 6272 | 10192·m/V49
+Incidences pondérées avant signes=6272, perte interne=2688, variation entre classes=3584, perte interclasses=192, solde=3392.
+Sur 8V : capacité=(784)·m/V49, perte interne=(336)·m/V49, variation=(448)·m/V49, perte interclasses=(24)·m/V49, Z_panel=(424)·m/V49, gain de largeur=(1568)·m/V49.
+Profils forts (ρC,N,K) : multiplicité, r décimaux
+  (-8, 124, 72) : 12 ; [111, 123, 125, 159, 183, 190, 215, 222, 235, 237, 246, 249]
+  (16, 148, 64) : 24 ; [27, 29, 39, 46, 53, 58, 71, 78, 83, 92, 114, 116, 139, 141, 163, 172, 177, 184, 197, 202, 209, 216, 226, 228]
+  (40, 128, 40) : 24 ; [30, 45, 54, 57, 75, 86, 89, 99, 101, 106, 108, 120, 135, 147, 149, 154, 156, 166, 169, 180, 198, 201, 210, 225]
+  (120, 144, 312) : 4 ; [126, 189, 219, 231]
+  (208, 188, 208) : 8 ; [23, 43, 77, 113, 142, 178, 212, 232]
+Déséquilibre minimal vrai parmi les fortes : 1/124 > 1/(48√23).
+m=46·C(45,2)·2^42·43!=12100394095942557463065623507101875856247948728885386852433920000000000. V49≥2^48·49! ; m/V49≤1/14149632.
+  fraction forte=10192m/V49 ≤ 13/18048 ≈ 0.00072030141844
+  P=436m/V49 ≤ 109/3537408 ≈ 3.08135222174e-05
+  N négatif=12m/V49 ≤ 1/1179136 ≈ 8.48078593139e-07
+  variation=448m/V49 ≤ 1/31584 ≈ 3.16616008105e-05
+  solde=424m/V49 ≤ 53/1768704 ≈ 2.99654436243e-05
+  perte interclasses=24m/V49 ≤ 1/589568 ≈ 1.69615718628e-06
+  baisse de demi-largeur=784m/V49 ≤ 1/18048 ≈ 5.54078014184e-05
+Couches alternées à dernière couche de taille ≥2 :
+  test exhaustif à 2 entrées, (taille première couche, tables) : [(2, 8)]
+  test exhaustif à 3 entrées, (taille première couche, tables) : [(1, 48), (3, 16)]
+  test exhaustif à 4 entrées, (taille première couche, tables) : [(1, 512), (2, 192), (4, 32)]
+  A49=8486564928792724989762882199177254485251602363889979904114975019778146, V49≥2^50 A49=9555022662741609046016921132116702952482392371233752358655369814685539433319816495104.
+  Σ_(1≤s≤19) C(43,s) A_(43−s)=93481679690340017226249840463614256631534425430268134855844 ; m′=46 C(45,2) 2^43 fois cette somme=37446337486513122000086157362992557961490808785701435035282634721116374958080.
+  Les chaînes simples sont incluses dans la famille par couches.
+  simple : multiplicité/V49 ≤ 5373654452941493115088188895312748918907863040000000000/4243282464396362494881441099588627242625801181944989952057487509889073 ≈ 1.26639093627e-15 ; minorant multiplicité/B(49,49) > 2^(−627).
+    sources fortes ≤ 1.29070564225e-11 (plafond exact : 10192·multiplicité/(2^50 A49))
+    sources faibles ≤ 1.87628481118e-11 (plafond exact : 14816·multiplicité/(2^50 A49))
+    sources contrôlées ≤ 3.16699045342e-11 (plafond exact : 25008·multiplicité/(2^50 A49))
+    P ≤ 5.52146448213e-13 (plafond exact : 436·multiplicité/(2^50 A49))
+    N négatif ≤ 1.51966912352e-14 (plafond exact : 12·multiplicité/(2^50 A49))
+    perte interne ≤ 4.25507354586e-13 (plafond exact : 336·multiplicité/(2^50 A49))
+    variation ≤ 5.67343139449e-13 (plafond exact : 448·multiplicité/(2^50 A49))
+    solde ≤ 5.36949756978e-13 (plafond exact : 424·multiplicité/(2^50 A49))
+    perte interclasses ≤ 3.03933824705e-14 (plafond exact : 24·multiplicité/(2^50 A49))
+    baisse de demi-largeur ≤ 9.92850494035e-13 (plafond exact : 784·multiplicité/(2^50 A49))
+  par couches : multiplicité/V49 ≤ 266072230818630274030213608419562077937504858380900678833445985/67892519430341799918103057593418035882012818911119839232919800158225168 ≈ 3.91902131562e-09 ; minorant multiplicité/B(49,49) > 2^(−606).
+    sources fortes ≤ 3.99426652488e-05 (plafond exact : 10192·multiplicité/(2^50 A49))
+    sources faibles ≤ 5.80642198122e-05 (plafond exact : 14816·multiplicité/(2^50 A49))
+    sources contrôlées ≤ 9.8006885061e-05 (plafond exact : 25008·multiplicité/(2^50 A49))
+    P ≤ 1.70869329361e-06 (plafond exact : 436·multiplicité/(2^50 A49))
+    N négatif ≤ 4.70282557874e-08 (plafond exact : 12·multiplicité/(2^50 A49))
+    perte interne ≤ 1.31679116205e-06 (plafond exact : 336·multiplicité/(2^50 A49))
+    variation ≤ 1.7557215494e-06 (plafond exact : 448·multiplicité/(2^50 A49))
+    solde ≤ 1.66166503782e-06 (plafond exact : 424·multiplicité/(2^50 A49))
+    perte interclasses ≤ 9.40565115749e-08 (plafond exact : 24·multiplicité/(2^50 A49))
+    baisse de demi-largeur ≤ 3.07251271145e-06 (plafond exact : 784·multiplicité/(2^50 A49))
+Pour chacune des deux familles de multiplicité µ : erreur forte hors panel ≤ Σ_hors |ρ|K/(8V49) ≤ |T_hors ∩ R|/V49 ≤ 1−25008µ/V49.
+L’ancienne capacité est 784µ/V49. Le remplacement par 424µ/V49 décale les extrémités de +1208µ/V49 et −360µ/V49 à majoration identique du reste.
+
+Famille H⊕b aux deux repères et finalement.
+Octets par nombre de variables essentielles : [(0, 2), (1, 6), (2, 30), (3, 218)]. Les 256 admettent une chaîne éliminant une variable essentielle à chaque restriction.
+30 sources paires ; voisins distincts par source aux 3 entrées et coût 2 : [(0, 6), (6, 24)]. Incidences certifiées : 144/240.
+Par classe : N=30, ρ=1, 144≤C=K≤240. Masse contrôlée f=30L/V ; 3f/5≤Z_famille≤f ; perte interclasse et interne nulles dans cette famille.
+Erreur forte hors famille ≤ Σ_hors |ρ|K/(8V) ≤ |T_hors ∩ R|/V ≤ 1−f. Ancien intervalle par capacités avec κ=Σ_T |ρ|K/(8V) : [−κ+6f/5,κ] garanti.
+n=49 M=49 p=20 k=23 ; a=22, M−4=45, bits(B(a,M−4))=742 ≤ 2^a=4194304 ; 22 variables de remplissage, 21 nécessaires au plus.
+  30/B(n,M) > 2^(−856) ; f≤1/392·|S_M|/V ; avec support essentiel de g≥7, f≤19/9212·|S_M|/V (38 triples au plus).
+  Fonds amplifiés : a=10, D=20, t=25, bits(B(a,D))=290 ≤ 2^a=1024; f≥30(n−3)2^(t−1)t!/B(n,M) > 2^(−742).
+n=52 M=104 p=20 k=25 ; a=23, M−4=100, bits(B(a,M−4))=1807 ≤ 2^a=8388608 ; 24 variables de remplissage, 22 nécessaires au plus.
+  30/B(n,M) > 2^(−1946) ; f≤1/442·|S_M|/V ; avec support essentiel de g≥8, f≤2/1105·|S_M|/V (40 triples au plus).
+  Fonds amplifiés : a=11, D=74, t=26, bits(B(a,D))=1263 ≤ 2^a=2048; f≥30(n−3)2^(t−1)t!/B(n,M) > 2^(−1826).
+Longueurs ultérieures : p=⌊n/5⌋≥3, a=⌊(n−5)/2⌋≥2, M−4≥a+2, bits(B(a,M−4))≤2^a, n−5−a≥a−1. Pour c≥1 et 0<β≤1/4 fixés, log₂ B(a,M−4)=O(2^{βn})=o(2^a).

@@ -1,0 +1,47 @@
+{
+  "blocage": "9-témoin par oracle",
+  "verdicts": [
+    {
+      "code": "X057",
+      "verdict": "faible",
+      "raison": "La trace est ici une somme de valeurs propres. Sa borne d’évolution ne donne aucun critère pour choisir une branche de calcul acceptante.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X058",
+      "verdict": "attendu",
+      "raison": "Le déterminisme garantit une réponse reproductible pour chaque couple (x, i). La définition ne garantit pas que les réponses à deux indices distincts décrivent le même calcul acceptant.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X059",
+      "verdict": "attendu",
+      "raison": "Un parcours dans un ordre fixé permet de retenir la première branche acceptante et d’en lire les bits de façon cohérente. Pour une machine binaire effectuant T choix, il peut examiner 2^T branches, soit un coût doublement exponentiel lorsque T = 2^{Θ(n)}.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X060",
+      "verdict": "faible",
+      "raison": "La définition porte sur le nombre de puissances nécessaires pour représenter un polynôme. Elle ne relie cette représentation ni aux branches acceptantes de la machine ni au calcul de leurs bits.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X061",
+      "verdict": "attendu",
+      "raison": "Sur une entrée positive, une suite de choix de transition mène à l’acceptation dans le délai prescrit. C’est précisément la garantie de départ, et la définition ne fournit aucune règle déterministe pour sélectionner cette suite.",
+      "traduction": "",
+      "reste": ""
+    },
+    {
+      "code": "X062",
+      "verdict": "attendu",
+      "raison": "Cette mesure sémantique garantit l’existence d’un chemin acceptant court, propriété déjà acquise puisque la borne du blocage vaut sur toutes les branches. Elle ne donne aucun moyen de retrouver les bits d’un tel chemin.",
+      "traduction": "",
+      "reste": ""
+    }
+  ]
+}

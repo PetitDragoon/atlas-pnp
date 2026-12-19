@@ -1,0 +1,19 @@
+129 lignes ; énoncés numérotés couverts 6/9
+ligne 8 (Chebyshev’s inequality) : code MSC Jukna 2012 inexistant, remplacé par ?
+ligne 12 (hash gates) : code MSC 2010 94C10 remplacé par 94C11
+ligne 29 (n-operator) : code MSC 2010 94C10 remplacé par 94C11
+ligne 38 (linear circuit) : code MSC 2010 94C10 remplacé par 94C11
+ligne 39 ([représentation d’une matrice par un circuit]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 40 ([critère de parité des chemins]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 41 (Proposition 13.16) : code MSC 2010 94C10 remplacé par 94C11
+ligne 42 ([coût d’une représentation linéaire en profondeur un]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 44 (Example 13.17) : code MSC 2010 94C10 remplacé par 94C11
+ligne 57 ([opérateur de disjonctions associé à une matrice]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 58 (rectifier network) : code MSC 2010 94C10 remplacé par 94C11
+ligne 73 ([élimination des portes ET pour les matrices k-free]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 74 ([comparaison des tailles monotones selon l’arité]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 80 (boolean cyclic convolution) : code MSC 2010 94C10 remplacé par 94C11
+ligne 91 ([transfert aux circuits linéaires par unicité du chemin]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 103 (depth-2 circuit of width r) : code MSC 2010 94C10 remplacé par 94C11
+ligne 105 ([degré nul à largeur pleine]) : code MSC 2010 94C10 remplacé par 94C11
+ligne 108 ([borne sur le nombre de variables accessibles à une sortie]) : code MSC 2010 94C10 remplacé par 94C11

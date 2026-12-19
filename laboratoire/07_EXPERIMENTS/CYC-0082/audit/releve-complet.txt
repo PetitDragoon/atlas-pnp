@@ -1,0 +1,73 @@
+  [ok] outil : Maj_7 est une symétrie
+  [ok] outil : Maj_9 n'en est pas une
+  [ok] outil : X_1 à X_4 sont des symétries
+
+== (a) Famille F_{k,1} : symétrie, influences, maximum
+  [ok] F_{k,1} : aucune matrice violante par blocs pour 1 <= k <= 22
+  [ok] F_{1,1}, arité 4 : contrôle direct de toutes les matrices True, I = 3/2 (formule 3/2) [0.0 s]
+  [ok] F_{2,1}, arité 5 : contrôle direct de toutes les matrices True, I = 17/8 (formule 17/8) [0.0 s]
+  [ok] F_{3,1}, arité 6 : contrôle direct de toutes les matrices True, I = 21/8 (formule 21/8) [0.0 s]
+  [ok] F_{4,1}, arité 7 : contrôle direct de toutes les matrices True, I = 93/32 (formule 93/32) [0.0 s]
+  [ok] F_{5,1}, arité 8 : contrôle direct de toutes les matrices True, I = 97/32 (formule 97/32) [0.0 s]
+  [ok] F_{6,1}, arité 9 : contrôle direct de toutes les matrices True, I = 393/128 (formule 393/128) [0.0 s]
+  [ok] F_{7,1}, arité 10 : contrôle direct de toutes les matrices True, I = 393/128 (formule 393/128) [0.1 s]
+  [ok] F_{8,1}, arité 11 : contrôle direct de toutes les matrices True, I = 1565/512 (formule 1565/512) [0.2 s]
+  [ok] F_{9,1}, arité 12 : contrôle direct de toutes les matrices True, I = 1557/512 (formule 1557/512) [0.5 s]
+  [ok] F_{10,1}, arité 13 : contrôle direct de toutes les matrices True, I = 6201/2048 (formule 6201/2048) [1.9 s]
+  [ok] max_k I(F_{k,1}) = 393/128 = 3.070312, atteint en k = 6, 7 ; 97/32 = 3.031250
+  [ok] F_{k,0} = X_k pour k <= 7
+  [ok] rayons 2 <= t <= k-2 : la matrice (a3,a3,a4 | a1,a2,a5^t,a3^(k-t-2)) annule les cinq lignes, 4 <= k <= 40
+
+== (b) Constantes de l'étape 1
+  K = 97/32 : 9 K^-2 9^-K = 1.254444e-03 ; Friedgut (1/16) K^-2 9^-ceil(2K) = 1.422e-09
+  K = 393/128 : 9 K^-2 9^-K = 1.122160e-03 ; Friedgut (1/16) K^-2 9^-ceil(2K) = 1.386e-09
+  K = 4 : 9 K^-2 9^-K = 8.573388e-05 ; Friedgut (1/16) K^-2 9^-ceil(2K) = 9.074e-11
+  K = 5 : 9 K^-2 9^-K = 6.096632e-06 ; Friedgut (1/16) K^-2 9^-ceil(2K) = 7.170e-13
+  [ok] pour K = 97/32, delta_0 = 1,254e-3 < 1,3e-3 : l'inégalité du brouillon est fausse
+
+== (c) Proposition 5(a)
+  classes de préfixes de longueur 4 : {'0011': ['00111'], '0101': ['01011'], '0110': ['01100', '01101'], '1000': ['10001'], '1001': ['10010']}
+  effacer la position 1 : 6 mots distincts
+  effacer la position 2 : 6 mots distincts
+  effacer la position 3 : 6 mots distincts
+  effacer la position 4 : 6 mots distincts
+  effacer la position 5 : 5 mots distincts
+  [ok] Dirac en a1 (ou a2, a5, a6) : support hors de {a3,a4}, cinq lignes constantes, rho non égal à 1
+
+== (e) Témoin d'arité 8 et témoins de fixation de B
+  [ok] témoin d'arité 8 : symétrie ; sens des coordonnées +++++--- ; influences x64 [1, 19, 19, 19, 19, 17, 17, 17]
+  [ok] le témoin d'arité 8 n'est pas croissant (il est unate)
+  témoin de fixation de B, arité 7 : sens --++++- ; égal à Maj_7 après inversion des bits [1, 2, 7] : True
+  témoin de fixation de B, arité 9 : sens +++++---+ ; égal à Maj_9 après inversion des bits [6, 7, 8] : True
+  témoin de fixation de B, arité 5 : sens xx++x (non unate si un 'x' apparaît) ; influences ['7/8', '7/8', '1/8', '1/8', '7/8']
+  M(4,5) : Shapley max 0.4802 (bloc 1 0.4802, bloc 2 0.1841)
+  M(5,6) : Shapley max 0.4251 (bloc 1 0.4251, bloc 2 0.1876)
+  M(6,7) : Shapley max 0.3850 (bloc 1 0.3850, bloc 2 0.1871)
+
+== (d) Variante de Shapley : la borne supérieure mu_p(f) <= 4/5 au même p
+  arité 3 : 7 symétries (3 non croissantes) ; sur [4/9, 1/2] (grille de 11 points) mu_p entre 0.4170 et 0.5000 ; symétries avec mu_p > 1/2 pour un p < 1/2 : 0
+  arité 4 : 56 symétries (44 non croissantes) ; sur [4/9, 1/2] (grille de 11 points) mu_p entre 0.4170 et 0.5000 ; symétries avec mu_p > 1/2 pour un p < 1/2 : 0
+  arité 5 : 1046 symétries (995 non croissantes) ; sur [4/9, 1/2] (grille de 11 points) mu_p entre 0.3967 et 0.5200 ; symétries avec mu_p > 1/2 pour un p < 1/2 : 5
+  [ok] la borne mu_p <= 4/5 n'est pas mise en défaut aux arités <= 5 (mesure), mais elle n'est pas démontrée
+
+== (a) Maximum de I uniforme parmi les symétries à deux blocs (mesure exhaustive dans cette classe)
+  blocs (3,4), arité 7 : 9 symétries ; max I = 97/32 = 3.031250 ; table u\v : 01111 / 00000 / 11111 / 00001 [0.0 s]
+  blocs (3,5), arité 8 : 9 symétries ; max I = 97/32 = 3.031250 ; table u\v : 001111 / 000000 / 111111 / 000011 [0.0 s]
+  blocs (1,8), arité 9 : 4 symétries ; max I = 175/128 = 1.367188 ; table u\v : 001111111 / 000000011 [0.0 s]
+  blocs (2,7), arité 9 : 4 symétries ; max I = 147/64 = 2.296875 ; table u\v : 00111111 / 00001111 / 00000011 [0.0 s]
+  blocs (3,6), arité 9 : 8 symétries ; max I = 393/128 = 3.070312 ; table u\v : 0011111 / 0000000 / 1111111 / 0000011 [0.0 s]
+  blocs (4,5), arité 9 : 6 symétries ; max I = 315/128 = 2.460938 ; table u\v : 011111 / 001111 / 000111 / 000011 / 000001 [0.1 s]
+  blocs (1,9), arité 10 : 4 symétries ; max I = 159/128 = 1.242188 ; table u\v : 0011111111 / 0000000011 [0.0 s]
+  blocs (3,7), arité 10 : 8 symétries ; max I = 393/128 = 3.070312 ; table u\v : 00111111 / 00000000 / 11111111 / 00000011 [0.1 s]
+  blocs (5,5), arité 10 : 4 symétries ; max I = 65/32 = 2.031250 ; table u\v : 000000 / 000000 / 100000 / 111110 / 111111 / 111111 [0.6 s]
+  blocs (2,9), arité 11 : 1 symétries ; max I = 571/256 = 2.230469 ; table u\v : 0000000000 / 1111100000 / 1111111111 [0.1 s]
+  blocs (3,8), arité 11 : 7 symétries ; max I = 1565/512 = 3.056641 ; table u\v : 001111111 / 000000000 / 111111111 / 000000011 [0.7 s]
+
+== Théorème 8 (iv) : majorités signées corrigées, a <= 7, b <= a + 1, a + b impair >= 3
+  [ok] cas (iv) : 18 couples admis, égaux à la liste de 18 du brouillon
+  [ok] cas (i) à (iii) : les matrices explicites annulent les cinq lignes pour a < 40, b < 60
+
+Durée : 20 s ; échecs : 0
+real 19.72
+user 19.08
+sys 0.26

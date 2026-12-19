@@ -1,0 +1,10 @@
+{
+  "pertinence":"La parité du bloc de 74 clauses échappe aux substitutions de CYC-0012.",
+  "nouveaute":"Reconnaître la relation entre plusieurs portes directement dans les clauses, indépendamment de leur orientation.",
+  "faisabilite":"Une petite interface et un intérieur borné permettent une table locale exacte.",
+  "verifiabilite":"Rejouer le DIMACS d’origine, les recâblages et une famille adverse sur la coupe sélectionnée.",
+  "progres_attendu":"Reconnaître la chaîne OU/ET et séparer un défaut de détection d’une impossibilité de représentation.",
+  "temoin_de_progres":"Groupe extrait avec ses deux ensembles de noms, mesures et vérification de chaque mot pour les petits cas.",
+  "plafond_appels":10,
+  "niveau_vise":3
+}

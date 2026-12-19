@@ -1,0 +1,7 @@
+copie diagonale z = y
+complexe
+étape 1 : terme 4 encore nul : 0 ; terme 4 non nul : 0
+après étape 2 (branche nulle) : 0
+après étape 2 (toutes branches) : 0
+solutions vérifiées : 0
+timeout 3000 python3 -B r23_quatre_termes.py diag  4.50s user 0.23s system 27% cpu 17.202 total

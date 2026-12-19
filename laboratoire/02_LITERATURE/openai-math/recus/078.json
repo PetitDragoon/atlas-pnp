@@ -1,0 +1,15 @@
+{
+  "famille": "078",
+  "modele_demande": "gpt-6.2-astra",
+  "effort_demande": "ultra",
+  "execution": "agent du chat",
+  "session": "/root/famille078",
+  "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "etat": "fiche déposée",
+  "usage": null,
+  "consigne_sha256": "c71d03a374cb7b6dc37c5598d85db6db3c53faeb66fbdeaa271516447bb32d2a",
+  "debut_epoch": 1795872734.250721,
+  "paquet_agent_sha256": "57d8f28b002c5daad43165f4b9136d6365ae6175fe0151ccf30956a9f1a65070",
+  "fiche_sha256": "2677bbc52011849ab76393cbef067499b58f889b90d5a915a4b7725cdeb5f675",
+  "duree_observee_s": 115
+}

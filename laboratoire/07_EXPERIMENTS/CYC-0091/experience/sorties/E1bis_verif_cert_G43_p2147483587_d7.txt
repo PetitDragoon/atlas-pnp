@@ -1,0 +1,3 @@
+G_{4,3}, p=2147483587, degré annoncé 7, |H|=108, 2892 lignes dans le certificat
+entrées mal formées : 0 ; orbites touchées : 3325 ; orbites non vides de somme non nulle : 0 ; somme sur l'orbite vide : 1
+VERDICT : certificat VALIDE, réfutation de degré <= 7 sur F_2147483587

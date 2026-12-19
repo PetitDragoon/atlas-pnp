@@ -1,0 +1,10 @@
+cible ab:1+i,1+i : 36720 etats ; generateurs gardes 13/13 ; conjugaison non
+orbites du premier terme : 957 (taille max 72)
+test exhaustif rang <= 2 (toutes les paires, sans symetrie) : 0 candidats mod P, 0 ecritures exactes
+ECRITURE A <= 3 TERMES TROUVEE :
+  coef (-1-2i) terme (0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1)
+  coef (-1/2+3/2i) terme (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+  coef (1/2+1/2i) terme (0, 2, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+  verification exacte sur les 16 valeurs : True
+  nombre de termes de coefficient non nul : 3
+statistiques : {'reps': 1, 'candidats': 711, 'degeneres': 0} ; temps 1.5 s

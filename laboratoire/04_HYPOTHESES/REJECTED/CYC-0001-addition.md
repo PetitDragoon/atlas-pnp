@@ -1,0 +1,3 @@
+# L’addition directe des deux comptes donne-t-elle le compte de l’union ?
+
+Auteur du cas témoin : direction du laboratoire. Origine : variante de contrôle de la recette d’inclusion-exclusion. Énoncé testé : pour toute liste finie et tous prédicats décidables A et B, c(A)+c(B)=c(A ou B). Raisonnement proposé : additionner les contributions des deux colonnes. Objection : une position commune contribue deux fois. Témoin minimal : sur un singleton avec A=B=vrai, la somme vaut 2 et l’union vaut 1. La variante avec répétition est aussi testée dans Lean. Les mesures sont conservées dans le dossier du cycle.

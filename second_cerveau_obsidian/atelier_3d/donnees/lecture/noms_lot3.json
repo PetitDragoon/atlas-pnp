@@ -1,0 +1,62 @@
+[
+ {
+  "id": 0,
+  "nom": "Comptage, parité et reconstruction de mots",
+  "description": "Plusieurs notes expliquent comment retrouver un mot omis à partir de comptes par position ou de tests de parité. D’autres comparent des ensembles de mots, étudient les symétries de groupes ou examinent ce que des comptages partiels permettent de distinguer.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-136.md",
+   "3 - Veille OpenAI Math/openai-math-182.md",
+   "3 - Veille OpenAI Math/openai-math-203.md",
+   "3 - Veille OpenAI Math/openai-math-243.md",
+   "3 - Veille OpenAI Math/openai-math-116.md",
+   "3 - Veille OpenAI Math/openai-math-256.md",
+   "3 - Veille OpenAI Math/openai-math-122.md",
+   "3 - Veille OpenAI Math/openai-math-202.md",
+   "3 - Veille OpenAI Math/openai-math-103.md",
+   "3 - Veille OpenAI Math/openai-math-255.md",
+   "3 - Veille OpenAI Math/openai-math-187.md",
+   "3 - Veille OpenAI Math/openai-math-008.md",
+   "3 - Veille OpenAI Math/openai-math-017.md"
+  ]
+ },
+ {
+  "id": 3,
+  "nom": "Modèles de spins, corrélations et transitions de phase",
+  "description": "Les notes étudient la décroissance des corrélations, les interfaces entre amas, la transmission d’une couleur sur un arbre et la mémoire d’un verre de spins. Certaines examinent aussi le rôle des conditions au bord dans le calcul des probabilités.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-223.md",
+   "3 - Veille OpenAI Math/openai-math-215.md",
+   "3 - Veille OpenAI Math/openai-math-140.md",
+   "3 - Veille OpenAI Math/openai-math-216.md",
+   "3 - Veille OpenAI Math/openai-math-218.md",
+   "3 - Veille OpenAI Math/openai-math-228.md",
+   "3 - Veille OpenAI Math/openai-math-234.md",
+   "3 - Veille OpenAI Math/openai-math-229.md",
+   "3 - Veille OpenAI Math/openai-math-269.md",
+   "3 - Veille OpenAI Math/openai-math-227.md",
+   "3 - Veille OpenAI Math/openai-math-129.md",
+   "3 - Veille OpenAI Math/openai-math-324.md",
+   "3 - Veille OpenAI Math/openai-math-281.md"
+  ]
+ },
+ {
+  "id": 4,
+  "nom": "Géométrie des distances, des volumes et des bords",
+  "description": "Les notes décrivent la géométrie d’une variété à partir de ses géodésiques ou de mesures prises sur son bord. Elles étudient aussi les empilements symplectiques, le périmètre nécessaire pour enfermer un volume et les distances entre les points d’un ensemble fractal.",
+  "notes_lues": [
+   "3 - Veille OpenAI Math/openai-math-365.md",
+   "3 - Veille OpenAI Math/openai-math-344.md",
+   "3 - Veille OpenAI Math/openai-math-149.md",
+   "3 - Veille OpenAI Math/openai-math-078.md",
+   "3 - Veille OpenAI Math/openai-math-343.md",
+   "3 - Veille OpenAI Math/openai-math-342.md",
+   "3 - Veille OpenAI Math/openai-math-302.md",
+   "3 - Veille OpenAI Math/openai-math-376.md",
+   "3 - Veille OpenAI Math/openai-math-350.md",
+   "3 - Veille OpenAI Math/openai-math-337.md",
+   "3 - Veille OpenAI Math/openai-math-024.md",
+   "3 - Veille OpenAI Math/openai-math-354.md",
+   "3 - Veille OpenAI Math/openai-math-073.md"
+  ]
+ }
+]

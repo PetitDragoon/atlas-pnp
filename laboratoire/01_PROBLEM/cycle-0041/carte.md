@@ -1,0 +1,2 @@
+# Obligations
+Auditer l'économie de portes en cas de partage et d'inversion. Tester les orbites de tables et les 96 étiquettes, y compris une table de base ne dépendant pas de tous les pivots. Les composantes canoniques changent sous une correction pure sur I. Séparer les triples 3, 2+1, 1+1+1 et les indices fictifs ; compter des sources distinctes sans transférer la symétrie à une sélection déjà dépendante du triple. Chercher un contrôle uniforme significatif sur les autres sources ou sur leurs soldes pondérés et quantifier la partie restante.

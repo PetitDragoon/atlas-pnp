@@ -1,0 +1,34 @@
+# Travaux antérieurs employés · Les chemins les plus rapides du réseau carré et la forme qu’ils dessinent
+
+Liste établie d’après les bibliographies des deux manuscrits et les passages qui appellent leurs références. [M1, p. 38](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/No-bigeodesics-in-planar-first-passage-percolation-September-24-2026/main.pdf#page=38) · [M2, p. 93](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Strict-convexity-and-differentiability-of-the-planar-exponential-first-passage-limit-shape-September-24-2026/main.pdf#page=93).
+
+Chaque ligne correspond à un travail. Les mentions M suivies d’un numéro reprennent les désignations de la [fiche de la famille 212](../../fiches/openai-math-212/README.md). Les numéros ou clés entre crochets sont ceux de la bibliographie du manuscrit indiqué.
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| Daniel Ahlberg, Christopher Hoffman, *Random coalescing geodesics in first-passage percolation* | 2019 | M1 [AH19] · Fournit la classification des géodésiques coalescentes et leurs étiquettes, que la preuve compare après perturbation. M2 [2] · Identifie le résultat qualitatif de passage par un site dans le corollaire sur les points éloignés. | à verser |
+| Daniel Ahlberg, Maria Deijfen, Matteo Sfragara, *Surviving from the tip of a cone in competing first-passage percolation* | 2026 | M2 [1] · Transforme la régularité des tangentes en un résultat de compétition entre cône et pointe. | à verser |
+| Richard Arratia, Skip Garibaldi, Alfred W. Hales, *The van den Berg–Kesten–Reimer operator and inequality for infinite spaces* | 2018 | M2 [3] · Donne le cadre d’occurrence disjointe étendu aux poids continus. | à verser |
+| Erik Bates et Sourav Chatterjee, *Fluctuation lower bounds in planar random growth models* | 2020 | M1 [BC20] · Borne le changement de loi produit sous remplacement aléatoire de certains poids. | à verser |
+| Robert M. Burton et Michael Keane, *Density and uniqueness in percolation* | 1989 | M1 [BK89] · Guide le comptage qui oppose la densité de branchements au nombre de sorties sur le bord. | à verser |
+| Sourav Chatterjee, *A general method for lower bounds on fluctuations of random variables* | 2019 | M2 [7] · Guide la modification des poids avec un coût quadratique de changement de loi. | à verser |
+| J. Theodore Cox et Richard Durrett, *Some limit theorems for percolation processes with necessary and sufficient conditions* | 1981 | M1 [CD81] · Donne le théorème de forme sous la condition de moment imposée. M2 [8] · Donne la forme déterministe utilisée pour définir la norme de temps de passage. | à verser |
+| Michael Damron, Jack Hanson, *Busemann functions and infinite geodesics in two-dimensional first-passage percolation* | 2014 | M2 [9] · Construit, sous l’hypothèse d’une face plate, le cocycle dominé par les temps de passage. | à verser |
+| Michael Damron, Jack Hanson, Philippe Sosoe, *Subdiffusive concentration in first-passage percolation* | 2014 | M2 [11] · Contrôle les fluctuations autour de l’espérance et son écart à la norme limite. | à verser |
+| Michael Damron, Naoki Kubota, *Rate of convergence in first-passage percolation under low moments* | 2016 | M2 [12] · Contrôle les fluctuations autour de l’espérance et son écart à la norme limite. | à verser |
+| Michael Damron, Jack Hanson, *Bigeodesics in first-passage percolation* | 2017 | M2 [10] · Déduit la coalescence directionnelle et fournit l’argument de compacité pour les points intermédiaires. | à verser |
+| Barbara Dembin, Dor Elboim, Ron Peled, *Coalescence of geodesics and the BKS midpoint problem in planar first-passage percolation* | 2024 | M1 [DEP24] · Fournit le précédent des perturbations de temps de passage à plusieurs échelles. M2 [13] · Borne la probabilité de traverser un site éloigné sous les hypothèses vérifiées pour les lois considérées. | à verser |
+| Bradley Efron, Charles Stein, *The jackknife estimate of variance* | 1981 | M2 [15] · Fournit les projections d’inclusion-exclusion sur un produit de variables indépendantes. | à verser |
+| Olivier Garet, Régine Marchand, *Coexistence in two-type first-passage percolation models* | 2005 | M2 [16] · Guide l’identification de la moyenne du cocycle stationnaire par moyennage. | à verser |
+| Jean-Baptiste Gouéré, *Shape of territories in some competing growth models* | 2007 | M2 [17] · Guide l’identification de la moyenne du cocycle stationnaire par moyennage. | à verser |
+| Philip Hall, *On representatives of subsets* | 1935 | M2 [18] · Assure des couplages couvrant des ensembles finis dans le graphe auxiliaire. | [application du critère de couplage](../../fiches/2026-11-28-blocs-disjoints-trouver-et-compter.md) |
+| Wassily Hoeffding, *Probability inequalities for sums of bounded random variables* | 1963 | M2 [20] · Borne les écarts des sommes de variables bornées dans les classes retenues. | à verser |
+| Christopher Hoffman, *Coexistence for Richardson type competing spatial growth models* | 2005 | M1 [Hof05] · Donne l’argument de monotonie le long d’un rayon qui définit les différences de temps à l’infini. | à verser |
+| Christopher Hoffman, *Geodesics in first passage percolation* | 2008 | M2 [21] · Guide l’identification de la moyenne du cocycle stationnaire par moyennage. | à verser |
+| Alexander S. Kechris, *Classical Descriptive Set Theory* · ISBN 9781461286929 | 1995 | M1 [Kec95] · Assure la mesurabilité de l’existence de chemins et la sélection de témoins. | à verser |
+| Harry Kesten, *On the time constant and path length of first-passage percolation* | 1980 | M2 [22] · Donne le comptage des itinéraires de rectangles pour contrôler la longueur des chemins. | à verser |
+| Arjun Krishnan, Firas Rassoul-Agha, Timo Seppäläinen, *Geodesic length and shifted weights in first-passage percolation* | 2023 | M2 [24] · Donne le théorème de forme uniforme appliqué à la loi de poids étudiée. | à verser |
+| James B. Martin, *Linear growth for greedy lattice animals* | 2002 | M2 [28] · Guide les estimations de sommes sur une trajectoire sélectionnée après observation. | à verser |
+| OpenAI, *No bigeodesics in planar first-passage percolation* | 2026 | M2 [30] · Donne l’exclusion simultanée des chemins optimaux doublement infinis citée en corollaire. | [fiche de la famille 212](../../fiches/openai-math-212/README.md) |
+| J. van den Berg, H. Kesten, *Inequalities with applications to percolation and reliability* | 1985 | M2 [32] · Borne la probabilité de plusieurs événements de chemin à témoins disjoints. | à verser |
+| Tim van Erven, Peter Harremoës, *Rényi Divergence and Kullback–Leibler Divergence* | 2014 | M2 [33] · Contrôle la distance en variation totale par la divergence du changement de loi. | à verser |

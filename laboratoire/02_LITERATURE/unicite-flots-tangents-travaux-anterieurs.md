@@ -1,0 +1,26 @@
+# Famille 355 · Travaux antérieurs employés
+
+Liste établie d’après la bibliographie de [M1, p. 99–100](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Tangent-flow-uniqueness-2026-09-24/paper.pdf#page=99) et les passages où chaque travail intervient.
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| Steven J. Altschuler et Lang F. Wu, *Translating surfaces of the non-parametric mean curvature flow with prescribed contact angle* | 1994 | M1, réf. 1, p. 72. La solution radiale translatée réelle fournit l’équation étudiée sur les bouts cylindriques. | à verser |
+| M. Artin, *On the solutions of analytic equations* | 1968 | M1, réf. 2, p. 87. L’approximation analytique remplace des coefficients formels par des coefficients convergents qui satisfont le même système fini. | à verser |
+| Matthias Aschenbrenner et Ahmed Srhir, *Analytic Nullstellensätze and the model theory of valued fields* | 2024 | M1, réf. 3, p. 86. Le critère par arcs formels donne un certificat fini pour les variables qui décrivent l’ouverture des bouts. | à verser |
+| Richard H. Bamler et Bruce Kleiner, [*On the multiplicity one conjecture for mean curvature flows of surfaces*](https://arxiv.org/abs/2312.02106v3) | 2024 | M1, réf. 4, p. 3,6–7. La multiplicité un et la structure des bouts fournissent le modèle tangent lisse auquel appliquer la preuve d’unicité. | à verser |
+| Kenneth A. Brakke, [*The motion of a surface by its mean curvature*](https://doi.org/10.1515/9781400867431) | 1978 | M1, réf. 7, p. 2,5. Le flot faible vérifie une inégalité intégrée permettant des tests non nuls aux instants extrêmes selon la convention précisée dans M1. | à verser |
+| Otis Chodosh et Felix Schulze, *Uniqueness of asymptotically conical tangent flows* | 2021 | M1, réf. 8, p. 3,8. La réduction analytique à un noyau de dimension finie est adaptée à des bouts qui peuvent être cylindriques. | à verser |
+| Julie Clutterbuck, Oliver C. Schnürer et Felix Schulze, *Stability of translating solutions to mean curvature flow* | 2007 | M1, réf. 9, p. 72. Les asymptotiques quadratiques et logarithmiques de la solution radiale réelle servent de référence pour l’équation sur un bout. | à verser |
+| Tobias Holck Colding et William P. Minicozzi, II, *Uniqueness of blowups and Łojasiewicz inequalities* | 2015 | M1, réf. 10, p. 89. La forme de l’inégalité de gradient est appliquée à une fonction analytique de dimension finie. | à verser |
+| Klaus Ecker et Gerhard Huisken, *Interior estimates for hypersurfaces moving by mean curvature* | 1991 | M1, réf. 12, p. 91. Les estimations intérieures donnent des bornes pour la courbure et ses dérivées sur un cylindre graphique. | à verser |
+| Philippe Flajolet et Robert Sedgewick, [*Analytic combinatorics*](https://doi.org/10.1017/CBO9780511801655) | 2009 | M1, réf. 13, p. 74. La singularité réelle d’une série à coefficients positifs exclut son prolongement sur tout l’axe positif. | à verser |
+| Gerhard Huisken, *Asymptotic behavior for singularities of the mean curvature flow* | 1990 | M1, réf. 16, p. 7. La monotonie gaussienne borne les rapports d’aire du flot initial compact. | à verser |
+| Tom Ilmanen, André Neves et Felix Schulze, *On short time existence for the planar network flow* | 2019 | M1, réf. 18, p. 91. La pseudolocalité maintient le contrôle graphique sur un cylindre plus petit. | à verser |
+| Tosio Kato, *Perturbation theory for linear operators* | 1995 | M1, réf. 19, p. 41. L’indice de l’opérateur reste invariant sous la perturbation de rang fini. | à verser |
+| Stanislas Łojasiewicz, *Sur la géométrie semi- et sous-analytique* | 1993 | M1, réf. 20, p. 4,89. L’inégalité analytique de gradient contrôle l’action à partir d’une troncature finie. | à verser |
+| Bernard Malgrange et Jean-Pierre Ramis, *Fonctions multisommables* | 1992 | M1, réf. 21, p. 48. Le lien entre restes de Gevrey et petitesse exponentielle guide la construction des approximants. | à verser |
+| Sergey A. Nazarov et Boris A. Plamenevsky, [*Elliptic problems in domains with piecewise smooth boundaries*](https://doi.org/10.1515/9783110848915) | 1994 | M1, réf. 22, p. 41. Le théorème elliptique aux limites donne le caractère de Fredholm du problème mixte. | à verser |
+| Felix Schulze, *Uniqueness of compact tangent flows in mean curvature flow* | 2014 | M1, réf. 23, p. 3,7. La régularité locale convertit la convergence des mesures en convergence lisse à multiplicité un. | à verser |
+| Leon Simon, *Asymptotics for a class of non-linear evolution equations, with applications to geometric problems* | 1983 | M1, réf. 24, p. 3. La méthode de convergence analytique relie le défaut de stationnarité à une longueur finie du flot renormalisé. | à verser |
+| Brian White, *A local regularity theorem for mean curvature flow* | 2005 | M1, réf. 26, p. 3,7. La régularité locale et la monotonie de densité interviennent dans le passage à une limite lisse. | à verser |
+| Jonathan J. Zhu, [*Łojasiewicz inequalities, uniqueness and rigidity for cylindrical self-shrinkers*](https://arxiv.org/abs/2011.01633v2) | 2024 | M1, réf. 27, p. 4. Le modèle de réduction sur le noyau sert de précédent pour traiter les variables d’obstruction des bouts. | à verser |

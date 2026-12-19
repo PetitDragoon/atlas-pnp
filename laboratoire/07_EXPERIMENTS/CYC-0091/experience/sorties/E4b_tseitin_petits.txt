@@ -1,0 +1,18 @@
+G*_{3,1} : 14 faces, 28 arêtes, somme des charges = 5 (impaire)
+relache : d = 10 (etats visites 2144)
+strict : d = 14 (seuil min 10, etats visites 8598)
+real 0.34
+user 0.04
+sys 0.05
+G*_{3,2} : 21 faces, 42 arêtes, somme des charges = 5 (impaire)
+relache : d = 12 (etats visites 18650)
+strict : d = 16 (seuil min 12, etats visites 142018)
+real 0.22
+user 0.11
+sys 0.03
+G*_{3,3} : 28 faces, 56 arêtes, somme des charges = 5 (impaire)
+relache : d = 14 (etats visites 152006)
+strict : d = 18 (seuil min 14, etats visites 1612682)
+real 1.57
+user 1.13
+sys 0.09

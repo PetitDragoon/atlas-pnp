@@ -1,0 +1,58 @@
+2 1 16 12
+n=2 |E_j| = [4, 16]
+  s=0 t=1 K_exact=2.000 |E_s|/|E_{s+tn}|=0.2500 meilleure borne=0.8165
+  s=1 t=1 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=1.5874
+  s=0 t=2 K_exact=2.000 |E_s|/|E_{s+tn}|=0.2500 meilleure borne=0.6667
+  s=1 t=2 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=2.6667
+  s=0 t=3 K_exact=2.000 |E_s|/|E_{s+tn}|=0.2500 meilleure borne=1.0000
+  s=1 t=3 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=4.0000
+  s=0 t=4 K_exact=1.000 |E_s|/|E_{s+tn}|=0.2500 meilleure borne=4.0000
+  s=1 t=4 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=16.0000
+3 1 38 33
+3 2 152 828
+3 3 232 20360
+3 4 256 528991
+n=3 |E_j| = [5, 38, 152, 232, 256]
+  s=0 t=1 K_exact=8.000 |E_s|/|E_{s+tn}|=0.0216 meilleure borne=0.4226
+  s=1 t=1 K_exact=2.947 |E_s|/|E_{s+tn}|=0.1484 meilleure borne=0.8584
+  s=2 t=1 K_exact=1.632 |E_s|/|E_{s+tn}|=0.5938 meilleure borne=1.2139
+  s=3 t=1 K_exact=1.095 |E_s|/|E_{s+tn}|=0.9062 meilleure borne=1.3288
+  s=4 t=1 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=1.3552
+  s=0 t=2 K_exact=18.600 |E_s|/|E_{s+tn}|=0.0195 meilleure borne=0.1786
+  s=1 t=2 K_exact=3.316 |E_s|/|E_{s+tn}|=0.1484 meilleure borne=0.7368
+  s=2 t=2 K_exact=1.684 |E_s|/|E_{s+tn}|=0.5938 meilleure borne=1.4736
+  s=3 t=2 K_exact=1.103 |E_s|/|E_{s+tn}|=0.9062 meilleure borne=1.8205
+  s=4 t=2 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=1.9124
+  s=0 t=3 K_exact=25.200 |E_s|/|E_{s+tn}|=0.0195 meilleure borne=0.0893
+  s=1 t=3 K_exact=3.368 |E_s|/|E_{s+tn}|=0.1484 meilleure borne=0.6786
+  s=2 t=3 K_exact=1.684 |E_s|/|E_{s+tn}|=0.5938 meilleure borne=2.3299
+  s=3 t=3 K_exact=1.103 |E_s|/|E_{s+tn}|=0.9062 meilleure borne=2.8785
+  s=4 t=3 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=3.0237
+  s=0 t=4 K_exact=25.600 |E_s|/|E_{s+tn}|=0.0195 meilleure borne=0.0714
+  s=1 t=4 K_exact=3.368 |E_s|/|E_{s+tn}|=0.1484 meilleure borne=0.5429
+  s=2 t=4 K_exact=1.684 |E_s|/|E_{s+tn}|=0.5938 meilleure borne=2.1714
+  s=3 t=4 K_exact=1.103 |E_s|/|E_{s+tn}|=0.9062 meilleure borne=3.3143
+  s=4 t=4 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=3.6571
+  s=0 t=5 K_exact=25.200 |E_s|/|E_{s+tn}|=0.0195 meilleure borne=0.0893
+  s=1 t=5 K_exact=3.368 |E_s|/|E_{s+tn}|=0.1484 meilleure borne=0.6786
+  s=2 t=5 K_exact=1.684 |E_s|/|E_{s+tn}|=0.5938 meilleure borne=2.7143
+  s=3 t=5 K_exact=1.103 |E_s|/|E_{s+tn}|=0.9062 meilleure borne=4.1429
+  s=4 t=5 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=4.5714
+  s=0 t=6 K_exact=18.600 |E_s|/|E_{s+tn}|=0.0195 meilleure borne=0.1786
+  s=1 t=6 K_exact=3.316 |E_s|/|E_{s+tn}|=0.1484 meilleure borne=1.3571
+  s=2 t=6 K_exact=1.684 |E_s|/|E_{s+tn}|=0.5938 meilleure borne=5.4286
+  s=3 t=6 K_exact=1.103 |E_s|/|E_{s+tn}|=0.9062 meilleure borne=8.2857
+  s=4 t=6 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=9.1429
+  s=0 t=7 K_exact=8.000 |E_s|/|E_{s+tn}|=0.0195 meilleure borne=0.6250
+  s=1 t=7 K_exact=2.947 |E_s|/|E_{s+tn}|=0.1484 meilleure borne=4.7500
+  s=2 t=7 K_exact=1.632 |E_s|/|E_{s+tn}|=0.5938 meilleure borne=19.0000
+  s=3 t=7 K_exact=1.095 |E_s|/|E_{s+tn}|=0.9062 meilleure borne=29.0000
+  s=4 t=7 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=32.0000
+  s=0 t=8 K_exact=1.000 |E_s|/|E_{s+tn}|=0.0195 meilleure borne=5.0000
+  s=1 t=8 K_exact=1.000 |E_s|/|E_{s+tn}|=0.1484 meilleure borne=38.0000
+  s=2 t=8 K_exact=1.000 |E_s|/|E_{s+tn}|=0.5938 meilleure borne=152.0000
+  s=3 t=8 K_exact=1.000 |E_s|/|E_{s+tn}|=0.9062 meilleure borne=232.0000
+  s=4 t=8 K_exact=1.000 |E_s|/|E_{s+tn}|=1.0000 meilleure borne=256.0000
+n=4 |E_j| = [6, 70, 526, 3000, 13624]
+  s=0 t=1 K_exact=16.000 |E_s|/|E_{s+tn}|=0.0004 meilleure borne=0.2205
+TOUS LES CONTROLES PASSENT

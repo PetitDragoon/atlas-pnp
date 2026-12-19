@@ -1,0 +1,241 @@
+{
+ "source": "Blum 2017",
+ "fichier": "bibliotheque/01-complexite-et-barrieres/Blum - A Solution of the P versus NP Problem, v1 fausse (2017).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée une fois (après le premier audit)",
+ "lignes": [
+  {
+   "Outil": "method of approximation",
+   "Page": "4",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au principe décrit p. 4 (erreurs « peu nombreuses » par porte, « nombreuses » à la sortie), mais la page parle explicitement d'un réseau monotone et de deux approximateurs (CNF et DNF) par nœud ; le caractère monotone manque dans l'énoncé, les hypothèses et le cadre. Préfixe [preuve réfutée] présent."
+  },
+  {
+   "Outil": "submonomial",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition p. 2 : supprimer des littéraux d'un monôme donne un sous-monôme. Préfixe présent."
+  },
+  {
+   "Outil": "Lemma 2",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 2 p. 8 : la DNF obtenue en choisissant un littéral par clause calcule la même fonction que la CNF. Préfixe présent."
+  },
+  {
+   "Outil": "[borne sur le nombre de variables d’un monôme]",
+   "Page": "18",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 18 : r = partie entière de racine de s, un monôme touche moins de r sommets, donc au plus r²/2 ≤ s/2 variables. Conforme ; la mention de « choix de branche » dans « Fournit » anticipe l'usage dans l'arbre de conversion. Préfixe présent."
+  },
+  {
+   "Outil": "[minorant de taille par les deux classes de tests]",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Haut de p. 17 : l'approximateur prouve un minorant min{d1|T1|/e1, d0|T0|/e0} de la complexité monotone. Paraphrase exacte. Préfixe présent."
+  },
+  {
+   "Outil": "Ω-network",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition p. 3 : graphe orienté acyclique, degré entrant au plus deux égal au nombre d'opérandes, sorties de degré sortant nul ; bases Ω0 et Ωm. Préfixe présent."
+  },
+  {
+   "Outil": "Lemma 5",
+   "Page": "23",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 5 p. 23 : l'approximateur CNF de sortie se trompe sur tous les tests négatifs ou sur au moins la moitié des positifs. Préfixe présent."
+  },
+  {
+   "Outil": "[limitation des preuves naturelles]",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": true,
+   "page_ecart": false,
+   "motif": "Rappel bibliographique de Razborov-Rudich en motivation (p. 4), fidèle (« sauf si » les générateurs n'existent pas = s'ils existent). Formulé sur le texte (« le résultat cité affirme »). Préfixe présent."
+  },
+  {
+   "Outil": "non-monotone complexity",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 3 : nombre minimal de portes d'un Ω0-réseau, négations non comptées. Préfixe présent."
+  },
+  {
+   "Outil": "[approximation des formes réduites d’un réseau standard]",
+   "Page": "30",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 30 : front courant, taille zéro des termes entièrement niés, initialisation par le littéral et ordre topologique sont exacts, mais l'énoncé laisse un marqueur « [à compléter] » alors que les deux cas de portes sont donnés p. 31 (voisine). Préfixe présent."
+  },
+  {
+   "Outil": "CNF/DNF-approximator switch",
+   "Page": "32",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 32 n'énonce pas la propriété telle quelle : la page applique le changement CNF/DNF à γ (clauses de taille < k) ; la borne r sur les monômes produits vient de la définition de l'approximateur (p. 15 et p. 18). Hypothèses vagues. Préfixe présent."
+  },
+  {
+   "Outil": "Theorem 1",
+   "Page": "6",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 1 p. 6-7 (voisine) : impliquants et f-clauses non triviaux, couverture des entrées positives et négatives. Préfixe présent."
+  },
+  {
+   "Outil": "size of the clause",
+   "Page": "18",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 18 : taille de la clause = m moins le nombre de composantes connexes de G(d) sur tous les sommets. Préfixe présent."
+  },
+  {
+   "Outil": "[construction des approximateurs porte par porte]",
+   "Page": "15",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 15-16 (voisine) : initialisation par la variable, ordre topologique, porte OU puis conversion DNF→CNF, porte ET puis CNF→DNF, une seule conversion par porte. Préfixe présent."
+  },
+  {
+   "Outil": "absorbtion rules",
+   "Page": "26",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 26 : règles m∧m' = m et d∨d' = d, partie non niée non vide absorbant une partie entièrement niée. Préfixe présent."
+  },
+  {
+   "Outil": "literal",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 2 : variables et variables niées sont des littéraux. Préfixe présent."
+  },
+  {
+   "Outil": "[propriétés des approximateurs de sortie]",
+   "Page": "35",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 35 : les approximateurs de sortie ne contiennent aucune variable niée, monômes de taille < r, clauses < k. Préfixe présent."
+  },
+  {
+   "Outil": "[construction des approximateurs dans le schéma DNF]",
+   "Page": "33",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 33-34 (voisine) : cas ET en deux étapes (parties primées, conversion de C'g = conjonction des CNF auxiliaires, opérateur R, disjonction), cas OU par disjonction, puis conversion de α en CNF. Préfixe présent."
+  },
+  {
+   "Outil": "[minorants monotones pour la clique et la fonction d’Andreev]",
+   "Page": "1",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Résumé (p. 1) des résultats de Berg-Ulfberg et Amano-Maruoka, rappel bibliographique fidèle. Préfixe présent."
+  },
+  {
+   "Outil": "[arbre de changement de forme normale]",
+   "Page": "8",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Arbre p. 8 fidèle pour la conversion DNF→CNF (racine = clause vide, un fils par littéral). La « construction duale » en arbre pour CNF→DNF n'est pas sur la page, qui décrit ce sens par choix d'un littéral par clause. Préfixe présent."
+  }
+ ],
+ "compte": {
+  "juste": 16,
+  "imprécise": 4,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 2,
+  "ajout_memoire": 0,
+  "meta": 1,
+  "page_ecart": 0
+ }
+}

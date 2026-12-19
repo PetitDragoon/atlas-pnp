@@ -1,0 +1,14 @@
+identité de paire sur les quatre cas : True
+somme de caractère quadratique : 400 contrôles contre la force brute, tous concordants
+comptage par paires : 600 instances concordantes avec l'énumération, dont 128 sans solution
+termes employés (par paires) contre inclusion-exclusion, selon t :
+  t = 0 : 1 contre 1
+  t = 1 : 2 contre 2
+  t = 2 : 3 contre 4
+  t = 3 : 6 contre 8
+  t = 4 : 9 contre 16
+  t = 5 : 18 contre 32
+  t = 6 : 27 contre 64
+  t = 7 : 54 contre 128
+  t = 8 : 81 contre 256
+instance n=18, 6 XOR, t=14 : 34 solutions par paires (2187 termes, contre 16384), énumération : 34

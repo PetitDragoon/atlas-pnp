@@ -1,0 +1,21 @@
+Sun Dec  6 23:51:36 CET 2026
+n=7 kmax=110 debut 23:51:36
+real 1.82
+user 17.52
+sys 0.10
+n=7 fin 23:51:38
+n=8 kmax=192 debut 23:51:38
+real 6.82
+user 65.78
+sys 0.42
+n=8 fin 23:51:45
+n=9 kmax=342 debut 23:51:45
+real 32.95
+user 294.79
+sys 1.51
+n=9 fin 23:52:18
+n=10 kmax=615 debut 23:52:18
+real 187.63
+user 1362.63
+sys 6.36
+n=10 fin 23:55:26

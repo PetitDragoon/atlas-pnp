@@ -1,0 +1,10 @@
+{
+  "pertinence": "Distinguer une borne nouvelle d'une différence de paramètres.",
+  "nouveaute": "Le carnet connaissait la restriction des sommets et la borne monotone, sans comparaison des deux textes aux mêmes triplets.",
+  "faisabilite": "Les énoncés primaires sont publics et la réduction se vérifie sur les bits d'arêtes.",
+  "verifiabilite": "Preuve du sens de la restriction, contrôle fini exhaustif et confrontation des hypothèses des théorèmes.",
+  "progres_attendu": "Situer le gain quantitatif et la priorité par rapport aux publications identifiées.",
+  "temoin_de_progres": "Un tableau au budget commun et un exemple numérique reproductible.",
+  "plafond_appels": 9,
+  "niveau_vise": 3
+}

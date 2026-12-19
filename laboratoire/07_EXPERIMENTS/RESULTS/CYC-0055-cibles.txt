@@ -1,0 +1,51 @@
+Tailles exactes sur quatre entrées (coût,effectif) : [(0, 6), (1, 64), (2, 456), (3, 2474), (4, 10624), (5, 24184), (6, 25008), (7, 2720)]
+Inconnues après le coût 6 : 2720. Constructions à 7 : 2720. Comptabilité : 65536 tables distinctes ; coût maximal 7.
+Contrôle intégral n=M=4 p=2 : |R|=10624 A=435968
+r=4 k=1 classes fortes par triple=[114, 114, 114, 114]
+pure + {'nombre': 4912, 'p': 32384, 'n': 0, 'd': 32384, 'r': 32384, 'j': Fraction(32384, 1), 'r_plus': 32384, 'r_moins': 0}
+pure − {'nombre': 384, 'p': 0, 'n': 2688, 'd': 2688, 'r': -2688, 'j': Fraction(2688, 1), 'r_plus': 0, 'r_moins': 2688}
+mixte {'nombre': 5120, 'p': 23808, 'n': 11520, 'd': 35328, 'r': 12288, 'j': Fraction(159616, 15), 'r_plus': 14592, 'r_moins': 2304}
+mixte, signes possibles positifs=1/4 : {'nombre': 2816, 'd': 18048}
+mixte, signes possibles positifs=2/4 : {'nombre': 2304, 'd': 17280}
+pure +, signes possibles positifs=2/4 : {'nombre': 2112, 'd': 12672}
+pure +, signes possibles positifs=3/4 : {'nombre': 2688, 'd': 19200}
+pure +, signes possibles positifs=4/4 : {'nombre': 112, 'd': 512}
+pure −, signes possibles positifs=0/4 : {'nombre': 384, 'd': 2688}
+total {'nombre': 10416, 'p': 56192, 'n': 14208, 'd': 70400, 'r': 41984, 'j': Fraction(685696, 15), 'r_plus': 46976, 'r_moins': 4992}
+v=275/1703 X=164/1703 J=5357/51090 √(vJ)≈0.130122349033 |X|≈0.096300645919
+Gain entre cibles : 2 min(R+,R−)/A=9984/435968
+u+=253/3406 ; u−=21/3406 ; J_mix=1247/51090 ; X_mix=48/1703
+Proportion de cibles atteintes pures=331/651 ; proportion de la masse pure dans les arrivées=137/275
+Fibre d=0x11 : b★ 48 ; sources reconnues=40 avec degré positif=40 ; cibles reconnues=72 atteintes=48 ; arêtes=88
+Cibles b de poids pair portant des arêtes : 24 ; degrés entrants=[(1, 24)] ; tables distinctes après permutations des pivots et polarités=288
+Noyaux pairs : six essentielles ; distance au centre b avant H=1/32, après XOR H ≤ 31/512, q de toute cible ≥ 1/32.
+s=2 X_s=1 B_s=4
+s=3 X_s=13 B_s=44
+s=4 X_s=249 B_s=828
+s=5 X_s=6621 B_s=21852
+s=6 X_s=225753 B_s=741852
+s=7 X_s=9395709 B_s=30789852
+s=8 X_s=461817177 B_s=1510466844
+s=9 X_s=26180275293 B_s=85506789276
+s=10 X_s=1681576019289 B_s=5486208843996
+s=11 X_s=120692872655037 B_s=393428395757916
+s=12 X_s=9573129223397721 B_s=31184364992787612
+r=4 k=23 classes fortes par triple=[114, 114, 114, 114]
+r=4 Σpn/(p+n)=92576/15 ; Σ4pn/(p+n)=370304/15
+r=4 t=45 e_admis=271647813718836561341483837809698678222854273568402068799369507420057414 couches retirées=0 B_r=2025059482098648567600146271097985927279150876921342318666683842369672711621144822518120448
+r=5 k=23 classes fortes par triple=[108, 108, 108, 108]
+r=5 Σpn/(p+n)=8420208/455 ; Σ4pn/(p+n)=33680832/455
+r=5 t=44 e_admis=2412301266065614297727046368987164371797203195696862413675110056287486 couches retirées=0 B_r=404618404348988107033618804309197743470484079343062031376835457438150930428297639540817920
+r=6 k=23 classes fortes par triple=[72, 72, 72, 72]
+r=6 Σpn/(p+n)=67328/21 ; Σ4pn/(p+n)=269312/21
+r=6 t=43 e_admis=21925879356371545204470561026310854100711579136778590989589179586104 couches retirées=93481679690340017226249840463614256631534425430268134855844 B_r=40454216256932204848565791366341305892857054628675573585589657527734063829852932485939200
+Déficit harmonique certifié δ = (248388853971023840916183865860062788905835655716583527286268278322165434158016771594693640192/455)/V ; 1.22378E-48 ≤ δ ≤ 8.88704E-6
+J ≤ v−δ ≤ U−δ ; U=1495800/1495921, A/V=147392, V_DFS=58468966272144781738634352383812596035081259287171922116453776094244037963815553243508035622698387220213522328204136622865059329442721757391195/131072
+e33=347717494441208655889609784742705293689836535808 ; S≥197267864401129477039513138403690946158224600810329983806341120 ; masse pure négative et J≥1.00694E-72
+Population canonique : contribution ≤ 176/377210410114563508587 ≤ 4.66584E-19
+Population élargie : contribution ≤ 605552640/288744120303589 ≤ 2.09720E-6
+Seuil uniforme τ²/U=35486851620354723896041/3739500000000000000000000000 ≈ 9.489731680801e-06 ; plafond élargi / seuil ≈ 0.220996207
+Segments, couples (admis, maximum de feuilles ; 0 si vide) pour les longueurs 0 à 6 : [(1, 0), (4, 2), (8, 4), (10, 5), (4, 6), (0, 0), (0, 0)]
+Ossature e=2 : maximum=50 sur t≥1, q≥0, t+q≤4 ; le DAG à 49 essentielles et 50 portes demande 51 feuilles.
+Modules privés à 3 feuilles, classes normalisées (∃Dij=0, ∃influence≤3/8) : [((False, True), 32), ((True, False), 25)]
+Modules privés à 4 feuilles, classes normalisées (∃Dij=0, ∃influence≤3/8) : [((False, True), 416), ((True, False), 149), ((True, True), 512)]

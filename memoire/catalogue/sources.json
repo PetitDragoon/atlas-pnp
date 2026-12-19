@@ -1,0 +1,475 @@
+[
+ {
+  "fichier": "bibliotheque/01-complexite-et-barrieres/Blum - A Solution of the P versus NP Problem, v1 fausse (2017).pdf",
+  "cle": "Blum 2017",
+  "pages": 38,
+  "langue": "en",
+  "statut": "preuve-refutee",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-00866",
+  "titre": "A Solution of the P versus NP Problem (v1), puis On the Approximation Method and the P versus NP Problem (v3, 2020)"
+ },
+ {
+  "fichier": "bibliotheque/01-complexite-et-barrieres/Computational Complexity A Modern Approach (S. Arora, B. Barak).pdf",
+  "cle": "Arora 2009",
+  "pages": 489,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-00304",
+  "titre": "Computational Complexity: A Modern Approach"
+ },
+ {
+  "fichier": "bibliotheque/01-complexite-et-barrieres/Mathematics and computation (Wigderson A).pdf",
+  "cle": "Wigderson 2019",
+  "pages": 435,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Mathematics and Computation: A Theory Revolutionizing Technology and Science"
+ },
+ {
+  "fichier": "bibliotheque/01-complexite-et-barrieres/Wigderson - Mathematics and Computation, version en ligne (6 août 2019).pdf",
+  "cle": "Wigderson 2019",
+  "pages": 340,
+  "langue": "en",
+  "statut": "meme-travail",
+  "version_de": "bibliotheque/01-complexite-et-barrieres/Mathematics and computation (Wigderson A).pdf",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Mathematics and Computation: A Theory Revolutionizing Technology and Science"
+ },
+ {
+  "fichier": "bibliotheque/02-fonctions-booleennes-et-circuits/Boolean function complexity (Jukna S.).pdf",
+  "cle": "Jukna 2012",
+  "pages": 633,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Boolean Function Complexity: Advances and Frontiers"
+ },
+ {
+  "fichier": "bibliotheque/02-fonctions-booleennes-et-circuits/Jukna - Boolean Function Complexity, early draft.pdf",
+  "cle": "Jukna 2012",
+  "pages": 587,
+  "langue": "en",
+  "statut": "meme-travail",
+  "version_de": "bibliotheque/02-fonctions-booleennes-et-circuits/Boolean function complexity (Jukna S.).pdf",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Boolean Function Complexity: Advances and Frontiers"
+ },
+ {
+  "fichier": "bibliotheque/02-fonctions-booleennes-et-circuits/Jukna - More on Tardos' function (note web).pdf",
+  "cle": "Jukna 2017",
+  "pages": 5,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "More on Tardos' function"
+ },
+ {
+  "fichier": "bibliotheque/02-fonctions-booleennes-et-circuits/O'Donnell - Analysis of Boolean Functions (2014).pdf",
+  "cle": "O'Donnell 2014",
+  "pages": 419,
+  "langue": "en",
+  "statut": "fait",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-05039",
+  "titre": "Analysis of Boolean Functions"
+ },
+ {
+  "fichier": "bibliotheque/03-complexite-des-preuves/Buss-Nordström - Proof Complexity and SAT Solving (2021).pdf",
+  "cle": "Buss et Nordström 2021",
+  "pages": 118,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-01195",
+  "titre": "Proof Complexity and SAT Solving"
+ },
+ {
+  "fichier": "bibliotheque/03-complexite-des-preuves/Fleming-Kothari-Pitassi - Semialgebraic Proofs and Efficient Algorithm Design (2019).pdf",
+  "cle": "Fleming 2019",
+  "pages": 163,
+  "langue": "en",
+  "statut": "meme-travail",
+  "version_de": "bibliotheque/03-complexite-des-preuves/Fleming-Kothari-Pitassi - Semialgebraic Proofs, ECCC TR19-106 revision 5.pdf",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Semialgebraic Proofs and Efficient Algorithm Design"
+ },
+ {
+  "fichier": "bibliotheque/03-complexite-des-preuves/Fleming-Kothari-Pitassi - Semialgebraic Proofs, ECCC TR19-106 revision 5.pdf",
+  "cle": "Fleming 2019",
+  "pages": 168,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Semialgebraic Proofs and Efficient Algorithm Design"
+ },
+ {
+  "fichier": "bibliotheque/03-complexite-des-preuves/Nordström - DD2442 lecon 3, borne de Tseitin (notes, 2016).pdf",
+  "cle": "Nordström 2016",
+  "pages": 11,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "DD2442 Seminars on TCS: Proof Complexity, Lecture 3 (12 septembre 2016)"
+ },
+ {
+  "fichier": "bibliotheque/03-complexite-des-preuves/Nordström - Proof Complexity and Resolution (these, chapitre 4).pdf",
+  "cle": "Nordström 2008",
+  "pages": 21,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-05028",
+  "titre": "Proof Complexity and Resolution (chapitre 4 de sa thèse de doctorat)"
+ },
+ {
+  "fichier": "bibliotheque/03-complexite-des-preuves/Proof complexity (Jan Krajíček.pdf",
+  "cle": "Krajíček 2019",
+  "pages": 533,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Proof Complexity"
+ },
+ {
+  "fichier": "bibliotheque/04-circuits-arithmetiques/Saptharishi - A survey of known lower bounds in arithmetic circuits (v9.0.3, 2021).pdf",
+  "cle": "Saptharishi 2021",
+  "pages": 288,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "A survey of lower bounds in arithmetic circuit complexity, version 9.0.3"
+ },
+ {
+  "fichier": "bibliotheque/04-circuits-arithmetiques/Saptharishi - Recent Progress on Arithmetic Circuit Lower Bounds (BEATCS).pdf",
+  "cle": "Saptharishi 2014",
+  "pages": 46,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Recent Progress on Arithmetic Circuit Lower Bounds"
+ },
+ {
+  "fichier": "bibliotheque/04-circuits-arithmetiques/Shpilka-Yehudayoff - Arithmetic Circuits, a survey (2010).pdf",
+  "cle": "Shpilka 2010",
+  "pages": 123,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Arithmetic Circuits: A Survey of Recent Results and Open Questions"
+ },
+ {
+  "fichier": "bibliotheque/05-contraintes-et-promesses/2208.13538v1.pdf",
+  "cle": "Krokhin 2022",
+  "pages": 27,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-06981",
+  "titre": "An invitation to the promise constraint satisfaction problem"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Analytic Number Theory (Henryk Iwaniec , Emmanuel Kowalski).pdf",
+  "cle": "Iwaniec 2004",
+  "pages": 632,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-03584",
+  "titre": "Analytic Number Theory"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Bombieri - Counting points on curves over finite fields (1974).pdf",
+  "cle": "Bombieri 1974",
+  "pages": 9,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Counting points on curves over finite fields (d'après S. A. Stepanov)"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Bombieri - Problems of the Millennium, the Riemann Hypothesis (Clay).pdf",
+  "cle": "Bombieri 2000",
+  "pages": 11,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Problems of the Millennium: the Riemann Hypothesis"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Borger - Lambda-rings and the field with one element (2009).pdf",
+  "cle": "Borger 2009",
+  "pages": 31,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Lambda-rings and the field with one element"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Bost - Periodes et isogenies des varietes abeliennes (Bourbaki 795).pdf",
+  "cle": "Bost 1996",
+  "pages": 48,
+  "langue": "fr",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-00969",
+  "titre": "Périodes et isogénies des variétés abéliennes sur les corps de nombres (d'après D. Masser et G. Wüstholz)"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Deligne - La conjecture de Weil I (1974).pdf",
+  "cle": "Deligne 1974",
+  "pages": 36,
+  "langue": "fr",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "La conjecture de Weil : I"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Equations over finite fields  an elementary approach (Schmidt, Wolfgang M., 1933-).pdf",
+  "cle": "Schmidt 1976",
+  "pages": 284,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Equations over Finite Fields: An Elementary Approach"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Heath-Brown - Lectures on sieves (2002).pdf",
+  "cle": "Heath-Brown 2002",
+  "pages": 50,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Lectures on sieves"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Katz - Sommes exponentielles (Asterisque 79, 1980).pdf",
+  "cle": "Katz 1980",
+  "pages": 210,
+  "langue": "fr",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-03784",
+  "titre": "Sommes exponentielles"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Kedlaya - Two approaches to RH for curves (Weil cohomology in practice, ch. 5).pdf",
+  "cle": "Kedlaya 2019",
+  "pages": 5,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-03818",
+  "titre": "Weil cohomology in practice, chapitre 5 : Two approaches to RH for curves"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Kopparty - The Weil bounds (2013).pdf",
+  "cle": "Kopparty 2013",
+  "pages": 13,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "The Weil bounds"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Kowalski - Sieve in discrete groups, especially sparse (2012).pdf",
+  "cle": "Kowalski 2013",
+  "pages": 26,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Sieve in discrete groups, especially sparse"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Opera De Cribro (John Friedlander, Henryk Iwaniec).pdf",
+  "cle": "Friedlander 2010",
+  "pages": 554,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-02548",
+  "titre": "Opera de cribro"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Poonen - Bertini theorems over finite fields (2004).pdf",
+  "cle": "Poonen 2004",
+  "pages": 22,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Bertini theorems over finite fields"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Stepanov - Number of points of a hyperelliptic curve (1969).pdf",
+  "cle": "Stepanov 1969",
+  "pages": 11,
+  "langue": "ru",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "O chisle tochek giperellipticheskoj krivoj nad prostym konechnym polem (Sur le nombre de points d'une courbe hyperelliptique sur un corps fini premier)"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Weil - Hypothese de Riemann pour les corps de fonctions II (Bourbaki 1).pdf",
+  "cle": "Chevalley 1952",
+  "pages": 5,
+  "langue": "fr",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "L'hypothèse de Riemann pour les corps de fonctions algébriques de caractéristique p, II"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Weyl - Uber die Gleichverteilung von Zahlen mod Eins (1916).pdf",
+  "cle": "Weyl 1916",
+  "pages": 41,
+  "langue": "de",
+  "statut": "a-cataloguer",
+  "couche_texte": "non",
+  "id_bibliographie": "BIB-06769",
+  "titre": "Über die Gleichverteilung von Zahlen mod. Eins"
+ },
+ {
+  "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/van Frankenhuijsen - Riemann Hypothesis for function fields (2008).pdf",
+  "cle": "van Frankenhuijsen 2008",
+  "pages": 30,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "The Riemann Hypothesis for Function Fields over a Finite Field"
+ },
+ {
+  "fichier": "bibliotheque/07-formes-automorphes-et-theta/Gan-Gross-Prasad - Symplectic local root numbers (2012).pdf",
+  "cle": "Gan 2012",
+  "pages": 110,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Symplectic local root numbers, central critical L-values, and restriction problems in the representation theory of classical groups"
+ },
+ {
+  "fichier": "bibliotheque/07-formes-automorphes-et-theta/Jacquet-Lai - A relative trace formula (1985).pdf",
+  "cle": "Jacquet 1985",
+  "pages": 69,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "A relative trace formula"
+ },
+ {
+  "fichier": "bibliotheque/07-formes-automorphes-et-theta/Kazhdan-Patterson - Metaplectic forms (1984).pdf",
+  "cle": "Kazhdan 1984",
+  "pages": 109,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-03808",
+  "titre": "Metaplectic forms"
+ },
+ {
+  "fichier": "bibliotheque/07-formes-automorphes-et-theta/Kubota - On automorphic functions and the reciprocity law in a number field (1969).pdf",
+  "cle": "Kubota 1969",
+  "pages": 70,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-04078",
+  "titre": "On automorphic functions and the reciprocity law in a number field"
+ },
+ {
+  "fichier": "bibliotheque/07-formes-automorphes-et-theta/Kudla - Notes on the local theta correspondence (1996).pdf",
+  "cle": "Kudla 1996",
+  "pages": 110,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Notes on the local theta correspondence"
+ },
+ {
+  "fichier": "bibliotheque/07-formes-automorphes-et-theta/Lectures on local theta correspondence (2025).pdf",
+  "cle": "Zhu 2025",
+  "pages": 48,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Lectures on local theta correspondence"
+ },
+ {
+  "fichier": "bibliotheque/07-formes-automorphes-et-theta/Mok - Endoscopic classification, quasi-split unitary groups (2013).pdf",
+  "cle": "Mok 2015",
+  "pages": 274,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "Endoscopic classification of representations of quasi-split unitary groups"
+ },
+ {
+  "fichier": "bibliotheque/07-formes-automorphes-et-theta/Rallis - On the Howe duality conjecture (1984).pdf",
+  "cle": "Rallis 1984",
+  "pages": 68,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "On the Howe duality conjecture"
+ },
+ {
+  "fichier": "bibliotheque/08-geometrie-et-topologie/Ricci-pdf.pdf",
+  "cle": "Morgan 2007",
+  "pages": 570,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": "BIB-04860",
+  "titre": "Ricci Flow and the Poincaré Conjecture"
+ },
+ {
+  "fichier": "bibliotheque/09-ouvrages-generaux/The Princeton companion to mathematics (Princeton University.Leader etc.) .pdf",
+  "cle": "Gowers 2008",
+  "pages": 1057,
+  "langue": "en",
+  "statut": "a-cataloguer",
+  "couche_texte": "oui",
+  "id_bibliographie": null,
+  "titre": "The Princeton Companion to Mathematics"
+ },
+ {
+  "fichier": "bibliotheque/10-classiques-domaine-public/Cantor - Ueber eine elementare Frage der Mannigfaltigkeitslehre (1891).pdf",
+  "cle": "Cantor 1891",
+  "pages": 8,
+  "langue": "de",
+  "statut": "a-cataloguer",
+  "couche_texte": "non",
+  "id_bibliographie": null,
+  "titre": "Über eine elementare Frage der Mannigfaltigkeitslehre"
+ }
+]

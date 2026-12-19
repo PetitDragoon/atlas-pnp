@@ -1,0 +1,7 @@
+# Règle figée · sondes du résidu binaire
+
+Entrée unique : occurrences signées du DIMACS entier de largeur au plus trois. Garder l'ordre brut pour la certification. Pour découvrir les domaines, éliminer les tautologies et les répétitions de littéraux et de clauses. Sonder chaque unité signée des noms actifs et chaque paire signée figurant ensemble dans une clause normalisée, sauf conséquences déjà acquises. Au début elles comprennent les unités et binaires explicites.
+
+Dans chaque sonde, nier les littéraux de la sous-clause, puis propager toutes les unités sur la formule entière enrichie des acquisitions des tours antérieurs. Un conflit valide la sous-clause. Sinon prendre toutes les clauses non satisfaites, enlever les littéraux falsifiés et décider par 2-SAT la conjonction de celles dont la largeur résiduelle est au plus deux. Son incompatibilité valide la sous-clause. Ajouter simultanément les succès, recommencer jusqu'à un tour sans nouveauté. Une paire sans cooccurrence signée n'est jamais sondée.
+
+Dans chaque clause conserver toutes ses sous-clauses acquises minimales pour l'inclusion, ou la clause entière à défaut. Sur cette vue calculer le noyau de l'incidence non signée sur le corps à deux éléments. Regrouper les coordonnées identiques non nulles, tester l'appartenance au noyau de chaque indicatrice. Sur chaque classe retenue, vérifier l'autarcie signée directement sur les occurrences brutes, en conservant l'ordre, les indices et la multiplicité. Le tore, le pont, les gardes et leurs noms servent exclusivement à la preuve et à l'évaluation.

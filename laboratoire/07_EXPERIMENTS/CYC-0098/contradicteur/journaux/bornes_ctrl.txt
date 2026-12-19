@@ -1,0 +1,59 @@
+p 3 base {5: 4} : 1:2 2:3 3:3 4:3 5:4 6:5 7:6 8:6 9:6 10:7 11:8 12:9 13:9 14:9 15:9 16:9 17:9 18:9 19:9 20:9 21:9 22:9 23:9 24:9 25:9 26:9 27:9 28:9 29:9 30:9 31:9 32:9 33:9 34:9 35:9 36:9 37:9 38:9 39:9 40:9
+p 3 base {} : 1:2 2:3 3:3 4:3 5:3 6:3 7:3 8:3 9:3 10:3 11:3 12:3 13:3 14:3 15:3 16:3 17:3 18:3 19:3 20:3 21:3 22:3 23:3 24:3 25:3 26:3 27:3 28:3 29:3 30:3 31:3 32:3 33:3 34:3 35:3 36:3 37:3 38:3 39:3 40:3
+p 5 base {} : 1:2 2:3 3:4 4:5 5:5 6:5 7:5 8:5 9:5 10:5 11:5 12:5 13:5 14:5 15:5 16:5 17:5 18:5 19:5 20:5 21:5 22:5 23:5 24:5 25:5 26:5 27:5 28:5 29:5 30:5 31:5 32:5 33:5 34:5 35:5 36:5 37:5 38:5 39:5 40:5
+p 2 base {} : 1:2 2:2 3:2 4:2 5:2 6:2 7:2 8:2 9:2 10:2 11:2 12:2 13:2 14:2 15:2 16:2 17:2 18:2 19:2 20:2 21:2 22:2 23:2 24:2 25:2 26:2 27:2 28:2 29:2 30:2 31:2 32:2 33:2 34:2 35:2 36:2 37:2 38:2 39:2 40:2
+
+p=3 n= 2 N= 3 trou=True  min= 6 (blocs 6, Galesi 2) maj= 6
+p=3 n= 3 N= 4 trou=False min= 6 (blocs 6, Galesi 4) maj= 6
+p=3 n= 4 N= 5 trou=False min= 6 (blocs 6, Galesi 4) maj= 6
+p=3 n= 5 N= 6 trou=True  min= 8 (blocs 8, Galesi 4) maj=12
+p=3 n= 6 N= 7 trou=False min=10 (blocs 10, Galesi 4) maj=12
+p=3 n= 7 N= 8 trou=False min=12 (blocs 12, Galesi 6) maj=12
+p=3 n= 8 N= 9 trou=True  min=12 (blocs 12, Galesi 6) maj=18
+p=3 n= 9 N=10 trou=False min=12 (blocs 12, Galesi 6) maj=18
+p=3 n=10 N=11 trou=False min=14 (blocs 14, Galesi 6) maj=18
+p=3 n=11 N=12 trou=False min=16 (blocs 16, Galesi 8) maj=18
+p=3 n=12 N=13 trou=False min=18 (blocs 18, Galesi 8) maj=18
+p=3 n=13 N=14 trou=False min=18 (blocs 18, Galesi 8) maj=18
+p=3 n=14 N=15 trou=False min=18 (blocs 18, Galesi 8) maj=18
+p=3 n=15 N=16 trou=False min=18 (blocs 18, Galesi 10) maj=18
+p=3 n=16 N=17 trou=False min=18 (blocs 18, Galesi 10) maj=18
+p=3 n=17 N=18 trou=True  min=18 (blocs 18, Galesi 10) maj=36
+p=3 n=18 N=19 trou=False min=18 (blocs 18, Galesi 10) maj=36
+p=3 n=19 N=20 trou=False min=18 (blocs 18, Galesi 12) maj=36
+p=3 n=20 N=21 trou=False min=18 (blocs 18, Galesi 12) maj=36
+p=5 n= 4 N= 5 trou=True  min=10 (blocs 10, Galesi 4) maj=10
+p=5 n= 5 N= 6 trou=False min=10 (blocs 10, Galesi 4) maj=10
+p=5 n= 6 N= 7 trou=False min=10 (blocs 10, Galesi 4) maj=10
+p=5 n= 7 N= 8 trou=False min=10 (blocs 10, Galesi 6) maj=10
+p=5 n= 8 N= 9 trou=False min=10 (blocs 10, Galesi 6) maj=10
+p=5 n= 9 N=10 trou=True  min=10 (blocs 10, Galesi 6) maj=20
+p=5 n=10 N=11 trou=False min=10 (blocs 10, Galesi 6) maj=20
+p=5 n=11 N=12 trou=False min=10 (blocs 10, Galesi 8) maj=20
+p=5 n=12 N=13 trou=False min=10 (blocs 10, Galesi 8) maj=20
+p=5 n=13 N=14 trou=False min=10 (blocs 10, Galesi 8) maj=20
+p=5 n=14 N=15 trou=True  min=10 (blocs 10, Galesi 8) maj=30
+p=5 n=15 N=16 trou=False min=10 (blocs 10, Galesi 10) maj=30
+p=5 n=16 N=17 trou=False min=10 (blocs 10, Galesi 10) maj=30
+p=5 n=17 N=18 trou=False min=10 (blocs 10, Galesi 10) maj=30
+p=5 n=18 N=19 trou=False min=10 (blocs 10, Galesi 10) maj=30
+p=5 n=19 N=20 trou=True  min=12 (blocs 10, Galesi 12) maj=40
+p=5 n=20 N=21 trou=False min=12 (blocs 10, Galesi 12) maj=40
+
+Lucas: cas 1918 echecs 0
+(2, 6) N 7 K=4 c=3 C(N,c)%p=1 C(N-s,c)%p s=1..c: [0, 0, 0]
+(3, 7) N 8 K=6 c=2 C(N,c)%p=1 C(N-s,c)%p s=1..c: [0, 0]
+(3, 16) N 17 K=9 c=8 C(N,c)%p=1 C(N-s,c)%p s=1..c: [0, 0, 0, 0, 0, 0, 0, 0]
+(2, 14) N 15 K=8 c=7 C(N,c)%p=1 C(N-s,c)%p s=1..c: [0, 0, 0, 0, 0, 0, 0]
+(2, 2) N 3 K=2 c=1 C(N,c)%p=1 C(N-s,c)%p s=1..c: [0]
+(3, 8) N 9 trou
+(5, 24) N 25 trou
+prop5.2 (2, 12) m 3 C(N,c)%p 1 C(N-s,c)%p [0] attendu 1 0
+prop5.2 (3, 6) m 2 C(N,c)%p 2 C(N-s,c)%p [1] attendu 2 1
+prop5.2 (3, 18) m 2 C(N,c)%p 2 C(N-s,c)%p [1] attendu 2 1
+prop5.2 (5, 10) m 2 C(N,c)%p 2 C(N-s,c)%p [1] attendu 2 1
+prop5.2 (5, 15) m 3 C(N,c)%p 3 C(N-s,c)%p [2] attendu 3 2
+prop5.2 (3, 54) m 2 C(N,c)%p 2 C(N-s,c)%p [1] attendu 2 1
+
+Glasby contre definition (a,b<30, p<=7) : desaccords 0
+loi F dans les bornes (n<120) : violations 0 ; e_2(7) loi F = 5

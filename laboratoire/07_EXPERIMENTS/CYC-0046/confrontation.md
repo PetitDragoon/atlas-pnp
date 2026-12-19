@@ -1,0 +1,5 @@
+# Confrontation des trois explorations
+
+A a exploré les côtés connexes en associant un noyau à un cycle extérieur, avec des flots qui certifient les branches écartées. B a exploré les coupures à deux côtés connexes de bord limité, avec des préfixes de coloration, puis a contrôlé ses rejets sans élagage par flot. C a décomposé le réseau en deux familles de cycles de huit et prouvé une borne de six sites sur le petit côté par leur graphe d’intersection. [A](a.md) · [B](b.md) · [C](c.md)
+
+Le critère de Hall sur les lectures initiales et l’argument de fermeture sur un petit côté sont communs. La géométrie de C apporte une preuve indépendante des performances d’un programme. La direction a énuméré en plus toutes les coupes de bord au plus douze par contraction des cycles monochromes. Les seuls doublons supprimés sont les deux désignations d’une même coupe et les choix de cycles mixtes inexacts. Aucune translation du graphe n’est nécessaire dans l’argument retenu. Le certificat principal reprend le témoin antérieur avec ses indices d’origine. Les nouveaux calculs vérifient les places de Hall et produisent un couplage explicite de 255 liaisons sur 256.

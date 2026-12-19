@@ -1,0 +1,26 @@
+185 classes de termes s (somme des orbites 1080)
+   s = (0, 1, 0, 3, 0, 1, 0, 3) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 0, 3, 0, 1, 2, 1) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 0, 0, 0, 0, 0, 0, 0) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 0, 1, 0, 1, 0, 1) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 2, 1, 0, 1, 2, 1) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 2, 3, 0, 1, 0, 1) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 2, 1, 2, 1, 0, 1) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 2, 1, 2, 3, 2, 1) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 1, 2, 0, 1, 1, 2) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 1, 2, 0, 3, 1, 0) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 1, 0, 0, 3, 3, 0) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 3, 1, 0, 0, 3, 1, 0) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 3, 1, 2, 0, 1, 1, 0) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 3, 1, 0, 0, 1, 1, 2) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 1, 0, 2, 1, 1, 2) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 1, 2, 2, 1, 3, 2) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 1, 0, 2, 1, 3, 0) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 3, 1, 2, 2, 3, 3, 2) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 3, 1, 0, 2, 3, 3, 0) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 1, 1, 2, 1, 2, 0, 1) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 3, 1, 2, 1, 2, 2, 1) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 3, 1, 0, 1, 0, 0, 3) : aucune écriture en <= 4 termes trouvée dans le budget
+   s = (0, 3, 1, 0, 1, 2, 0, 1) : aucune écriture en <= 4 termes trouvée dans le budget
+répartition des rangs (None = non trouvé) : {1: 13, 2: 51, 3: 75, 4: 23, None: 23} ; durée 374 s
+classes à certifier : [(0, 1, 0, 3, 0, 1, 0, 3), (0, 1, 0, 3, 0, 1, 2, 1), (0, 0, 0, 0, 0, 0, 0, 0), (0, 1, 0, 1, 0, 1, 0, 1), (0, 1, 2, 1, 0, 1, 2, 1), (0, 1, 2, 3, 0, 1, 0, 1), (0, 1, 2, 1, 2, 1, 0, 1), (0, 1, 2, 1, 2, 3, 2, 1), (0, 1, 1, 2, 0, 1, 1, 2), (0, 1, 1, 2, 0, 3, 1, 0), (0, 1, 1, 0, 0, 3, 3, 0), (0, 3, 1, 0, 0, 3, 1, 0), (0, 3, 1, 2, 0, 1, 1, 0), (0, 3, 1, 0, 0, 1, 1, 2), (0, 1, 1, 0, 2, 1, 1, 2), (0, 1, 1, 2, 2, 1, 3, 2), (0, 1, 1, 0, 2, 1, 3, 0), (0, 3, 1, 2, 2, 3, 3, 2), (0, 3, 1, 0, 2, 3, 3, 0), (0, 1, 1, 2, 1, 2, 0, 1), (0, 3, 1, 2, 1, 2, 2, 1), (0, 3, 1, 0, 1, 0, 0, 3), (0, 3, 1, 0, 1, 2, 0, 1)]

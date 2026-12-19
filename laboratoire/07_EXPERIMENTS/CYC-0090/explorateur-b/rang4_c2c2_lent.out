@@ -1,0 +1,10 @@
+cible c2c2 : 36720 etats ; generateurs gardes 13/13 ; conjugaison oui
+orbites du premier terme : 651 (taille max 144)
+test exhaustif rang <= 2 (toutes les paires, sans symetrie) : 0 candidats mod P, 0 ecritures exactes
+ECRITURE A <= 3 TERMES TROUVEE :
+  coef -1 terme (0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1)
+  coef 1/2 terme (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+  coef 1/2 terme (0, 2, 2, 2, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+  verification exacte sur les 16 valeurs : True
+  nombre de termes de coefficient non nul : 3
+statistiques : {'reps': 1, 'candidats': 711, 'degeneres': 0} ; temps 1.4 s

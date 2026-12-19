@@ -1,0 +1,2 @@
+74 lignes ; énoncés numérotés couverts 43/43
+ligne 13 (Scaling) : type « transformation » hors liste

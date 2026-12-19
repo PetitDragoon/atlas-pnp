@@ -1,0 +1,3 @@
+G_{5,3}, p=1000003, 3266 lignes x |H|=132 : 473254 monômes propres distincts, 323136 termes impropres écartés (dans l'idéal), degré max 7
+monômes propres non constants de coefficient non nul : 0 ; coefficient de 1 : 132
+VERDICT : identité vérifiée terme à terme, réfutation de degré <= 7 sur F_1000003

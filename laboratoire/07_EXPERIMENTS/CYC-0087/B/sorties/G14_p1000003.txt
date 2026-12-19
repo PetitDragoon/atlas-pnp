@@ -1,0 +1,8 @@
+G_{1,4} p=1000003 d=1 : orbites niveau d=6, inconnues=7, équations ajoutées=16, rang=6, réfutation=non  [0.0 s]
+G_{1,4} p=1000003 d=2 : orbites niveau d=54, inconnues=61, équations ajoutées=90, rang=36, réfutation=non  [0.0 s]
+G_{1,4} p=1000003 d=3 : orbites niveau d=424, inconnues=485, équations ajoutées=756, rang=406, réfutation=non  [0.1 s]
+G_{1,4} p=1000003 d=4 : orbites niveau d=2652, inconnues=3137, équations ajoutées=5512, rang=2783, réfutation=non  [0.6 s]
+G_{1,4} p=1000003 d=5 : orbites niveau d=12310, inconnues=15447, équations ajoutées=31824, rang=15149, réfutation=OUI  [3.9 s]
+real 3.94
+user 3.90
+sys 0.03

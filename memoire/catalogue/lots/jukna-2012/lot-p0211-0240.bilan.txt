@@ -1,0 +1,5 @@
+123 lignes ; énoncés numérotés couverts 7/8
+ligne 21 (deterministic branching program computing the graph) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 42 (set-theoretic predicates) : type « transformation » hors liste
+ligne 78 (Proposition 1.10) : code MSC 2010 94C10 remplacé par 94C11
+ligne 124 (monotone switching network) : code MSC 2010 94C10 remplacé par 94C11

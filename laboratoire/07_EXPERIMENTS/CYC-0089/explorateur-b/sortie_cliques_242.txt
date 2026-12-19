@@ -1,0 +1,1 @@
+r=2 Q=4 R=2 |B'|= 176 partition en cliques trouvee : 48 exhaustive= False

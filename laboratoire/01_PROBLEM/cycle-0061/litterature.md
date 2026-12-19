@@ -1,0 +1,4 @@
+# Sources et première déduction
+Oliveira, Pich et Santhanam, Theory of Computing 17 (2021), théorème 1.4, définition 2.4, §4.1. Pour un c universel, une minoration N^(1+ε) au même ε>0 pour tout β>0 assez petit sur la promesse [2^(βn)/(cn),2^(βn)] entraîne NP ⊄ P/poly. Le théorème ne fournit pas la minoration. https://theoryofcomputing.org/articles/v017a011/v017a011.pdf#page=6
+Chen et al., ITCS 2020, définition 62 et proposition 63, ligne [39] sur Gap-MCSP. Le triplet compte les oracles, leur fan-in et leur nombre sur un chemin. Il faut comparer les exposants de la borne supérieure avec ceux de tout transfert proposé. https://doi.org/10.4230/LIPIcs.ITCS.2020.70
+CYC-0009, preuve §§1–2, et CYC-0011, preuve ligne 138. La fixation des pivots conserve le budget. Il reste à vérifier si la variabilité de β et des longueurs permet un meilleur transfert.

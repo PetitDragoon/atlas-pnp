@@ -1,0 +1,13 @@
+B ; |S|=2 ; nu=1 ; beta=1 ; floor(log2)=1 ; n=1: max|D|=1 points=4 histo={0: 2, 1: 2} viol_irred=0 ; n=2: max|D|=1 points=16 histo={0: 12, 1: 4} viol_irred=0 ; n=3: max|D|=1 points=64 histo={0: 56, 1: 8} viol_irred=0
+   familles nu max : [['1']] (1 au total)
+C3 ; |S|=3 ; nu=1 ; beta=1 ; floor(log2)=1 ; n=1: max|D|=1 points=9 histo={0: 3, 1: 6} viol_irred=0 ; n=2: max|D|=1 points=81 histo={0: 53, 1: 28} viol_irred=0 ; n=3: max|D|=1 points=729 histo={0: 609, 1: 120} viol_irred=0
+   familles nu max : [['m'], ['1']] (2 au total)
+B2 ; |S|=4 ; nu=2 ; beta=2 ; floor(log2)=2 ; n=1: max|D|=2 points=16 histo={0: 4, 1: 10, 2: 2} viol_irred=0 ; n=2: max|D|=2 points=256 histo={0: 144, 1: 100, 2: 12} viol_irred=0 ; n=3: max|D|=2 points=4096 histo={0: 3136, 1: 904, 2: 56} viol_irred=0
+   familles nu max : [['10', '01']] (1 au total)
+Lambda ; |S|=4 ; nu=1 ; beta=2 ; floor(log2)=2 ; n=1: max|D|=1 points=16 histo={0: 8, 1: 8} viol_irred=0 ; n=2: max|D|=1 points=256 histo={0: 192, 1: 64} viol_irred=0 ; n=3: max|D|=1 points=4096 histo={0: 3584, 1: 512} viol_irred=0
+   familles nu max : [['1'], ['1+e']] (2 au total)
+Pi3 ; |S|=5 ; nu=2 ; beta=2 ; floor(log2)=2 ; n=1: max|D|=2 points=25 histo={0: 11, 1: 8, 2: 6} viol_irred=0 ; n=2: max|D|=2 points=625 histo={0: 489, 1: 64, 2: 72} viol_irred=0 ; n=3: max|D|=2 points=15625 histo={0: 14465, 1: 512, 2: 648} viol_irred=0
+   familles nu max : [['{0}', '{1}'], ['{0}', '{2}'], ['{1}', '{2}']] (3 au total)
+P(Z3) ; |S|=8 ; nu=2 ; beta=3 ; floor(log2)=3 ; n=1: max|D|=2 points=64 histo={0: 26, 1: 26, 2: 12} viol_irred=0 ; n=2: max|D|=2 points=4096 histo={0: 3612, 1: 340, 2: 144} viol_irred=0 ; n=3: max|D|=2 points=262144 histo={0: 256808, 1: 4040, 2: 1296} viol_irred=0
+   familles nu max : [['{0}', '{1}'], ['{0}', '{2}'], ['{0}', '{1,2}'], ['{1}', '{2}'], ['{1}', '{0,2}'], ['{0,1}', '{2}']] (6 au total)
+durée 1.2 s

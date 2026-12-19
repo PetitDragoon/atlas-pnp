@@ -1,0 +1,2 @@
+P(Z4) n=2 points=65536 histogramme: |D|=0:62668 |D|=1:1540 |D|=2:1328 ; premier point |D|=2 (masques Z10,Z11,...): 2 1 1 0
+P(Z4) n=3 points=16777216 histogramme: |D|=0:16720936 |D|=1:34680 |D|=2:21600 ; premier point |D|=2 (masques Z10,Z11,...): 2 1 1 0 1 0

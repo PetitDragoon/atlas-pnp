@@ -1,0 +1,10 @@
+{
+  "pertinence": "Reprendre le témoin et le défaut unique de la fiche 43 depuis les clauses et le bord fournis.",
+  "nouveaute": "Passer du constat à quatre ports à la reconnaissance du support complet ou amputé d’un mot, avec localisation et contrôle des intrus.",
+  "faisabilite": "Réutiliser les ROBDD du dépôt et l’oracle exhaustif sur de petites instances avant de mesurer une série croissante.",
+  "verifiabilite": "Contrôler les deux branches, l’original à 19 clauses, les omissions dans chaque branche et des relations hors famille.",
+  "progres_attendu": "Établir les garanties d’identification et de certification, séparer la correction mathématique et le coût mesuré de la projection.",
+  "temoin_de_progres": "Un programme rejouable et un relevé comparatif, confrontés à une preuve et à une critique indépendante.",
+  "plafond_appels": 9,
+  "niveau_vise": 3
+}

@@ -1,0 +1,11 @@
+{
+  "pertinence": "Tester si la largeur peut toujours être réduite par le choix de l’arbre ou par la suppression des zéros dans le modèle exact proposé en CYC-0002.",
+  "nouveaute": "La largeur de la clique est classique. La contribution locale visée est un témoin commun aux deux directions, avec support des tables et contournement exact chiffrés.",
+  "faisabilite": "Le graphe a une largeur connue et sa symétrie rend accessible un comptage indépendant. Une preuve en langage mathématique convient à ce premier bilan.",
+  "verifiabilite": "Contrôler toutes les bipartitions et tous les arbres par récurrence exhaustive aux petites tailles, puis comparer le compte à une énumération des affectations.",
+  "progres_attendu": "Décider le lemme de largeur et de support, ou isoler une coupure et une clé qui le réfutent.",
+  "temoin_de_progres": "Démonstration relue, témoin exécutable et distinction entre coût de matérialisation et temps de décision.",
+  "plafond_appels": 10,
+  "niveau_vise": 3,
+  "motif_plafond": "Trois explorations, une critique, une lecture de formalisation et un audit. Quatre places de réserve pour un échec technique ou un réexamen. La direction assure la confrontation et la rédaction."
+}

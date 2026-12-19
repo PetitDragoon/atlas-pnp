@@ -1,0 +1,11 @@
+  B1 : 61050 comparaisons, aucune violation
+  B2 : 24420 comparaisons, aucune violation
+  B3 : 80137 comparaisons, aucune violation
+  B4 : 150514 comparaisons, aucune violation
+  B5 : 61050 comparaisons, aucune violation
+  B6 : 53900 comparaisons, aucune violation
+B7. Théorème 12 (iv) : rapports ln(D/c)/x aux bornes, r = 2
+  Q=400, R=60, x=9.00 : ln(1/rho)/x = 1.2544 (limite 1), borne basse asymptotique r^2/(2(r^2-1)) = 0.6667
+  Q=800, R=150, x=28.12 : ln(1/rho)/x = 1.1040 (limite 1), borne basse asymptotique r^2/(2(r^2-1)) = 0.6667
+  Q=1600, R=300, x=56.25 : ln(1/rho)/x = 1.0610 (limite 1), borne basse asymptotique r^2/(2(r^2-1)) = 0.6667
+FIN : tous les contrôles de l'auditeur (bornes) passent

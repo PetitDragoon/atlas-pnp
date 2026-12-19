@@ -1,0 +1,11 @@
+# Confrontation · CYC-0006
+
+Les trois contextes indépendants ont reçu une formulation mathématique de la question. A avait aussi l’énoncé bibliographique public sur l’approximation de largeur, B une carte des coûts à distinguer et C la question seule. Les trois premières tentatives du lanceur en ligne n’ont rendu aucun rapport. Les trois textes reçus viennent de sous-agents natifs isolés, sans lecture du projet ou appel à un service externe. Le registre garde les échecs du lanceur et les dépôts distincts. Les auteurs appartiennent à la même famille de modèles.
+
+| Équipe | Mécanisme proposé | Conclusion de la confrontation |
+|---|---|---|
+| A | Choisir la petite frontière locale, exploiter les clauses positives et les poids admissibles. | Sur une CNF positive, fixer à vrai les variables privées laisse seulement les clauses entièrement visibles. La reconnaissance du compteur et les supports avec auxiliaires seraient encore à établir pour ce choix glouton. |
+| B | Regrouper les quatre clauses de parité et exploiter des équations affines. Chercher une grande frontière sur des graphes expanseurs cubiques. | L’élimination de Gauss permet une représentation exacte pour ces blocs. Une grande frontière peut accepter beaucoup de clés qui se décrivent par peu d’équations. Le témoin expérimental retenu utilise des variables privées par paire et donne une preuve directe sur tous les arbres. |
+| C | Conditionner les variables très fréquentes et compiler des sous-formules de petite largeur en circuits décomposables. | Ce choix demande de justifier les constantes d’occurrence et la reconnaissance de la réalisation précise du multiplexeur. Le cas avec une variable privée positive par arête permet de distinguer refus de compilation et difficulté de SAT. |
+
+Les trois approches partagent l’obligation de compter la recherche du plan. Les mécanismes de compression par monotonie, par algèbre linéaire et par conditionnement sont distincts. Pour éprouver une proposition commune, la direction retient la règle déjà figée avant les mesures. Elle utilise la résolution binaire et une recherche de décomposition directement sur les clauses, avec un certificat de largeur et une solution exacte définie hors promesse. La confrontation motive l’intérêt des représentations affines après l’épreuve signée.

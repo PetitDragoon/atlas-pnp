@@ -1,0 +1,3 @@
+# Antécédents
+C-411 (CYC-0061, preuve §§2–3) donne la conséquence d’un minorant sur la marge par restriction à une face ; son implication va de la borne distributionnelle à la difficulté du séparateur court. Le théorème 1.4, la définition 2.4 et la preuve §4.1 d’Oliveira, Pich et Santhanam concernent des seuils de pire cas et un c universel. Ils ne minorent pas l’erreur du lecteur entre η et U. https://theoryofcomputing.org/articles/v017a011/v017a011.pdf#page=6
+Chen et al., définition 62 et proposition 63, et C-412 (CYC-0061, §§4) permettent la mise à l’épreuve par oracle extérieur. Un oracle d’appartenance au support sur L coordonnées donne un avantage ≥1−2^p|E_m|/2^L si L≤r. Le cas L voisin de K teste la marge stricte. https://doi.org/10.4230/LIPIcs.ITCS.2020.70

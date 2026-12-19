@@ -1,0 +1,19 @@
+n=4 j=3 S=20000 : toutes ess. 0.0186 | existe iness. 0.9814 | constante 0.0564 | x_n iness. 0.4603 | existe entrée hors cône 0.9814 | x_n hors cône 0.4112 (n^2/j = 5.3333) | cône moyen 1.8
+n=4 j=4 S=20000 : toutes ess. 0.0457 | existe iness. 0.9543 | constante 0.0739 | x_n iness. 0.4560 | existe entrée hors cône 0.9491 | x_n hors cône 0.3770 (n^2/j = 4.0000) | cône moyen 2.1
+n=4 j=5 S=20000 : toutes ess. 0.0693 | existe iness. 0.9307 | constante 0.0872 | x_n iness. 0.4409 | existe entrée hors cône 0.9167 | x_n hors cône 0.3478 (n^2/j = 3.2000) | cône moyen 2.4
+n=4 j=6 S=20000 : toutes ess. 0.0845 | existe iness. 0.9155 | constante 0.1003 | x_n iness. 0.4436 | existe entrée hors cône 0.8855 | x_n hors cône 0.3305 (n^2/j = 2.6667) | cône moyen 2.8
+n=4 j=7 S=20000 : toutes ess. 0.1020 | existe iness. 0.8980 | constante 0.1081 | x_n iness. 0.4311 | existe entrée hors cône 0.8558 | x_n hors cône 0.3023 (n^2/j = 2.2857) | cône moyen 3.1
+n=4 j=64 S=20000 : toutes ess. 0.3230 | existe iness. 0.6770 | constante 0.2239 | x_n iness. 0.3952 | existe entrée hors cône 0.2675 | x_n hors cône 0.0714 (n^2/j = 0.2500) | cône moyen 13.2
+n=5 j=4 S=20000 : toutes ess. 0.0018 | existe iness. 0.9982 | constante 0.0505 | x_n iness. 0.5361 | existe entrée hors cône 0.9982 | x_n hors cône 0.4934 (n^2/j = 6.2500) | cône moyen 1.9
+n=5 j=5 S=20000 : toutes ess. 0.0057 | existe iness. 0.9943 | constante 0.0624 | x_n iness. 0.5249 | existe entrée hors cône 0.9937 | x_n hors cône 0.4677 (n^2/j = 5.0000) | cône moyen 2.2
+n=5 j=6 S=20000 : toutes ess. 0.0107 | existe iness. 0.9893 | constante 0.0730 | x_n iness. 0.5133 | existe entrée hors cône 0.9872 | x_n hors cône 0.4434 (n^2/j = 4.1667) | cône moyen 2.5
+n=5 j=64 S=20000 : toutes ess. 0.2219 | existe iness. 0.7781 | constante 0.1713 | x_n iness. 0.3902 | existe entrée hors cône 0.4985 | x_n hors cône 0.1273 (n^2/j = 0.3906) | cône moyen 12.4
+n=8 j=64 S=4000 : toutes ess. 0.0318 | existe iness. 0.9683 | constante 0.1045 | x_n iness. 0.4557 | existe entrée hors cône 0.9235 | x_n hors cône 0.2978 (n^2/j = 1.0000) | cône moyen 10.5
+n=8 j=256 S=4000 : toutes ess. 0.1640 | existe iness. 0.8360 | constante 0.1255 | x_n iness. 0.3412 | existe entrée hors cône 0.5895 | x_n hors cône 0.1195 (n^2/j = 0.2500) | cône moyen 26.1
+n=8 j=1024 S=4000 : toutes ess. 0.3593 | existe iness. 0.6407 | constante 0.1425 | x_n iness. 0.2592 | existe entrée hors cône 0.2402 | x_n hors cône 0.0350 (n^2/j = 0.0625) | cône moyen 57.9
+n=8 j=4096 S=4000 : toutes ess. 0.5198 | existe iness. 0.4802 | constante 0.1537 | x_n iness. 0.2210 | existe entrée hors cône 0.0700 | x_n hors cône 0.0097 (n^2/j = 0.0156) | cône moyen 125.9
+n=10 j=256 S=2000 : toutes ess. 0.0865 | existe iness. 0.9135 | constante 0.1055 | x_n iness. 0.3605 | existe entrée hors cône 0.7955 | x_n hors cône 0.1685 (n^2/j = 0.3906) | cône moyen 25.0
+n=10 j=1024 S=2000 : toutes ess. 0.2750 | existe iness. 0.7250 | constante 0.1090 | x_n iness. 0.2580 | existe entrée hors cône 0.4030 | x_n hors cône 0.0570 (n^2/j = 0.0977) | cône moyen 57.3
+n=10 j=4096 S=2000 : toutes ess. 0.4740 | existe iness. 0.5260 | constante 0.1170 | x_n iness. 0.1905 | existe entrée hors cône 0.1465 | x_n hors cône 0.0140 (n^2/j = 0.0244) | cône moyen 123.8
+n=10 j=16384 S=2000 : toutes ess. 0.6335 | existe iness. 0.3665 | constante 0.1215 | x_n iness. 0.1605 | existe entrée hors cône 0.0495 | x_n hors cône 0.0060 (n^2/j = 0.0061) | cône moyen 257.3
+python3 -B mc_nd_run.py  58.23s user 0.20s system 99% cpu 58.712 total

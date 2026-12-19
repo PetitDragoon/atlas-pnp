@@ -1,0 +1,21 @@
+{
+  "enonce": "Pour chaque D fixé et tout v assez grand, tout circuit de taille ≤b^D et t≤⌈log₂ b⌉ NON pour la demi-clique ou le contrôle entier en P impose p≥2^{T*}, T*=⌊2 log₂ v−16 log₂⌈log₂ v⌉⌋−6. Le contrôle impose même p≥2^d, d maximal tel que (2^{d+1}−1)u²≤b.",
+  "domaine": "b=v(v−1)/2, k=⌈v/2⌉. Majorités récursives de couplages avec u minimal positif tel que u²≥⌈log₂ b⌉⁵. Conclusion conditionnelle pour H. Aucune exclusion à déficit fixé.",
+  "cycle": "CYC-0100",
+  "hypothese": "HYP-0077",
+  "qualification": {
+    "statut": "candidat",
+    "auteur": "Astra2",
+    "justification": "Compression avec C-513@1 et contrôle des couplages par la variante entière de la réponse auditée.",
+    "pieces": [
+      "depot:CYC-0100/demonstration",
+      "laboratoire/05_PROOFS/CRITICISM/CYC-0100-reponse.md",
+      "depot:CYC-0100/critique",
+      "depot:CYC-0100/audit",
+      "depot:CYC-0100/experience",
+      "laboratoire/07_EXPERIMENTS/CYC-0100/verifier.py",
+      "laboratoire/07_EXPERIMENTS/CYC-0100/contre_epreuve.py",
+      "depot:CYC-0100/litterature"
+    ]
+  }
+}

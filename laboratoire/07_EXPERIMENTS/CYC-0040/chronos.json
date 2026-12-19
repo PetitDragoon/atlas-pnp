@@ -1,0 +1,690 @@
+{
+  "horloge": "process_time_ns",
+  "repetitions": 4,
+  "ordre": "phases alternées, références et contrôles hors chronométrage",
+  "mesures": [
+    {
+      "famille": "chemin",
+      "m": 3,
+      "s": 0,
+      "sha256_dimacs": "84950c4311fb8b0ea2f01ae1262b87f85447c228b682cfb0833d804772765f7a",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          77000,
+          61000,
+          61000,
+          60000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          11000,
+          7000,
+          13000,
+          7000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 61000.0,
+        "projection_bloc_deja_localise_ns": 9000.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 3,
+      "s": 1,
+      "sha256_dimacs": "3831420cc83e588161e4fbaadca8ededa2855b0aa951733e81baa74530209da3",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          68000,
+          74000,
+          66000,
+          67000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          17000,
+          15000,
+          23000,
+          15000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 67500.0,
+        "projection_bloc_deja_localise_ns": 16000.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 3,
+      "s": 2,
+      "sha256_dimacs": "06c2fd792dd910f8279024cfead9c85c5f2c8cf22a7da0add022c2ea379f945e",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          65000,
+          65000,
+          64000,
+          136000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          33000,
+          28000,
+          34000,
+          28000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 65000.0,
+        "projection_bloc_deja_localise_ns": 30500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 3,
+      "s": 3,
+      "sha256_dimacs": "43ca46eaae8708be39bf46b48efb06496c44d87954ef71818d92340730abe351",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          82000,
+          73000,
+          68000,
+          70000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          67000,
+          57000,
+          61000,
+          54000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 71500.0,
+        "projection_bloc_deja_localise_ns": 59000.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 8,
+      "s": 0,
+      "sha256_dimacs": "06cd4c7ea1cef54c8b3e4d21eb3b1d127f80aeb3e5fe8e15ff8af3ba28e24fbd",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          104000,
+          102000,
+          143000,
+          196000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          11000,
+          7000,
+          23000,
+          10000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 123500.0,
+        "projection_bloc_deja_localise_ns": 10500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 8,
+      "s": 1,
+      "sha256_dimacs": "71ee2b03d9f89d311f8254d1735ab63efb280e9570cc0a84a13485a271b0fbee",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          119000,
+          113000,
+          109000,
+          122000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          20000,
+          17000,
+          21000,
+          15000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 116000.0,
+        "projection_bloc_deja_localise_ns": 18500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 8,
+      "s": 2,
+      "sha256_dimacs": "abe45ef65584e600b09116f09f968b6f9bb1abe6a9008f2f7917772311a836f0",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          146000,
+          130000,
+          118000,
+          134000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          45000,
+          32000,
+          40000,
+          33000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 132000.0,
+        "projection_bloc_deja_localise_ns": 36500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 8,
+      "s": 4,
+      "sha256_dimacs": "c2f99e716abe2d6e184cce703be27d53d461bb3918e43d737b08c37d3d987816",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          119000,
+          135000,
+          110000,
+          119000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          120000,
+          113000,
+          105000,
+          100000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 119000.0,
+        "projection_bloc_deja_localise_ns": 109000.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 8,
+      "s": 8,
+      "sha256_dimacs": "b5ccc75a184ddb5d7d55584c4b9d9431980b3ced2ab071a84c1b05f5ea02de7c",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          126000,
+          127000,
+          120000,
+          136000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          535000,
+          553000,
+          554000,
+          665000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 126500.0,
+        "projection_bloc_deja_localise_ns": 553500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 16,
+      "s": 0,
+      "sha256_dimacs": "11c74a06959e8fc927c5f0fe5d78958423797acd14e8d92752577cb8c922cf8c",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          192000,
+          184000,
+          191000,
+          236000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          10000,
+          10000,
+          12000,
+          7000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 191500.0,
+        "projection_bloc_deja_localise_ns": 10000.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 16,
+      "s": 1,
+      "sha256_dimacs": "05a8efcace0bab5e3bcf6fe4378240abb318b1281b0b70b7cf5f9d0ba26b145c",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          250000,
+          265000,
+          270000,
+          233000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          30000,
+          19000,
+          25000,
+          34000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 257500.0,
+        "projection_bloc_deja_localise_ns": 27500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 16,
+      "s": 2,
+      "sha256_dimacs": "99113900558961dcf833320bddf14793439c93391d93a5f5e2d97d23f645cc50",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          212000,
+          194000,
+          195000,
+          213000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          47000,
+          34000,
+          52000,
+          34000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 203500.0,
+        "projection_bloc_deja_localise_ns": 40500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 16,
+      "s": 8,
+      "sha256_dimacs": "4fcccda6a99ebef4a9b15636923c88da4c24c840f741109e4ee30a645d2308ef",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          217000,
+          227000,
+          209000,
+          218000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          574000,
+          582000,
+          609000,
+          571000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 217500.0,
+        "projection_bloc_deja_localise_ns": 578000.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 16,
+      "s": 16,
+      "sha256_dimacs": "d61a56b2f9ff879b134ef8db80b6ec8f5c1ef733acef30028a80f4145925c748",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          319000,
+          276000,
+          233000,
+          263000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          3984000,
+          3747000,
+          3972000,
+          3843000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 269500.0,
+        "projection_bloc_deja_localise_ns": 3907500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 32,
+      "s": 0,
+      "sha256_dimacs": "a329a6ff5f7db5444906513356c2c96ce3fefbaccb86dfb5b45d5b95cfc9a5af",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          320000,
+          306000,
+          311000,
+          303000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          14000,
+          8000,
+          12000,
+          8000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 308500.0,
+        "projection_bloc_deja_localise_ns": 10000.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 32,
+      "s": 1,
+      "sha256_dimacs": "0e3b0430552113feb29cc0ddb48110a7c216ac6343ce431ea2727ac6dafdf5c8",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          302000,
+          315000,
+          313000,
+          322000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          21000,
+          15000,
+          20000,
+          15000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 314000.0,
+        "projection_bloc_deja_localise_ns": 17500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 32,
+      "s": 2,
+      "sha256_dimacs": "97d0c0fc0dfa7638df7db7611a4dd6eda74ea1d62bc52e084c02c14212e627bf",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          341000,
+          323000,
+          330000,
+          437000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          43000,
+          33000,
+          40000,
+          30000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 335500.0,
+        "projection_bloc_deja_localise_ns": 36500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 32,
+      "s": 16,
+      "sha256_dimacs": "fdb160c1e98542ee473ac929a2d42159191d28b8a1af33619fb171baac0cac0c",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          360000,
+          397000,
+          394000,
+          382000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          3832000,
+          3646000,
+          3679000,
+          3649000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 388000.0,
+        "projection_bloc_deja_localise_ns": 3664000.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 32,
+      "s": 32,
+      "sha256_dimacs": "12ab26ce743c7e765ac430220dd03f95f00a53d9032f4071a73a2f97fec0aa83",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          456000,
+          561000,
+          422000,
+          606000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          28625000,
+          29679000,
+          28690000,
+          28587000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 508500.0,
+        "projection_bloc_deja_localise_ns": 28657500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 64,
+      "s": 0,
+      "sha256_dimacs": "3abf9b0ba372bde0320d55345788675ff3ed563ed0576b9ddd93f41f53777686",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          609000,
+          555000,
+          576000,
+          562000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          16000,
+          16000,
+          14000,
+          7000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 569000.0,
+        "projection_bloc_deja_localise_ns": 15000.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 64,
+      "s": 1,
+      "sha256_dimacs": "2006997209be424fc1c4bbeb67deef5c8ebc84880d9cb8ed715196d5a1266ef5",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          575000,
+          573000,
+          569000,
+          575000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          23000,
+          14000,
+          25000,
+          15000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 574000.0,
+        "projection_bloc_deja_localise_ns": 19000.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 64,
+      "s": 2,
+      "sha256_dimacs": "a525a2324091584394bf295876d8c086148086e3af970af33bc7928e3943c79e",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          593000,
+          610000,
+          594000,
+          591000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          45000,
+          32000,
+          40000,
+          33000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 593500.0,
+        "projection_bloc_deja_localise_ns": 36500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 64,
+      "s": 32,
+      "sha256_dimacs": "ee24c2845e27ecdb262382254aab75b7a182a1dc7ed9932b4a1fb368afdc52b7",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          949000,
+          741000,
+          679000,
+          823000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          28179000,
+          28762000,
+          28621000,
+          30069000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 782000.0,
+        "projection_bloc_deja_localise_ns": 28691500.0
+      }
+    },
+    {
+      "famille": "chemin",
+      "m": 64,
+      "s": 64,
+      "sha256_dimacs": "6f8cdcf27bbad07a906b1481ed8773d3219a5b0a5270bfaa6ed47b2c96f3ae23",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          806000,
+          908000,
+          759000,
+          968000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          224327000,
+          224420000,
+          224118000,
+          227171000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 857000.0,
+        "projection_bloc_deja_localise_ns": 224373500.0
+      }
+    },
+    {
+      "famille": "anneau",
+      "n": 12,
+      "k": 289,
+      "sites": [],
+      "sha256_dimacs": "2df0c4a62ac78aca22881d5be022cf8632b3dbee62aac890fa9328a045de1a14",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          1822000,
+          2163000,
+          1867000,
+          1924000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          71367000,
+          70710000,
+          72919000,
+          71920000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 1895500.0,
+        "projection_bloc_deja_localise_ns": 71643500.0
+      }
+    },
+    {
+      "famille": "anneau",
+      "n": 12,
+      "k": 289,
+      "sites": [
+        1
+      ],
+      "sha256_dimacs": "8ead4732776f2a49875b980f564f50d3e29d0aa7facddaaf5f8c60d98fed6620",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          1867000,
+          2009000,
+          1921000,
+          2221000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          72491000,
+          72308000,
+          73270000,
+          72507000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 1965000.0,
+        "projection_bloc_deja_localise_ns": 72499000.0
+      }
+    },
+    {
+      "famille": "anneau",
+      "n": 12,
+      "k": 289,
+      "sites": [
+        2
+      ],
+      "sha256_dimacs": "3ea1c4f0d35988a6adaafb876882253c3e25452a8e86dfafdac66ffcc8b16ce5",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          2123000,
+          2048000,
+          1934000,
+          1887000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          74761000,
+          71677000,
+          72083000,
+          72217000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 1991000.0,
+        "projection_bloc_deja_localise_ns": 72150000.0
+      }
+    },
+    {
+      "famille": "anneau",
+      "n": 12,
+      "k": 289,
+      "sites": [
+        1,
+        2
+      ],
+      "sha256_dimacs": "0c421cc0538a8da7e8b8f3fd7737d8d19ea466d779e1fc39ea1deedd1e0c3553",
+      "passages": {
+        "decouverte_depuis_dimacs_ns": [
+          2050000,
+          2055000,
+          2093000,
+          2108000
+        ],
+        "projection_bloc_deja_localise_ns": [
+          73501000,
+          73754000,
+          74033000,
+          73209000
+        ]
+      },
+      "medianes": {
+        "decouverte_depuis_dimacs_ns": 2074000.0,
+        "projection_bloc_deja_localise_ns": 73627500.0
+      }
+    }
+  ]
+}

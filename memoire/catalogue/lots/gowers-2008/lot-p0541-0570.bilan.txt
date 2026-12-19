@@ -1,0 +1,2 @@
+212 lignes ; énoncés numérotés couverts 0/0
+ligne 182 ([dimension des symétries conformes locales]) : code MSC 53A30 inexistant, remplacé par ?

@@ -1,0 +1,4 @@
+colonnes 1374520, multiplicateurs 201208
+temoin PHP : 79040 valeurs non nulles
+PHP n=7 m=8 p=3 e=5 colonnes=1374520 rang=1021084 r1^e_dans_ideal=NON temps=1546.1s
+./php16 7 8 3 5 temoins/php_n7_m8_p3_e5.txt  1425.43s user 123.45s system 94% cpu 27:13.82 total

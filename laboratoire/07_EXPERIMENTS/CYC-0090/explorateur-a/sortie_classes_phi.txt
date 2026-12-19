@@ -1,0 +1,12 @@
+k = 2 : 6 valeurs de alpha, 3 non élémentaires, 2 classes de Clifford
+   classe : valeurs obtenues ['1-1i', '1+1i'] ; contient 2 : False ; contient 1+i : True
+   classe : valeurs obtenues ['2'] ; contient 2 : True ; contient 1+i : False
+k = 3 : 12 valeurs de alpha, 9 non élémentaires, 8 classes de Clifford
+   classe : valeurs obtenues ['6/5+2/5i'] ; contient 2 : False ; contient 1+i : False
+   classe : valeurs obtenues ['1-1i', '1+1i'] ; contient 2 : False ; contient 1+i : True
+   classe : valeurs obtenues ['4/5-2/5i'] ; contient 2 : False ; contient 1+i : False
+   classe : valeurs obtenues ['2'] ; contient 2 : True ; contient 1+i : False
+   classe : valeurs obtenues ['4/3'] ; contient 2 : False ; contient 1+i : False
+   classe : valeurs obtenues ['4/5+2/5i'] ; contient 2 : False ; contient 1+i : False
+   classe : valeurs obtenues ['2/3'] ; contient 2 : False ; contient 1+i : False
+   classe : valeurs obtenues ['6/5-2/5i'] ; contient 2 : False ; contient 1+i : False

@@ -1,0 +1,15 @@
+{
+  "sous_ensembles_des_huit_ternaires": 256,
+  "formules_aleatoires": 250,
+  "familles_de_motifs": 7,
+  "mots_sur_les_quotas": 256,
+  "clauses_de_la_clique": 4950,
+  "sites_de_glace": 16,
+  "observations_de_glace": 32,
+  "montages_a_deux_lampes": 2,
+  "sites_de_la_grande_glace": 3456,
+  "clauses_de_la_grande_glace": 27648,
+  "clauses_du_montage_de_100_lampes": 29702,
+  "cycle_hors_budget": 10,
+  "branches_du_cycle_en_mode_exact": 148
+}

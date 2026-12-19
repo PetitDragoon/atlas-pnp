@@ -1,0 +1,242 @@
+{
+ "source": "Fleming 2019",
+ "fichier": "bibliotheque/03-complexite-des-preuves/Fleming-Kothari-Pitassi - Semialgebraic Proofs, ECCC TR19-106 revision 5.pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "remarque": "Le champ « fichier » de l'échantillon désigne « Fleming-Kothari-Pitassi - Semialgebraic Proofs and Efficient Algorithm Design (2019).pdf » (163 pages, version antérieure), alors que les numéros de page du catalogue et le texte extrait (168 pages) correspondent à la révision 5 de l'ECCC. Dans le fichier déclaré, les pages 165 et 166 n'existent pas et la page 15 porte un autre texte. L'audit a donc été fait sur la révision 5, où chaque ligne se trouve bien à la page indiquée ; rapportées au fichier déclaré, les 20 lignes seraient en écart de page.",
+ "lignes": [
+  {
+   "Outil": "Claim 3.5",
+   "Page": "165",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": true,
+   "motif": "p. 165 rappelle le fait (« Claim 3.5 ») dans une preuve ; l'énoncé de la Claim 3.5 elle-même est à la p. 52 de la révision 5. Contenu fidèle."
+  },
+  {
+   "Outil": "Sum-of-Squares (SoS)",
+   "Page": "15",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 15 : q_i sommes de carrés avec Σ p_i q_i = −1, système contenant x_i² ≥ x_i, x_i ≥ x_i² et 1 ≥ 0."
+  },
+  {
+   "Outil": "[length of a Resolution refutation]",
+   "Page": "9",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 9 : longueur = nombre de clauses, chaque clause de longueur O(n), donc polynomialement liée au codage binaire."
+  },
+  {
+   "Outil": "[positivité du produit d’un vecteur par sa transposée]",
+   "Page": "166",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 166 : v^T α̃α̃^T v = (v^T α̃)² ≥ 0, donc M(α̃) semi-définie positive."
+  },
+  {
+   "Outil": "LP and SDP hierarchies",
+   "Page": "23",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 23 : niveaux emboîtés jusqu'à l'enveloppe entière ; hiérarchies distinguées par les contraintes et le type de programme convexe."
+  },
+  {
+   "Outil": "Definition 3.2 (Positive Semidefinite Matrix)",
+   "Page": "50",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition 3.2 p. 50 : u^T A u ≥ 0 pour tout u ; positive définie si l'inégalité est stricte (« non nuls » explicite ce qu'impose la stricte positivité)."
+  },
+  {
+   "Outil": "[écart d’intégralité pour le stable maximum]",
+   "Page": "44",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 44 (Tulsiani) : écart n/2^Θ(√(log n log log n)) après 2^Θ(√(log n log log n)) niveaux, pour SA et SoS. « Logarithme itéré » désigne d'ordinaire log*, pas log log ; terme trompeur pour la quantité de la page."
+  },
+  {
+   "Outil": "[borne sous-exponentielle pour l’automatisation de la résolution]",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 12 : Atserias-Müller, la résolution n'est pas même automatisable en temps sous-exponentiel sauf si P = NP."
+  },
+  {
+   "Outil": "[inégalité d’occupation d’un trou]",
+   "Page": "92",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Preuve de la Claim 3.60 p. 92 : somme sur i≠j de (1−x_ik−x_jk)x_ik² plus (1−Σx_ik)², multilinéarisée, donne 1−Σx_ik ≥ 0 (signe + confirmé dans le texte extrait, effacé au rendu)."
+  },
+  {
+   "Outil": "[réduction à un bloc semi-défini positif]",
+   "Page": "58",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Preuve LDL p. 58 et haut de p. 59 (voisine) : B = C − vv^T/b, u^T B u = x^T A x ≥ 0. Le renvoi « page PDF 59 » est exact (révision 5) ; b ≠ 0 explicite la division faite par la page."
+  },
+  {
+   "Outil": "[dualité entre dérivations et relaxations convexes]",
+   "Page": "16",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": true,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Annonce de plan en introduction (p. 16, « nous verrons ») : dualité entre dérivations SA et points des polytopes LP, et entre dérivations SoS et cône semi-défini."
+  },
+  {
+   "Outil": "[passage de l’expansion à l’expansion de frontière]",
+   "Page": "144",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 144 : graphe 3-régulier (t,β)-expanseur ⇒ (t,2β−3) expanseur de frontière ; 2(1,7)−3 = 0,4."
+  },
+  {
+   "Outil": "Hilbert’s Nullstellensatz",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 12-13 (voisine) : système insatisfiable ssi l'idéal contient 1, soit Σ p_i q_i = 1 ; ajout de x_i² − x_i dans le cadre booléen. Renvoi « page 13 » exact."
+  },
+  {
+   "Outil": "[algorithme sous-exponentiel pour les jeux uniques]",
+   "Page": "110",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 110-111 (voisine) puis p. 116 : algorithme sous-exponentiel d'Arora-Barak-Steurer, vu comme SoS de degré n^δ avec arrondi par corrélations globales, temps exp(n^o(1)). Renvois exacts (révision 5)."
+  },
+  {
+   "Outil": "Example 3.59",
+   "Page": "92",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Exemple 3.59 p. 92 : (3.23) x³y² → x²y², (3.24) → xy², (3.25) → xy ; leur somme ajoutée à x³y² donne xy."
+  },
+  {
+   "Outil": "sum-of-squares polynomial",
+   "Page": "69",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 69 : p = Σ q_i² avec q_i ∈ R[x], certificat de non-négativité."
+  },
+  {
+   "Outil": "Lemma 3.35",
+   "Page": "72",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Lemme 3.35 p. 72 : toute fonction non négative sur {0,1}^n est une somme de carrés de degré 2n, par le multilinéarisé de √p."
+  },
+  {
+   "Outil": "δ-accurate",
+   "Page": "118",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "p. 118 : min sur π, max sur r de (k/n)|C_r ∩ Ĉ_π(r)| ≥ 1−δ, partitions en k parts égales."
+  },
+  {
+   "Outil": "Algorithm 4.16 (Higher Dimensional Test for True Clusters)",
+   "Page": "125",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Algorithme 4.16 p. 125-126 (voisine) : μ(S) = (k/n)Σ x_i, accepte si |S| = n/k et (k/n)Σ⟨x_i−μ(S),v⟩^{2t} ≤ (16t)^t pour tout v unitaire. Renvoi « page 126 » exact."
+  },
+  {
+   "Outil": "Definition 4.6 (Constraint Satisfaction Problem)",
+   "Page": "116",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition 4.6 p. 116 : m prédicats Σ^n → {0,1} sur alphabet fini, maximiser le nombre de contraintes satisfaites."
+  }
+ ],
+ "compte": {
+  "juste": 19,
+  "imprécise": 1,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 1,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 1
+ }
+}

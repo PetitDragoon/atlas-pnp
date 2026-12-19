@@ -1,0 +1,7 @@
+== B. deux clauses ternaires partageant une variable de même signe : recherche par prolongement
+termes de F_2^5 examinés (supports A avec A n H0 = {0} ou H0) : 1065025 ; prolongements par fonction : {'dd': 65, '11': 65, 'vv': 65, 'v1': 65, '1v': 65} ; 14 s
+type K1 : combinaisons 65 x 65 x 65 ; écritures à 3 termes de f : 0
+type K2 : combinaisons 65 x 65 x 65 ; écritures à 3 termes de f : 0
+=> écritures à 3 termes de (a v b v c)(c v d v e) : 0 (sous les propositions 3.1 et 3.2)
+durée totale 14 s
+python3 -B c3_cas_exterieurs.py B  13.02s user 0.21s system 92% cpu 14.242 total

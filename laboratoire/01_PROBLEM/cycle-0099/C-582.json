@@ -1,0 +1,28 @@
+{
+  "enonce": "La majoration M+1 ≤ (S+1) 2^t binom(n,t) s’étend aux trois modèles si I varie par occurrence, ou si seules les oppositions entre les deux fils à une coupe ET choisie par trace comptent.",
+  "domaine": "Chacune des deux extensions est testée séparément sur G. Les choix portent sur les OUI minimaux. Le contexte extérieur est exclu des échanges entre fils.",
+  "cycle": "CYC-0099",
+  "qualification": {
+    "statut": "refute",
+    "auteur": "Astra3",
+    "justification": "Sur G, t=3 par lecture et t=0 à la coupe choisie permettraient chacun une taille monotone polynomiale.",
+    "reference": "CYC-0099, preuve, critique et réponse de l’auteur, contrôlées par l’audit interne.",
+    "pieces": [
+      "depot:CYC-0099/demonstration",
+      "depot:CYC-0099/critique",
+      "laboratoire/05_PROOFS/CRITICISM/CYC-0099-reponse.md",
+      "depot:CYC-0099/experience",
+      "depot:CYC-0099/formalisation",
+      "depot:CYC-0099/audit"
+    ],
+    "echec": {
+      "cause": "contre-exemple",
+      "temoin": "G sur toutes les parités ternaires. Élimination signée et contrôle local des préfixes à partir de cinq noms.",
+      "motif": "Les fixations locales ne sont pas simultanées. Les échanges entre frères ignorent le contexte partagé.",
+      "detecteur": "Explorations A, B et C puis démonstration et contradiction indépendantes.",
+      "portee": "Échec en taille sur G pour chacune des variantes. Sur F₃ le piège du OU partagé attaque uniquement la construction.",
+      "reexamen": "Démontrer une extraction de groupes compatibles à coût maîtrisé spécifique aux tables libres de F₃.",
+      "laisse": "Coloration sur toutes les lectures marquées dans l’union des parcours. Le contrôle des deux fils ne vaut pas contrôle du contexte."
+    }
+  }
+}

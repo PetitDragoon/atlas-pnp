@@ -1,0 +1,1 @@
+timeout 3000 python3 -B classe_decomp.py 2 2 > sortie_classe_2_2.txt 2>&1  622.80s user 78.65s system 243% cpu 4:48.03 total

@@ -1,0 +1,63 @@
+{
+  "periode": 4,
+  "lecture": {
+    "liaison": 0,
+    "bit_A_vers_B": 1
+  },
+  "plafond": 8,
+  "cycles_simples_caches": {
+    "6": 250,
+    "8": 653
+  },
+  "orientations_a_colonnes_uniformes": 28258703286185,
+  "orientations_par_poids": {
+    "1": 171202884643363,
+    "15": 93885452868941
+  },
+  "recoupements_avec_colonnes_uniformes": {
+    "1": 102675549375,
+    "15": 54854060625
+  },
+  "orientations_distinctes_de_l_union_relies_a_P": 293189511188489,
+  "etat_accessible_hors_union": {
+    "chemin_depuis_P": [
+      [
+        4,
+        71,
+        68,
+        135,
+        132,
+        199,
+        196,
+        7
+      ],
+      [
+        8,
+        75,
+        72,
+        139,
+        136,
+        203,
+        200,
+        11
+      ],
+      [
+        18,
+        16,
+        83,
+        81,
+        70,
+        71,
+        4,
+        5
+      ]
+    ],
+    "masques_verticaux": [
+      6,
+      20,
+      6,
+      6
+    ]
+  },
+  "connexite_de_toute_la_fibre": "ouverte"
+}

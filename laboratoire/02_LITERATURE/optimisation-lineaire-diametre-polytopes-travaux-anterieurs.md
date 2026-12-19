@@ -1,0 +1,61 @@
+# Programmation linéaire et diamètre des polytopes · Travaux antérieurs employés
+
+Liste établie d’après les bibliographies et les renvois dans les démonstrations des deux manuscrits M1 et M2 de la [famille 380](../../fiches/openai-math-380/README.md), à la révision `3344da59991ed94f9ba711217b29c1d760badfa6`. Les pages indiquées sont celles des PDF. [M1, p. 51–58](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf#page=51) · [M2, p. 57](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf#page=57)
+
+Les 46 travaux figurent chacun une fois, par ordre de premier emploi dans ce relevé. La troisième colonne indique la contribution précise de chaque source, y compris lorsqu’un argument est adapté ou redémontré.
+
+### Premier emploi dans M1 · Strongly polynomial linear programming
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| L. Blum, M. Shub et S. Smale, *On a theory of computation and complexity over the real numbers: NP-completeness, recursive functions and universal machines* | 1989 | M1, réf. 18, p. 1 et 13. Fixe le modèle séquentiel sur les réels dans lequel le programme compte les opérations et simule les calculs sur bits. | à verser |
+| J. Farkas, *Theorie der einfachen Ungleichungen* | 1902 | M1, réf. 53, p. 5 et 10. Garantit l’existence d’un témoin non négatif du côté primal ou du côté orthogonal. | à verser |
+| R. T. Rockafellar, *The elementary vectors of a subspace of Rⁿ* | 1969 | M1, réf. 124, p. 5 et 10. Caractérise les témoins élémentaires à support minimal des systèmes homogènes duaux. | à verser |
+| A. W. Tucker, *Dual systems of homogeneous linear relations* | 1956 | M1, réf. 138, p. 5 et 10. Caractérise les témoins élémentaires à support minimal des systèmes homogènes duaux. | à verser |
+| A. Frank et É. Tardos, *An application of simultaneous Diophantine approximation in combinatorial optimization* | 1987 | M1, réf. 57, p. 8 et 19. Fournit l’approximation simultanée qui préserve les signes des petites combinaisons entières lors de l’arrondi. | à verser |
+| A. K. Lenstra, H. W. Lenstra Jr. et L. Lovász, *Factoring polynomials with rational coefficients* | 1982 | M1, réf. 95, p. 8 et 20. Trouve un vecteur court du réseau associé aux approximations simultanées des logarithmes. | à verser |
+| X. Chen, Y. Li et M. Yannakakis, *Computing a fixed point of contraction maps in polynomial queries* | 2025 | M1, réf. 23, p. 9 et 24. Inspire le point d’équilibre qui choisit les prix interrogés.<br>M1, réf. 23, p. 39. Ramène la recherche d’un petit résidu d’une application non expansive au cas d’une contraction. | à verser |
+| A. Soleymani et G. Farina, *A quasipolynomial algorithm for ℓ∞ contractions* | 2026 | M1, réf. 131, p. 9 et 26. Amplifie récursivement une indication de signe en repondérant les réponses.<br>M1, réf. 131, p. 39. Ramène la recherche d’un petit résidu d’une application non expansive au cas d’une contraction. | à verser |
+| OpenAI, *Deterministic quasipolynomial-time mean-payoff games* | 2026 | M1, réf. 112, p. 9 et 26. Fournit les recherches récursives de jeux dont la procédure de prix adapte l’amplification.<br>M1, réf. 112, p. 47. Fournit les précédents de la troncature des valeurs dans les jeux à gain moyen. | [Famille 104](../../fiches/openai-math-104/README.md) |
+| OpenAI, *Randomized quasipolynomial-time mean-payoff games* | 2026 | M1, réf. 113, p. 9 et 26. Fournit les recherches récursives de jeux dont la procédure de prix adapte l’amplification.<br>M1, réf. 113, p. 47. Fournit les précédents de la troncature des valeurs dans les jeux à gain moyen. | [Famille 104](../../fiches/openai-math-104/README.md) |
+| OpenAI, *Turn-Based Stochastic Mean-Payoff Games in Deterministic Quasipolynomial Time* | 2026 | M1, réf. 114, p. 9 et 26. Fournit les recherches récursives de jeux dont la procédure de prix adapte l’amplification. | [Famille 104](../../fiches/openai-math-104/README.md) |
+| L. G. Khachiyan, *A polynomial algorithm in linear programming (Russian)* | 1979 | M1, réf. 88, p. 11. Décide la faisabilité des tests auxiliaires dont les coefficients rationnels ont une écriture courte. | à verser |
+| M. Grötschel, L. Lovász et A. Schrijver, *Geometric algorithms and combinatorial optimization* | 1988 | M1, réf. 71, p. 11. Décide la faisabilité des tests auxiliaires dont les coefficients rationnels ont une écriture courte.<br>M1, réf. 71, p. 13, 20 et 32. Borne les tailles binaires et transforme un oracle de séparation en optimisation exacte pour le choix des prix. | à verser |
+| A. J. Goldman et A. W. Tucker, *Theory of linear programming* | 1956 | M1, réf. 69, p. 12. Garantit que l’on peut choisir des solutions primale et duale strictement complémentaires. | à verser |
+| V. F. Lev et R. Yuster, *On the size of dissociated bases* | 2010 | M1, réf. 96, p. 18. Fournit la notion de dissociation dont la preuve introduit une version avec tolérance pour les logarithmes de mineurs. | à verser |
+| D. Dadush, Z. K. Koh, B. Natura et L. A. Végh, *An accelerated Newton–Dinkelbach method and its application to two variables per inequality systems* | 2023 | M1, réf. 36, p. 18. Donne l’antécédent de l’argument de comptage des combinaisons entières qui borne le nombre d’échelles. | à verser |
+| T. Radzik, *Fractional combinatorial optimization* | 1998 | M1, réf. 122, p. 18. Donne l’antécédent de l’argument de comptage des combinaisons entières qui borne le nombre d’échelles. | à verser |
+| N. Littlestone et M. K. Warmuth, *The weighted majority algorithm* | 1994 | M1, réf. 98, p. 24–26. Fournit les précédents de la pondération multiplicative des experts et de l’amplification de leurs réponses. | à verser |
+| Y. Freund et R. E. Schapire, *A decision-theoretic generalization of on-line learning and an application to boosting* | 1997 | M1, réf. 59, p. 24–26. Fournit les précédents de la pondération multiplicative des experts et de l’amplification de leurs réponses. | à verser |
+| S. Arora, E. Hazan et S. Kale, *The multiplicative weights update method: a meta-algorithm and applications* | 2012 | M1, réf. 7, p. 24–26. Fournit les précédents de la pondération multiplicative des experts et de l’amplification de leurs réponses. | à verser |
+| R. W. Cottle, *Note on a fundamental theorem in quadratic programming* | 1964 | M1, réf. 29, p. 33. Garantit l’existence d’une solution complémentaire quand les contraintes linéaires du problème monotone sont réalisables. | à verser |
+| M. Frank et P. Wolfe, *An algorithm for quadratic programming* | 1956 | M1, réf. 58, p. 33–34. Garantit qu’un objectif quadratique convexe borné inférieurement sur le polyèdre atteint son minimum. | à verser |
+| M. K. Kozlov, S. P. Tarasov et L. G. Khachiyan, *The polynomial solvability of convex quadratic programming* | 1980 | M1, réf. 92, p. 35. Résout le sous-problème quadratique convexe dont les coefficients rationnels ont une longueur polynomiale. | à verser |
+| S. Boyd et L. Vandenberghe, *Convex Optimization* | 2004 | M1, réf. 20, p. 35. Convertit la contrainte quadratique par perspective pour tester une coordonnée. | à verser |
+| O. L. Mangasarian, *A simple characterization of solution sets of convex programs* | 1988 | M1, réf. 101, p. 36. Décrit par des contraintes linéaires toutes les solutions à partir d’une solution complémentaire. | à verser |
+| R. W. Cottle et G. B. Dantzig, *Complementary pivot theory of mathematical programming* | 1968 | M1, réf. 30, p. 33 et 36. Formule les conditions d’optimalité quadratique comme problème de complémentarité linéaire. | à verser |
+| R. W. Cottle, J.-S. Pang et R. E. Stone, *The Linear Complementarity Problem* | 1992 | M1, réf. 31, p. 33 et 36. Formule les conditions d’optimalité quadratique comme problème de complémentarité linéaire. | à verser |
+| H. W. Kuhn, *Nonlinear programming. A historical view* | 1976 | M1, réf. 93, p. 36. Donne les conditions du premier ordre servant à la réduction de l’optimisation quadratique. | à verser |
+| H. W. Kuhn et A. W. Tucker, *Nonlinear programming* | 1951 | M1, réf. 94, p. 36. Donne les conditions du premier ordre servant à la réduction de l’optimisation quadratique. | à verser |
+| S. Banach, *Sur les opérations dans les ensembles abstraits et leur application aux équations intégrales* | 1922 | M1, réf. 10, p. 38. Garantit le point fixe unique d’une contraction dans l’application aux oracles de fonctions. | à verser |
+| K. Etessami et M. Yannakakis, *On the complexity of Nash equilibria and other fixed points* | 2010 | M1, réf. 52, p. 39–40. Fixe la précision à partir de laquelle la cellule du circuit affine par morceaux contient un point fixe exact. | à verser |
+| E. J. McShane, *Extension of range of functions* | 1934 | M1, réf. 103, p. 40. Étend les évaluations déjà contrôlées en une application non expansive dans la version de recherche totale. | à verser |
+| É. Tardos, *A strongly polynomial algorithm to solve combinatorial linear programs* | 1986 | M1, réf. 134, p. 40. Fournit le précédent de compression des données appliqué aux décalages réels des portes affines. | à verser |
+| H. Gimbert et W. Zielonka, *Blackwell-optimal strategies in priority mean-payoff games* | 2010 | M1, réf. 68, p. 44–45. Transporte des politiques optimales pour de petits paramètres d’actualisation aux jeux à priorités. | à verser |
+| L. S. Shapley, *Stochastic games* | 1953 | M1, réf. 126, p. 44. Écrit l’opérateur d’actualisation à actions simultanées à l’aide de la valeur du jeu matriciel local. | à verser |
+| D. Andersson et P. B. Miltersen, *The complexity of solving stochastic games on graphs* | 2009 | M1, réf. 6, p. 44. Fournit les précédents du test de stabilisation des politiques par les signes de déterminants. | à verser |
+| S. Gaubert, J. Grand-Clément et R. D. Katz, *Thresholds for sensitive optimality and Blackwell optimality in stochastic games* | 2025 | M1, réf. 63, p. 44. Fournit les précédents du test de stabilisation des politiques par les signes de déterminants. | à verser |
+| F. d’Epenoux, *A probabilistic production and inventory problem* | 1963 | M1, réf. 45, p. 45. Écrit la valeur du processus de décision actualisé comme solution d’un programme linéaire. | à verser |
+| M. Akian, S. Gaubert et A. Guterman, *Tropical polyhedra are equivalent to mean payoff games* | 2012 | M1, réf. 1, p. 50. Transforme la réalisabilité d’un système tropical en une question sur les valeurs d’un jeu. | à verser |
+| F. Ekbatani, B. Natura et L. A. Végh, *Circuit imbalance measures and linear programming* | 2022 | M1, réf. 50, p. 3. Exprime le déséquilibre d’un circuit par le rapport des coordonnées d’un vecteur à support minimal. | à verser |
+
+### Premier emploi dans M2 · Superpolynomial graph diameter of simple polytopes
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| Ryan O’Donnell, *Analysis of Boolean Functions* | 2014 | M2, réf. 9, p. 28. Développe la probabilité conditionnelle dans une base orthonormale pour borner les influences des coordonnées. | [Lecture sur les influences](../../fiches/2026-12-02-influence-bornee-suffit-pour-le-cas-16.md) |
+| I. S. Reed et G. Solomon, *Polynomial codes over certain finite fields* | 1960 | M2, réf. 11, p. 24. Étiquette les objets en évaluant des polynômes dont deux distincts coïncident en peu de positions. | à verser |
+| D. G. Larman, *Paths on polytopes* | 1970 | M2, réf. 6, p. 2. Impose une contrainte sur la dimension des exemples par sa borne supérieure sur le diamètre. | à verser |
+| V. Klee et D. W. Walkup, *The d-step conjecture for polyhedra of dimension d<6* | 1967 | M2, réf. 5, p. 53. Ajoute une dimension au-dessus d’une facette sans raccourcir la distance entre les deux sommets distingués. | à verser |
+| F. Santos, *A counterexample to the Hirsch conjecture* | 2012 | M2, réf. 12, p. 54. Identifie la section médiane du prismatoïde à la demi-somme des deux bases. | à verser |
+| G. M. Ziegler, *Lectures on Polytopes* | 1995 | M2, réf. 15, p. 2 et 55. Passe au polytope polaire puis projette au-delà d’une facette pour construire une triangulation. | à verser |

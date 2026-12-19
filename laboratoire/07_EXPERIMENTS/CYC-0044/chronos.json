@@ -1,0 +1,2454 @@
+{
+  "horloge": "perf_counter_ns (temps écoulé local)",
+  "python": "3.14.8",
+  "machine": "arm64",
+  "systeme": "Darwin",
+  "ordre": "Rotation directe, interfaces, compilée ; départ décalé à chaque répétition.",
+  "perimetre": "Lecture du DIMACS et préparation neuves par passage, puis toutes les décisions. Génération des mots et contrôle exact des verdicts hors mesure.",
+  "cache": "Fichiers locaux déjà lus ; aucun cache de plans ou de verdicts entre passages.",
+  "mesures": [
+    {
+      "cas": "chemin-40",
+      "r": null,
+      "d": null,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256_dimacs": "06c2fd792dd910f8279024cfead9c85c5f2c8cf22a7da0add022c2ea379f945e",
+      "scenarios": {
+        "oui": {
+          "mots": 1,
+          "sha256_verdicts": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 37000,
+                "decisions_ns": 25834,
+                "total_ns": 62834
+              },
+              {
+                "lecture_preparation_ns": 31334,
+                "decisions_ns": 25250,
+                "total_ns": 56584
+              },
+              {
+                "lecture_preparation_ns": 30917,
+                "decisions_ns": 24375,
+                "total_ns": 55292
+              },
+              {
+                "lecture_preparation_ns": 35500,
+                "decisions_ns": 23084,
+                "total_ns": 58584
+              },
+              {
+                "lecture_preparation_ns": 39875,
+                "decisions_ns": 34875,
+                "total_ns": 74750
+              },
+              {
+                "lecture_preparation_ns": 43625,
+                "decisions_ns": 31375,
+                "total_ns": 75000
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 147750,
+                "decisions_ns": 16125,
+                "total_ns": 163875
+              },
+              {
+                "lecture_preparation_ns": 140292,
+                "decisions_ns": 15125,
+                "total_ns": 155417
+              },
+              {
+                "lecture_preparation_ns": 132083,
+                "decisions_ns": 15417,
+                "total_ns": 147500
+              },
+              {
+                "lecture_preparation_ns": 128458,
+                "decisions_ns": 14709,
+                "total_ns": 143167
+              },
+              {
+                "lecture_preparation_ns": 163208,
+                "decisions_ns": 20084,
+                "total_ns": 183292
+              },
+              {
+                "lecture_preparation_ns": 141292,
+                "decisions_ns": 17750,
+                "total_ns": 159042
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 163541,
+                "decisions_ns": 3792,
+                "total_ns": 167333
+              },
+              {
+                "lecture_preparation_ns": 152833,
+                "decisions_ns": 3667,
+                "total_ns": 156500
+              },
+              {
+                "lecture_preparation_ns": 151375,
+                "decisions_ns": 3541,
+                "total_ns": 154916
+              },
+              {
+                "lecture_preparation_ns": 235542,
+                "decisions_ns": 5083,
+                "total_ns": 240625
+              },
+              {
+                "lecture_preparation_ns": 168791,
+                "decisions_ns": 4084,
+                "total_ns": 172875
+              },
+              {
+                "lecture_preparation_ns": 242625,
+                "decisions_ns": 5541,
+                "total_ns": 248166
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 36250.0,
+              "decisions_ns": 25542.0,
+              "total_ns": 60709.0,
+              "min_total_ns": 55292,
+              "max_total_ns": 75000
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 140792.0,
+              "decisions_ns": 15771.0,
+              "total_ns": 157229.5,
+              "min_total_ns": 143167,
+              "max_total_ns": 183292
+            },
+            "compile": {
+              "lecture_preparation_ns": 166166.0,
+              "decisions_ns": 3938.0,
+              "total_ns": 170104.0,
+              "min_total_ns": 154916,
+              "max_total_ns": 248166
+            }
+          }
+        },
+        "non": {
+          "mots": 1,
+          "sha256_verdicts": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 34416,
+                "decisions_ns": 27167,
+                "total_ns": 61583
+              },
+              {
+                "lecture_preparation_ns": 37333,
+                "decisions_ns": 25875,
+                "total_ns": 63208
+              },
+              {
+                "lecture_preparation_ns": 29917,
+                "decisions_ns": 29000,
+                "total_ns": 58917
+              },
+              {
+                "lecture_preparation_ns": 33708,
+                "decisions_ns": 22500,
+                "total_ns": 56208
+              },
+              {
+                "lecture_preparation_ns": 29625,
+                "decisions_ns": 23250,
+                "total_ns": 52875
+              },
+              {
+                "lecture_preparation_ns": 32625,
+                "decisions_ns": 22000,
+                "total_ns": 54625
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 132959,
+                "decisions_ns": 16083,
+                "total_ns": 149042
+              },
+              {
+                "lecture_preparation_ns": 140875,
+                "decisions_ns": 14875,
+                "total_ns": 155750
+              },
+              {
+                "lecture_preparation_ns": 123541,
+                "decisions_ns": 14834,
+                "total_ns": 138375
+              },
+              {
+                "lecture_preparation_ns": 139208,
+                "decisions_ns": 14625,
+                "total_ns": 153833
+              },
+              {
+                "lecture_preparation_ns": 125959,
+                "decisions_ns": 14583,
+                "total_ns": 140542
+              },
+              {
+                "lecture_preparation_ns": 134583,
+                "decisions_ns": 14250,
+                "total_ns": 148833
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 150750,
+                "decisions_ns": 3334,
+                "total_ns": 154084
+              },
+              {
+                "lecture_preparation_ns": 144083,
+                "decisions_ns": 3334,
+                "total_ns": 147417
+              },
+              {
+                "lecture_preparation_ns": 145625,
+                "decisions_ns": 3125,
+                "total_ns": 148750
+              },
+              {
+                "lecture_preparation_ns": 145083,
+                "decisions_ns": 3167,
+                "total_ns": 148250
+              },
+              {
+                "lecture_preparation_ns": 143542,
+                "decisions_ns": 3167,
+                "total_ns": 146709
+              },
+              {
+                "lecture_preparation_ns": 139042,
+                "decisions_ns": 3083,
+                "total_ns": 142125
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 33166.5,
+              "decisions_ns": 24562.5,
+              "total_ns": 57562.5,
+              "min_total_ns": 52875,
+              "max_total_ns": 63208
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 133771.0,
+              "decisions_ns": 14729.5,
+              "total_ns": 148937.5,
+              "min_total_ns": 138375,
+              "max_total_ns": 155750
+            },
+            "compile": {
+              "lecture_preparation_ns": 144583.0,
+              "decisions_ns": 3167.0,
+              "total_ns": 147833.5,
+              "min_total_ns": 142125,
+              "max_total_ns": 154084
+            }
+          }
+        },
+        "lot": {
+          "mots": 16,
+          "sha256_verdicts": "bebec873da3b4930c575af72c194207f6f2d43ce4e1729fc90de57af0e67a94f",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 29541,
+                "decisions_ns": 265417,
+                "total_ns": 294958
+              },
+              {
+                "lecture_preparation_ns": 29209,
+                "decisions_ns": 256000,
+                "total_ns": 285209
+              },
+              {
+                "lecture_preparation_ns": 29167,
+                "decisions_ns": 245333,
+                "total_ns": 274500
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 138667,
+                "decisions_ns": 155750,
+                "total_ns": 294417
+              },
+              {
+                "lecture_preparation_ns": 134292,
+                "decisions_ns": 142208,
+                "total_ns": 276500
+              },
+              {
+                "lecture_preparation_ns": 126750,
+                "decisions_ns": 145458,
+                "total_ns": 272208
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 147583,
+                "decisions_ns": 26250,
+                "total_ns": 173833
+              },
+              {
+                "lecture_preparation_ns": 144084,
+                "decisions_ns": 26208,
+                "total_ns": 170292
+              },
+              {
+                "lecture_preparation_ns": 143833,
+                "decisions_ns": 26000,
+                "total_ns": 169833
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 29209,
+              "decisions_ns": 256000,
+              "total_ns": 285209,
+              "min_total_ns": 274500,
+              "max_total_ns": 294958
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 134292,
+              "decisions_ns": 145458,
+              "total_ns": 276500,
+              "min_total_ns": 272208,
+              "max_total_ns": 294417
+            },
+            "compile": {
+              "lecture_preparation_ns": 144084,
+              "decisions_ns": 26208,
+              "total_ns": 170292,
+              "min_total_ns": 169833,
+              "max_total_ns": 173833
+            }
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d1",
+      "r": 3,
+      "d": 1,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256_dimacs": "c1a6c9aeaacd47a812bb940d3b03db97fcaa76c0c89b4cafe86b27920c25169f",
+      "scenarios": {
+        "oui": {
+          "mots": 1,
+          "sha256_verdicts": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 56417,
+                "decisions_ns": 30708,
+                "total_ns": 87125
+              },
+              {
+                "lecture_preparation_ns": 47041,
+                "decisions_ns": 38709,
+                "total_ns": 85750
+              },
+              {
+                "lecture_preparation_ns": 43042,
+                "decisions_ns": 35542,
+                "total_ns": 78584
+              },
+              {
+                "lecture_preparation_ns": 40708,
+                "decisions_ns": 31834,
+                "total_ns": 72542
+              },
+              {
+                "lecture_preparation_ns": 69667,
+                "decisions_ns": 45833,
+                "total_ns": 115500
+              },
+              {
+                "lecture_preparation_ns": 54375,
+                "decisions_ns": 38417,
+                "total_ns": 92792
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 279667,
+                "decisions_ns": 33666,
+                "total_ns": 313333
+              },
+              {
+                "lecture_preparation_ns": 245416,
+                "decisions_ns": 29834,
+                "total_ns": 275250
+              },
+              {
+                "lecture_preparation_ns": 193375,
+                "decisions_ns": 27250,
+                "total_ns": 220625
+              },
+              {
+                "lecture_preparation_ns": 191750,
+                "decisions_ns": 27750,
+                "total_ns": 219500
+              },
+              {
+                "lecture_preparation_ns": 189625,
+                "decisions_ns": 29042,
+                "total_ns": 218667
+              },
+              {
+                "lecture_preparation_ns": 224250,
+                "decisions_ns": 25833,
+                "total_ns": 250083
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 260750,
+                "decisions_ns": 3792,
+                "total_ns": 264542
+              },
+              {
+                "lecture_preparation_ns": 225416,
+                "decisions_ns": 4000,
+                "total_ns": 229416
+              },
+              {
+                "lecture_preparation_ns": 217834,
+                "decisions_ns": 3083,
+                "total_ns": 220917
+              },
+              {
+                "lecture_preparation_ns": 211375,
+                "decisions_ns": 3250,
+                "total_ns": 214625
+              },
+              {
+                "lecture_preparation_ns": 210375,
+                "decisions_ns": 3167,
+                "total_ns": 213542
+              },
+              {
+                "lecture_preparation_ns": 256125,
+                "decisions_ns": 4167,
+                "total_ns": 260292
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 50708.0,
+              "decisions_ns": 36979.5,
+              "total_ns": 86437.5,
+              "min_total_ns": 72542,
+              "max_total_ns": 115500
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 208812.5,
+              "decisions_ns": 28396.0,
+              "total_ns": 235354.0,
+              "min_total_ns": 218667,
+              "max_total_ns": 313333
+            },
+            "compile": {
+              "lecture_preparation_ns": 221625.0,
+              "decisions_ns": 3521.0,
+              "total_ns": 225166.5,
+              "min_total_ns": 213542,
+              "max_total_ns": 264542
+            }
+          }
+        },
+        "non": {
+          "mots": 1,
+          "sha256_verdicts": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 55250,
+                "decisions_ns": 30084,
+                "total_ns": 85334
+              },
+              {
+                "lecture_preparation_ns": 38375,
+                "decisions_ns": 31667,
+                "total_ns": 70042
+              },
+              {
+                "lecture_preparation_ns": 38250,
+                "decisions_ns": 30583,
+                "total_ns": 68833
+              },
+              {
+                "lecture_preparation_ns": 37792,
+                "decisions_ns": 28917,
+                "total_ns": 66709
+              },
+              {
+                "lecture_preparation_ns": 44666,
+                "decisions_ns": 30875,
+                "total_ns": 75541
+              },
+              {
+                "lecture_preparation_ns": 37375,
+                "decisions_ns": 30500,
+                "total_ns": 67875
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 191458,
+                "decisions_ns": 24959,
+                "total_ns": 216417
+              },
+              {
+                "lecture_preparation_ns": 181333,
+                "decisions_ns": 26500,
+                "total_ns": 207833
+              },
+              {
+                "lecture_preparation_ns": 177167,
+                "decisions_ns": 24958,
+                "total_ns": 202125
+              },
+              {
+                "lecture_preparation_ns": 194833,
+                "decisions_ns": 24000,
+                "total_ns": 218833
+              },
+              {
+                "lecture_preparation_ns": 180292,
+                "decisions_ns": 24125,
+                "total_ns": 204417
+              },
+              {
+                "lecture_preparation_ns": 183250,
+                "decisions_ns": 24333,
+                "total_ns": 207583
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 203167,
+                "decisions_ns": 3375,
+                "total_ns": 206542
+              },
+              {
+                "lecture_preparation_ns": 197875,
+                "decisions_ns": 2875,
+                "total_ns": 200750
+              },
+              {
+                "lecture_preparation_ns": 195584,
+                "decisions_ns": 2875,
+                "total_ns": 198459
+              },
+              {
+                "lecture_preparation_ns": 202500,
+                "decisions_ns": 2917,
+                "total_ns": 205417
+              },
+              {
+                "lecture_preparation_ns": 197459,
+                "decisions_ns": 3000,
+                "total_ns": 200459
+              },
+              {
+                "lecture_preparation_ns": 193500,
+                "decisions_ns": 2875,
+                "total_ns": 196375
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 38312.5,
+              "decisions_ns": 30541.5,
+              "total_ns": 69437.5,
+              "min_total_ns": 66709,
+              "max_total_ns": 85334
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 182291.5,
+              "decisions_ns": 24645.5,
+              "total_ns": 207708.0,
+              "min_total_ns": 202125,
+              "max_total_ns": 218833
+            },
+            "compile": {
+              "lecture_preparation_ns": 197667.0,
+              "decisions_ns": 2896.0,
+              "total_ns": 200604.5,
+              "min_total_ns": 196375,
+              "max_total_ns": 206542
+            }
+          }
+        },
+        "lot": {
+          "mots": 64,
+          "sha256_verdicts": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 37333,
+                "decisions_ns": 1657083,
+                "total_ns": 1694416
+              },
+              {
+                "lecture_preparation_ns": 45958,
+                "decisions_ns": 1736625,
+                "total_ns": 1782583
+              },
+              {
+                "lecture_preparation_ns": 41000,
+                "decisions_ns": 1817708,
+                "total_ns": 1858708
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 191542,
+                "decisions_ns": 1265792,
+                "total_ns": 1457334
+              },
+              {
+                "lecture_preparation_ns": 183959,
+                "decisions_ns": 1353916,
+                "total_ns": 1537875
+              },
+              {
+                "lecture_preparation_ns": 238333,
+                "decisions_ns": 1337125,
+                "total_ns": 1575458
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 209417,
+                "decisions_ns": 101958,
+                "total_ns": 311375
+              },
+              {
+                "lecture_preparation_ns": 269125,
+                "decisions_ns": 100791,
+                "total_ns": 369916
+              },
+              {
+                "lecture_preparation_ns": 217500,
+                "decisions_ns": 100125,
+                "total_ns": 317625
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 41000,
+              "decisions_ns": 1736625,
+              "total_ns": 1782583,
+              "min_total_ns": 1694416,
+              "max_total_ns": 1858708
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 191542,
+              "decisions_ns": 1337125,
+              "total_ns": 1537875,
+              "min_total_ns": 1457334,
+              "max_total_ns": 1575458
+            },
+            "compile": {
+              "lecture_preparation_ns": 217500,
+              "decisions_ns": 100791,
+              "total_ns": 317625,
+              "min_total_ns": 311375,
+              "max_total_ns": 369916
+            }
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d1",
+      "r": 4,
+      "d": 1,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sha256_dimacs": "39a57002c30a5d20f6f0a3fecc3e86b1feb963a7c1086271a4036ac2a9d92e98",
+      "scenarios": {
+        "oui": {
+          "mots": 1,
+          "sha256_verdicts": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 82750,
+                "decisions_ns": 43125,
+                "total_ns": 125875
+              },
+              {
+                "lecture_preparation_ns": 47625,
+                "decisions_ns": 44458,
+                "total_ns": 92083
+              },
+              {
+                "lecture_preparation_ns": 43625,
+                "decisions_ns": 41750,
+                "total_ns": 85375
+              },
+              {
+                "lecture_preparation_ns": 44500,
+                "decisions_ns": 40750,
+                "total_ns": 85250
+              },
+              {
+                "lecture_preparation_ns": 71458,
+                "decisions_ns": 63250,
+                "total_ns": 134708
+              },
+              {
+                "lecture_preparation_ns": 58917,
+                "decisions_ns": 47917,
+                "total_ns": 106834
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 282709,
+                "decisions_ns": 34000,
+                "total_ns": 316709
+              },
+              {
+                "lecture_preparation_ns": 233084,
+                "decisions_ns": 33708,
+                "total_ns": 266792
+              },
+              {
+                "lecture_preparation_ns": 227459,
+                "decisions_ns": 33875,
+                "total_ns": 261334
+              },
+              {
+                "lecture_preparation_ns": 226750,
+                "decisions_ns": 33209,
+                "total_ns": 259959
+              },
+              {
+                "lecture_preparation_ns": 343583,
+                "decisions_ns": 43125,
+                "total_ns": 386708
+              },
+              {
+                "lecture_preparation_ns": 306666,
+                "decisions_ns": 42584,
+                "total_ns": 349250
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 269750,
+                "decisions_ns": 3416,
+                "total_ns": 273166
+              },
+              {
+                "lecture_preparation_ns": 252625,
+                "decisions_ns": 3083,
+                "total_ns": 255708
+              },
+              {
+                "lecture_preparation_ns": 248000,
+                "decisions_ns": 3000,
+                "total_ns": 251000
+              },
+              {
+                "lecture_preparation_ns": 253708,
+                "decisions_ns": 3042,
+                "total_ns": 256750
+              },
+              {
+                "lecture_preparation_ns": 406583,
+                "decisions_ns": 4292,
+                "total_ns": 410875
+              },
+              {
+                "lecture_preparation_ns": 280375,
+                "decisions_ns": 4333,
+                "total_ns": 284708
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 53271.0,
+              "decisions_ns": 43791.5,
+              "total_ns": 99458.5,
+              "min_total_ns": 85250,
+              "max_total_ns": 134708
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 257896.5,
+              "decisions_ns": 33937.5,
+              "total_ns": 291750.5,
+              "min_total_ns": 259959,
+              "max_total_ns": 386708
+            },
+            "compile": {
+              "lecture_preparation_ns": 261729.0,
+              "decisions_ns": 3249.5,
+              "total_ns": 264958.0,
+              "min_total_ns": 251000,
+              "max_total_ns": 410875
+            }
+          }
+        },
+        "non": {
+          "mots": 1,
+          "sha256_verdicts": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 86042,
+                "decisions_ns": 51208,
+                "total_ns": 137250
+              },
+              {
+                "lecture_preparation_ns": 81041,
+                "decisions_ns": 52084,
+                "total_ns": 133125
+              },
+              {
+                "lecture_preparation_ns": 50042,
+                "decisions_ns": 44042,
+                "total_ns": 94084
+              },
+              {
+                "lecture_preparation_ns": 46375,
+                "decisions_ns": 40958,
+                "total_ns": 87333
+              },
+              {
+                "lecture_preparation_ns": 45791,
+                "decisions_ns": 41584,
+                "total_ns": 87375
+              },
+              {
+                "lecture_preparation_ns": 43375,
+                "decisions_ns": 39667,
+                "total_ns": 83042
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 365875,
+                "decisions_ns": 41792,
+                "total_ns": 407667
+              },
+              {
+                "lecture_preparation_ns": 238125,
+                "decisions_ns": 36500,
+                "total_ns": 274625
+              },
+              {
+                "lecture_preparation_ns": 234208,
+                "decisions_ns": 37583,
+                "total_ns": 271791
+              },
+              {
+                "lecture_preparation_ns": 226083,
+                "decisions_ns": 34209,
+                "total_ns": 260292
+              },
+              {
+                "lecture_preparation_ns": 226459,
+                "decisions_ns": 33208,
+                "total_ns": 259667
+              },
+              {
+                "lecture_preparation_ns": 223292,
+                "decisions_ns": 33042,
+                "total_ns": 256334
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 280833,
+                "decisions_ns": 3667,
+                "total_ns": 284500
+              },
+              {
+                "lecture_preparation_ns": 316792,
+                "decisions_ns": 5792,
+                "total_ns": 322584
+              },
+              {
+                "lecture_preparation_ns": 290583,
+                "decisions_ns": 3917,
+                "total_ns": 294500
+              },
+              {
+                "lecture_preparation_ns": 250916,
+                "decisions_ns": 3542,
+                "total_ns": 254458
+              },
+              {
+                "lecture_preparation_ns": 248791,
+                "decisions_ns": 3209,
+                "total_ns": 252000
+              },
+              {
+                "lecture_preparation_ns": 243000,
+                "decisions_ns": 3125,
+                "total_ns": 246125
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 48208.5,
+              "decisions_ns": 42813.0,
+              "total_ns": 90729.5,
+              "min_total_ns": 83042,
+              "max_total_ns": 137250
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 230333.5,
+              "decisions_ns": 35354.5,
+              "total_ns": 266041.5,
+              "min_total_ns": 256334,
+              "max_total_ns": 407667
+            },
+            "compile": {
+              "lecture_preparation_ns": 265874.5,
+              "decisions_ns": 3604.5,
+              "total_ns": 269479.0,
+              "min_total_ns": 246125,
+              "max_total_ns": 322584
+            }
+          }
+        },
+        "lot": {
+          "mots": 256,
+          "sha256_verdicts": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 45750,
+                "decisions_ns": 9268958,
+                "total_ns": 9314708
+              },
+              {
+                "lecture_preparation_ns": 68959,
+                "decisions_ns": 9138958,
+                "total_ns": 9207917
+              },
+              {
+                "lecture_preparation_ns": 53209,
+                "decisions_ns": 8975500,
+                "total_ns": 9028709
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 351666,
+                "decisions_ns": 6770834,
+                "total_ns": 7122500
+              },
+              {
+                "lecture_preparation_ns": 308500,
+                "decisions_ns": 6754625,
+                "total_ns": 7063125
+              },
+              {
+                "lecture_preparation_ns": 255958,
+                "decisions_ns": 7007500,
+                "total_ns": 7263458
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 336958,
+                "decisions_ns": 469667,
+                "total_ns": 806625
+              },
+              {
+                "lecture_preparation_ns": 285916,
+                "decisions_ns": 503167,
+                "total_ns": 789083
+              },
+              {
+                "lecture_preparation_ns": 309750,
+                "decisions_ns": 463416,
+                "total_ns": 773166
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 53209,
+              "decisions_ns": 9138958,
+              "total_ns": 9207917,
+              "min_total_ns": 9028709,
+              "max_total_ns": 9314708
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 308500,
+              "decisions_ns": 6770834,
+              "total_ns": 7122500,
+              "min_total_ns": 7063125,
+              "max_total_ns": 7263458
+            },
+            "compile": {
+              "lecture_preparation_ns": 309750,
+              "decisions_ns": 469667,
+              "total_ns": 789083,
+              "min_total_ns": 773166,
+              "max_total_ns": 806625
+            }
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d1",
+      "r": 6,
+      "d": 1,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256_dimacs": "2e20ad242545146863d6c0c34231f416467b746e2b6748a1707b215bdc244179",
+      "scenarios": {
+        "oui": {
+          "mots": 1,
+          "sha256_verdicts": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 179000,
+                "decisions_ns": 75250,
+                "total_ns": 254250
+              },
+              {
+                "lecture_preparation_ns": 62750,
+                "decisions_ns": 62042,
+                "total_ns": 124792
+              },
+              {
+                "lecture_preparation_ns": 62917,
+                "decisions_ns": 59750,
+                "total_ns": 122667
+              },
+              {
+                "lecture_preparation_ns": 56041,
+                "decisions_ns": 57334,
+                "total_ns": 113375
+              },
+              {
+                "lecture_preparation_ns": 62750,
+                "decisions_ns": 60666,
+                "total_ns": 123416
+              },
+              {
+                "lecture_preparation_ns": 53459,
+                "decisions_ns": 58916,
+                "total_ns": 112375
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 410250,
+                "decisions_ns": 45875,
+                "total_ns": 456125
+              },
+              {
+                "lecture_preparation_ns": 344333,
+                "decisions_ns": 44250,
+                "total_ns": 388583
+              },
+              {
+                "lecture_preparation_ns": 324042,
+                "decisions_ns": 44375,
+                "total_ns": 368417
+              },
+              {
+                "lecture_preparation_ns": 320583,
+                "decisions_ns": 43875,
+                "total_ns": 364458
+              },
+              {
+                "lecture_preparation_ns": 316417,
+                "decisions_ns": 43000,
+                "total_ns": 359417
+              },
+              {
+                "lecture_preparation_ns": 315042,
+                "decisions_ns": 43833,
+                "total_ns": 358875
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 401084,
+                "decisions_ns": 3916,
+                "total_ns": 405000
+              },
+              {
+                "lecture_preparation_ns": 394792,
+                "decisions_ns": 7000,
+                "total_ns": 401792
+              },
+              {
+                "lecture_preparation_ns": 355208,
+                "decisions_ns": 3500,
+                "total_ns": 358708
+              },
+              {
+                "lecture_preparation_ns": 371542,
+                "decisions_ns": 3500,
+                "total_ns": 375042
+              },
+              {
+                "lecture_preparation_ns": 352750,
+                "decisions_ns": 3625,
+                "total_ns": 356375
+              },
+              {
+                "lecture_preparation_ns": 348458,
+                "decisions_ns": 3625,
+                "total_ns": 352083
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 62750.0,
+              "decisions_ns": 60208.0,
+              "total_ns": 123041.5,
+              "min_total_ns": 112375,
+              "max_total_ns": 254250
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 322312.5,
+              "decisions_ns": 44062.5,
+              "total_ns": 366437.5,
+              "min_total_ns": 358875,
+              "max_total_ns": 456125
+            },
+            "compile": {
+              "lecture_preparation_ns": 363375.0,
+              "decisions_ns": 3625.0,
+              "total_ns": 366875.0,
+              "min_total_ns": 352083,
+              "max_total_ns": 405000
+            }
+          }
+        },
+        "non": {
+          "mots": 1,
+          "sha256_verdicts": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 54500,
+                "decisions_ns": 64167,
+                "total_ns": 118667
+              },
+              {
+                "lecture_preparation_ns": 82292,
+                "decisions_ns": 70750,
+                "total_ns": 153042
+              },
+              {
+                "lecture_preparation_ns": 61292,
+                "decisions_ns": 58167,
+                "total_ns": 119459
+              },
+              {
+                "lecture_preparation_ns": 62583,
+                "decisions_ns": 70042,
+                "total_ns": 132625
+              },
+              {
+                "lecture_preparation_ns": 56083,
+                "decisions_ns": 60792,
+                "total_ns": 116875
+              },
+              {
+                "lecture_preparation_ns": 52792,
+                "decisions_ns": 55833,
+                "total_ns": 108625
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 317417,
+                "decisions_ns": 44875,
+                "total_ns": 362292
+              },
+              {
+                "lecture_preparation_ns": 382459,
+                "decisions_ns": 49125,
+                "total_ns": 431584
+              },
+              {
+                "lecture_preparation_ns": 315167,
+                "decisions_ns": 44958,
+                "total_ns": 360125
+              },
+              {
+                "lecture_preparation_ns": 343084,
+                "decisions_ns": 44666,
+                "total_ns": 387750
+              },
+              {
+                "lecture_preparation_ns": 357125,
+                "decisions_ns": 41958,
+                "total_ns": 399083
+              },
+              {
+                "lecture_preparation_ns": 339125,
+                "decisions_ns": 47209,
+                "total_ns": 386334
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 363917,
+                "decisions_ns": 5000,
+                "total_ns": 368917
+              },
+              {
+                "lecture_preparation_ns": 425042,
+                "decisions_ns": 5167,
+                "total_ns": 430209
+              },
+              {
+                "lecture_preparation_ns": 383084,
+                "decisions_ns": 3916,
+                "total_ns": 387000
+              },
+              {
+                "lecture_preparation_ns": 382625,
+                "decisions_ns": 4083,
+                "total_ns": 386708
+              },
+              {
+                "lecture_preparation_ns": 387334,
+                "decisions_ns": 3791,
+                "total_ns": 391125
+              },
+              {
+                "lecture_preparation_ns": 340709,
+                "decisions_ns": 3666,
+                "total_ns": 344375
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 58687.5,
+              "decisions_ns": 62479.5,
+              "total_ns": 119063.0,
+              "min_total_ns": 108625,
+              "max_total_ns": 153042
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 341104.5,
+              "decisions_ns": 44916.5,
+              "total_ns": 387042.0,
+              "min_total_ns": 360125,
+              "max_total_ns": 431584
+            },
+            "compile": {
+              "lecture_preparation_ns": 382854.5,
+              "decisions_ns": 3999.5,
+              "total_ns": 386854.0,
+              "min_total_ns": 344375,
+              "max_total_ns": 430209
+            }
+          }
+        },
+        "lot": {
+          "mots": 4096,
+          "sha256_verdicts": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 56334,
+                "decisions_ns": 212620166,
+                "total_ns": 212676500
+              },
+              {
+                "lecture_preparation_ns": 151750,
+                "decisions_ns": 213085125,
+                "total_ns": 213236875
+              },
+              {
+                "lecture_preparation_ns": 117125,
+                "decisions_ns": 213921834,
+                "total_ns": 214038959
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 533625,
+                "decisions_ns": 161318959,
+                "total_ns": 161852584
+              },
+              {
+                "lecture_preparation_ns": 1380125,
+                "decisions_ns": 154303583,
+                "total_ns": 155683708
+              },
+              {
+                "lecture_preparation_ns": 546750,
+                "decisions_ns": 153949458,
+                "total_ns": 154496208
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 502875,
+                "decisions_ns": 9063625,
+                "total_ns": 9566500
+              },
+              {
+                "lecture_preparation_ns": 609708,
+                "decisions_ns": 9107334,
+                "total_ns": 9717042
+              },
+              {
+                "lecture_preparation_ns": 506666,
+                "decisions_ns": 9168792,
+                "total_ns": 9675458
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 117125,
+              "decisions_ns": 213085125,
+              "total_ns": 213236875,
+              "min_total_ns": 212676500,
+              "max_total_ns": 214038959
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 546750,
+              "decisions_ns": 154303583,
+              "total_ns": 155683708,
+              "min_total_ns": 154496208,
+              "max_total_ns": 161852584
+            },
+            "compile": {
+              "lecture_preparation_ns": 506666,
+              "decisions_ns": 9107334,
+              "total_ns": 9675458,
+              "min_total_ns": 9566500,
+              "max_total_ns": 9717042
+            }
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r3-d7",
+      "r": 3,
+      "d": 7,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256_dimacs": "f1875de7aa68fc983b0f6aa97e3f98475b131bac9a9b0babd44b242de7eaaa96",
+      "scenarios": {
+        "oui": {
+          "mots": 1,
+          "sha256_verdicts": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 190416,
+                "decisions_ns": 176459,
+                "total_ns": 366875
+              },
+              {
+                "lecture_preparation_ns": 130125,
+                "decisions_ns": 170542,
+                "total_ns": 300667
+              },
+              {
+                "lecture_preparation_ns": 152958,
+                "decisions_ns": 167042,
+                "total_ns": 320000
+              },
+              {
+                "lecture_preparation_ns": 127334,
+                "decisions_ns": 166625,
+                "total_ns": 293959
+              },
+              {
+                "lecture_preparation_ns": 134291,
+                "decisions_ns": 171417,
+                "total_ns": 305708
+              },
+              {
+                "lecture_preparation_ns": 128750,
+                "decisions_ns": 171709,
+                "total_ns": 300459
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 1175083,
+                "decisions_ns": 130834,
+                "total_ns": 1305917
+              },
+              {
+                "lecture_preparation_ns": 995750,
+                "decisions_ns": 124875,
+                "total_ns": 1120625
+              },
+              {
+                "lecture_preparation_ns": 958958,
+                "decisions_ns": 121042,
+                "total_ns": 1080000
+              },
+              {
+                "lecture_preparation_ns": 984041,
+                "decisions_ns": 122667,
+                "total_ns": 1106708
+              },
+              {
+                "lecture_preparation_ns": 1055750,
+                "decisions_ns": 137750,
+                "total_ns": 1193500
+              },
+              {
+                "lecture_preparation_ns": 1001750,
+                "decisions_ns": 127000,
+                "total_ns": 1128750
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 1170583,
+                "decisions_ns": 3917,
+                "total_ns": 1174500
+              },
+              {
+                "lecture_preparation_ns": 1078375,
+                "decisions_ns": 3166,
+                "total_ns": 1081541
+              },
+              {
+                "lecture_preparation_ns": 1056250,
+                "decisions_ns": 3166,
+                "total_ns": 1059416
+              },
+              {
+                "lecture_preparation_ns": 1109875,
+                "decisions_ns": 3417,
+                "total_ns": 1113292
+              },
+              {
+                "lecture_preparation_ns": 1128292,
+                "decisions_ns": 3333,
+                "total_ns": 1131625
+              },
+              {
+                "lecture_preparation_ns": 1078500,
+                "decisions_ns": 3125,
+                "total_ns": 1081625
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 132208.0,
+              "decisions_ns": 170979.5,
+              "total_ns": 303187.5,
+              "min_total_ns": 293959,
+              "max_total_ns": 366875
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 998750.0,
+              "decisions_ns": 125937.5,
+              "total_ns": 1124687.5,
+              "min_total_ns": 1080000,
+              "max_total_ns": 1305917
+            },
+            "compile": {
+              "lecture_preparation_ns": 1094187.5,
+              "decisions_ns": 3249.5,
+              "total_ns": 1097458.5,
+              "min_total_ns": 1059416,
+              "max_total_ns": 1174500
+            }
+          }
+        },
+        "non": {
+          "mots": 1,
+          "sha256_verdicts": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 134334,
+                "decisions_ns": 178750,
+                "total_ns": 313084
+              },
+              {
+                "lecture_preparation_ns": 131084,
+                "decisions_ns": 173333,
+                "total_ns": 304417
+              },
+              {
+                "lecture_preparation_ns": 197458,
+                "decisions_ns": 196333,
+                "total_ns": 393791
+              },
+              {
+                "lecture_preparation_ns": 158000,
+                "decisions_ns": 174125,
+                "total_ns": 332125
+              },
+              {
+                "lecture_preparation_ns": 133916,
+                "decisions_ns": 183834,
+                "total_ns": 317750
+              },
+              {
+                "lecture_preparation_ns": 135375,
+                "decisions_ns": 170958,
+                "total_ns": 306333
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 1016584,
+                "decisions_ns": 127625,
+                "total_ns": 1144209
+              },
+              {
+                "lecture_preparation_ns": 1020459,
+                "decisions_ns": 131416,
+                "total_ns": 1151875
+              },
+              {
+                "lecture_preparation_ns": 1091875,
+                "decisions_ns": 125000,
+                "total_ns": 1216875
+              },
+              {
+                "lecture_preparation_ns": 1163083,
+                "decisions_ns": 121792,
+                "total_ns": 1284875
+              },
+              {
+                "lecture_preparation_ns": 1007667,
+                "decisions_ns": 122875,
+                "total_ns": 1130542
+              },
+              {
+                "lecture_preparation_ns": 1052417,
+                "decisions_ns": 132166,
+                "total_ns": 1184583
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 1073500,
+                "decisions_ns": 3375,
+                "total_ns": 1076875
+              },
+              {
+                "lecture_preparation_ns": 1095541,
+                "decisions_ns": 3417,
+                "total_ns": 1098958
+              },
+              {
+                "lecture_preparation_ns": 1266917,
+                "decisions_ns": 6750,
+                "total_ns": 1273667
+              },
+              {
+                "lecture_preparation_ns": 1087542,
+                "decisions_ns": 3750,
+                "total_ns": 1091292
+              },
+              {
+                "lecture_preparation_ns": 1098416,
+                "decisions_ns": 3334,
+                "total_ns": 1101750
+              },
+              {
+                "lecture_preparation_ns": 1107625,
+                "decisions_ns": 3334,
+                "total_ns": 1110959
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 134854.5,
+              "decisions_ns": 176437.5,
+              "total_ns": 315417.0,
+              "min_total_ns": 304417,
+              "max_total_ns": 393791
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 1036438.0,
+              "decisions_ns": 126312.5,
+              "total_ns": 1168229.0,
+              "min_total_ns": 1130542,
+              "max_total_ns": 1284875
+            },
+            "compile": {
+              "lecture_preparation_ns": 1096978.5,
+              "decisions_ns": 3396.0,
+              "total_ns": 1100354.0,
+              "min_total_ns": 1076875,
+              "max_total_ns": 1273667
+            }
+          }
+        },
+        "lot": {
+          "mots": 64,
+          "sha256_verdicts": "f01e354b7ede6aa08c3fd83abd3c650f4f9580dc0b3da5b10b44c053c4518186",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 135750,
+                "decisions_ns": 10692916,
+                "total_ns": 10828666
+              },
+              {
+                "lecture_preparation_ns": 237958,
+                "decisions_ns": 11781750,
+                "total_ns": 12019708
+              },
+              {
+                "lecture_preparation_ns": 146792,
+                "decisions_ns": 10591041,
+                "total_ns": 10737833
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 1124375,
+                "decisions_ns": 7575959,
+                "total_ns": 8700334
+              },
+              {
+                "lecture_preparation_ns": 1081625,
+                "decisions_ns": 7563459,
+                "total_ns": 8645084
+              },
+              {
+                "lecture_preparation_ns": 1023667,
+                "decisions_ns": 7448375,
+                "total_ns": 8472042
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 1298958,
+                "decisions_ns": 110500,
+                "total_ns": 1409458
+              },
+              {
+                "lecture_preparation_ns": 1337334,
+                "decisions_ns": 134125,
+                "total_ns": 1471459
+              },
+              {
+                "lecture_preparation_ns": 1203042,
+                "decisions_ns": 100833,
+                "total_ns": 1303875
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 146792,
+              "decisions_ns": 10692916,
+              "total_ns": 10828666,
+              "min_total_ns": 10737833,
+              "max_total_ns": 12019708
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 1081625,
+              "decisions_ns": 7563459,
+              "total_ns": 8645084,
+              "min_total_ns": 8472042,
+              "max_total_ns": 8700334
+            },
+            "compile": {
+              "lecture_preparation_ns": 1298958,
+              "decisions_ns": 110500,
+              "total_ns": 1409458,
+              "min_total_ns": 1303875,
+              "max_total_ns": 1471459
+            }
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r4-d9",
+      "r": 4,
+      "d": 9,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sha256_dimacs": "3f5c7f688841ce7777e89d521a7837ff7e8a47b21580ed930f3e032666b324ac",
+      "scenarios": {
+        "oui": {
+          "mots": 1,
+          "sha256_verdicts": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 297375,
+                "decisions_ns": 278875,
+                "total_ns": 576250
+              },
+              {
+                "lecture_preparation_ns": 243625,
+                "decisions_ns": 314917,
+                "total_ns": 558542
+              },
+              {
+                "lecture_preparation_ns": 222917,
+                "decisions_ns": 296875,
+                "total_ns": 519792
+              },
+              {
+                "lecture_preparation_ns": 201500,
+                "decisions_ns": 276708,
+                "total_ns": 478208
+              },
+              {
+                "lecture_preparation_ns": 221708,
+                "decisions_ns": 305334,
+                "total_ns": 527042
+              },
+              {
+                "lecture_preparation_ns": 207000,
+                "decisions_ns": 302750,
+                "total_ns": 509750
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 1731958,
+                "decisions_ns": 221167,
+                "total_ns": 1953125
+              },
+              {
+                "lecture_preparation_ns": 1777625,
+                "decisions_ns": 206541,
+                "total_ns": 1984166
+              },
+              {
+                "lecture_preparation_ns": 1656167,
+                "decisions_ns": 202167,
+                "total_ns": 1858334
+              },
+              {
+                "lecture_preparation_ns": 1640541,
+                "decisions_ns": 198417,
+                "total_ns": 1838958
+              },
+              {
+                "lecture_preparation_ns": 1909541,
+                "decisions_ns": 226709,
+                "total_ns": 2136250
+              },
+              {
+                "lecture_preparation_ns": 1656000,
+                "decisions_ns": 214000,
+                "total_ns": 1870000
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 1861708,
+                "decisions_ns": 4084,
+                "total_ns": 1865792
+              },
+              {
+                "lecture_preparation_ns": 2002375,
+                "decisions_ns": 5750,
+                "total_ns": 2008125
+              },
+              {
+                "lecture_preparation_ns": 2164625,
+                "decisions_ns": 4208,
+                "total_ns": 2168833
+              },
+              {
+                "lecture_preparation_ns": 1855959,
+                "decisions_ns": 3666,
+                "total_ns": 1859625
+              },
+              {
+                "lecture_preparation_ns": 2146041,
+                "decisions_ns": 4917,
+                "total_ns": 2150958
+              },
+              {
+                "lecture_preparation_ns": 1896917,
+                "decisions_ns": 3666,
+                "total_ns": 1900583
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 222312.5,
+              "decisions_ns": 299812.5,
+              "total_ns": 523417.0,
+              "min_total_ns": 478208,
+              "max_total_ns": 576250
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 1694062.5,
+              "decisions_ns": 210270.5,
+              "total_ns": 1911562.5,
+              "min_total_ns": 1838958,
+              "max_total_ns": 2136250
+            },
+            "compile": {
+              "lecture_preparation_ns": 1949646.0,
+              "decisions_ns": 4146.0,
+              "total_ns": 1954354.0,
+              "min_total_ns": 1859625,
+              "max_total_ns": 2168833
+            }
+          }
+        },
+        "non": {
+          "mots": 1,
+          "sha256_verdicts": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 206625,
+                "decisions_ns": 284167,
+                "total_ns": 490792
+              },
+              {
+                "lecture_preparation_ns": 222500,
+                "decisions_ns": 289750,
+                "total_ns": 512250
+              },
+              {
+                "lecture_preparation_ns": 204333,
+                "decisions_ns": 282083,
+                "total_ns": 486416
+              },
+              {
+                "lecture_preparation_ns": 203458,
+                "decisions_ns": 274500,
+                "total_ns": 477958
+              },
+              {
+                "lecture_preparation_ns": 199708,
+                "decisions_ns": 283833,
+                "total_ns": 483541
+              },
+              {
+                "lecture_preparation_ns": 203292,
+                "decisions_ns": 271167,
+                "total_ns": 474459
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 1895584,
+                "decisions_ns": 211000,
+                "total_ns": 2106584
+              },
+              {
+                "lecture_preparation_ns": 1697334,
+                "decisions_ns": 203541,
+                "total_ns": 1900875
+              },
+              {
+                "lecture_preparation_ns": 2018125,
+                "decisions_ns": 257750,
+                "total_ns": 2275875
+              },
+              {
+                "lecture_preparation_ns": 1695208,
+                "decisions_ns": 217959,
+                "total_ns": 1913167
+              },
+              {
+                "lecture_preparation_ns": 1641583,
+                "decisions_ns": 203084,
+                "total_ns": 1844667
+              },
+              {
+                "lecture_preparation_ns": 1650167,
+                "decisions_ns": 207500,
+                "total_ns": 1857667
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 1866209,
+                "decisions_ns": 3791,
+                "total_ns": 1870000
+              },
+              {
+                "lecture_preparation_ns": 1816291,
+                "decisions_ns": 3625,
+                "total_ns": 1819916
+              },
+              {
+                "lecture_preparation_ns": 1832750,
+                "decisions_ns": 3583,
+                "total_ns": 1836333
+              },
+              {
+                "lecture_preparation_ns": 1838291,
+                "decisions_ns": 3584,
+                "total_ns": 1841875
+              },
+              {
+                "lecture_preparation_ns": 1805083,
+                "decisions_ns": 3667,
+                "total_ns": 1808750
+              },
+              {
+                "lecture_preparation_ns": 2158166,
+                "decisions_ns": 3459,
+                "total_ns": 2161625
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 203895.5,
+              "decisions_ns": 282958.0,
+              "total_ns": 484978.5,
+              "min_total_ns": 474459,
+              "max_total_ns": 512250
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 1696271.0,
+              "decisions_ns": 209250.0,
+              "total_ns": 1907021.0,
+              "min_total_ns": 1844667,
+              "max_total_ns": 2275875
+            },
+            "compile": {
+              "lecture_preparation_ns": 1835520.5,
+              "decisions_ns": 3604.5,
+              "total_ns": 1839104.0,
+              "min_total_ns": 1808750,
+              "max_total_ns": 2161625
+            }
+          }
+        },
+        "lot": {
+          "mots": 256,
+          "sha256_verdicts": "76da91f6fecab594865c5aab3d16e5c09119ebe4d70b31b904bcabc886c471af",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 203292,
+                "decisions_ns": 77021917,
+                "total_ns": 77225209
+              },
+              {
+                "lecture_preparation_ns": 251791,
+                "decisions_ns": 75558834,
+                "total_ns": 75810625
+              },
+              {
+                "lecture_preparation_ns": 260917,
+                "decisions_ns": 74115583,
+                "total_ns": 74376500
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 1920417,
+                "decisions_ns": 50564875,
+                "total_ns": 52485292
+              },
+              {
+                "lecture_preparation_ns": 1628333,
+                "decisions_ns": 50833084,
+                "total_ns": 52461417
+              },
+              {
+                "lecture_preparation_ns": 1844125,
+                "decisions_ns": 50868542,
+                "total_ns": 52712667
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 1963542,
+                "decisions_ns": 446125,
+                "total_ns": 2409667
+              },
+              {
+                "lecture_preparation_ns": 2172375,
+                "decisions_ns": 477917,
+                "total_ns": 2650292
+              },
+              {
+                "lecture_preparation_ns": 3559709,
+                "decisions_ns": 467416,
+                "total_ns": 4027125
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 251791,
+              "decisions_ns": 75558834,
+              "total_ns": 75810625,
+              "min_total_ns": 74376500,
+              "max_total_ns": 77225209
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 1844125,
+              "decisions_ns": 50833084,
+              "total_ns": 52485292,
+              "min_total_ns": 52461417,
+              "max_total_ns": 52712667
+            },
+            "compile": {
+              "lecture_preparation_ns": 2172375,
+              "decisions_ns": 467416,
+              "total_ns": 2650292,
+              "min_total_ns": 2409667,
+              "max_total_ns": 4027125
+            }
+          }
+        }
+      }
+    },
+    {
+      "cas": "cercle-r6-d13",
+      "r": 6,
+      "d": 13,
+      "graine": null,
+      "ports": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256_dimacs": "40ab4742e42bf5d2a8cf7dad6028ebefd5a5696136a6ff498f855547f2f8c57a",
+      "scenarios": {
+        "oui": {
+          "mots": 1,
+          "sha256_verdicts": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 542542,
+                "decisions_ns": 620667,
+                "total_ns": 1163209
+              },
+              {
+                "lecture_preparation_ns": 1046709,
+                "decisions_ns": 738083,
+                "total_ns": 1784792
+              },
+              {
+                "lecture_preparation_ns": 467917,
+                "decisions_ns": 750750,
+                "total_ns": 1218667
+              },
+              {
+                "lecture_preparation_ns": 469333,
+                "decisions_ns": 633208,
+                "total_ns": 1102541
+              },
+              {
+                "lecture_preparation_ns": 473917,
+                "decisions_ns": 659000,
+                "total_ns": 1132917
+              },
+              {
+                "lecture_preparation_ns": 458666,
+                "decisions_ns": 659125,
+                "total_ns": 1117791
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 3804458,
+                "decisions_ns": 439542,
+                "total_ns": 4244000
+              },
+              {
+                "lecture_preparation_ns": 3741792,
+                "decisions_ns": 469542,
+                "total_ns": 4211334
+              },
+              {
+                "lecture_preparation_ns": 3735667,
+                "decisions_ns": 450125,
+                "total_ns": 4185792
+              },
+              {
+                "lecture_preparation_ns": 3896250,
+                "decisions_ns": 574833,
+                "total_ns": 4471083
+              },
+              {
+                "lecture_preparation_ns": 4090917,
+                "decisions_ns": 476458,
+                "total_ns": 4567375
+              },
+              {
+                "lecture_preparation_ns": 3770583,
+                "decisions_ns": 461209,
+                "total_ns": 4231792
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 4355750,
+                "decisions_ns": 4875,
+                "total_ns": 4360625
+              },
+              {
+                "lecture_preparation_ns": 7056875,
+                "decisions_ns": 8292,
+                "total_ns": 7065167
+              },
+              {
+                "lecture_preparation_ns": 4443666,
+                "decisions_ns": 6500,
+                "total_ns": 4450166
+              },
+              {
+                "lecture_preparation_ns": 4611334,
+                "decisions_ns": 6041,
+                "total_ns": 4617375
+              },
+              {
+                "lecture_preparation_ns": 4651250,
+                "decisions_ns": 7417,
+                "total_ns": 4658667
+              },
+              {
+                "lecture_preparation_ns": 4478041,
+                "decisions_ns": 5625,
+                "total_ns": 4483666
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 471625.0,
+              "decisions_ns": 659062.5,
+              "total_ns": 1148063.0,
+              "min_total_ns": 1102541,
+              "max_total_ns": 1784792
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 3787520.5,
+              "decisions_ns": 465375.5,
+              "total_ns": 4237896.0,
+              "min_total_ns": 4185792,
+              "max_total_ns": 4567375
+            },
+            "compile": {
+              "lecture_preparation_ns": 4544687.5,
+              "decisions_ns": 6270.5,
+              "total_ns": 4550520.5,
+              "min_total_ns": 4360625,
+              "max_total_ns": 7065167
+            }
+          }
+        },
+        "non": {
+          "mots": 1,
+          "sha256_verdicts": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 517917,
+                "decisions_ns": 834125,
+                "total_ns": 1352042
+              },
+              {
+                "lecture_preparation_ns": 438875,
+                "decisions_ns": 642750,
+                "total_ns": 1081625
+              },
+              {
+                "lecture_preparation_ns": 417708,
+                "decisions_ns": 714000,
+                "total_ns": 1131708
+              },
+              {
+                "lecture_preparation_ns": 485875,
+                "decisions_ns": 1185875,
+                "total_ns": 1671750
+              },
+              {
+                "lecture_preparation_ns": 424041,
+                "decisions_ns": 620792,
+                "total_ns": 1044833
+              },
+              {
+                "lecture_preparation_ns": 447625,
+                "decisions_ns": 629667,
+                "total_ns": 1077292
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 7480833,
+                "decisions_ns": 772417,
+                "total_ns": 8253250
+              },
+              {
+                "lecture_preparation_ns": 6798583,
+                "decisions_ns": 476875,
+                "total_ns": 7275458
+              },
+              {
+                "lecture_preparation_ns": 4022833,
+                "decisions_ns": 461542,
+                "total_ns": 4484375
+              },
+              {
+                "lecture_preparation_ns": 3948833,
+                "decisions_ns": 513042,
+                "total_ns": 4461875
+              },
+              {
+                "lecture_preparation_ns": 3766792,
+                "decisions_ns": 454416,
+                "total_ns": 4221208
+              },
+              {
+                "lecture_preparation_ns": 4054458,
+                "decisions_ns": 445458,
+                "total_ns": 4499916
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 5675542,
+                "decisions_ns": 10875,
+                "total_ns": 5686417
+              },
+              {
+                "lecture_preparation_ns": 4083292,
+                "decisions_ns": 5417,
+                "total_ns": 4088709
+              },
+              {
+                "lecture_preparation_ns": 3978959,
+                "decisions_ns": 4500,
+                "total_ns": 3983459
+              },
+              {
+                "lecture_preparation_ns": 4124125,
+                "decisions_ns": 4792,
+                "total_ns": 4128917
+              },
+              {
+                "lecture_preparation_ns": 4281583,
+                "decisions_ns": 5542,
+                "total_ns": 4287125
+              },
+              {
+                "lecture_preparation_ns": 4136542,
+                "decisions_ns": 5000,
+                "total_ns": 4141542
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 443250.0,
+              "decisions_ns": 678375.0,
+              "total_ns": 1106666.5,
+              "min_total_ns": 1044833,
+              "max_total_ns": 1671750
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 4038645.5,
+              "decisions_ns": 469208.5,
+              "total_ns": 4492145.5,
+              "min_total_ns": 4221208,
+              "max_total_ns": 8253250
+            },
+            "compile": {
+              "lecture_preparation_ns": 4130333.5,
+              "decisions_ns": 5208.5,
+              "total_ns": 4135229.5,
+              "min_total_ns": 3983459,
+              "max_total_ns": 5686417
+            }
+          }
+        },
+        "lot": {
+          "mots": 4096,
+          "sha256_verdicts": "8b36396499c3d5fcbf6c456f970a085a2b89032ce72eddd26967104b49ec84e9",
+          "passages": {
+            "direct": [
+              {
+                "lecture_preparation_ns": 418667,
+                "decisions_ns": 3494151333,
+                "total_ns": 3494570000
+              },
+              {
+                "lecture_preparation_ns": 519875,
+                "decisions_ns": 2699380667,
+                "total_ns": 2699900542
+              },
+              {
+                "lecture_preparation_ns": 482958,
+                "decisions_ns": 2743327167,
+                "total_ns": 2743810125
+              }
+            ],
+            "interfaces": [
+              {
+                "lecture_preparation_ns": 4500500,
+                "decisions_ns": 2032633042,
+                "total_ns": 2037133542
+              },
+              {
+                "lecture_preparation_ns": 3770459,
+                "decisions_ns": 1841293333,
+                "total_ns": 1845063792
+              },
+              {
+                "lecture_preparation_ns": 3930667,
+                "decisions_ns": 1851256333,
+                "total_ns": 1855187000
+              }
+            ],
+            "compile": [
+              {
+                "lecture_preparation_ns": 5490750,
+                "decisions_ns": 9094041,
+                "total_ns": 14584791
+              },
+              {
+                "lecture_preparation_ns": 4451209,
+                "decisions_ns": 8768416,
+                "total_ns": 13219625
+              },
+              {
+                "lecture_preparation_ns": 4487792,
+                "decisions_ns": 8800750,
+                "total_ns": 13288542
+              }
+            ]
+          },
+          "medianes_et_etendue": {
+            "direct": {
+              "lecture_preparation_ns": 482958,
+              "decisions_ns": 2743327167,
+              "total_ns": 2743810125,
+              "min_total_ns": 2699900542,
+              "max_total_ns": 3494570000
+            },
+            "interfaces": {
+              "lecture_preparation_ns": 3930667,
+              "decisions_ns": 1851256333,
+              "total_ns": 1855187000,
+              "min_total_ns": 1845063792,
+              "max_total_ns": 2037133542
+            },
+            "compile": {
+              "lecture_preparation_ns": 4487792,
+              "decisions_ns": 8800750,
+              "total_ns": 13288542,
+              "min_total_ns": 13219625,
+              "max_total_ns": 14584791
+            }
+          }
+        }
+      }
+    }
+  ]
+}

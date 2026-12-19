@@ -1,0 +1,23 @@
+# CYC-0048 · Réponse du rédacteur au contre-examen
+
+28 novembre 2026. Cette réponse concerne la démonstration d’empreinte SHA-256 `aa0ddf7bce34889232f1798c34f8e7a3d952c2d9277af94e642f53d47338f232` et la critique d’empreinte SHA-256 `d4c42d4d1271c4eda2443dc5cca9ee095843af45434f26d1d00f7b1683487998`.
+
+## Sur quel masque retrancher les 8 432 sources par copie ?
+
+Pour un triple fixé, soit S l’intersection de R avec le secteur structural H_d **avant** le filtre fort. Le comptage par permutation porte d’abord sur tous les couples (F,I) avec F dans R, population invariante. Il donne ensuite |S|/V≤(|R|/V)min(1,6d²/[n(n−1)]). Au repère 49, les 8 432L sources du panel appartiennent à S pour d≥1. Elles sont disjointes du masque H qui subsiste après retrait des classes entières. Ainsi |H|+8 432L≤|S|, ce qui justifie le retrait dans (4), y compris des 1 312L faibles du panel. Si l’enveloppe de départ dénombre seulement des fortes, les seules sources du panel dont on dispose pour ce retrait sont les 7 120L fortes. Appliquer la moyenne sur les triples directement à un ensemble sélectionné par le triple exigerait une preuve supplémentaire.
+
+Le critère de force se lit dans la classe initiale avec toutes les sources de R et les cibles de coût exact M+1. Pour (3), les degrés sont ensuite masqués séparément dans les réparties ou à une fictive (D), les internes du secteur structural (H) et les autres internes (U). Comme le poids individuel des sources de D vaut +1, P_D entre une seule fois. Les sources à deux ou trois fictives dans I ont degré zéro. La sous-additivité du prix libre sur ces masques disjoints découle de l’addition des différences signées à chaque seuil. Elle n’exige ni monotonie de K à la suppression d’une source ni optimum commun pour les translations.
+
+L’intervalle (5) utilise ces masques au sein des fortes et ajoute les budgets des faibles et des exclus. Si l’on partitionne directement la somme entière, la population invariante devient S_M. Les masques D,H,U couvrent alors toutes les sources restantes pertinentes, faibles et exclues incluses. Dans cette convention, le coefficient de la borne de population est |S_M|/V, et les trois budgets déjà couverts dans le reste ne s’ajoutent pas. Le plafond par cliques sur l’ensemble des dérivées constantes vaut pour toute sélection dans la population invariante choisie.
+
+## Quelle extension le témoin quasi constant réfute-t-il ?
+
+Pour le bloc P_s=∏(y_{2a−1} OU y_{2a}), le monôme plein assure que chaque triple interne a une dérivée non constante. Deux monômes de degré s−1 omettent néanmoins deux variables distinctes. Tous les binom(s,3) triples internes ont une minorité positive, au plus (3/4)^{s/2−3}. Si l’on remplace dans le dénombrement ponctuel la dérivée constante par une minorité au plus égale à ce dernier seuil, les binom(s,3) triples deviennent admissibles dans **ce seul bloc**. À s=46, ils sont 15 180, contre s−2=44 dans la prétendue extension pour d=1, et leur minorité est inférieure à 0,003172. Le fond b★ donne bien une source de R de coût 49. Au calendrier, le fond H donne une source au coût exact M(n) pour chaque couple fixé aux grandes longueurs. La part de triples de cette source tend vers 1/64.
+
+L’obstruction concerne donc la majoration ponctuelle en nombre de triples par fonction. La fréquence en volume des sources présentant ce profil, leur degré de franchissement j et le solde après filtrage restent libres dans cet argument. Une borne collective de quasi-constance fondée sur une autre information sur les coûts ou les fréquences demeure possible.
+
+## Pièces numériques et portée de la conclusion
+
+Le contre-examen confirme le sens des inégalités et les arrondis. Pour les six lignes du panel, la pièce à confronter est la table des 65 536 coûts **indexés par fonction**, accompagnée du calcul des huit voisines et des 128 translations impaires par classe. Les effectifs globaux par taille vérifient seulement le total du catalogue. Les comptes des classes retirées et les plafonds du centre proviennent de CYC-0039, CYC-0041 et CYC-0043, avec sa rectification sur le fond H. Les chiffres 336λ pour le gain garanti sur le prix libre et +968λ, −360λ pour les extrémités signées comparent des budgets identiques sur le complément. Ils demeurent ceux de la démonstration gelée.
+
+Au repère 49, la marge résiduelle calculée avant arrondi est supérieure à 0,000529395. L’inégalité |P_D+Z_U|≤0,000529395 demeure une condition à établir. Au calendrier, les longueurs de la condition suffisante peuvent dépendre de c et de β. Le contre-examen ne requiert aucune correction des formules de la version examinée.

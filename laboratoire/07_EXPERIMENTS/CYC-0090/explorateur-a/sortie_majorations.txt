@@ -1,0 +1,3 @@
+C_2^(x)2 : écriture en 3 termes réels ; égalité sur les 16 valeurs : True ; termes élémentaires : True
+C_2^(x)3 : écriture en 5 termes réels ; égalité sur les 64 valeurs : True ; termes élémentaires : True
+C_3^(x)2 : écriture en 4 termes réels ; égalité sur les 64 valeurs : True ; termes élémentaires : True

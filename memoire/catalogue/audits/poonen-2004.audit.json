@@ -1,0 +1,181 @@
+{
+ "source": "Poonen 2004",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Poonen - Bertini theorems over finite fields (2004).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée (après l'audit du premier lot)",
+ "lignes": [
+  {
+   "Outil": "Lemma 2.3",
+   "Page": "4",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Fraction q^{-(m+1)e} pour e ≤ d/(m+1) : conforme."
+  },
+  {
+   "Outil": "[densité des entiers sans facteur carré]",
+   "Page": "2",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Remarque 4 : densité ζ(2)^{-1} = 6/π², reprise comme cas X = P⁰ du théorème 5.1 : conforme."
+  },
+  {
+   "Outil": "[dérivations adaptées à un sous-schéma lisse]",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Paramètres locaux, D_i = s∂_i et critère f = D₁f = … = D_mf = 0, pages 5-6 : conformes."
+  },
+  {
+   "Outil": "Corollary 3.6 (Space avoiding varieties)",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "ℓ ≥ 1, 0 ≤ y ≤ m, pas de point de degré < ℓ : conforme."
+  },
+  {
+   "Outil": "Theorem 3.3",
+   "Page": "10",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Hypersurface lisse, projective, géométriquement intègre, H ∩ X lisse de dimension m − 1 contenant F : conforme."
+  },
+  {
+   "Outil": "[corps de nombres non ramifiés en tout premier fini]",
+   "Page": "20",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Fait utilisé dans l'exemple 5.13 : conforme."
+  },
+  {
+   "Outil": "[déshomogénéisation sur une carte affine]",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Identification de S_d à A_{≤d} : conforme ; le type « transformation » est hors de la liste de la norme."
+  },
+  {
+   "Outil": "[schéma d’incidence de deux points singuliers distincts]",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "X^{2} = X × X − Δ et Σ^{2} : conformes."
+  },
+  {
+   "Outil": "upper density and lower density",
+   "Page": "12",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "lim sup itérées sur des boîtes, maximum sur les ordres, min et lim inf pour la densité inférieure : conformes."
+  },
+  {
+   "Outil": "Théorème 3.2.3 [Aut01]",
+   "Page": "21",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Partie reproduite du théorème d'Autissier, m ≥ 3, extension finie L : conforme."
+  },
+  {
+   "Outil": "Lemma 2.1",
+   "Page": "3",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "(a) surjectivité pour d ≫ 1, (b) pour d ≥ dim H⁰(Y, O_Y) − 1 : conformes."
+  },
+  {
+   "Outil": "[schéma d’incidence d’un point singulier]",
+   "Page": "17",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Σ ⊂ X × A^N découpé par D₁f = … = D_{m−1}f = f = 0 : conforme."
+  },
+  {
+   "Outil": "Lemma 5.4",
+   "Page": "13",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "μ(P) = c/m : conforme."
+  },
+  {
+   "Outil": "Lemma 5.5 (Small singularities)",
+   "Page": "14",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Produit fini des 1 − #κ(P)^{-(m+1)} sur X_{<r} : conforme."
+  },
+  {
+   "Outil": "[borne sur le nombre de points sur une extension finie]",
+   "Page": "5",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "#U(F_{q^e}) ≤ c q^{em} [LW54] et usage pour les points de degré e : conformes."
+  },
+  {
+   "Outil": "Theorem 5.10 (Almost squarefree values of polynomials)",
+   "Page": "19",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Sous abc, densité supérieure de S_M tendant vers 0 : conforme."
+  },
+  {
+   "Outil": "Theorems 1 and 3(a) [Ser65]",
+   "Page": "20",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Pôle de ζ_X en m + 1 = dim X et divergence du produit vers 0 : conformes."
+  },
+  {
+   "Outil": "Example 5.14",
+   "Page": "21",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Plongement de degré 3 de P², courbe de degré 3d, genre ≥ 1, contradiction avec [Fon85] : conforme."
+  },
+  {
+   "Outil": "Example 5.13",
+   "Page": "20",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "Plongement de degré 4 de P¹, 4d ≤ #P¹(F₂) = 3 : conforme."
+  },
+  {
+   "Outil": "[construction du polynôme sans facteur carré des mauvaises spécialisations]",
+   "Page": "18",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "motif": "R = R₀R₁ et les deux cas γ ∈ I − I′ et γ ∈ I′ : conformes."
+  }
+ ],
+ "compte": {
+  "juste": 20,
+  "imprécise": 0,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "total": 20,
+  "part_fausse_inventee_pct": 0.0,
+  "seuil_depasse": false
+ }
+}

@@ -1,0 +1,2 @@
+67 lignes ; énoncés numérotés couverts 22/22
+ligne 4 (Buchstab integral transform) : type « transformation » hors liste

@@ -1,0 +1,11 @@
+{
+  "pertinence": "Borner la somme pondérée de toutes les différences et isoler le terme réparti dans C-238.",
+  "nouveaute": "Traiter les paires de degrés inégaux sur le résidu entier.",
+  "faisabilite": "Deux parités de 128 octets et huit seuils entiers, comparables à une capacité connue.",
+  "verifiabilite": "Tester les appariements opposés sur des tables exactes et certifier la portée des obstacles.",
+  "progres_attendu": "Borne collective, ou extrémiseur rigoureux délimitant les données nécessaires.",
+  "temoin_de_progres": "Erreur normalisée au rayon prescrit, longueur et borne du secteur restant.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations indépendantes puis rédaction, expérience, contradiction, formalisation et audit."
+}

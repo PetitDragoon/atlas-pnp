@@ -1,0 +1,8 @@
+135 lignes ; énoncés numérotés couverts 2/2
+ligne 2 (deterministic decision tree) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 25 (CREW RAM) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 65 ([multiplication par la parité]) : type « transformation » hors liste
+ligne 79 (search problem) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 94 (linear decision tree) : code MSC 68Q05 inexistant, remplacé par ?
+ligne 98 (Theorem 14.28 (Gröger–Turán 1991)) : page non hors du passage
+ligne 103 (general decision tree) : code MSC 68Q05 inexistant, remplacé par ?

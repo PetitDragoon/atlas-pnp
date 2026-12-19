@@ -1,0 +1,9 @@
+# CYC-0075 · Confrontation des trois explorations
+
+Les trois contextes ont reçu l’énoncé gelé. A a reçu en outre la littérature et B la carte des obligations. Les trois rapports ont été ouverts ensemble après dépôt. Ils proviennent de la même famille de modèles.
+
+A traite les orientations à flux planaire maximal sur une feuille évitant la liaison observée. Le nombre de sorties qui restent dans la feuille dépend du sens des arêtes transversales. Son certificat ne couvre donc pas les autres flux. B et C aboutissent séparément à la réfutation entière en énumérant les cycles et en interdisant leurs deux sens. Leur mécanisme logique est commun. B contrôle les prémisses en reconstruisant la permutation dirigée des sommets ; C génère les supports depuis les deux parités de couche et contrôle la fermeture après translation sur le graphe étiqueté. Les formules ont la même portée et donnent des traces différentes. Le vérificateur de direction repart de tous les sites, sans transfert par symétrie, et valide les incidences des 55 857 supports.
+
+Dans les rapports scellés A et C, le mot aux types 0 et 2 positifs est nommé P. CYC-0053 le nomme Q. Pour l’étalon requis, nous retenons la BFS de B et celle du programme publié, qui utilisent bien les types 0 et 1 de P. Cette rectification n’affecte aucun axiome de la réfutation globale. La note de phase 2 a également attribué au mauvais groupe d’auteurs la référence sur les digraphes eulériens. Le [correctif avec le corollaire exact](../../01_PROBLEM/cycle-0075/litterature-correctif.md) fait foi.
+
+La preuve retenue porte sur les 864 variables distinctes du générateur et l’unique lecture de la question. La validité arête par arête de chacun des axiomes suffit en présence de la réfutation. L’arrêt est fixé à la mobilité. [A](a.md) · [B](b.md) · [C](c.md)

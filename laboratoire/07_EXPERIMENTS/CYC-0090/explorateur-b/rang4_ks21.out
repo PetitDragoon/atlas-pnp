@@ -1,0 +1,33 @@
+cible ks:21 : 36720 etats ; generateurs gardes 9/9 ; conjugaison oui
+orbites du premier terme : 2651 (taille max 24)
+test exhaustif rang <= 2 (toutes les paires, sans symetrie) : 0 candidats mod P, 0 ecritures exactes
+  ... 200/2651 representants, 2 succes du filtre, 5 s
+  ... 400/2651 representants, 2 succes du filtre, 9 s
+  ... 600/2651 representants, 2 succes du filtre, 14 s
+  ... 800/2651 representants, 2 succes du filtre, 18 s
+  ... 1000/2651 representants, 2 succes du filtre, 23 s
+  ... 1200/2651 representants, 2 succes du filtre, 27 s
+  ... 1400/2651 representants, 2 succes du filtre, 32 s
+  ... 1600/2651 representants, 2 succes du filtre, 36 s
+  ... 1800/2651 representants, 6 succes du filtre, 41 s
+  ... 2000/2651 representants, 6 succes du filtre, 46 s
+  ... 2200/2651 representants, 6 succes du filtre, 50 s
+  ... 2400/2651 representants, 6 succes du filtre, 56 s
+  ... 2600/2651 representants, 6 succes du filtre, 61 s
+ECRITURE A <= 3 TERMES TROUVEE (6 au total, 3 affichees) :
+  coef -1 terme (-1, -1, -1, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1)
+  coef -1/2 terme (0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 2)
+  coef 1/2 terme (0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2)
+  verification exacte sur les 16 valeurs : True
+  nombre de termes de coefficient non nul : 3
+  coef 1 terme (-1, -1, -1, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1)
+  coef -1/2 terme (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+  coef 1/2 terme (0, 0, 0, 2, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 2, 0)
+  verification exacte sur les 16 valeurs : True
+  nombre de termes de coefficient non nul : 3
+  coef -1/2 terme (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+  coef 1 terme (-1, -1, -1, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1)
+  coef 1/2 terme (0, 0, 0, 2, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 2, 0)
+  verification exacte sur les 16 valeurs : True
+  nombre de termes de coefficient non nul : 3
+statistiques : {'reps': 2651, 'succes_filtre': 6, 'temps': 62.0} ; temps 63.2 s

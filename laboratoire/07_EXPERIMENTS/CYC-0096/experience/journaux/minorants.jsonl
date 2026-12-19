@@ -1,0 +1,2 @@
+{"cible": "I5_5_r4", "K": 3, "colonnes": 68015, "inconnues": 54066, "solveur_s": 5.43, "minorant": 10, "dual_ok": true, "dual_sortie": "N=40 K=7 p=5 equations=25 support=21321 L(1)=1 monomes=62891499 produits=1572287475 touches=42990 echecs=0 : TEMOIN VALIDE", "support": 21321}
+{"cible": "I5_7_r4", "K": 3, "colonnes": 68015, "inconnues": 54066, "solveur_s": 5.46, "minorant": 10, "dual_ok": true, "dual_sortie": "N=40 K=7 p=7 equations=25 support=22591 L(1)=1 monomes=62891499 produits=1572287475 touches=43820 echecs=0 : TEMOIN VALIDE", "support": 22591}

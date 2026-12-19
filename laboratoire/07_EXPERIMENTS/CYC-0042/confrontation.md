@@ -1,0 +1,13 @@
+# Confrontation des trois binômes — 28 novembre 2026
+
+Les trois premiers rapports ont été figés séparément. Les seconds membres ont reçu le seul rapport de leur partenaire avant la confrontation des équipes. Les six intervenants sont des GPT-6.2 Astra, effort Ultra, selon le mandat. La direction a réalisé des contrôles complémentaires dans le dépôt. Ces revues partagent la même famille de modèles.
+
+| Binôme et deux contributions | Réponse | Contrôle adverse |
+|---|---|---|
+| [A1](a1.md) et [A2](a2.md) | Deux familles de circuits qui se croisent dans les cellules A. Trois diagonales de transferts imposés ferment une grille périodique de période 4m. | A2 teste les 530 supports des ordres 1 à 3. Libérer tous les circuits inutilisés multiplie chaque coefficient par une puissance de deux, égale à 2²⁸ dès m=1. |
+| [B1](b1.md) et [B2](b2.md) | La diagonale principale sert à la fois de retour et de sélection des points fixes d’une permutation. Période 2m. | B2 déduit des équations de variation des bits une sélection par ligne et par colonne, puis contracte les six états physiques jusqu’à m=6, soit 720 termes distincts à cet ordre. |
+| [C1](c1.md) et [C2](c2.md) | Deux couches portent les segments horizontaux et verticaux. Des retours fixés hors du carré referment intégralement le tore. Chaque site autorise au plus trois états. | C2 énumère l’espace de parité du réseau et filtre par les états physiques. À m=4, 24 des 512 candidats survivent, chacun avec un monôme différent. |
+
+A et B utilisent le même principe de circulation sur deux familles de fils. Leurs prescriptions diagonales sont distinctes. C remplace les croisements à deux bits libres par des transferts d’un segment à un autre et des trajets de retour géométriquement disjoints. L’invariant partagé est la sélection d’une entrée par ligne et par colonne. Les vérificateurs des six rapports ne constituent donc pas six découvertes indépendantes.
+
+La piste C fournit la restriction la plus informative. Son rapprochement avec les composantes de bits de A et B conduit à examiner les supports de taille deux sur toute la glace. Leur somme est un produit de monômes ou binômes. L’irréductibilité du permanent fournit ensuite une impossibilité exacte pour m≥3. Ce dernier argument a aussi été identifié dans le binôme C. L’affirmation porte sur une seule projection par constantes ou indéterminées. Les travaux historiques sur la glace carrée et les matrices à signes alternants expliquent le mécanisme de permutation. La contribution documentée ici est l’implantation uniforme sur ce tore Ih, son contrôle de multiplicité et le seuil exact dans le modèle énoncé.

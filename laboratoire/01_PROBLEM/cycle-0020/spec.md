@@ -1,0 +1,5 @@
+# Glace Ih après épuisement des déductions locales
+
+Compléter le bilan de CYC-0016 sur les mêmes 60 trajectoires et les mêmes 15 extinctions construites. Pour chaque site, deux entrées connues forcent toutes les autres liaisons à sortir et deux sorties connues forcent les autres à entrer. Propager jusqu'au point fixe ou à la contradiction. Comparer les premiers rangs de refus aux verdicts exacts et tester les tranches du programme sur la fermeture locale. Vérifier aussi les préfixes et les contrôles positifs.
+
+Sur le réseau de période 2, dans la numérotation existante à partir de zéro, compter les orientations complètes compatibles avec 0=0, 4=1, 8=1, 12=0, puis avec 16=0 ou 16=1 en plus. Vérifier le nombre de déductions, la disjonction des cinq liaisons, les tranches et le flot. Recompter la frontière de {1,2,4,7,8,11,13,14}. Les valeurs proposées sont 16, 16, 0 et cinq sorties imposées pour trois liaisons libres. Identifier la première séparation des méthodes dans ce bilan, sans revendiquer une minimalité universelle.

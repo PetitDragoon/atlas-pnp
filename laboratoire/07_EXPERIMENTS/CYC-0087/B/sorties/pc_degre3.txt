@@ -1,0 +1,11 @@
+G_{1,1} F_1000003 : réfutation PC de degré 3 ? True
+G_{2,1} F_1000003 : réfutation PC de degré 3 ? True
+G_{1,2} F_1000003 : réfutation PC de degré 3 ? True
+G_{1,3} F_1000003 : réfutation PC de degré 3 ? True
+G_{2,2} F_1000003 : réfutation PC de degré 3 ? True
+G_{3,1} F_1000003 : réfutation PC de degré 3 ? True
+G_{4,1} F_1000003 : réfutation PC de degré 3 ? True
+G_{2,3} F_1000003 : réfutation PC de degré 3 ? True
+G_{3,2} F_1000003 : réfutation PC de degré 3 ? False
+G_{3,3} F_1000003 : réfutation PC de degré 3 ? False
+G_{4,3} F_1000003 : réfutation PC de degré 3 ? False

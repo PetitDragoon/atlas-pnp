@@ -1,0 +1,15 @@
+n=4 p=0 Dm=6 support=1296 L(1)=24 produits=234170475 echecs=0 mode=brut
+VÉRIFIÉ
+real 23.18
+user 20.79
+sys 0.56
+n=4 p=5 Dm=6 support=1296 L(1)=1 produits=234170475 echecs=0 mode=brut
+VÉRIFIÉ
+real 24.52
+user 21.60
+sys 0.70
+N=5 n=4 p=7 Dm=6 support=1296 L(1)=1 produits=234170475 echecs=0 mode=brut
+VÉRIFIÉ
+real 27.02
+user 22.02
+sys 0.85

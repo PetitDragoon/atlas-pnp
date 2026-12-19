@@ -1,0 +1,3 @@
+I4 F_5 r=3 : témoin universel T/r, support 61, vérifié sur 46800 produits (deg m <= 3) : True
+I4 F_7 r=3 : témoin universel T/r, support 61, vérifié sur 46800 produits (deg m <= 3) : True
+I4 Q r=3 : témoin universel T/r, support 61, vérifié sur 46800 produits (deg m <= 3) : True

@@ -1,0 +1,241 @@
+{
+ "source": "Gan 2012",
+ "fichier": "bibliotheque/07-formes-automorphes-et-theta/Gan-Gross-Prasad - Symplectic local root numbers (2012).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois (règle de fidélité, après le deuxième audit)",
+ "lignes": [
+  {
+   "Outil": "[orbites des caractères additifs compatibles]",
+   "Page": "18",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au paragraphe suivant la proposition 5.1 : caractères triviaux sur k0, espace principal homogène sous k0×, dépendance par Nk×-orbite, indépendance si det M conjugué-orthogonal."
+  },
+  {
+   "Outil": "[classification des espaces quadratiques déployés de dimension impaire]",
+   "Page": "8",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la preuve du lemme 2.2 (un espace quadratique déployé de dimension impaire est déterminé par son discriminant)."
+  },
+  {
+   "Outil": "[réalisation du L-groupe unitaire par le groupe unitaire réel anisotrope]",
+   "Page": "25",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la remarque : le L-groupe de U(V) est isomorphe comme groupe de Lie complexe à celui du groupe unitaire réel anisotrope de même dimension."
+  },
+  {
+   "Outil": "[dichotomie des prolongements au groupe orthogonal]",
+   "Page": "41",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au point (ii) de la preuve : deux prolongements de SO(V) à O(V), un seul participe à la correspondance thêta avec le métaplectique."
+  },
+  {
+   "Outil": "[paquets du groupe unitaire impair]",
+   "Page": "36",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Les données (paramètre conjugué-orthogonal, ordre 2^m, unique T-orbite, action adjointe triviale, caractère central de paramètre det M p. 37) sont fidèles, mais la ligne les donne comme faits alors que la page décrit la paramétrisation de Langlands attendue, connue seulement en dimension 1 ou 3."
+  },
+  {
+   "Outil": "Lemma 3.3",
+   "Page": "11",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au lemme 3.3 (formes conjuguées-duales de même signe préservées par WD(k), automorphisme commutant)."
+  },
+  {
+   "Outil": "[prolongement et équation fonctionnelle attendus]",
+   "Page": "84",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle : prolongement méromorphe et équation fonctionnelle attendus, centre 1/2, prolongement connu pour les L du tableau quand π est globalement générique."
+  },
+  {
+   "Outil": "[réalisation sur les fonctions de Schwartz–Bruhat]",
+   "Page": "56",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à l'action (g·f)(w) = μ(det g) f(g⁻¹w) sur S(W0) dans la construction linéaire de codimension paire."
+  },
+  {
+   "Outil": "Proposition 5.2",
+   "Page": "18",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle aux deux parties de la proposition 5.2."
+  },
+  {
+   "Outil": "Lemma 3.5",
+   "Page": "13",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle aux deux parties du lemme 3.5."
+  },
+  {
+   "Outil": "Example 2",
+   "Page": "98",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à l'exemple 2 : paquets singletons indexés par le caractère trivial, χφ non trivial car ε(M,1/2) = −1, π automorphe pour SO(3), σ non automorphe pour le métaplectique."
+  },
+  {
+   "Outil": "global Weil representation",
+   "Page": "83",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle : la représentation de Weil globale est le produit tensoriel restreint des représentations locales."
+  },
+  {
+   "Outil": "[suite exacte de l’évaluation en zéro]",
+   "Page": "65",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Orbite unique et suite exacte fidèles ; mais Q̃ = ((R̃ × Sp(W0))/Δμ2)·N(X) est un sous-groupe du parabolique bâti sur le mirabolique R, pas lui-même un parabolique, et la ligne omet que l'induite est non normalisée et tordue par χψ|det|^{1/2}."
+  },
+  {
+   "Outil": "[paquets dans le cas déployé]",
+   "Page": "67",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au cas k = k0 × k0 : groupes linéaires, paquets singletons, la conjecture se réduit à Hom_H(π ⊗ ν̄, C) ≠ 0 pour π générique."
+  },
+  {
+   "Outil": "height pairing",
+   "Page": "106",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au paragraphe précédant la conjecture 27.1 (accouplement de hauteur contre Σ(H), forme non nulle attendue, invariance par H(Q̂))."
+  },
+  {
+   "Outil": "[caractère du produit en dualité conjuguée]",
+   "Page": "22",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle à la définition de χN(aM)·χM(aN), non trivial seulement si b(M)b(N) = −1."
+  },
+  {
+   "Outil": "mixed model of the Weil representation",
+   "Page": "65",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au modèle mixte S(X^∨) ⊗ ω_{W0,ψ} et à l'évaluation en 0 sur les N(X)-coinvariants avec la torsion χψ|det|^{1/2} ; la page parle de la contragrédiente ω^∨, détail non repris."
+  },
+  {
+   "Outil": "doubling method of Piatetski-Shapiro and Rallis",
+   "Page": "40",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle : intégrale zêta Z(s) sur I_P(s) ⊗ π̃^∨ ⊗ π̃, méromorphe pour les sections plates, terme dominant de Laurent non nul (p. 41)."
+  },
+  {
+   "Outil": "Fourier-Jacobi coefficient",
+   "Page": "87",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Définition fidèle dans les deux cas, mais la page intègre f(h) contre le conjugué de θψ(φ)(h) ; la conjugaison complexe est omise."
+  },
+  {
+   "Outil": "[caractère central spécial orthogonal pair]",
+   "Page": "36",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Fidèle au point 5 : Z = G en dimension 2 ; si Z = {±1} (dim ≥ 4), la valeur prédite en −1 est ε(M,ψ)/ε(det M,ψ)."
+  }
+ ],
+ "compte": {
+  "juste": 17,
+  "imprécise": 3,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

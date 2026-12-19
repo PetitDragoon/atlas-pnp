@@ -1,0 +1,47 @@
+G1 · lemme de coupe sur deux graphes explicites
+  Heawood : B^T B = 2 I + J exactement, donc valeurs singulières 3 et sqrt 2 (x6) : sigma_2 = sqrt 2
+  Petersen : A^2 + A - 2I = J, donc valeurs propres 3, 1, -2 et sigma_2 = 2 pour le double revêtement
+  Heawood  r=2 : accord max = 21/21 ; borne M(2/r + sigma_2/3) = 30.90 ; eta exact = 0.000, eta garanti = 0.000
+  Heawood  r=3 : accord max = 15/21 ; borne M(2/r + sigma_2/3) = 23.90 ; eta exact = 0.286, eta garanti = 0.000
+  Heawood  r=4 : accord max = 13/21 ; borne M(2/r + sigma_2/3) = 20.40 ; eta exact = 0.381, eta garanti = 0.029
+  Heawood  r=5 : accord max = 10/21 ; borne M(2/r + sigma_2/3) = 18.30 ; eta exact = 0.524, eta garanti = 0.129
+  Heawood  r=6 : accord max = 10/21 ; borne M(2/r + sigma_2/3) = 16.90 ; eta exact = 0.524, eta garanti = 0.195
+  Heawood  r=7 : accord max = 10/21 ; borne M(2/r + sigma_2/3) = 15.90 ; eta exact = 0.524, eta garanti = 0.243
+  Heawood  r=8 : accord max =  7/21 ; borne M(2/r + sigma_2/3) = 15.15 ; eta exact = 0.667, eta garanti = 0.279
+  Petersen r=2 : accord max = 30/30 ; borne M(2/r + sigma_2/3) = 50.00 ; eta exact = 0.000, eta garanti = 0.000
+  Petersen r=3 : accord max = 24/30 ; borne M(2/r + sigma_2/3) = 40.00 ; eta exact = 0.200, eta garanti = 0.000
+  Petersen r=4 : accord max = 23/30 ; borne M(2/r + sigma_2/3) = 35.00 ; eta exact = 0.233, eta garanti = 0.000
+  Petersen r=5 : accord max = 21/30 ; borne M(2/r + sigma_2/3) = 32.00 ; eta exact = 0.300, eta garanti = 0.000
+  Petersen r=6 : accord max = 19/30 ; borne M(2/r + sigma_2/3) = 30.00 ; eta exact = 0.367, eta garanti = 0.000
+  Petersen r=7 : accord max = 15/30 ; borne M(2/r + sigma_2/3) = 28.57 ; eta exact = 0.500, eta garanti = 0.048
+  Petersen r=8 : accord max = 15/30 ; borne M(2/r + sigma_2/3) = 27.50 ; eta exact = 0.500, eta garanti = 0.083
+G2 · sigma_2 de graphes bipartis 3-réguliers simples aléatoires (itération de puissance, flottants)
+  n=   50 : sigma_2 ~ 2.787, 2.760, 2.745   (2 sqrt 2 = 2.828)
+  n=  200 : sigma_2 ~ 2.787, 2.815, 2.812   (2 sqrt 2 = 2.828)
+  n= 1000 : sigma_2 ~ 2.832, 2.817, 2.820   (2 sqrt 2 = 2.828)
+G3 · assemblage : plancher implicite et formes closes (eps = E/n)
+   l = log2 n    theta   eps_T (forme close)  eps implicite   avec L10 (C=4,p=1/4)  avec L12 (beta=1/4,k0=1/4)  majorant 4 lam^2/sqrt l
+   2^10        0.529   1.446e-03          7.115e-03      3.373e-02             6.237e-02                1.250e+01
+   2^10        0.050   1.368e-04          1.007e-03      4.387e-03             9.491e-03                1.250e+01
+   2^16        0.529   6.033e-05          2.800e-04      5.613e-03             1.349e-02                4.000e+00
+   2^16        0.050   5.707e-06          3.527e-05      6.806e-04             1.840e-03                4.000e+00
+   2^20        0.529   5.973e-06          2.771e-05      1.636e-03             4.492e-03                1.562e+00
+   2^20        0.050   5.649e-07          3.328e-06      1.921e-04             5.831e-04                1.562e+00
+   2^30        0.529   1.336e-08          6.348e-08      6.928e-05             2.443e-04                1.099e-01
+   2^30        0.050   1.264e-09          7.095e-09      7.723e-06             2.923e-05                1.099e-01
+   2^64        0.529   3.608e-18          1.841e-17      9.998e-10             5.630e-09                3.815e-06
+   2^64        0.050   3.412e-19          1.888e-18      1.035e-10             6.026e-10                3.815e-06
+   2^128       0.529   7.888e-37          4.263e-36      4.393e-19             3.726e-18                3.553e-15
+   2^128       0.050   7.461e-38          4.200e-37      4.363e-20             3.760e-19                3.553e-15
+G4 · L22 : horaires des variables en tourniquet, horaires des clauses gloutons
+  n=3000 r=2 Q=5 N=32 : W=282, h=29 <= 29, M/D = 8.8, 18n/D + 3 = 55.7
+  n=6000 r=3 Q=3 N=27 : W=669, h=77 <= 77, M/D = 24.7, 18n/D + 3 = 151.1
+  n=4000 r=4 Q=2 N=16 : W=750, h=142 <= 143, M/D = 46.9, 18n/D + 3 = 284.2
+  A(16) = 2.6347, B(16) = 0.0088, kappa_1 = 7.9305 ; constante kappa_1/2 + 6,003/256 = 3.9887 (< 4)
+G5 · L23 : clauses sans variable commune
+  n=    30 : r=10, Q=91, R=1, c=0, q=0, charge max 3 <= 6.00 ; E = 16.83 = O(log n)
+  n=   300 : r=100, Q=901, R=1, c=0, q=0, charge max 3 <= 6.00 ; E = 23.46 = O(log n)
+  n=  3000 : r=1000, Q=9001, R=1, c=0, q=0, charge max 4 <= 6.00 ; E = 30.10 = O(log n)
+  n= 30000 : r=10000, Q=90001, R=1, c=0, q=0, charge max 3 <= 6.00 ; E = 36.75 = O(log n)
+
+Tous les contrôles de q3 : OK (16.1 s)

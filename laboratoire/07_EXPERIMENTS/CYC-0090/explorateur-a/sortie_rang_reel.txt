@@ -1,0 +1,4 @@
+termes réels à trois bits : 240
+témoin phi^(x)3, phi = (1,2) : rang réel 4 (attendu 4)
+témoin C_2 (x) (3,4) : rang réel 4 (attendu 4)
+contractions réelles Psi_s (s parcourt les 240 termes réels) : répartition du rang réel (None = > 4) : {1: 36, 2: 117, 3: 80, 4: 7} ; durée 12 s

@@ -1,0 +1,497 @@
+[
+ {
+  "paire": "J01",
+  "manque": {
+   "fiche": "fiches/openai-math-229/README.md",
+   "texte": "Un critère de transmission qui couvre aussi le cas où chaque enfant recopie la couleur sans erreur."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-374/README.md",
+   "texte": "Une borne en racine cubique sur le changement moyen quadratique des destinations, mesuré après prise de la racine, pour une source uniforme sur un convexe et des cibles dans un même compact fixé."
+  }
+ },
+ {
+  "paire": "J02",
+  "manque": {
+   "fiche": "fiches/openai-math-271/README.md",
+   "texte": "Une façon de découvrir les pas et de vérifier les signes sur les occurrences de départ."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-091/README.md",
+   "texte": "Une borne inférieure sur le volume du corps défini par interpolation géométrique des limites directionnelles de deux convexes à centre de symétrie commun."
+  }
+ },
+ {
+  "paire": "J03",
+  "manque": {
+   "fiche": "fiches/2026-11-28-glace-fleche-forcee.md",
+   "texte": "Une vérification de la détection des orientations imposées au-delà des observations synthétiques du modèle sans défaut."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-294/README.md",
+   "texte": "Une même paire positive qui détecte un défaut d’additivité pour chaque mesure normalisée admettant le prolongement matriciel requis."
+  }
+ },
+ {
+  "paire": "J04",
+  "manque": {
+   "fiche": "fiches/06-williams.md",
+   "texte": "Un langage à témoins vérifiables en temps polynomial qui échappe à tous les circuits booléens généraux de taille polynomiale."
+  },
+  "fournit": {
+   "fiche": "fiches/khanukov-p-np2/README.md",
+   "texte": "un langage vérifiable en temps polynomial avec certificat qui échappe aux circuits de taille polynomiale dans le modèle étudié, sous l’hypothèse que de tels circuits échouent à reconstruire les petites formules"
+  }
+ },
+ {
+  "paire": "J05",
+  "manque": {
+   "fiche": "fiches/openai-math-043/README.md",
+   "texte": "Une donnée calculable en temps polynomial dont une propriété détecte l’existence du témoin et se décide dans le même temps."
+  },
+  "fournit": {
+   "fiche": "fiches/09-complexite-preuves.md",
+   "texte": "Un critère d’égalité entre une classe de problèmes à témoins vérifiables en temps polynomial et sa classe complémentaire, exprimé par la longueur des preuves dans un même système de vérification."
+  }
+ },
+ {
+  "paire": "J06",
+  "manque": {
+   "fiche": "fiches/openai-math-040/README.md",
+   "texte": "Une traduction de taille polynomiale et un invariant calculable dans cette borne qui distingue présence et absence d’un témoin."
+  },
+  "fournit": {
+   "fiche": "fiches/07-magnification.md",
+   "texte": "Une implication qui exclut les circuits de taille polynomiale pour certains problèmes à témoins vérifiables en temps polynomial si la distinction entre les deux tailles promises exige la borne indiquée."
+  }
+ },
+ {
+  "paire": "J07",
+  "manque": {
+   "fiche": "fiches/63-etats-partages-et-verdict-conditionnel.md",
+   "texte": "Un critère qui distingue le bloc recherché lorsque deux copies présentent les mêmes variables visibles."
+  },
+  "fournit": {
+   "fiche": "fiches/25-promesse-magnification.md",
+   "texte": "Un critère qui laisse la réponse libre à l’égalité au seuil supérieur lorsque les deux seuils sont distincts."
+  }
+ },
+ {
+  "paire": "J08",
+  "manque": {
+   "fiche": "fiches/openai-math-011/README.md",
+   "texte": "Une proportion limite pour chacune des deux parités du nombre de facteurs du voisin inférieur."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-012/README.md",
+   "texte": "Une fréquence limite de satisfaction simultanée de deux contraintes sur les facteurs premiers, pour deux entiers voisins et des exposants fixés."
+  }
+ },
+ {
+  "paire": "J09",
+  "manque": {
+   "fiche": "fiches/openai-math-286/README.md",
+   "texte": "Un encodage fini et une borne sur le coût de reconstruction de l’isomorphisme."
+  },
+  "fournit": {
+   "fiche": "fiches/43-cristallographie-tomographie-et-sat.md",
+   "texte": "Une identification du fil qui active la contrainte dans le bloc fourni, sous observation de tous les choix possibles sur son bord."
+  }
+ },
+ {
+  "paire": "J10",
+  "manque": {
+   "fiche": "fiches/2026-11-28-masse-et-compensation-des-classes-fortes.md",
+   "texte": "Le solde des classes restantes, pondéré par leur part dans l’ensemble des fonctions au budget fixé."
+  },
+  "fournit": {
+   "fiche": "fiches/2026-11-28-masse-relative-et-somme-signee.md",
+   "texte": "Une borne sur la part des petites tailles et sur leur contribution signée dans l’ensemble des fonctions au budget entier, pour les grandes longueurs de chaque couple fixé."
+  }
+ },
+ {
+  "paire": "J11",
+  "manque": {
+   "fiche": "fiches/openai-math-062/README.md",
+   "texte": "Un codage fini et une borne sur le coût du calcul de l’identification."
+  },
+  "fournit": {
+   "fiche": "fiches/10-parites.md",
+   "texte": "Une borne inférieure sur le nombre de lignes nécessaires au codage binaire du placement, même avec réutilisation des lignes et profondeur libre dans le système étudié."
+  }
+ },
+ {
+  "paire": "J12",
+  "manque": {
+   "fiche": "fiches/2026-11-29-blocage-temoin-choisi-par-oracle.md",
+   "texte": "une règle déterministe qui donne à chaque appel un bit du même calcul acceptant, avec un temps borné par une exponentielle dont l’exposant est linéaire en la longueur de l’entrée"
+  },
+  "fournit": {
+   "fiche": "fiches/2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits.md",
+   "texte": "une borne inférieure sur la taille des circuits à une infinité de longueurs, sous une garantie de temps pour le solveur"
+  }
+ },
+ {
+  "paire": "J13",
+  "manque": {
+   "fiche": "fiches/2026-11-28-garantie-decoupage-et-quota.md",
+   "texte": "Une construction en temps polynomial des réécritures et du découpage qui préserve la décision et borne le coût total pour toute entrée."
+  },
+  "fournit": {
+   "fiche": "fiches/2026-11-28-cercle-cache-et-regles-transversales.md",
+   "texte": "Une décision en temps polynomial, ordre à retrouver compris, quand le nombre de clauses supplémentaires est au plus logarithmique en la longueur de l’entrée."
+  }
+ },
+ {
+  "paire": "J14",
+  "manque": {
+   "fiche": "fiches/openai-math-024/README.md",
+   "texte": "Un exemple dont le plus petit antécédent dépasse un multiple arbitrairement grand de sa valeur."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-011/README.md",
+   "texte": "Une borne inférieure sur le nombre d’antécédents, atteinte par une infinité de valeurs et pour chaque exposant strictement inférieur à un."
+  }
+ },
+ {
+  "paire": "J15",
+  "manque": {
+   "fiche": "fiches/openai-math-085/README.md",
+   "texte": "La valeur optimale du facteur qui compare les deux intégrales de gradient."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-325/README.md",
+   "texte": "une borne optimale de facteur deux pour l’amplification d’un polynôme de matrice, uniforme en la taille de ses coefficients"
+  }
+ },
+ {
+  "paire": "J16",
+  "manque": {
+   "fiche": "fiches/10-parites.md",
+   "texte": "Une borne de longueur dont on puisse garantir la portée lorsqu’on élargit les règles de preuve."
+  },
+  "fournit": {
+   "fiche": "fiches/2026-11-29-du-temps-du-solveur-a-la-borne-de-circuits.md",
+   "texte": "une borne inférieure sur la taille des circuits à une infinité de longueurs, sous une garantie de temps pour le solveur"
+  }
+ },
+ {
+  "paire": "J17",
+  "manque": {
+   "fiche": "fiches/12-vp-vnp.md",
+   "texte": "Un argument qui transporte la borne sur le calcul exact d’un polynôme vers la décision sur les entrées binaires en tenant compte des identités propres à ces entrées."
+  },
+  "fournit": {
+   "fiche": "fiches/64-recollement-des-blocs-et-decision-par-parite.md",
+   "texte": "Une seule condition de parité sur les variables publiques du cercle lorsque chaque paire de ports est répétée un nombre impair de fois."
+  }
+ },
+ {
+  "paire": "J18",
+  "manque": {
+   "fiche": "fiches/68-sparsification-partition-et-recouvrement.md",
+   "texte": "Une diminution du coût de traitement d’une feuille pour améliorer la borne totale au-delà du gain sur la taille de l’arbre."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-018/README.md",
+   "texte": "Un critère d’appartenance à un sous-groupe normal non central par les images d’un élément aux places retenues."
+  }
+ },
+ {
+  "paire": "J19",
+  "manque": {
+   "fiche": "fiches/openai-math-234/README.md",
+   "texte": "une borne d’erreur à taille finie assez fine pour détecter une seule configuration"
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-349/README.md",
+   "texte": "Une borne de volume atteinte pour les immersions minimales fermées et connexes de la sphère ronde dont l’image n’est pas totalement géodésique."
+  }
+ },
+ {
+  "paire": "J20",
+  "manque": {
+   "fiche": "fiches/openai-math-087/README.md",
+   "texte": "Une caractérisation des fonctions qui atteignent le minimum du produit des deux intégrales."
+  },
+  "fournit": {
+   "fiche": "fiches/12-vp-vnp.md",
+   "texte": "Une borne superpolynomiale annoncée sur le nombre de portes pour calculer exactement le polynôme des cycles passant une fois par chaque sommet, sur tout corps, ou le permanent, en caractéristique différente de deux."
+  }
+ },
+ {
+  "paire": "J21",
+  "manque": {
+   "fiche": "fiches/2026-11-28-parite-deux-clauses-impliquees.md",
+   "texte": "Une reconnaissance qui conserve son verdict lorsque l’ajout d’une contrainte préserve toutes les solutions du bloc."
+  },
+  "fournit": {
+   "fiche": "fiches/63-etats-partages-et-verdict-conditionnel.md",
+   "texte": "Une relation qui garde le verdict du bloc pour chaque choix des variables visibles et des états partagés quand le bloc coïncide avec une composante reconnue."
+  }
+ },
+ {
+  "paire": "J22",
+  "manque": {
+   "fiche": "fiches/2026-11-28-autarcies-par-occurrences-binaires.md",
+   "texte": "Une condition permettant de retrouver le groupe sur d’autres formules lorsque des variables extérieures sont elles aussi absentes des clauses à deux termes."
+  },
+  "fournit": {
+   "fiche": "fiches/62-composantes-privees-et-projection-par-resolution.md",
+   "texte": "Le groupe interne unique du bloc dans la famille à deux attaches, sous tout ajout de clauses à deux termes qui évitent ses variables internes."
+  }
+ },
+ {
+  "paire": "J23",
+  "manque": {
+   "fiche": "fiches/openai-math-014/README.md",
+   "texte": "Un dénombrement des fonctions distinctes pour chaque étiquette à coût fixé."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-182/README.md",
+   "texte": "une borne en puissance sur le nombre d’entiers retenus dans un intervalle sous l’interdiction de toute différence carrée non nulle"
+  }
+ },
+ {
+  "paire": "J24",
+  "manque": {
+   "fiche": "fiches/openai-math-008/README.md",
+   "texte": "Un choix intrinsèque des générateurs pour chaque poids impair."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-347/README.md",
+   "texte": "un compte exact des générateurs économisés en réunissant des profils finis de deux types de torsion avec des poids non négatifs"
+  }
+ },
+ {
+  "paire": "J25",
+  "manque": {
+   "fiche": "fiches/2026-11-29-resolution-eth-par-deformation-et-interpolation.md",
+   "texte": "une décision en temps sous-exponentiel quand la largeur des clauses peut croître avec l’entrée"
+  },
+  "fournit": {
+   "fiche": "fiches/2026-11-28-cercle-cache-et-regles-transversales.md",
+   "texte": "Une décision en temps polynomial, ordre à retrouver compris, quand le nombre de clauses supplémentaires est au plus logarithmique en la longueur de l’entrée."
+  }
+ },
+ {
+  "paire": "J26",
+  "manque": {
+   "fiche": "fiches/openai-math-241/README.md",
+   "texte": "des observations permettant de reconstituer les quatre suites compatibles avec l’addition dans le modèle de requêtes"
+  },
+  "fournit": {
+   "fiche": "fiches/67-selection-deterministe-des-controles.md",
+   "texte": "Un contrôle qui conserve au plus onze seizièmes des fausses solutions encore admises sur une feuille où chacune viole la fraction garantie des clauses."
+  }
+ },
+ {
+  "paire": "J27",
+  "manque": {
+   "fiche": "fiches/33-partitions-affines-tables-oui.md",
+   "texte": "Une borne superlinéaire qui dépasse le plafond des deux quantités de comptage."
+  },
+  "fournit": {
+   "fiche": "fiches/08-comptage-bornes.md",
+   "texte": "Une borne inférieure superlinéaire sur le nombre de portes binaires d’un même langage à une infinité de longueurs, grâce au temps de comptage à densité bornée."
+  }
+ },
+ {
+  "paire": "J28",
+  "manque": {
+   "fiche": "fiches/openai-math-036/README.md",
+   "texte": "Une condition qui garantisse une section pour une puissance positive du fibré initial."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-068/README.md",
+   "texte": "Une section globale non nulle dans une puissance positive du fibré anticanonique sous la condition de courbure lisse."
+  }
+ },
+ {
+  "paire": "J29",
+  "manque": {
+   "fiche": "fiches/2026-11-28-biais-cubique-et-paires.md",
+   "texte": "Une borne relative sur le déséquilibre des fonctions restantes aux longueurs demandées."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-166/README.md",
+   "texte": "une borne inférieure sur le nombre de longueurs de l’ensemble des paires, en fonction du nombre de points distincts et à dimension fixée"
+  }
+ },
+ {
+  "paire": "J30",
+  "manque": {
+   "fiche": "fiches/openai-math-303/README.md",
+   "texte": "Un critère qui permette de conclure au doublement d’une copie lorsque l’algèbre peut ne pas être exacte"
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-159/README.md",
+   "texte": "une garantie de progression de toute longueur finie dans un ensemble d’entiers positifs sous divergence de la somme des inverses"
+  }
+ },
+ {
+  "paire": "J31",
+  "manque": {
+   "fiche": "fiches/openai-math-091/README.md",
+   "texte": "Un codage fini des corps et une borne du temps nécessaire pour opérer sur ce codage."
+  },
+  "fournit": {
+   "fiche": "fiches/10-parites.md",
+   "texte": "Une borne inférieure sur le nombre de lignes nécessaires au codage binaire du placement, même avec réutilisation des lignes et profondeur libre dans le système étudié."
+  }
+ },
+ {
+  "paire": "J32",
+  "manque": {
+   "fiche": "fiches/2026-12-01-resolution-riemann-par-releves-theta-iteres.md",
+   "texte": "une moyenne sur plusieurs caractères pour compenser le coût cumulé des passages"
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-110/README.md",
+   "texte": "Une règle aléatoire qui borne la distance totale moyenne des déplacements en ligne par comparaison au coût optimal pour une suite de demandes indépendante des tirages"
+  }
+ },
+ {
+  "paire": "J33",
+  "manque": {
+   "fiche": "fiches/openai-math-369/README.md",
+   "texte": "Le nombre de mots communs à trois événements lorsque les comptes par paires coïncident."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-104/README.md",
+   "texte": "Un calcul des départs gagnants pour une moyenne de gains entiers sur un graphe explicite, en temps quasipolynomial en la taille binaire de l’entrée."
+  }
+ },
+ {
+  "paire": "J34",
+  "manque": {
+   "fiche": "fiches/2026-12-01-resolution-navier-stokes-explosion-avec-force-lisse.md",
+   "texte": "un écoulement visqueux issu de données lisses dont la vitesse devient non bornée en temps fini sans poussée extérieure"
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-352/README.md",
+   "texte": "Une donnée initiale lisse dont la courbure en un point diverge en temps fini avec une vitesse déterminée."
+  }
+ },
+ {
+  "paire": "J35",
+  "manque": {
+   "fiche": "fiches/45ck-p-np-research/README.md",
+   "texte": "une caractérisation du coût de la reconnaissance lorsque les deux blocs peuvent partager des variables"
+  },
+  "fournit": {
+   "fiche": "fiches/63-etats-partages-et-verdict-conditionnel.md",
+   "texte": "Une relation qui garde le verdict du bloc pour chaque choix des variables visibles et des états partagés quand le bloc coïncide avec une composante reconnue."
+  }
+ },
+ {
+  "paire": "J36",
+  "manque": {
+   "fiche": "fiches/2026-11-28-ecarts-de-degres-du-reste-cubique.md",
+   "texte": "Une estimation à la même longueur des annulations entre groupes restants et de leur solde avec la contribution positive."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-205/README.md",
+   "texte": "un vecteur dont les permutations font apparaître tous les constituants dans le carré d’une partition en escalier"
+  }
+ },
+ {
+  "paire": "J37",
+  "manque": {
+   "fiche": "fiches/openai-math-044/README.md",
+   "texte": "Une borne sur le coût de présentation en fonction de la taille des données."
+  },
+  "fournit": {
+   "fiche": "fiches/2026-11-28-surcout-et-composantes-xor-des-pivots.md",
+   "texte": "Une borne sur la proportion de fonctions de coût limité où au moins une des trois entrées choisies rencontre un petit bloc essentiel, pour le seuil de taille indiqué."
+  }
+ },
+ {
+  "paire": "J38",
+  "manque": {
+   "fiche": "fiches/2026-11-28-glace-seuil-cycles-deux-orientations.md",
+   "texte": "Un critère pour décider si des boucles d’au plus deux fois la période relient tous les états compatibles."
+  },
+  "fournit": {
+   "fiche": "fiches/2026-11-28-glace-fleche-forcee.md",
+   "texte": "Un critère qui décide si une arête cachée peut prendre les deux sens dans un réseau compatible où chaque sommet garde son quota d’entrées."
+  }
+ },
+ {
+  "paire": "J39",
+  "manque": {
+   "fiche": "fiches/openai-math-052/README.md",
+   "texte": "Une garantie que le produit compatible existe déjà sur un revêtement fini."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-057/README.md",
+   "texte": "Un revêtement fini où deux lacets commutent, dans le cas compact spécial."
+  }
+ },
+ {
+  "paire": "J40",
+  "manque": {
+   "fiche": "fiches/2026-11-28-contre-audit-du-budget-de-c238.md",
+   "texte": "Une borne sur le solde signé à des longueurs arbitrairement grandes, avec toutes les contributions estimées à la même longueur."
+  },
+  "fournit": {
+   "fiche": "fiches/2026-11-28-masse-relative-et-somme-signee.md",
+   "texte": "Une borne sur la part des petites tailles et sur leur contribution signée dans l’ensemble des fonctions au budget entier, pour les grandes longueurs de chaque couple fixé."
+  }
+ },
+ {
+  "paire": "J41",
+  "manque": {
+   "fiche": "fiches/2026-11-28-blocs-disjoints-trouver-et-compter.md",
+   "texte": "Un comptage exact et rapide de toutes les affectations du cycle pour toute disposition des clauses à supports disjoints."
+  },
+  "fournit": {
+   "fiche": "fiches/2026-11-28-cercle-cache-paire-signee.md",
+   "texte": "Un compte exact des affectations sur un cycle d’au moins cinq variables dont l’ordre doit être retrouvé, lorsque les clauses supplémentaires ont deux littéraux signés en commun."
+  }
+ },
+ {
+  "paire": "J42",
+  "manque": {
+   "fiche": "fiches/openai-math-156/README.md",
+   "texte": "déterminer le nombre minimal exact de morceaux et la première dimension où la couverture peut échouer"
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-349/README.md",
+   "texte": "Une borne de volume atteinte pour les immersions minimales fermées et connexes de la sphère ronde dont l’image n’est pas totalement géodésique."
+  }
+ },
+ {
+  "paire": "J43",
+  "manque": {
+   "fiche": "fiches/openai-math-190/README.md",
+   "texte": "Un moyen de retrouver le chemin requis dans une matrice modifiée à partir de ses seules entrées."
+  },
+  "fournit": {
+   "fiche": "fiches/openai-math-181/README.md",
+   "texte": "une partition en cycles seuls dont le nombre est au plus proportionnel au nombre de sommets dans un graphe simple non orienté sous la condition de degrés pairs"
+  }
+ },
+ {
+  "paire": "J44",
+  "manque": {
+   "fiche": "fiches/05-circuits.md",
+   "texte": "Un gain cumulé supérieur qui vaille pour toutes les configurations et laisse assez de paramètres indépendants pour poursuivre."
+  },
+  "fournit": {
+   "fiche": "fiches/25-promesse-magnification.md",
+   "texte": "Un critère qui laisse la réponse libre à l’égalité au seuil supérieur lorsque les deux seuils sont distincts."
+  }
+ },
+ {
+  "paire": "J45",
+  "manque": {
+   "fiche": "fiches/openai-math-064/README.md",
+   "texte": "Une borne sur le coût du codage des fibres et de la lecture du verdict selon la taille de l’entrée."
+  },
+  "fournit": {
+   "fiche": "fiches/2026-11-28-surcout-et-composantes-xor-des-pivots.md",
+   "texte": "Une borne sur la proportion de fonctions de coût limité où au moins une des trois entrées choisies rencontre un petit bloc essentiel, pour le seuil de taille indiqué."
+  }
+ }
+]

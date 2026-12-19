@@ -1,0 +1,10 @@
+12 (x) 12 (x) 12 : rang réel 4 ; écriture (0, 7, 112, 120) ; 1.2 s
+12 (x) 12 (x) 32 : rang réel 4 ; écriture (0, 36, 78, 201) ; 1.5 s
+12 (x) 12 (x) 34 : rang réel >= 5 (certifié) ; écriture None ; 184.4 s
+12 (x) 32 (x) 32 : rang réel >= 5 (certifié) ; écriture None ; 187.0 s
+12 (x) 32 (x) 34 : rang réel >= 5 (certifié) ; écriture None ; 269.2 s
+12 (x) 34 (x) 34 : rang réel >= 5 (certifié) ; écriture None ; 185.6 s
+32 (x) 32 (x) 32 : rang réel 4 ; écriture (0, 7, 112, 120) ; 0.9 s
+32 (x) 32 (x) 34 : rang réel >= 5 (certifié) ; écriture None ; 177.6 s
+32 (x) 34 (x) 34 : rang réel >= 5 (certifié) ; écriture None ; 160.9 s
+34 (x) 34 (x) 34 : rang réel 4 ; écriture (0, 7, 112, 120) ; 1.2 s

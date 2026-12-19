@@ -1,0 +1,10 @@
+n=3, m=1, tables distinctes=38, tirages=608, support masqué=64
+  Avantage maximal sans limite de taille : 3/4
+  parité entière, 7 portes : 0/608 contre 128/256, avantage=1/2
+  DAG partagé, 8 portes : 128/608 contre 192/256, avantage=41/76
+  Avantage maximal parmi les 255 parités non vides : 1/2
+n=3, m=2, tables distinctes=152, tirages=2432, support masqué=240
+  Avantage maximal sans limite de taille : 13/76
+  parité entière, 7 portes : 1024/2432 contre 128/256, avantage=3/38
+  DAG partagé, 8 portes : 1536/2432 contre 192/256, avantage=9/76
+  Avantage maximal parmi les 255 parités non vides : 3/38

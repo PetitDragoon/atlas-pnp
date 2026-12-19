@@ -1,0 +1,1364 @@
+[
+  {
+    "n": 3,
+    "presentation": "I",
+    "clauses": 1146,
+    "d_bloc": 46,
+    "q_clique": 47,
+    "methode": "hors_promesse_coeur",
+    "noeud": 2071,
+    "bord": 4,
+    "feuilles": 65,
+    "modele_global_verifie": true,
+    "statut_bloc": "refus",
+    "stats_bloc": {
+      "clauses_lues": 65,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 65,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 65
+    },
+    "certificat": {
+      "noeud": 2071,
+      "pivot": 5,
+      "positive": [
+        -15,
+        -13,
+        5
+      ],
+      "negative": [
+        -18,
+        -16,
+        -5
+      ],
+      "resolvante": [
+        -18,
+        -16,
+        -15,
+        -13
+      ]
+    },
+    "statut_racine": "refus",
+    "decision_racine": null,
+    "stats_racine": {
+      "clauses_lues": 1146,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 67,
+      "variables_pures": 44,
+      "paires_resolution": 7,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 1146
+    },
+    "certificat_racine": {
+      "noeud": 2290,
+      "pivot": 1,
+      "positive": [
+        1,
+        7,
+        8
+      ],
+      "negative": [
+        -1,
+        13,
+        14
+      ],
+      "resolvante": [
+        7,
+        8,
+        13,
+        14
+      ]
+    },
+    "absorptions": 16,
+    "statut_repare": "affine",
+    "stats_reparees": {
+      "clauses_lues": 9,
+      "paquets": 2,
+      "xor_lignes": 2,
+      "clauses_mixtes": 1,
+      "variables_pures": 0,
+      "paires_resolution": 0,
+      "tours": 3,
+      "substitutions": 8,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 8,
+      "xor_profils": 1,
+      "evaluations_condensation": 120,
+      "clauses_brutes": 49
+    },
+    "absorptions_racine": 16,
+    "statut_racine_reparee": "affine",
+    "decision_racine_reparee": true,
+    "branches_reparees": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            4
+          ],
+          1
+        ]
+      ]
+    ],
+    "cles_possibles": 16,
+    "cles_admises_par_formule": 12,
+    "mots_oracle": 16,
+    "admis_oracle": 12
+  },
+  {
+    "n": 3,
+    "presentation": "R",
+    "clauses": 1146,
+    "d_bloc": 46,
+    "q_clique": 47,
+    "methode": "hors_promesse_coeur",
+    "noeud": 1820,
+    "bord": 4,
+    "feuilles": 65,
+    "modele_global_verifie": true,
+    "statut_bloc": "refus",
+    "stats_bloc": {
+      "clauses_lues": 65,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 65,
+      "variables_pures": 0,
+      "paires_resolution": 2,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 65
+    },
+    "certificat": {
+      "noeud": 1820,
+      "pivot": 1,
+      "positive": [
+        -80,
+        -73,
+        1
+      ],
+      "negative": [
+        -1,
+        7,
+        68
+      ],
+      "resolvante": [
+        -80,
+        -73,
+        7,
+        68
+      ]
+    },
+    "statut_racine": "refus",
+    "decision_racine": null,
+    "stats_racine": {
+      "clauses_lues": 1146,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 67,
+      "variables_pures": 44,
+      "paires_resolution": 2,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 1146
+    },
+    "certificat_racine": {
+      "noeud": 2290,
+      "pivot": 1,
+      "positive": [
+        -80,
+        -73,
+        1
+      ],
+      "negative": [
+        -1,
+        7,
+        68
+      ],
+      "resolvante": [
+        -80,
+        -73,
+        7,
+        68
+      ]
+    },
+    "absorptions": 16,
+    "statut_repare": "affine",
+    "stats_reparees": {
+      "clauses_lues": 9,
+      "paquets": 2,
+      "xor_lignes": 2,
+      "clauses_mixtes": 1,
+      "variables_pures": 0,
+      "paires_resolution": 0,
+      "tours": 3,
+      "substitutions": 8,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 8,
+      "xor_profils": 0,
+      "evaluations_condensation": 120,
+      "clauses_brutes": 49
+    },
+    "absorptions_racine": 16,
+    "statut_racine_reparee": "affine",
+    "decision_racine_reparee": true,
+    "branches_reparees": [
+      [
+        [
+          [
+            7,
+            49,
+            61
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            22
+          ],
+          1
+        ]
+      ]
+    ],
+    "cles_possibles": 16,
+    "cles_admises_par_formule": 12,
+    "mots_oracle": 16,
+    "admis_oracle": 12
+  },
+  {
+    "n": 4,
+    "presentation": "I",
+    "clauses": 2443,
+    "d_bloc": 68,
+    "q_clique": 69,
+    "methode": "hors_promesse_coeur",
+    "noeud": 4528,
+    "bord": 5,
+    "feuilles": 97,
+    "modele_global_verifie": true,
+    "statut_bloc": "refus",
+    "stats_bloc": {
+      "clauses_lues": 97,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 97,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 97
+    },
+    "certificat": {
+      "noeud": 4528,
+      "pivot": 6,
+      "positive": [
+        -17,
+        -15,
+        6
+      ],
+      "negative": [
+        -20,
+        -18,
+        -6
+      ],
+      "resolvante": [
+        -20,
+        -18,
+        -17,
+        -15
+      ]
+    },
+    "statut_racine": "refus",
+    "decision_racine": null,
+    "stats_racine": {
+      "clauses_lues": 2443,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 102,
+      "variables_pures": 65,
+      "paires_resolution": 9,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 2443
+    },
+    "certificat_racine": {
+      "noeud": 4884,
+      "pivot": 1,
+      "positive": [
+        1,
+        9,
+        10
+      ],
+      "negative": [
+        -1,
+        15,
+        16
+      ],
+      "resolvante": [
+        9,
+        10,
+        15,
+        16
+      ]
+    },
+    "absorptions": 24,
+    "statut_repare": "affine",
+    "stats_reparees": {
+      "clauses_lues": 13,
+      "paquets": 3,
+      "xor_lignes": 3,
+      "clauses_mixtes": 1,
+      "variables_pures": 0,
+      "paires_resolution": 0,
+      "tours": 3,
+      "substitutions": 12,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 12,
+      "xor_profils": 2,
+      "evaluations_condensation": 180,
+      "clauses_brutes": 73
+    },
+    "absorptions_racine": 24,
+    "statut_racine_reparee": "affine",
+    "decision_racine_reparee": true,
+    "branches_reparees": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            5
+          ],
+          1
+        ]
+      ]
+    ],
+    "cles_possibles": 32,
+    "cles_admises_par_formule": 24,
+    "mots_oracle": 32,
+    "admis_oracle": 24
+  },
+  {
+    "n": 4,
+    "presentation": "R",
+    "clauses": 2443,
+    "d_bloc": 68,
+    "q_clique": 69,
+    "methode": "hors_promesse_coeur",
+    "noeud": 4528,
+    "bord": 5,
+    "feuilles": 97,
+    "modele_global_verifie": true,
+    "statut_bloc": "refus",
+    "stats_bloc": {
+      "clauses_lues": 97,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 97,
+      "variables_pures": 0,
+      "paires_resolution": 2,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 97
+    },
+    "certificat": {
+      "noeud": 4528,
+      "pivot": 5,
+      "positive": [
+        -59,
+        5,
+        47
+      ],
+      "negative": [
+        -78,
+        -36,
+        -5
+      ],
+      "resolvante": [
+        -78,
+        -59,
+        -36,
+        47
+      ]
+    },
+    "statut_racine": "refus",
+    "decision_racine": null,
+    "stats_racine": {
+      "clauses_lues": 2443,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 102,
+      "variables_pures": 65,
+      "paires_resolution": 2,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 2443
+    },
+    "certificat_racine": {
+      "noeud": 4884,
+      "pivot": 2,
+      "positive": [
+        -93,
+        2,
+        9
+      ],
+      "negative": [
+        -58,
+        -2,
+        20
+      ],
+      "resolvante": [
+        -93,
+        -58,
+        9,
+        20
+      ]
+    },
+    "absorptions": 24,
+    "statut_repare": "affine",
+    "stats_reparees": {
+      "clauses_lues": 13,
+      "paquets": 3,
+      "xor_lignes": 3,
+      "clauses_mixtes": 1,
+      "variables_pures": 0,
+      "paires_resolution": 0,
+      "tours": 3,
+      "substitutions": 12,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 12,
+      "xor_profils": 2,
+      "evaluations_condensation": 180,
+      "clauses_brutes": 73
+    },
+    "absorptions_racine": 24,
+    "statut_racine_reparee": "affine",
+    "decision_racine_reparee": true,
+    "branches_reparees": [
+      [
+        [
+          [
+            2,
+            34,
+            47,
+            51
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            130
+          ],
+          1
+        ]
+      ]
+    ],
+    "cles_possibles": 32,
+    "cles_admises_par_formule": 24,
+    "mots_oracle": 32,
+    "admis_oracle": 24
+  },
+  {
+    "n": 5,
+    "presentation": "I",
+    "clauses": 4224,
+    "d_bloc": 90,
+    "q_clique": 91,
+    "methode": "hors_promesse_coeur",
+    "noeud": 7936,
+    "bord": 6,
+    "feuilles": 129,
+    "modele_global_verifie": true,
+    "statut_bloc": "refus",
+    "stats_bloc": {
+      "clauses_lues": 129,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 129,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 129
+    },
+    "certificat": {
+      "noeud": 7936,
+      "pivot": 7,
+      "positive": [
+        -19,
+        -17,
+        7
+      ],
+      "negative": [
+        -22,
+        -20,
+        -7
+      ],
+      "resolvante": [
+        -22,
+        -20,
+        -19,
+        -17
+      ]
+    },
+    "statut_racine": "refus",
+    "decision_racine": null,
+    "stats_racine": {
+      "clauses_lues": 4224,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 138,
+      "variables_pures": 86,
+      "paires_resolution": 11,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 4224
+    },
+    "certificat_racine": {
+      "noeud": 8446,
+      "pivot": 1,
+      "positive": [
+        1,
+        11,
+        12
+      ],
+      "negative": [
+        -1,
+        17,
+        18
+      ],
+      "resolvante": [
+        11,
+        12,
+        17,
+        18
+      ]
+    },
+    "absorptions": 32,
+    "statut_repare": "affine",
+    "stats_reparees": {
+      "clauses_lues": 17,
+      "paquets": 4,
+      "xor_lignes": 4,
+      "clauses_mixtes": 1,
+      "variables_pures": 0,
+      "paires_resolution": 0,
+      "tours": 3,
+      "substitutions": 16,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 16,
+      "xor_profils": 3,
+      "evaluations_condensation": 240,
+      "clauses_brutes": 97
+    },
+    "absorptions_racine": 32,
+    "statut_racine_reparee": "affine",
+    "decision_racine_reparee": true,
+    "branches_reparees": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            6
+          ],
+          1
+        ]
+      ]
+    ],
+    "cles_possibles": 64,
+    "cles_admises_par_formule": 48,
+    "mots_oracle": 64,
+    "admis_oracle": 48
+  },
+  {
+    "n": 5,
+    "presentation": "R",
+    "clauses": 4224,
+    "d_bloc": 90,
+    "q_clique": 91,
+    "methode": "hors_promesse_coeur",
+    "noeud": 7936,
+    "bord": 6,
+    "feuilles": 129,
+    "modele_global_verifie": true,
+    "statut_bloc": "refus",
+    "stats_bloc": {
+      "clauses_lues": 129,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 129,
+      "variables_pures": 0,
+      "paires_resolution": 2,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 129
+    },
+    "certificat": {
+      "noeud": 7936,
+      "pivot": 3,
+      "positive": [
+        -170,
+        3,
+        82
+      ],
+      "negative": [
+        -42,
+        -3,
+        145
+      ],
+      "resolvante": [
+        -170,
+        -42,
+        82,
+        145
+      ]
+    },
+    "statut_racine": "refus",
+    "decision_racine": null,
+    "stats_racine": {
+      "clauses_lues": 4224,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 138,
+      "variables_pures": 86,
+      "paires_resolution": 23,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 4224
+    },
+    "certificat_racine": {
+      "noeud": 8446,
+      "pivot": 1,
+      "positive": [
+        1,
+        25,
+        71
+      ],
+      "negative": [
+        -1,
+        17,
+        123
+      ],
+      "resolvante": [
+        17,
+        25,
+        71,
+        123
+      ]
+    },
+    "absorptions": 32,
+    "statut_repare": "affine",
+    "stats_reparees": {
+      "clauses_lues": 17,
+      "paquets": 4,
+      "xor_lignes": 4,
+      "clauses_mixtes": 1,
+      "variables_pures": 0,
+      "paires_resolution": 0,
+      "tours": 3,
+      "substitutions": 16,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 16,
+      "xor_profils": 2,
+      "evaluations_condensation": 240,
+      "clauses_brutes": 97
+    },
+    "absorptions_racine": 32,
+    "statut_racine_reparee": "affine",
+    "decision_racine_reparee": true,
+    "branches_reparees": [
+      [
+        [
+          [
+            1,
+            58,
+            61,
+            109,
+            168
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            131
+          ],
+          1
+        ]
+      ]
+    ],
+    "cles_possibles": 64,
+    "cles_admises_par_formule": 48,
+    "mots_oracle": 64,
+    "admis_oracle": 48
+  },
+  {
+    "n": 8,
+    "presentation": "I",
+    "clauses": 12471,
+    "d_bloc": 156,
+    "q_clique": 157,
+    "methode": "hors_promesse_coeur",
+    "noeud": 23939,
+    "bord": 9,
+    "feuilles": 225,
+    "modele_global_verifie": true,
+    "statut_bloc": "refus",
+    "stats_bloc": {
+      "clauses_lues": 225,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 225,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 225
+    },
+    "certificat": {
+      "noeud": 23939,
+      "pivot": 10,
+      "positive": [
+        -25,
+        -23,
+        10
+      ],
+      "negative": [
+        -28,
+        -26,
+        -10
+      ],
+      "resolvante": [
+        -28,
+        -26,
+        -25,
+        -23
+      ]
+    },
+    "statut_racine": "refus",
+    "decision_racine": null,
+    "stats_racine": {
+      "clauses_lues": 12471,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 252,
+      "variables_pures": 149,
+      "paires_resolution": 17,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 12471
+    },
+    "certificat_racine": {
+      "noeud": 24940,
+      "pivot": 1,
+      "positive": [
+        1,
+        17,
+        18
+      ],
+      "negative": [
+        -1,
+        23,
+        24
+      ],
+      "resolvante": [
+        17,
+        18,
+        23,
+        24
+      ]
+    },
+    "absorptions": 56,
+    "statut_repare": "affine",
+    "stats_reparees": {
+      "clauses_lues": 29,
+      "paquets": 7,
+      "xor_lignes": 7,
+      "clauses_mixtes": 1,
+      "variables_pures": 0,
+      "paires_resolution": 0,
+      "tours": 3,
+      "substitutions": 28,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 28,
+      "xor_profils": 6,
+      "evaluations_condensation": 420,
+      "clauses_brutes": 169
+    },
+    "absorptions_racine": 56,
+    "statut_racine_reparee": "affine",
+    "decision_racine_reparee": true,
+    "branches_reparees": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            9
+          ],
+          1
+        ]
+      ]
+    ],
+    "cles_possibles": 512,
+    "cles_admises_par_formule": 384,
+    "mots_oracle": 0,
+    "admis_oracle": 0
+  },
+  {
+    "n": 8,
+    "presentation": "R",
+    "clauses": 12471,
+    "d_bloc": 156,
+    "q_clique": 157,
+    "methode": "hors_promesse_coeur",
+    "noeud": 23636,
+    "bord": 9,
+    "feuilles": 225,
+    "modele_global_verifie": true,
+    "statut_bloc": "refus",
+    "stats_bloc": {
+      "clauses_lues": 225,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 225,
+      "variables_pures": 0,
+      "paires_resolution": 2,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 225
+    },
+    "certificat": {
+      "noeud": 23636,
+      "pivot": 7,
+      "positive": [
+        -171,
+        -12,
+        7
+      ],
+      "negative": [
+        -73,
+        -7,
+        275
+      ],
+      "resolvante": [
+        -171,
+        -73,
+        -12,
+        275
+      ]
+    },
+    "statut_racine": "refus",
+    "decision_racine": null,
+    "stats_racine": {
+      "clauses_lues": 12471,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 252,
+      "variables_pures": 149,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 12471
+    },
+    "certificat_racine": {
+      "noeud": 24940,
+      "pivot": 2,
+      "positive": [
+        -219,
+        2,
+        195
+      ],
+      "negative": [
+        -215,
+        -2,
+        15
+      ],
+      "resolvante": [
+        -219,
+        -215,
+        15,
+        195
+      ]
+    },
+    "absorptions": 56,
+    "statut_repare": "affine",
+    "stats_reparees": {
+      "clauses_lues": 29,
+      "paquets": 7,
+      "xor_lignes": 7,
+      "clauses_mixtes": 1,
+      "variables_pures": 0,
+      "paires_resolution": 0,
+      "tours": 3,
+      "substitutions": 28,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 28,
+      "xor_profils": 5,
+      "evaluations_condensation": 420,
+      "clauses_brutes": 169
+    },
+    "absorptions_racine": 56,
+    "statut_racine_reparee": "affine",
+    "decision_racine_reparee": true,
+    "branches_reparees": [
+      [
+        [
+          [
+            2,
+            18,
+            36,
+            117,
+            132,
+            171,
+            282,
+            286
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            63
+          ],
+          1
+        ]
+      ]
+    ],
+    "cles_possibles": 512,
+    "cles_admises_par_formule": 384,
+    "mots_oracle": 0,
+    "admis_oracle": 0
+  },
+  {
+    "n": 16,
+    "presentation": "I",
+    "clauses": 55759,
+    "d_bloc": 332,
+    "q_clique": 333,
+    "methode": "hors_promesse_coeur",
+    "noeud": 109030,
+    "bord": 17,
+    "feuilles": 481,
+    "modele_global_verifie": true,
+    "statut_bloc": "refus",
+    "stats_bloc": {
+      "clauses_lues": 481,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 481,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 481
+    },
+    "certificat": {
+      "noeud": 109030,
+      "pivot": 18,
+      "positive": [
+        -41,
+        -39,
+        18
+      ],
+      "negative": [
+        -44,
+        -42,
+        -18
+      ],
+      "resolvante": [
+        -44,
+        -42,
+        -41,
+        -39
+      ]
+    },
+    "statut_racine": "refus",
+    "decision_racine": null,
+    "stats_racine": {
+      "clauses_lues": 55759,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 600,
+      "variables_pures": 317,
+      "paires_resolution": 33,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 55759
+    },
+    "certificat_racine": {
+      "noeud": 111516,
+      "pivot": 1,
+      "positive": [
+        1,
+        33,
+        34
+      ],
+      "negative": [
+        -1,
+        39,
+        40
+      ],
+      "resolvante": [
+        33,
+        34,
+        39,
+        40
+      ]
+    },
+    "absorptions": 120,
+    "statut_repare": "affine",
+    "stats_reparees": {
+      "clauses_lues": 61,
+      "paquets": 15,
+      "xor_lignes": 15,
+      "clauses_mixtes": 1,
+      "variables_pures": 0,
+      "paires_resolution": 0,
+      "tours": 3,
+      "substitutions": 60,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 60,
+      "xor_profils": 14,
+      "evaluations_condensation": 900,
+      "clauses_brutes": 361
+    },
+    "absorptions_racine": 120,
+    "statut_racine_reparee": "affine",
+    "decision_racine_reparee": true,
+    "branches_reparees": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            17
+          ],
+          1
+        ]
+      ]
+    ],
+    "cles_possibles": 131072,
+    "cles_admises_par_formule": 98304,
+    "mots_oracle": 0,
+    "admis_oracle": 0
+  },
+  {
+    "n": 16,
+    "presentation": "R",
+    "clauses": 55759,
+    "d_bloc": 332,
+    "q_clique": 333,
+    "methode": "hors_promesse_coeur",
+    "noeud": 98791,
+    "bord": 17,
+    "feuilles": 481,
+    "modele_global_verifie": true,
+    "statut_bloc": "refus",
+    "stats_bloc": {
+      "clauses_lues": 481,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 481,
+      "variables_pures": 0,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 481
+    },
+    "certificat": {
+      "noeud": 98791,
+      "pivot": 1,
+      "positive": [
+        -567,
+        -394,
+        1
+      ],
+      "negative": [
+        -551,
+        -447,
+        -1
+      ],
+      "resolvante": [
+        -567,
+        -551,
+        -447,
+        -394
+      ]
+    },
+    "statut_racine": "refus",
+    "decision_racine": null,
+    "stats_racine": {
+      "clauses_lues": 55759,
+      "paquets": 0,
+      "xor_lignes": 0,
+      "clauses_mixtes": 600,
+      "variables_pures": 317,
+      "paires_resolution": 1,
+      "tours": 1,
+      "substitutions": 0,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 0,
+      "xor_profils": 0,
+      "evaluations_condensation": 0,
+      "clauses_brutes": 55759
+    },
+    "certificat_racine": {
+      "noeud": 111516,
+      "pivot": 1,
+      "positive": [
+        -567,
+        -394,
+        1
+      ],
+      "negative": [
+        -551,
+        -447,
+        -1
+      ],
+      "resolvante": [
+        -567,
+        -551,
+        -447,
+        -394
+      ]
+    },
+    "absorptions": 120,
+    "statut_repare": "affine",
+    "stats_reparees": {
+      "clauses_lues": 61,
+      "paquets": 15,
+      "xor_lignes": 15,
+      "clauses_mixtes": 1,
+      "variables_pures": 0,
+      "paires_resolution": 0,
+      "tours": 3,
+      "substitutions": 60,
+      "constantes": 0,
+      "retraits": 0,
+      "condensations": 60,
+      "xor_profils": 7,
+      "evaluations_condensation": 900,
+      "clauses_brutes": 361
+    },
+    "absorptions_racine": 120,
+    "statut_racine_reparee": "affine",
+    "decision_racine_reparee": true,
+    "branches_reparees": [
+      [
+        [
+          [
+            35,
+            90,
+            132,
+            154,
+            230,
+            252,
+            320,
+            345,
+            377,
+            406,
+            444,
+            456,
+            484,
+            520,
+            573,
+            618
+          ],
+          0
+        ]
+      ],
+      [
+        [
+          [
+            462
+          ],
+          1
+        ]
+      ]
+    ],
+    "cles_possibles": 131072,
+    "cles_admises_par_formule": 98304,
+    "mots_oracle": 0,
+    "admis_oracle": 0
+  }
+]

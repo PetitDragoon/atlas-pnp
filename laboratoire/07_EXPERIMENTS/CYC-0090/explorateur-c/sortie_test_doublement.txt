@@ -1,0 +1,6 @@
+états 36720 orbites 744 |G| 168
+psi = (1, (2+0j)) : écritures à 2 termes (paires) 0 ; à 3 termes 0
+états 36720 orbites 744 |G| 168
+psi = (1, (1+1j)) : écritures à 2 termes (paires) 0 ; à 3 termes 0
+états 36720 orbites 744 |G| 168
+psi = (1, 2j) : écritures à 2 termes (paires) 0 ; à 3 termes 0

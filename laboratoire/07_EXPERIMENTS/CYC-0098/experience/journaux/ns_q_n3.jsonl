@@ -1,0 +1,7 @@
+{"q": 4, "n": 3, "N": 4, "D": 4, "A": "aleatoire", "graine": 7, "colonnes": 784, "lignes": 1117, "multiplicateurs": 49, "resultat": "PAS DE CERTIFICAT", "A_hors_sous_corps_premier": true, "secondes": 0.0}
+{"q": 4, "n": 3, "N": 4, "D": 6, "A": "aleatoire", "graine": 7, "colonnes": 17872, "lignes": 16013, "multiplicateurs": 1117, "resultat": "CERTIFICAT", "termes": 283, "A_hors_sous_corps_premier": true, "secondes": 0.2}
+{"q": 9, "n": 3, "N": 4, "D": 4, "A": "aleatoire", "graine": 7, "colonnes": 784, "lignes": 1117, "multiplicateurs": 49, "resultat": "PAS DE CERTIFICAT", "A_hors_sous_corps_premier": true, "secondes": 0.0}
+{"q": 9, "n": 3, "N": 4, "D": 6, "A": "aleatoire", "graine": 7, "colonnes": 17872, "lignes": 16013, "multiplicateurs": 1117, "resultat": "CERTIFICAT", "termes": 534, "A_hors_sous_corps_premier": true, "secondes": 0.2}
+{"q": 3, "n": 3, "N": 5, "D": 4, "A": "identite", "graine": 0, "colonnes": 1900, "lignes": 2626, "multiplicateurs": 76, "resultat": "PAS DE CERTIFICAT", "A_hors_sous_corps_premier": false, "secondes": 0.0}
+{"q": 3, "n": 3, "N": 6, "D": 4, "A": "identite", "graine": 0, "colonnes": 3924, "lignes": 5320, "multiplicateurs": 109, "resultat": "PAS DE CERTIFICAT", "A_hors_sous_corps_premier": false, "secondes": 0.0}
+{"q": 3, "n": 3, "N": 5, "D": 6, "A": "identite", "graine": 0, "colonnes": 65650, "lignes": 55676, "multiplicateurs": 2626, "resultat": "CERTIFICAT", "termes": 139, "A_hors_sous_corps_premier": false, "secondes": 0.4}

@@ -1,0 +1,14 @@
+famille   k  R  m   somme des chutes  <= k R   plus grand rang   k(1 - R/m)   deg det
+   A      3  1  6        0              3          3            2.50        3
+   A      4  2  6        0              8          4            2.67        8
+   A      5  2  6        0             10          5            3.33       10
+   B      4  3  3        6             12          3            0.00        6
+   B      5  4  4       14             20          3            0.00       14
+   B      6  5  5       25             30          1            0.00       25
+   C      4  3  3        9             12          1            0.00       12
+   C      5  4  4       12             20          2            0.00       20
+   C      6  3  3       18             18          0            0.00       18
+
+Toutes les assertions passent : la multiplicité de chaque racine du déterminant est au moins la chute de rang,
+et la somme des chutes de rang ne dépasse jamais k R. Dans (C), le degré vaut le nombre de points : la borne
+k (1 - R/m) y est nulle, comme il se doit ; on ne peut pas forcer un petit rang en plus de R points.

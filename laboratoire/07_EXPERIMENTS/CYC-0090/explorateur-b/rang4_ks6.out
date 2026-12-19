@@ -1,0 +1,58 @@
+cible ks:6 : 36720 etats ; generateurs gardes 8/9 ; conjugaison non
+orbites du premier terme : 7740 (taille max 6)
+test exhaustif rang <= 2 (toutes les paires, sans symetrie) : 0 candidats mod P, 0 ecritures exactes
+  ... 200/7740 representants, 2 succes du filtre, 8 s
+  ... 400/7740 representants, 2 succes du filtre, 13 s
+  ... 600/7740 representants, 2 succes du filtre, 18 s
+  ... 800/7740 representants, 2 succes du filtre, 23 s
+  ... 1000/7740 representants, 2 succes du filtre, 30 s
+  ... 1200/7740 representants, 2 succes du filtre, 37 s
+  ... 1400/7740 representants, 2 succes du filtre, 45 s
+  ... 1600/7740 representants, 2 succes du filtre, 54 s
+  ... 1800/7740 representants, 2 succes du filtre, 61 s
+  ... 2000/7740 representants, 2 succes du filtre, 66 s
+  ... 2200/7740 representants, 6 succes du filtre, 72 s
+  ... 2400/7740 representants, 6 succes du filtre, 78 s
+  ... 2600/7740 representants, 6 succes du filtre, 86 s
+  ... 2800/7740 representants, 6 succes du filtre, 93 s
+  ... 3000/7740 representants, 6 succes du filtre, 101 s
+  ... 3200/7740 representants, 6 succes du filtre, 108 s
+  ... 3400/7740 representants, 6 succes du filtre, 115 s
+  ... 3600/7740 representants, 6 succes du filtre, 122 s
+  ... 3800/7740 representants, 6 succes du filtre, 127 s
+  ... 4000/7740 representants, 6 succes du filtre, 132 s
+  ... 4200/7740 representants, 6 succes du filtre, 139 s
+  ... 4400/7740 representants, 6 succes du filtre, 146 s
+  ... 4600/7740 representants, 6 succes du filtre, 153 s
+  ... 4800/7740 representants, 6 succes du filtre, 161 s
+  ... 5000/7740 representants, 6 succes du filtre, 168 s
+  ... 5200/7740 representants, 6 succes du filtre, 173 s
+  ... 5400/7740 representants, 6 succes du filtre, 179 s
+  ... 5600/7740 representants, 6 succes du filtre, 185 s
+  ... 5800/7740 representants, 6 succes du filtre, 190 s
+  ... 6000/7740 representants, 6 succes du filtre, 195 s
+  ... 6200/7740 representants, 6 succes du filtre, 199 s
+  ... 6400/7740 representants, 6 succes du filtre, 204 s
+  ... 6600/7740 representants, 6 succes du filtre, 209 s
+  ... 6800/7740 representants, 6 succes du filtre, 214 s
+  ... 7000/7740 representants, 6 succes du filtre, 219 s
+  ... 7200/7740 representants, 6 succes du filtre, 223 s
+  ... 7400/7740 representants, 6 succes du filtre, 228 s
+  ... 7600/7740 representants, 6 succes du filtre, 233 s
+ECRITURE A <= 3 TERMES TROUVEE (6 au total, 3 affichees) :
+  coef 1 terme (-1, -1, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1)
+  coef (-1/2-1/2i) terme (-1, -1, 0, 0, -1, -1, 2, 2, -1, -1, 2, 2, -1, -1, 2, 2)
+  coef (-1/2+1/2i) terme (-1, -1, 0, 3, -1, -1, 0, 3, -1, -1, 0, 3, -1, -1, 0, 3)
+  verification exacte sur les 16 valeurs : True
+  nombre de termes de coefficient non nul : 3
+  coef -1 terme (-1, -1, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1)
+  coef (1/2+1/2i) terme (-1, -1, 0, 0, -1, -1, 0, 0, -1, -1, 0, 0, -1, -1, 0, 0)
+  coef (1/2-1/2i) terme (-1, -1, 0, 3, -1, -1, 2, 1, -1, -1, 2, 1, -1, -1, 2, 1)
+  verification exacte sur les 16 valeurs : True
+  nombre de termes de coefficient non nul : 3
+  coef (1/2+1/2i) terme (-1, -1, 0, 0, -1, -1, 0, 0, -1, -1, 0, 0, -1, -1, 0, 0)
+  coef -1 terme (-1, -1, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1)
+  coef (1/2-1/2i) terme (-1, -1, 0, 3, -1, -1, 2, 1, -1, -1, 2, 1, -1, -1, 2, 1)
+  verification exacte sur les 16 valeurs : True
+  nombre de termes de coefficient non nul : 3
+statistiques : {'reps': 7740, 'succes_filtre': 6, 'temps': 236.1} ; temps 237.8 s

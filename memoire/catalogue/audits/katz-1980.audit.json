@@ -1,0 +1,241 @@
+{
+ "source": "Katz 1980",
+ "fichier": "bibliotheque/06-theorie-des-nombres-et-riemann/Katz - Sommes exponentielles (Asterisque 79, 1980).pdf",
+ "relecteur": "Claude Opus 5.5 (autre famille que le rédacteur GPT)",
+ "date": "2026-12-03",
+ "methode": "page PDF rendue en image (Ghostscript, 110 dpi) et lue avec la page voisine quand l'énoncé déborde ; recherche dans le texte extrait pour situer une phrase absente de la page",
+ "consigne": "corrigée deux fois",
+ "lignes": [
+  {
+   "Outil": "hypersurface H(b)",
+   "Page": "203",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 203 : hypersurface H(b) de P^n d'équation produit des X_i^{b_i} égal à Z^d, réduction au cas pgcd des b_i égal à 1 ; p. 204 : G_b est H(b) privé de Z = 0. Le d égal à la somme des b_i vient de l'énoncé du théorème (p. 200), exact."
+  },
+  {
+   "Outil": "[Comptage des points rationnels par les degrés des points fermés]",
+   "Page": "33",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 33 : V(F_{q^n}) est réunion des orbites de cardinal divisant n, d'où le nombre de points comme somme des deg(x) sur les points fermés de degré divisant n. Conforme."
+  },
+  {
+   "Outil": "[produit eulérien des sommes de Kloosterman]",
+   "Page": "16",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 16, question 1.2.5.3 : produit eulérien sur les p ne divisant pas a, dénominateur factorisé par alpha_{p,a} et son conjugué (théorème 1.2.3, p. 14), convergence dans un demi-plan affirmée. Conforme ; le produit est posé dans une question spéculative mais la convergence est énoncée comme acquise."
+  },
+  {
+   "Outil": "Remarque 2.2.4 (ii)",
+   "Page": "40",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 40, remarque 2.2.4 (ii) : pour un plongement p-adique fixé, ord_p des alpha_i et beta_j au plus dim V, ord_p normalisée par ord_p(q) = 1. Conforme."
+  },
+  {
+   "Outil": "Eλ-faisceau lisse",
+   "Page": "70",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 70, définition 3.4.2 : un E_lambda-faisceau lisse est une représentation continue de pi_1(Y, eta-barre) sur un E_lambda-espace de dimension finie, appelé fibre en eta-barre. Conforme."
+  },
+  {
+   "Outil": "Fonction L d’Artin",
+   "Page": "60",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 60 : L^Art produit sur |Y| de 1/det(1 - (Ny)^{-s} rho(phi_y)), phi_y étant le Frobenius arithmétique (p. 59, section 3.3), rho sur un espace de dimension finie sur un corps de nombres E. Conforme."
+  },
+  {
+   "Outil": "formule d’Hurwitz",
+   "Page": "22",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 22 : formule d'Hurwitz 2g-2 = 2(-2) + somme des (e_x - 1) pour le revêtement double modéré de P^1, puis 2g = d-2 (d pair) ou d-1 (d impair). L'hypothèse de racines simples correspond à « sans facteur multiple » du théorème 1.4.1.1, page voisine 21."
+  },
+  {
+   "Outil": "[constructibilité et changement de base à support propre]",
+   "Page": "117",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 117, preuve du théorème 4.7.1 (énoncé p. 116) : les R^i f_! F sont constructibles sur S, de formation compatible à tout changement de base (théorèmes généraux). Conforme."
+  },
+  {
+   "Outil": "mixte",
+   "Page": "78",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 78 : un E_lambda-faisceau constructible est mixte s'il admet une filtration finie par des sous-faisceaux constructibles à gradués purs ; mixte de poids au plus n si les poids des gradués sont majorés par n. Conforme."
+  },
+  {
+   "Outil": "[Identité exponentielle du facteur géométrique]",
+   "Page": "34",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 34 : identité formelle 1/(1 - a T^d) = exp(somme sur m de a^m T^{md}/m), utilisée dans la preuve de 2.1.2. Conforme ; le degré positif est implicite (d = deg(x))."
+  },
+  {
+   "Outil": "argument de Deligne-Lustig (théorème 3.2)",
+   "Page": "194",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 194 : à partir de (1) indépendance du caractère en lambda et (2) caractère donné par une différence de modules projectifs, l'argument de Deligne-Lustig (théorème 3.2) donne la nullité de la trace alternée hors de l'identité, donc un multiple de la représentation régulière, multiple indépendant de lambda. L'énoncé est le théorème non numéroté du § 5.5.2 ; la restriction aux places de caractéristique résiduelle différente de p est portée par les assertions citées."
+  },
+  {
+   "Outil": "Théorème 1.4.2.1",
+   "Page": "24",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 24, théorème 1.4.2.1 : la borne lisible sur l'image est (r-1)/2 + (1 - 2^{-r})(r-1) racine de p. La ligne la résume en « constante fois racine de p », omet le terme additif (r-1)/2 et laisse le coefficient « [à compléter] » alors que la formule est lisible. Hypothèses (r au moins 2, motif fixé, p > r) exactes."
+  },
+  {
+   "Outil": "[catégorie abélienne des E-familles faibles]",
+   "Page": "138",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 138 : la catégorie des E-familles faibles sur X est abélienne et les foncteurs vers les E_lambda-faisceaux constructibles et vers les E-faisceaux algébriquement constructibles (réalisation complexe) sont exacts. Conforme."
+  },
+  {
+   "Outil": "filtration de ramification en numérotation supérieure",
+   "Page": "114",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 114 : filtration de ramification en numérotation supérieure de l'inertie, sous-groupes distingués fermés indexés par epsilon positif ou nul, décroissante, P (partie sauvage) adhérence de la réunion pour epsilon > 0, intersection triviale. Conforme."
+  },
+  {
+   "Outil": "[mixité de la cohomologie à support propre]",
+   "Page": "92",
+   "verdict": "imprécise",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 92 : seul est rappelé (Deligne, Weil II) que les H^i_c(A^1, F tordu par L_psi) sont mixtes pour un F mixte. La ligne ajoute la mixité des groupes non tordus, vraie mais absente de la page et de la voisine 93."
+  },
+  {
+   "Outil": "suite spectrale de Leray",
+   "Page": "95",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 95, corollaire 2 : suite spectrale de Leray E_2^{ab} = H^a_c(A^1, R^b f_! F tordu par L_psi) convergeant vers H^{a+b}_c(V, F tordu par L_{psi,f}). Conforme ; la ligne ne dit pas que la suite dégénère en E_2, ce qui est l'apport principal du corollaire, mais l'outil nommé est bien décrit."
+  },
+  {
+   "Outil": "Théorème 5.1.1",
+   "Page": "151",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Théorème 5.1.1 énoncé p. 150 (voisine), formule (3'') p. 151 : chi_c égale l'intégrale sur X de c(X)/((1+L)(1+dL)). Hypothèses fidèles (X projective lisse géométriquement connexe, L transverse, H de degré d premier à p transverse à X inter L, psi non trivial, l différent de p). Les renvois aux pages 154 (5.1.1 cas particulier de 5.1.2) et 167 (cas (a,b) = (1,d)) ont été vérifiés dans le texte extrait."
+  },
+  {
+   "Outil": "suite exacte longue d’excision",
+   "Page": "161",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 161 : la suite d'excision sur P^1 est annoncée, écrite p. 162 avec un troisième terme constant de valeur H^j(X inter H inter Z) ; renvoi p. 170 (excision pour j : V dans X donnant un isomorphisme après annulation) vérifié dans le texte extrait."
+  },
+  {
+   "Outil": "[indépendance attendue des poids à l’égard du caractère]",
+   "Page": "149",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 149, point (3) : on espère que les structures de poids sont indépendantes du choix du caractère additif non trivial. Conforme, type conjecture adéquat."
+  },
+  {
+   "Outil": "[Rayon de convergence de la série des sommes de puissances]",
+   "Page": "36",
+   "verdict": "juste",
+   "msc_faux": false,
+   "non_outil": false,
+   "ajout_memoire": false,
+   "meta": false,
+   "page_ecart": false,
+   "motif": "Page 36, lemme 2.2.1.1 : f(z) = somme des a_i/(1 - b_i z), rayon de convergence égal au minimum des 1/|b_i| pour b_i non nul, d'où limsup |S_n|^{1/n} = max |b_i| (conclusion énoncée sur la même page). Hypothèses a_i non nuls et b_i distincts conformes ; « au moins une base non nulle » est implicite dans la définition du rayon."
+  }
+ ],
+ "compte": {
+  "juste": 18,
+  "imprécise": 2,
+  "fausse": 0,
+  "inventée": 0,
+  "msc_faux": 0,
+  "non_outil": 0,
+  "ajout_memoire": 0,
+  "meta": 0,
+  "page_ecart": 0
+ }
+}

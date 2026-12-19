@@ -1,0 +1,111 @@
+{
+  "horloge": "perf_counter_ns",
+  "unite": "ns",
+  "python": "3.14.8",
+  "systeme": "Darwin",
+  "architecture": "arm64",
+  "tests_exhaustifs": 79883667,
+  "mesures": [
+    {
+      "n": 2,
+      "etapes": {
+        "R": 8208,
+        "S": 2584,
+        "produit": 5083,
+        "projection": 4042
+      }
+    },
+    {
+      "n": 4,
+      "etapes": {
+        "R": 8708,
+        "S": 2958,
+        "produit": 11625,
+        "projection": 11125
+      }
+    },
+    {
+      "n": 8,
+      "etapes": {
+        "R": 15375,
+        "S": 4292,
+        "produit": 47416,
+        "projection": 64792
+      }
+    },
+    {
+      "n": 12,
+      "etapes": {
+        "R": 80416,
+        "S": 16250,
+        "produit": 669292,
+        "projection": 572417
+      }
+    },
+    {
+      "n": 16,
+      "etapes": {
+        "R": 58875,
+        "S": 11875,
+        "produit": 298084,
+        "projection": 1110209
+      }
+    },
+    {
+      "n": 20,
+      "etapes": {
+        "R": 67292,
+        "S": 11792,
+        "produit": 694042,
+        "projection": 4974083
+      }
+    },
+    {
+      "n": 24,
+      "etapes": {
+        "R": 109375,
+        "S": 14750,
+        "produit": 737666,
+        "projection": 15534000
+      }
+    },
+    {
+      "n": 28,
+      "etapes": {
+        "R": 113709,
+        "S": 12166,
+        "produit": 1787292,
+        "projection": 36458208
+      }
+    },
+    {
+      "n": 32,
+      "etapes": {
+        "R": 158666,
+        "S": 18250,
+        "produit": 1695917,
+        "projection": 93205416
+      }
+    },
+    {
+      "n": 36,
+      "etapes": {
+        "R": 158709,
+        "S": 15000,
+        "produit": 2101541,
+        "projection": 501687166
+      }
+    },
+    {
+      "n": 40,
+      "etapes": {
+        "R": 188458,
+        "S": 17833,
+        "produit": 3112708,
+        "projection": 1118766375
+      }
+    }
+  ],
+  "duree_campagne_ns": 2726171958,
+  "pic_rss_processus_octets": 392986624
+}

@@ -1,0 +1,19 @@
+{
+  "enonce": "Pour F₂, M+1 ≤ (S+1) 2^t binom(n,t) sans condition de trace dès 1 ≤ t ≤ n.",
+  "domaine": "n ≥ 4, clauses binaires sur paires distinctes, DAG signé exact et coût binaire de CYC-0099.",
+  "cycle": "CYC-0099",
+  "qualification": {
+    "statut": "etabli",
+    "auteur": "Astra3",
+    "justification": "Élimination des variables et comptage des paires résolues dans la critique, comparés au coût de connexion des entrées utiles.",
+    "reference": "CYC-0099, preuve, critique et réponse de l’auteur, contrôlées par l’audit interne.",
+    "pieces": [
+      "depot:CYC-0099/demonstration",
+      "depot:CYC-0099/critique",
+      "laboratoire/05_PROOFS/CRITICISM/CYC-0099-reponse.md",
+      "depot:CYC-0099/experience",
+      "depot:CYC-0099/formalisation",
+      "depot:CYC-0099/audit"
+    ]
+  }
+}

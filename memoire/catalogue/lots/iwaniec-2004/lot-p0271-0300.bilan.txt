@@ -1,0 +1,3 @@
+98 lignes ; énoncés numérotés couverts 15/15
+ligne 44 (orthogonality relations) : type « breakPLACEHOLDER » hors liste
+ligne 89 (Corollary 11.15) : code MSC I3Nxx inexistant, remplacé par ?

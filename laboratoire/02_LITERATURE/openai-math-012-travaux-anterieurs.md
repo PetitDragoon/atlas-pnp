@@ -1,0 +1,27 @@
+# Travaux antérieurs de la famille 012 · Les plus grands facteurs premiers de deux entiers consécutifs
+
+Liste établie d’après la bibliographie du manuscrit [M1](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf) et les passages qui citent ces travaux. Les antécédents de la décorrélation sont distingués des estimations importées et de la loi marginale que M1 redémontre.
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| Noga Alon, W. Fernandez de la Vega, Ravi Kannan et Marek Karpinski, *Random sampling and approximation of MAX-CSPs* | 2003 | M1 [1], p. 67 — Le petit échantillon de colonnes qui approche une coupe guide la discrétisation des tests. | à verser |
+| Christian Borgs, Jennifer T. Chayes, László Lovász, Vera T. Sós et Katalin Vesztergombi, *Convergent sequences of dense graphs I: Subgraph frequencies, metric properties and testing* | 2008 | M1 [2], p. 67 — Le contrôle d’une famille finie de coupes par échantillonnage est adapté aux noyaux dépendant des tranches. | à verser |
+| Telma Caputti, *A note on the extension of Lipschitz functions* | 1984 | M1 [3], p. 71 — La formule par infimum prolonge la fonction définie sur les bons échantillons. | à verser |
+| N. G. de Bruijn, *On the number of positive integers ≤ x and free of prime factors > y* | 1951 | M1 [4], p. 78 — Le manuscrit retrouve par les moments factoriels la loi marginale pour les entiers sans grand facteur premier. | à verser |
+| Karl Dickman, *On the frequency of numbers containing prime factors of a certain relative magnitude* | 1930 | M1 [6], p. 78 — La fonction de répartition marginale identifiée par les moments des tranches est celle introduite dans ce travail. | à verser |
+| Kevin Ford, *Zero-free regions for the Riemann zeta function* | 2002 | M1 [8], p. 11 — La borne sur la fonction zêta au bord du demi-plan contrôle les phases multiplicatives. | à verser |
+| Kevin Ford, *Sieve methods lecture notes, spring 2023* | 2023 | M1 [9], p. 20 — Le crible supérieur en dimension bornée majore le nombre de configurations qui évitent des classes prescrites. | à verser |
+| Alan Frieze et Ravi Kannan, *Quick approximation to matrices and applications* | 1999 | M1 [10], p. 5 — La méthode des coupes est reprise pour approcher un noyau par un petit échantillon de colonnes. | à verser |
+| Andrew Granville et Dimitris Koukoulopoulos, *Beyond the LSD method for the partial sums of multiplicative functions* | 2019 | M1 [11], p. 15 — Le développement à ordre fixé des sommes multiplicatives sert aux moyennes pondérées. | à verser |
+| Harald Andrés Helfgott et Maksym Radziwiłł, *Expansion, divisibility and parity* | 2021 | M1 [12], p. 5 — Antécédent de la comparaison par un graphe de divisibilité. Le noyau aux extrémités est estimé de nouveau ici. | à verser |
+| Dimitris Koukoulopoulos, *The Distribution of Prime Numbers* | 2019 | M1 [14], p. 16 — Les estimations de sommes multiplicatives et de zéros exceptionnels assurent le contrôle des caractères de petit conducteur. | à verser |
+| Kaisa Matomäki, Maksym Radziwiłł et Terence Tao, *An averaged form of Chowla’s conjecture* | 2015 | M1 [17], p. 10 — La moyenne courte d’une fonction multiplicative complexe est bornée en fonction de sa distance aux caractères modèles. | à verser |
+| Kaisa Matomäki et Maksym Radziwiłł, *Multiplicative functions in short intervals* | 2016 | M1 [16], p. 10 — Le contrôle des intervalles exceptionnels donne une approximation en moyenne quadratique sur les intervalles courts. | à verser |
+| Colin McDiarmid, *On the method of bounded differences* | 1989 | M1 [18], p. 71 — L’inégalité aux différences bornées concentre la fonction prolongée des sites indépendants. | à verser |
+| E. J. McShane, *Extension of range of functions* | 1934 | M1 [19], p. 71 — Le prolongement lipschitzien permet d’appliquer la concentration hors de l’ensemble initial. | à verser |
+| H. L. Montgomery et R. C. Vaughan, *Exponential sums with multiplicative coefficients* | 1977 | M1 [20], p. 59 — La majoration des sommes exponentielles à coefficients multiplicatifs contrôle les fréquences éloignées des arcs principaux. | à verser |
+| Cédric Pilatte, *Improved bounds for the two-point logarithmic Chowla conjecture* | 2023 | M1 [21], p. 5 — L’amplification par produits de premiers inspire la construction du graphe de diviseurs. | à verser |
+| V. Ramaswami, *On the number of positive integers less than x and free of prime divisors greater than xᶜ* | 1949 | M1 [22], p. 78 — La loi marginale classique des entiers friables est redéduite à partir du compte par tranches. | à verser |
+| Terence Tao, *The logarithmically averaged Chowla and Elliott conjectures for two-point correlations* | 2016 | M1 [23], p. 5 — L’amplification de corrélations logarithmiques sert de modèle. Le manuscrit établit sa propre estimation en moyenne ordinaire. | à verser |
+| Terence Tao et Joni Teräväinen, *Quantitative correlations and some problems on prime factors of consecutive integers* | 2026 | M1 [25], p. 5 — Le découplage de fonctions distinctes sert de modèle à la comparaison des extrémités du graphe. | à verser |
+| Joni Teräväinen, *On binary correlations of multiplicative functions* | 2018 | M1 [26], p. 12 — Les fonctions génératrices des nombres de grands facteurs servent de modèle à l’extraction des événements par tranches. | à verser |

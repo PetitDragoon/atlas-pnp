@@ -1,0 +1,5 @@
+77 lignes ; énoncés numérotés couverts 25/25
+ligne 25 (proof search algorithm) : code MSC 68T15 inexistant, remplacé par ?
+ligne 26 (Definition 4.8 (Automatizability)) : code MSC 68T15 inexistant, remplacé par ?
+ligne 33 (Corollary 4.13) : code MSC 68T15 inexistant, remplacé par ?
+ligne 48 (decision tree construction) : code MSC 68T15 inexistant, remplacé par ?

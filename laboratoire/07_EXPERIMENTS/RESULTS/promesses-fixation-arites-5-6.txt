@@ -1,0 +1,9 @@
+nº 16, arité 5 : 535 clauses, 1046 polymorphismes, 195 non unates, fixation des non unates {2: 120, 3: 75}
+nº 21, arité 5 : 445 clauses, 956 polymorphismes, 75 non unates, fixation des non unates {2: 60, 3: 15}
+nº 4, arité 5 : 905 clauses, 610 polymorphismes, 110 non unates, fixation des non unates {2: 60, 3: 50}
+nº 16, arité 5 : 535 clauses de préservation ; sans affectation fixante de taille ≤ 3 : 0 polymorphismes, dont 0 non unates · 0 s
+nº 21, arité 5 : 445 clauses de préservation ; sans affectation fixante de taille ≤ 3 : 0 polymorphismes, dont 0 non unates · 0 s
+nº 4, arité 5 : 905 clauses de préservation ; sans affectation fixante de taille ≤ 3 : 0 polymorphismes, dont 0 non unates · 0 s
+nº 16, arité 6 : 5550 clauses de préservation ; sans affectation fixante de taille ≤ 3 : 0 polymorphismes, dont 0 non unates · 2 s
+nº 21, arité 6 : 4020 clauses de préservation ; sans affectation fixante de taille ≤ 3 : 0 polymorphismes, dont 0 non unates · 1 s
+nº 4, arité 6 : 9590 clauses de préservation ; sans affectation fixante de taille ≤ 3 : 0 polymorphismes, dont 0 non unates · 1 s

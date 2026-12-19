@@ -1,0 +1,11 @@
+{
+  "pertinence": "Un biais trop grand à toute longueur assez grande d’un couple fixe réfuterait C-169. L’identité auditée de rang un donne le seuil exact.",
+  "nouveaute": "Passer des minorants de sous-familles de CYC-0017 au déséquilibre signé de deux fibres de la population entière.",
+  "faisabilite": "Une involution à trois portes permet de tester la frontière sur une boule exhaustive. La loi par les arêtes fournit une seconde voie à taille fixe.",
+  "verifiabilite": "L’inégalité 16k(A₀−A₁)²≤(A₀+A₁)² et l’identité de frontière emploient des entiers.",
+  "progres_attendu": "Borner la fréquence à des longueurs du calendrier ou isoler exactement la contribution des fonctions non appariées qui bloque cette estimation.",
+  "temoin_de_progres": "Décompte exhaustif des paires et des deux signes hors paire, accompagné d’une identité générale ou d’un témoin contre une majoration.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations indépendantes à l’ouverture. Cinq appels disponibles pour rédaction, critique, réponse de l’auteur, formalisation et audit."
+}

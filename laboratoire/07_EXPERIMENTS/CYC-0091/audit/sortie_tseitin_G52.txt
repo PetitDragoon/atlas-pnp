@@ -1,0 +1,4 @@
+G*_{5,2} : 33 faces, 66 arêtes, seuil t = 14 : atteint ; états de bord <= t stockés : 241628
+  => W = 14, d_NS(Ts2(G*_{5,2})) = 18
+        8.23 real         6.11 user         0.71 sys
+           472137728  maximum resident set size

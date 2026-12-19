@@ -1,0 +1,11 @@
+{
+  "pertinence": "Mesurer la compensation que CYC-0050 a isolée dans le flux entrant.",
+  "nouveaute": "Compter le chevauchement des signes à cible identique.",
+  "faisabilite": "Examiner les vraies couches quaternaires et leurs extensions certifiables.",
+  "verifiabilite": "Contrôler les minima, le masque et la somme qui inclut toutes les cibles.",
+  "progres_attendu": "Borne chiffrée du chevauchement global, ou obstacle à son contrôle.",
+  "temoin_de_progres": "Déplacements d’intervalle vérifiés après réintégration et portée du seuil.",
+  "niveau_vise": 3,
+  "plafond_appels": 8,
+  "motif_plafond": "Trois explorations indépendantes puis rédaction, expérience, contradiction, formalisation et audit."
+}

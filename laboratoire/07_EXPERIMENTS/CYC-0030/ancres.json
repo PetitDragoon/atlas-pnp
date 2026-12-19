@@ -1,0 +1,438 @@
+{
+  "tailles": [
+    {
+      "n": 3,
+      "p": 5,
+      "anciens": 10,
+      "ancres_positives": 8,
+      "ancres_negatives": 2,
+      "mots_verifies": 4,
+      "anciens_forces_signes": [
+        4,
+        7
+      ],
+      "masques_binaires_reapprises_UP": 19,
+      "sondes_unitaires_par_presentation": 20,
+      "conflits_UP_par_presentation": 2,
+      "binaires_chaine": 13,
+      "extremes_signes_chaine": 14,
+      "masque_chaine": 46,
+      "binaires_clique": 630,
+      "extremes_signes_clique": 36,
+      "masque_clique": 1296
+    },
+    {
+      "n": 4,
+      "p": 5,
+      "anciens": 14,
+      "ancres_positives": 11,
+      "ancres_negatives": 3,
+      "mots_verifies": 6,
+      "anciens_forces_signes": [
+        9,
+        13
+      ],
+      "masques_binaires_reapprises_UP": 29,
+      "sondes_unitaires_par_presentation": 28,
+      "conflits_UP_par_presentation": 2,
+      "binaires_chaine": 19,
+      "extremes_signes_chaine": 20,
+      "masque_chaine": 67,
+      "binaires_clique": 780,
+      "extremes_signes_clique": 40,
+      "masque_clique": 1600
+    },
+    {
+      "n": 5,
+      "p": 5,
+      "anciens": 18,
+      "ancres_positives": 14,
+      "ancres_negatives": 4,
+      "mots_verifies": 6,
+      "anciens_forces_signes": [
+        6,
+        11,
+        15
+      ],
+      "masques_binaires_reapprises_UP": 40,
+      "sondes_unitaires_par_presentation": 36,
+      "conflits_UP_par_presentation": 3,
+      "binaires_chaine": 25,
+      "extremes_signes_chaine": 26,
+      "masque_chaine": 88,
+      "binaires_clique": 946,
+      "extremes_signes_clique": 44,
+      "masque_clique": 1936
+    },
+    {
+      "n": 6,
+      "p": 5,
+      "anciens": 22,
+      "ancres_positives": 17,
+      "ancres_negatives": 5,
+      "mots_verifies": 8,
+      "anciens_forces_signes": [
+        13,
+        17,
+        21
+      ],
+      "masques_binaires_reapprises_UP": 52,
+      "sondes_unitaires_par_presentation": 44,
+      "conflits_UP_par_presentation": 3,
+      "binaires_chaine": 31,
+      "extremes_signes_chaine": 32,
+      "masque_chaine": 109,
+      "binaires_clique": 1128,
+      "extremes_signes_clique": 48,
+      "masque_clique": 2304
+    },
+    {
+      "n": 7,
+      "p": 7,
+      "anciens": 26,
+      "ancres_positives": 20,
+      "ancres_negatives": 6,
+      "mots_verifies": 8,
+      "anciens_forces_signes": [
+        8,
+        15,
+        19,
+        23
+      ],
+      "masques_binaires_reapprises_UP": 65,
+      "sondes_unitaires_par_presentation": 52,
+      "conflits_UP_par_presentation": 4,
+      "binaires_chaine": 37,
+      "extremes_signes_chaine": 38,
+      "masque_chaine": 130,
+      "binaires_clique": 2850,
+      "extremes_signes_clique": 76,
+      "masque_clique": 5776
+    },
+    {
+      "n": 8,
+      "p": 7,
+      "anciens": 30,
+      "ancres_positives": 23,
+      "ancres_negatives": 7,
+      "mots_verifies": 10,
+      "anciens_forces_signes": [
+        17,
+        21,
+        25,
+        29
+      ],
+      "masques_binaires_reapprises_UP": 79,
+      "sondes_unitaires_par_presentation": 60,
+      "conflits_UP_par_presentation": 4,
+      "binaires_chaine": 43,
+      "extremes_signes_chaine": 44,
+      "masque_chaine": 151,
+      "binaires_clique": 3160,
+      "extremes_signes_clique": 80,
+      "masque_clique": 6400
+    },
+    {
+      "n": 9,
+      "p": 7,
+      "anciens": 34,
+      "ancres_positives": 26,
+      "ancres_negatives": 8,
+      "mots_verifies": 10,
+      "anciens_forces_signes": [
+        10,
+        19,
+        23,
+        27,
+        31
+      ],
+      "masques_binaires_reapprises_UP": 94,
+      "sondes_unitaires_par_presentation": 68,
+      "conflits_UP_par_presentation": 5,
+      "binaires_chaine": 49,
+      "extremes_signes_chaine": 50,
+      "masque_chaine": 172,
+      "binaires_clique": 3486,
+      "extremes_signes_clique": 84,
+      "masque_clique": 7056
+    },
+    {
+      "n": 10,
+      "p": 7,
+      "anciens": 38,
+      "ancres_positives": 29,
+      "ancres_negatives": 9,
+      "mots_verifies": 12,
+      "anciens_forces_signes": [
+        21,
+        25,
+        29,
+        33,
+        37
+      ],
+      "masques_binaires_reapprises_UP": 110,
+      "sondes_unitaires_par_presentation": 76,
+      "conflits_UP_par_presentation": 5,
+      "binaires_chaine": 55,
+      "extremes_signes_chaine": 56,
+      "masque_chaine": 193,
+      "binaires_clique": 3828,
+      "extremes_signes_clique": 88,
+      "masque_clique": 7744
+    },
+    {
+      "n": 11,
+      "p": 7,
+      "anciens": 42,
+      "ancres_positives": 32,
+      "ancres_negatives": 10,
+      "mots_verifies": 12,
+      "anciens_forces_signes": [
+        12,
+        23,
+        27,
+        31,
+        35,
+        39
+      ],
+      "masques_binaires_reapprises_UP": 127,
+      "sondes_unitaires_par_presentation": 84,
+      "conflits_UP_par_presentation": 6,
+      "binaires_chaine": 61,
+      "extremes_signes_chaine": 62,
+      "masque_chaine": 214,
+      "binaires_clique": 4186,
+      "extremes_signes_clique": 92,
+      "masque_clique": 8464
+    },
+    {
+      "n": 12,
+      "p": 7,
+      "anciens": 46,
+      "ancres_positives": 35,
+      "ancres_negatives": 11,
+      "mots_verifies": 14,
+      "anciens_forces_signes": [
+        25,
+        29,
+        33,
+        37,
+        41,
+        45
+      ],
+      "masques_binaires_reapprises_UP": 145,
+      "sondes_unitaires_par_presentation": 92,
+      "conflits_UP_par_presentation": 6,
+      "binaires_chaine": 67,
+      "extremes_signes_chaine": 68,
+      "masque_chaine": 235,
+      "binaires_clique": 4560,
+      "extremes_signes_clique": 96,
+      "masque_clique": 9216
+    },
+    {
+      "n": 13,
+      "p": 11,
+      "anciens": 50,
+      "ancres_positives": 38,
+      "ancres_negatives": 12,
+      "mots_verifies": 14,
+      "anciens_forces_signes": [
+        14,
+        27,
+        31,
+        35,
+        39,
+        43,
+        47
+      ],
+      "masques_binaires_reapprises_UP": 164,
+      "sondes_unitaires_par_presentation": 100,
+      "conflits_UP_par_presentation": 7,
+      "binaires_chaine": 73,
+      "extremes_signes_chaine": 74,
+      "masque_chaine": 256,
+      "binaires_clique": 14706,
+      "extremes_signes_clique": 172,
+      "masque_clique": 29584
+    },
+    {
+      "n": 14,
+      "p": 11,
+      "anciens": 54,
+      "ancres_positives": 41,
+      "ancres_negatives": 13,
+      "mots_verifies": 16,
+      "anciens_forces_signes": [
+        29,
+        33,
+        37,
+        41,
+        45,
+        49,
+        53
+      ],
+      "masques_binaires_reapprises_UP": 184,
+      "sondes_unitaires_par_presentation": 108,
+      "conflits_UP_par_presentation": 7,
+      "binaires_chaine": 79,
+      "extremes_signes_chaine": 80,
+      "masque_chaine": 277,
+      "binaires_clique": 15400,
+      "extremes_signes_clique": 176,
+      "masque_clique": 30976
+    },
+    {
+      "n": 15,
+      "p": 11,
+      "anciens": 58,
+      "ancres_positives": 44,
+      "ancres_negatives": 14,
+      "mots_verifies": 16,
+      "anciens_forces_signes": [
+        16,
+        31,
+        35,
+        39,
+        43,
+        47,
+        51,
+        55
+      ],
+      "masques_binaires_reapprises_UP": 205,
+      "sondes_unitaires_par_presentation": 116,
+      "conflits_UP_par_presentation": 8,
+      "binaires_chaine": 85,
+      "extremes_signes_chaine": 86,
+      "masque_chaine": 298,
+      "binaires_clique": 16110,
+      "extremes_signes_clique": 180,
+      "masque_clique": 32400
+    },
+    {
+      "n": 16,
+      "p": 11,
+      "anciens": 62,
+      "ancres_positives": 47,
+      "ancres_negatives": 15,
+      "mots_verifies": 18,
+      "anciens_forces_signes": [
+        33,
+        37,
+        41,
+        45,
+        49,
+        53,
+        57,
+        61
+      ],
+      "masques_binaires_reapprises_UP": 227,
+      "sondes_unitaires_par_presentation": 124,
+      "conflits_UP_par_presentation": 8,
+      "binaires_chaine": 91,
+      "extremes_signes_chaine": 92,
+      "masque_chaine": 319,
+      "binaires_clique": 16836,
+      "extremes_signes_clique": 184,
+      "masque_clique": 33856
+    },
+    {
+      "n": 17,
+      "p": 11,
+      "anciens": 66,
+      "ancres_positives": 50,
+      "ancres_negatives": 16,
+      "mots_verifies": 18,
+      "anciens_forces_signes": [
+        18,
+        35,
+        39,
+        43,
+        47,
+        51,
+        55,
+        59,
+        63
+      ],
+      "masques_binaires_reapprises_UP": 250,
+      "sondes_unitaires_par_presentation": 132,
+      "conflits_UP_par_presentation": 9,
+      "binaires_chaine": 97,
+      "extremes_signes_chaine": 98,
+      "masque_chaine": 340,
+      "binaires_clique": 17578,
+      "extremes_signes_clique": 188,
+      "masque_clique": 35344
+    },
+    {
+      "n": 18,
+      "p": 11,
+      "anciens": 70,
+      "ancres_positives": 53,
+      "ancres_negatives": 17,
+      "mots_verifies": 20,
+      "anciens_forces_signes": [
+        37,
+        41,
+        45,
+        49,
+        53,
+        57,
+        61,
+        65,
+        69
+      ],
+      "masques_binaires_reapprises_UP": 274,
+      "sondes_unitaires_par_presentation": 140,
+      "conflits_UP_par_presentation": 9,
+      "binaires_chaine": 103,
+      "extremes_signes_chaine": 104,
+      "masque_chaine": 361,
+      "binaires_clique": 18336,
+      "extremes_signes_clique": 192,
+      "masque_clique": 36864
+    }
+  ],
+  "gardes_unites_opposees": [
+    {
+      "masque": false,
+      "candidats": 2,
+      "certificats": 2,
+      "domaine_gardes": [
+        72,
+        73,
+        74
+      ],
+      "vrais_gardes": [
+        72,
+        73,
+        74
+      ],
+      "occurrences_gardes": [
+        900,
+        901,
+        902
+      ]
+    },
+    {
+      "masque": true,
+      "candidats": 4,
+      "certificats": 2,
+      "domaine_gardes": [
+        72,
+        73,
+        74
+      ],
+      "vrais_gardes": [
+        72,
+        73,
+        74
+      ],
+      "occurrences_gardes": [
+        1593,
+        1594,
+        1595
+      ]
+    }
+  ]
+}

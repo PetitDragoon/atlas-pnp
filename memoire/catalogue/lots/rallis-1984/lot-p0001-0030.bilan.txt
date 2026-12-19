@@ -1,0 +1,2 @@
+73 lignes ; énoncés numérotés couverts 8/9
+ligne 29 (partial Fourier transform) : type « transformation » hors liste

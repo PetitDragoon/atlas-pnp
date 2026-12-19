@@ -1,0 +1,12 @@
+{"q": 9, "n": 4, "N": 5, "D": 4, "A": "aleatoire", "graine": 11, "colonnes": 2525, "lignes": 4751, "multiplicateurs": 101, "resultat": "PAS DE CERTIFICAT", "A_hors_sous_corps_premier": true, "secondes": 0.0}
+        0.05 real         0.03 user         0.01 sys
+{"q": 9, "n": 4, "N": 5, "D": 6, "A": "aleatoire", "graine": 11, "colonnes": 118775, "lignes": 139651, "multiplicateurs": 4751, "resultat": "CERTIFICAT", "termes": 4333, "A_hors_sous_corps_premier": true, "secondes": 1.9}
+        1.98 real         1.89 user         0.04 sys
+{"q": 5, "n": 3, "N": 4, "D": 6, "A": "aleatoire", "graine": 11, "colonnes": 17872, "lignes": 16013, "multiplicateurs": 1117, "resultat": "PAS DE CERTIFICAT", "A_hors_sous_corps_premier": false, "secondes": 0.3}
+        0.31 real         0.30 user         0.01 sys
+{"q": 5, "n": 3, "N": 4, "D": 8, "A": "aleatoire", "graine": 11, "colonnes": 256208, "lignes": 164888, "multiplicateurs": 16013, "resultat": "CERTIFICAT", "termes": 790, "A_hors_sous_corps_premier": false, "secondes": 72.3}
+       72.36 real        69.57 user         0.66 sys
+{"q": 4, "n": 4, "N": 5, "D": 6, "A": "aleatoire", "graine": 11, "colonnes": 118775, "lignes": 139651, "multiplicateurs": 4751, "resultat": "PAS DE CERTIFICAT", "A_hors_sous_corps_premier": true, "secondes": 1.3}
+        1.37 real         1.32 user         0.03 sys
+{"q": 3, "n": 4, "N": 6, "D": 4, "A": "identite", "graine": 0, "colonnes": 5220, "lignes": 9685, "multiplicateurs": 145, "resultat": "PAS DE CERTIFICAT", "A_hors_sous_corps_premier": false, "secondes": 0.0}
+        0.04 real         0.03 user         0.00 sys

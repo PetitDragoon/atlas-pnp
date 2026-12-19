@@ -1,0 +1,18 @@
+G*_{1 1}
+  (L1) b <= r+1 => s <= floor(b/2)(r+1) : vrai ; (L2) b <= min(k,r)=1 => s <= N/4 : vrai ; b* = 6
+        0.00 real         0.00 user         0.00 sys
+G*_{2 2}
+  (L1) b <= r+1 => s <= floor(b/2)(r+1) : vrai ; (L2) b <= min(k,r)=2 => s <= N/4 : vrai ; b* = 8
+        0.00 real         0.00 user         0.00 sys
+G*_{3 3}
+  (L1) b <= r+1 => s <= floor(b/2)(r+1) : vrai ; (L2) b <= min(k,r)=3 => s <= N/4 : vrai ; b* = 10
+        2.60 real         2.50 user         0.03 sys
+G*_{4 2}
+  (L1) b <= r+1 => s <= floor(b/2)(r+1) : vrai ; (L2) b <= min(k,r)=2 => s <= N/4 : vrai ; b* = 10
+        1.18 real         1.17 user         0.00 sys
+G*_{2 5}
+  (L1) b <= r+1 => s <= floor(b/2)(r+1) : vrai ; (L2) b <= min(k,r)=2 => s <= N/4 : vrai ; b* = 10
+       10.76 real        10.67 user         0.02 sys
+G*_{7 1}
+  (L1) b <= r+1 => s <= floor(b/2)(r+1) : vrai ; (L2) b <= min(k,r)=1 => s <= N/4 : vrai ; b* = 10
+       10.48 real        10.47 user         0.00 sys

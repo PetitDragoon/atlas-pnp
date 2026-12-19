@@ -1,0 +1,31 @@
+# Famille 202 · Compter les représentations d’un groupe à partir de ses sous-groupes · travaux antérieurs employés
+
+Liste établie d’après la bibliographie de [M1, p. 57–59](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Blockwise-Alperin-Weight-Conjecture-September-23-2026/paper.pdf#page=57) et les passages qui emploient ces travaux.
+
+| Travail | Année | Rôle dans la preuve | Dans le carnet |
+|---|---|---|---|
+| Robert Boltje, Serge Bouc et Deniz Yılmaz, *On Alperin’s conjecture and functorial equivalence of blocks* | 2026 | M1, réf. 4, p. 56 · Le théorème 3.5 annule toutes les multiplicités sauf une dans la somme fonctorielle. L’égalité numérique détermine la dernière. | à verser |
+| Richard Brauer, *Zur Darstellungstheorie der Gruppen endlicher Ordnung. II* | 1959 | M1, réf. 5, p. 14 · La formule des sous-sections donne le compte de caractères que le manuscrit reprend dans le cocentre. | à verser |
+| Jon F. Carlson, *Block idempotents and the Brauer correspondence* | 1971 | M1, réf. 6, p. 2 · L’induction de blocs par caractères centraux définit le rattachement d’un poids à un bloc. | à verser |
+| Jon F. Carlson, *Corrigendum: Block idempotents and the Brauer correspondence* | 1973 | M1, réf. 7, p. 2 · Le correctif accompagne la définition par caractères centraux utilisée pour le rattachement. | à verser |
+| William Y. Chen, *Nonabelian level structures, Nielsen equivalence, and Markoff triples* | 2024 | M1, réf. 8, p. 4 · L’identification d’orbites de générateurs avec des degrés de revêtements inspire la formulation géométrique de la divisibilité. | à verser |
+| Pierre Dèbes et Jean-Claude Douai, *Algebraic covers: field of moduli versus field of definition* | 1997 | M1, réf. 10, p. 43 · L’obstruction centrale à la descente d’un revêtement marqué est réalisée ici comme une extension finie de groupes. | à verser |
+| P. Deligne et M. Rapoport, *Les schémas de modules de courbes elliptiques* | 1973 | M1, réf. 11, p. 9 · La loi de groupe relative munit la famille de courbes elliptiques de ses translations. | à verser |
+| Torsten Ekedahl, *Canonical models of surfaces of general type in positive characteristic* | 1988 | M1, réf. 12, p. 30 · La formule du diviseur canonique pour un feuilletage fermé par puissance inspire le calcul local sur les courbes. | à verser |
+| Zhicheng Feng, J. Miquel Martínez et Damiano Rossi, *Alperin’s bound and normal Sylow subgroups* | 2026 | M1, réf. 15, p. 55 · L’indexation des blocs de défaut maximal par les blocs du normalisateur entre dans la déduction de l’inégalité globale. | à verser |
+| Alexandre Grothendieck et Jean Dieudonné, *Éléments de géométrie algébrique III. Étude cohomologique des faisceaux cohérents, Première partie* | 1961 | M1, réf. 16, p. 53 · La factorisation de Stein contrôle la connexité des fibres après passage à une base noethérienne. | à verser |
+| Alexandre Grothendieck et Jean Dieudonné, *Éléments de géométrie algébrique IV. Étude locale des schémas et des morphismes de schémas, Troisième partie* | 1966 | M1, réf. 17, p. 53 · La présentation finie permet de descendre les équations vers un modèle noethérien. | à verser |
+| László Héthelyi, Erzsébet Horváth, Burkhard Külshammer et John Murray, *Central ideals and Cartan invariants of symmetric algebras* | 2005 | M1, réf. 18, p. 13 · Les puissances modulo les commutateurs donnent les applications de rang utilisées pour extraire deux effectifs de blocs. | à verser |
+| Donald G. Higman, *On orders in separable algebras* | 1955 | M1, réf. 19, p. 16 · La trace par moyennage dans l’algèbre de groupe entre dans l’opérateur qui isole les blocs de défaut nul. | à verser |
+| Nguyen Ngoc Hung, Benjamin Sambale et Pham Huu Tiep, *Bounding p-Brauer characters in finite groups with two conjugacy classes of p-elements* | 2024 | M1, réf. 22, p. 55 · Le théorème 3.3 donne une classification numérique conditionnelle, dont l’égalité des poids lève l’hypothèse. | à verser |
+| Irving Kaplansky, *Maximal fields with valuations* | 1942 | M1, réf. 23, p. 38 · Les extensions immédiates maximales et les pseudo-limites servent à comparer genres générique et résiduel. | à verser |
+| Michael R. Klug, *Counting homomorphisms from surface groups to finite groups* | 2025 | M1, réf. 24, p. 18 · La formule de comptage en genre un fixe la normalisation de la trace des tuples. | à verser |
+| Reinhard Knörr et Geoffrey R. Robinson, *Some remarks on a conjecture of Alperin* | 1989 | M1, réf. 25, p. 12 · La reformulation par chaînes de sous-groupes inspire l’identité alternée qui conserve les données de bloc et d’orbite. | à verser |
+| Wolfgang Krull, *Allgemeine Bewertungstheorie* | 1932 | M1, réf. 26, p. 38 · La construction par extensions immédiates et pseudo-limites sert à la comparaison des genres. | à verser |
+| Martin Lorenz et Loretta Fitzgerald Tokoly, *Projective modules over Frobenius algebras and Hopf comodule algebras* | 2011 | M1, réf. 27, p. 16 · L’expression de la trace de Higman est utilisée dans le calcul central en défaut nul. | à verser |
+| James S. Milne, *Lectures on étale cohomology* | 2008 | M1, réf. 29, p. 9 · La correspondance entre revêtements topologiques et étales permet de représenter les tuples par des revêtements de courbes. | à verser |
+| James S. Milne, *Abelian varieties* | 2022 | M1, réf. 30, p. 9 · La multiplication par un entier sur une courbe elliptique est finie, plate et surjective. | à verser |
+| Bjorn Poonen, *Maximally complete fields* | 1993 | M1, réf. 32, p. 38 · L’exposé des extensions immédiates maximales sert à la construction valuée avec le corps résiduel prescrit. | à verser |
+| Joseph H. Silverman, *The arithmetic of elliptic curves* | 2009 | M1, réf. 34, p. 9 · Les équations de Weierstrass décrivent la famille de courbes elliptiques et sa loi de groupe. | à verser |
+| The Stacks Project Authors, *The Stacks Project* | 2026 | M1, réf. 37, p. 9, 53 · Les résultats sur les courbes, les morphismes finis et la connexité vérifient les hypothèses géométriques de la descente. | à verser |
+| Yukio Tsushima, *On the Block of Defect Zero* | 1971 | M1, réf. 38, p. 16 · L’élément central associé à la trace isole les blocs de défaut nul dans la limite de traces. | à verser |

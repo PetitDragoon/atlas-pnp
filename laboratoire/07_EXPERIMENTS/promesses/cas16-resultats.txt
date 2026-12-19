@@ -1,0 +1,22 @@
+Cas nº 16 d'arité 5 (Austrin, Håstad, Martinsson) · reconnaissance du 29 novembre 2026
+A = {00111, 01011, 01100, 01101, 10001, 10010}, cible OU_5, polymorphismes pliés et idempotents.
+Question : existe-t-il un polymorphisme d'arité n sans affectation fixante de taille t ?
+Commande : python3 -B laboratoire/07_EXPERIMENTS/promesses/cas16_sat.py N T [cadical|kissat] DOSSIER
+Solveurs : CaDiCaL 3.1.0 et Kissat 4.0.4 (Homebrew). Les témoins sont recontrôlés par le code de cas16.py.
+Les réponses « aucun » reposent sur les solveurs ; aucune preuve d'insatisfaisabilité n'a été conservée ni vérifiée.
+
+arité  taille  clauses de préservation  réponse   solveurs
+5      2       535                      TÉMOIN    CaDiCaL
+5      3       535                      aucun     CaDiCaL
+6      3       5 550                    aucun     Kissat
+7      3       47 761                   TÉMOIN    CaDiCaL
+7      4       47 761                   aucun     CaDiCaL, Kissat
+8      3       368 256                  TÉMOIN    CaDiCaL
+8      4       368 256                  aucun     CaDiCaL (7 s), Kissat (9 s)
+9      4       2 648 395                TÉMOIN    CaDiCaL (12 s)
+9      5       2 648 395                aucun     CaDiCaL (19 s), Kissat (31 s)
+
+Plus petite taille qui suffit à tous les polymorphismes : 3, 3, 4, 4, 5 aux arités 5, 6, 7, 8, 9.
+Les arités 5 à 7 redonnent les réponses du petit solveur de r_nae4.py. À l'arité 8, ce petit solveur
+n'avait pas conclu après 46 minutes ; il a été arrêté.
+Les témoins des arités 8 et 9 ne sont pas symétriques. L'arité 10 n'a pas été calculée.
